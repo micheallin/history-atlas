@@ -1,0 +1,26 @@
+/* Year-by-year annals shown on the world chronicle page (js/world.js). One line per file.
+   src:   the file. Its name without "data/annals-" and ".js" is its key in window.ANNALS.
+   group: europe | mideast | americas | asia/china | asia/japan | asia/korea | asia/taiwan (ids from ATLAS_REGIONS in index.html).
+   y, y2: optional first and last year. With them the file loads only when the reader opens a year inside the range.
+   Keep a file under about 400 KB. Split a larger one by period, e.g. annals-asia-china-2.js, and give every part y and y2.
+
+   File format:
+   window.ANNALS=window.ANNALS||{};
+   ANNALS['asia-china']={
+     sources:{ zztj1:{n:['Zizhi Tongjian, vol. 1','《資治通鑑》卷一'], u:'https://zh.wikisource.org/wiki/…'} },   // optional, for sources cited often
+     items:[ {date:{y:-403}, t:['Title','標題'], d:['One sentence.','一句說明。'], src:'zztj1'} ],                       // src: a sources id, an https link, or a list of them
+     none:[ {y:-1000, y2:-900, why:['Why no year can be given','為什麼沒有可考的年份']} ]                                 // looked for, and no datable record exists
+   };
+   date is the same as in the stories ({y,y2,m,d,approx,note,label}; BCE negative, no year 0). An item with y2 shows in every year it covers.
+   Optional map point on an item: ll:[lat,lon], n:['Place','地名'].
+   A year in neither items, none nor a story shows as "not collected yet". Never fill a year with anything a source does not say.
+   Check a file with: node build/validate_annals.js data/annals-asia-china.js */
+window.ANNALS_FILES=[
+  {src:'data/annals-europe.js', group:'europe'},
+  {src:'data/annals-mideast.js', group:'mideast'},
+  {src:'data/annals-asia-china.js', group:'asia/china'},
+  {src:'data/annals-asia-japan.js', group:'asia/japan'},
+  {src:'data/annals-asia-korea.js', group:'asia/korea'},
+  {src:'data/annals-asia-taiwan.js', group:'asia/taiwan'},
+  {src:'data/annals-americas.js', group:'americas'}
+];

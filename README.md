@@ -18,6 +18,7 @@
 | `index.html` | 共用畫面與故事清單（`ATLASES`） |
 | `js/world.js` | 世界編年史頁面 |
 | `data/*.js` | 每個故事一個檔：事件、人物、勢力、路線、出處 |
+| `data/annals*.js` | 世界編年史頁的逐年條目，格式寫在 `data/annals.js` 檔頭 |
 | `geo/*.js` | 海岸線、河流、湖泊 |
 | `geo/regions-*.js` | 各故事的區域多邊形 |
 | `build/` | 產生與檢查 `data/`、`geo/` 的腳本，開網站時用不到 |
@@ -26,7 +27,7 @@
 
 1. 在 `data/` 加一個故事檔，可以拿現有的檔案當範本。
 2. 需要新的地圖範圍時，在 `geo/` 加海岸線檔與區域檔。
-3. 在 `index.html` 的 `ATLASES` 加一行。
+3. 在 `index.html` 的 `ATLASES` 加一行；亞洲故事還要填 `country`（china、japan、korea、taiwan）。
 
 ## 關於 build/
 

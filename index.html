@@ -38,6 +38,8 @@ select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid va
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);font-weight:700}
 .nav{display:flex;align-items:flex-start;gap:8px 16px;padding:8px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
 .nav .seg{flex:none}
+.nav .seg[hidden]{display:none}
+#subs button[aria-pressed="true"]{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
 .nav .seg button{padding:6px 13px;font-size:14px;white-space:nowrap}
 .nav .seg button+button{border-left:1px solid var(--line)}
 .nav .seg small{font-size:12px;opacity:.75;margin-left:3px;font-variant-numeric:tabular-nums}
@@ -158,7 +160,7 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
   .right{border-left:0;border-top:1px solid var(--line)}
   .card{max-height:none}
   .nav{flex-wrap:wrap;padding:8px 12px}
-  .stories{order:3;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;position:relative}
+  .stories{order:4;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;position:relative}
   .stories button{min-height:40px}
   .panel{overflow:visible}
   header h1{font-size:19px}
@@ -166,7 +168,7 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
 @media (max-width:480px){
   .nav .seg{flex:1 0 100%}
   .nav .seg button{flex:1 1 auto;padding:8px 4px;font-size:13px;min-height:40px}
-  .nav .world{flex:1 0 100%;min-height:40px}
+  .nav .world{flex:1 0 100%;min-height:40px;order:5}
   html[lang="en"] .nav .seg small{display:none}
   .transport{gap:5px}
   .transport .tbtn{min-width:0;padding:0 8px;white-space:nowrap;flex:none}
@@ -189,6 +191,7 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
   </header>
   <nav class="nav" id="nav">
     <div class="seg" id="regs" role="group"></div>
+    <div class="seg" id="subs" role="group" hidden></div>
     <div class="stories" id="stories"></div>
     <button class="world" id="worldBtn"></button>
   </nav>
@@ -230,15 +233,22 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
   </main>
 </div>
 <script>
-/* Regions of the story menu, in display order. To add one, add a line here and use its id as a story's region. */
+/* Regions of the story menu, in display order. To add one, add a line here and use its id as a story's region.
+   countries: optional split of a region; its stories then also need country:'<id>'.
+   area [south,north,west,east]: on the world map, that country's own story draws this ground instead of a neighbour's story. */
 window.ATLAS_REGIONS=[
   {id:'europe', label:{en:'Europe',zh:'歐洲'}},
   {id:'mideast', label:{en:'Middle East',zh:'中東兩河流域'}},
-  {id:'asia', label:{en:'Asia',zh:'亞洲'}},
+  {id:'asia', label:{en:'Asia',zh:'亞洲'}, countries:[
+    {id:'china', label:{en:'China',zh:'中國'}},
+    {id:'japan', label:{en:'Japan',zh:'日本'}, area:[30,46,129.5,146]},
+    {id:'korea', label:{en:'Korea',zh:'韓國'}, area:[33,43,124.5,129.5]},
+    {id:'taiwan', label:{en:'Taiwan',zh:'台灣'}, area:[21.8,25.4,119.3,122.1]}
+  ]},
   {id:'americas', label:{en:'Americas',zh:'美洲'}}
 ];
 /* Registry of stories. Add a line here plus a data file to publish a new atlas.
-   region: an id from ATLAS_REGIONS (which part of the menu it sits in).
+   region: an id from ATLAS_REGIONS (which part of the menu it sits in); asia also needs country: china | japan | korea | taiwan.
    from: first year of the story, negative for BCE; the menu sorts each region by it. */
 window.ATLASES=[
   {id:'maya', region:'americas', from:-1000, label:{en:'The Maya',zh:'馬雅文明'}, data:'data/maya.js', geo:'geo/mesoam.js', regions:'geo/regions-maya.js'},
@@ -246,21 +256,21 @@ window.ATLASES=[
   {id:'inca', region:'americas', from:1200, label:{en:'Inca & the Spanish Conquest',zh:'印加與西班牙征服'}, data:'data/inca.js', geo:'geo/andes.js', regions:'geo/regions-inca.js'},
   {id:'usrev', region:'americas', from:1763, label:{en:'American Revolution',zh:'美國獨立戰爭'}, data:'data/usrev.js', geo:'geo/usa.js', regions:'geo/regions-usrev.js'},
   {id:'uscivil', region:'americas', from:1850, label:{en:'American Civil War',zh:'美國南北戰爭'}, data:'data/uscivil.js', geo:'geo/usa.js', regions:'geo/regions-uscivil.js'},
-  {id:'three-kingdoms', region:'asia', from:184, label:{en:'Three Kingdoms',zh:'三國'}, data:'data/three-kingdoms.js', geo:'geo/china.js', regions:'geo/regions-three-kingdoms.js'},
-  {id:'shangzhou', region:'asia', from:-1750, label:{en:'Shang and Zhou',zh:'商周'}, data:'data/shangzhou.js', geo:'geo/china.js', regions:'geo/regions-shangzhou.js'},
-  {id:'han', region:'asia', from:-206, label:{en:'Chu–Han to Eastern Han',zh:'楚漢到兩漢'}, data:'data/han.js', geo:'geo/eastasia.js', regions:'geo/regions-han.js'},
-  {id:'jin16', region:'asia', from:280, label:{en:'Jin and Sixteen Kingdoms',zh:'兩晉十六國'}, data:'data/jin16.js', geo:'geo/eastasia.js', regions:'geo/regions-jin16.js'},
-  {id:'wudai', region:'asia', from:907, label:{en:'Five Dynasties and Ten Kingdoms',zh:'五代十國'}, data:'data/wudai.js', geo:'geo/eastasia.js', regions:'geo/regions-wudai.js'},
-  {id:'korea', region:'asia', from:-108, label:{en:'Korea',zh:'韓國'}, data:'data/korea.js', geo:'geo/korea.js', regions:'geo/regions-korea.js'},
-  {id:'qin', region:'asia', from:-403, label:{en:'Warring States to Qin',zh:'戰國到秦統一'}, data:'data/qin.js', geo:'geo/china.js', regions:'geo/regions-qin.js'},
-  {id:'suitang', region:'asia', from:383, label:{en:'Southern & Northern to Tang',zh:'南北朝到隋唐'}, data:'data/suitang.js', geo:'geo/eastasia.js', regions:'geo/regions-suitang.js'},
-  {id:'song', region:'asia', from:960, label:{en:'Song',zh:'宋'}, data:'data/song.js', geo:'geo/eastasia.js', regions:'geo/regions-song.js'},
-  {id:'yuan', region:'asia', from:1206, label:{en:'Yuan & the Mongol Empire',zh:'元'}, data:'data/yuan.js', geo:'geo/eurasia.js', regions:'geo/regions-yuan.js'},
-  {id:'ming', region:'asia', from:1368, label:{en:'Ming',zh:'明'}, data:'data/ming.js', geo:'geo/eastasia.js', regions:'geo/regions-ming.js'},
-  {id:'qing', region:'asia', from:1644, label:{en:'Qing',zh:'清'}, data:'data/qing.js', geo:'geo/eastasia.js', regions:'geo/regions-qing.js'},
-  {id:'sengoku', region:'asia', from:1467, label:{en:'Sengoku Japan',zh:'日本戰國'}, data:'data/sengoku.js', geo:'geo/japan.js', regions:'geo/regions-sengoku.js'},
-  {id:'meiji', region:'asia', from:1853, label:{en:'Meiji Restoration',zh:'明治維新'}, data:'data/meiji.js', geo:'geo/japan.js', regions:'geo/regions-meiji.js'},
-  {id:'koxinga', region:'asia', from:1624, label:{en:'Koxinga & Shi Lang (Taiwan)',zh:'臺灣明鄭'}, data:'data/koxinga.js', geo:'geo/taiwan.js', regions:'geo/regions-koxinga.js'},
+  {id:'three-kingdoms', region:'asia', country:'china', from:184, label:{en:'Three Kingdoms',zh:'三國'}, data:'data/three-kingdoms.js', geo:'geo/china.js', regions:'geo/regions-three-kingdoms.js'},
+  {id:'shangzhou', region:'asia', country:'china', from:-1750, label:{en:'Shang and Zhou',zh:'商周'}, data:'data/shangzhou.js', geo:'geo/china.js', regions:'geo/regions-shangzhou.js'},
+  {id:'han', region:'asia', country:'china', from:-206, label:{en:'Chu–Han to Eastern Han',zh:'楚漢到兩漢'}, data:'data/han.js', geo:'geo/eastasia.js', regions:'geo/regions-han.js'},
+  {id:'jin16', region:'asia', country:'china', from:280, label:{en:'Jin and Sixteen Kingdoms',zh:'兩晉十六國'}, data:'data/jin16.js', geo:'geo/eastasia.js', regions:'geo/regions-jin16.js'},
+  {id:'wudai', region:'asia', country:'china', from:907, label:{en:'Five Dynasties and Ten Kingdoms',zh:'五代十國'}, data:'data/wudai.js', geo:'geo/eastasia.js', regions:'geo/regions-wudai.js'},
+  {id:'korea', region:'asia', country:'korea', from:-108, label:{en:'Korea',zh:'韓國'}, data:'data/korea.js', geo:'geo/korea.js', regions:'geo/regions-korea.js'},
+  {id:'qin', region:'asia', country:'china', from:-403, label:{en:'Warring States to Qin',zh:'戰國到秦統一'}, data:'data/qin.js', geo:'geo/china.js', regions:'geo/regions-qin.js'},
+  {id:'suitang', region:'asia', country:'china', from:383, label:{en:'Southern & Northern to Tang',zh:'南北朝到隋唐'}, data:'data/suitang.js', geo:'geo/eastasia.js', regions:'geo/regions-suitang.js'},
+  {id:'song', region:'asia', country:'china', from:960, label:{en:'Song',zh:'宋'}, data:'data/song.js', geo:'geo/eastasia.js', regions:'geo/regions-song.js'},
+  {id:'yuan', region:'asia', country:'china', from:1206, label:{en:'Yuan & the Mongol Empire',zh:'元'}, data:'data/yuan.js', geo:'geo/eurasia.js', regions:'geo/regions-yuan.js'},
+  {id:'ming', region:'asia', country:'china', from:1368, label:{en:'Ming',zh:'明'}, data:'data/ming.js', geo:'geo/eastasia.js', regions:'geo/regions-ming.js'},
+  {id:'qing', region:'asia', country:'china', from:1644, label:{en:'Qing',zh:'清'}, data:'data/qing.js', geo:'geo/eastasia.js', regions:'geo/regions-qing.js'},
+  {id:'sengoku', region:'asia', country:'japan', from:1467, label:{en:'Sengoku Japan',zh:'日本戰國'}, data:'data/sengoku.js', geo:'geo/japan.js', regions:'geo/regions-sengoku.js'},
+  {id:'meiji', region:'asia', country:'japan', from:1853, label:{en:'Meiji Restoration',zh:'明治維新'}, data:'data/meiji.js', geo:'geo/japan.js', regions:'geo/regions-meiji.js'},
+  {id:'koxinga', region:'asia', country:'taiwan', from:1624, label:{en:'Koxinga & Shi Lang (Taiwan)',zh:'臺灣明鄭'}, data:'data/koxinga.js', geo:'geo/taiwan.js', regions:'geo/regions-koxinga.js'},
   {id:'odyssey', region:'europe', from:-1194, label:{en:'Trojan War & Odyssey',zh:'特洛伊戰爭與奧德賽'}, data:'data/odyssey.js', geo:'geo/med.js', regions:'geo/regions-odyssey.js'},
   {id:'rome', region:'europe', from:-264, label:{en:'Rome: Punic Wars to 476',zh:'羅馬：布匿戰爭到帝國'}, data:'data/rome.js', geo:'geo/europe.js', regions:'geo/regions-rome.js'},
   {id:'vikings', region:'europe', from:793, label:{en:'The Vikings',zh:'維京時代'}, data:'data/vikings.js', geo:'geo/norse.js', regions:'geo/regions-vikings.js'},
@@ -338,7 +348,9 @@ async function loadAtlas(id,evId){
 /* ---------- story menu: regions (ATLAS_REGIONS), then the stories of the chosen one, oldest first ---------- */
 const REGION_IDS=ATLAS_REGIONS.map(r=>r.id);
 const regionOf=a=>REGION_IDS.includes(a.region)?a.region:'other';
-let navRegion=null, navStory=null;
+const countriesOf=id=>(ATLAS_REGIONS.find(r=>r.id===id)||{}).countries||null;
+const countryOf=a=>{const c=countriesOf(a.region); return !c?null:c.some(x=>x.id===a.country)?a.country:'other';};
+let navRegion=null, navCountry=null, navStory=null;
 function renderNav(){
   const f=document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.nav;
   const by=id=>ATLASES.filter(a=>regionOf(a)===id).sort((a,b)=>(a.from??1e9)-(b.from??1e9));
@@ -346,14 +358,22 @@ function renderNav(){
   if(!ids.includes(navRegion)) navRegion='asia';
   $('#nav').setAttribute('aria-label',L().story);
   $('#regs').innerHTML=ids.map(id=>`<button data-nav="r-${id}" data-r="${id}" aria-pressed="${id===navRegion}">${esc(id==='other'?L().otherRegion:tx(ATLAS_REGIONS.find(r=>r.id===id).label))} <small>${by(id).length}</small></button>`).join('');
-  const l=by(navRegion), cur=worldOpen()?null:navStory;
+  const inRegion=by(navRegion), subs=countriesOf(navRegion);
+  $('#subs').hidden=!subs;
+  if(subs){
+    const cs=inRegion.some(a=>countryOf(a)==='other')?[...subs,{id:'other'}]:subs;
+    if(!cs.some(c=>c.id===navCountry)) navCountry=cs[0].id;
+    $('#subs').innerHTML=cs.map(c=>`<button data-nav="c-${c.id}" data-c="${c.id}" aria-pressed="${c.id===navCountry}">${esc(c.label?tx(c.label):L().otherRegion)} <small>${inRegion.filter(a=>countryOf(a)===c.id).length}</small></button>`).join('');
+  }
+  const l=subs?inRegion.filter(a=>countryOf(a)===navCountry):inRegion, cur=worldOpen()?null:navStory;
   $('#stories').innerHTML=l.map(a=>`<button data-nav="s-${esc(a.id)}" data-s="${esc(a.id)}" aria-current="${a.id===cur}">${esc(a.label?tx(a.label):a.id)}</button>`).join('')||`<p>${L().regionEmpty}</p>`;
   $('#worldBtn').textContent=L().world; $('#worldBtn').setAttribute('aria-pressed',worldOpen());
   if(f){ const b=$('#nav').querySelector(`[data-nav="${CSS.escape(f)}"]`); if(b) b.focus({preventScroll:true}); }
   const box=$('#stories'), c=box.querySelector('[aria-current="true"]');
   box.scrollLeft=c?c.offsetLeft-(box.clientWidth-c.offsetWidth)/2:0;
 }
-function markStory(id){ navStory=id; const a=ATLASES.find(x=>x.id===id); if(a) navRegion=regionOf(a); renderNav(); }
+function markStory(id){ navStory=id; const a=ATLASES.find(x=>x.id===id); if(a){ navRegion=regionOf(a); navCountry=countryOf(a)||navCountry; } renderNav(); }
+$('#subs').onclick=e=>{ const b=e.target.closest('[data-c]'); if(b){ navCountry=b.dataset.c; renderNav(); } };
 $('#regs').onclick=e=>{ const b=e.target.closest('[data-r]'); if(b){ navRegion=b.dataset.r; renderNav(); } };
 $('#stories').onclick=e=>{ const b=e.target.closest('[data-s]'); if(b){ stop(); openStory(b.dataset.s); } };
 $('#worldBtn').onclick=()=>openWorld();
@@ -865,7 +885,7 @@ window.ATLAS_DATA=window.ATLAS_DATA||{}; window.GEO=window.GEO||{};
 setLang(lang,true);
 const want=(location.hash||'').slice(1);
 window.atlasDebug={go:id=>go(LIST.findIndex(e=>e.id===id)),list:()=>LIST.map(e=>e.id)};
-(want==='world'?openWorld():openStory(ATLASES.some(a=>a.id===want)?want:ATLASES[0].id)).catch(err=>{$('#card').innerHTML='<p>'+esc(err.message)+'</p>';});
+(want==='world'?openWorld():openStory([want,'three-kingdoms'].find(id=>ATLASES.some(a=>a.id===id))||ATLASES[0].id)).catch(err=>{$('#card').innerHTML='<p>'+esc(err.message)+'</p>';});
 })();
 </script>
 </body>
