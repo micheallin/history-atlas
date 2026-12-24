@@ -12,7 +12,7 @@ const T={
   empty:'Reserved: no entries yet',failed:'Could not load',undated:n=>`${n} events in this story have no calendar year and are not shown.`,other:'Other',bc:y=>y<0?`${-y} BC`:`AD ${y}`,
   carryH:'Carried over, not recorded for this year',carry:(s,y,n,z)=>`${s} ends in ${y} and ${n} begins in ${z}. In between, the map keeps the territory of ${y} (pale, dashed). Changes in those years are not recorded here yet.`,
   carryLeg:l=>`Pale, dashed = carried over, not recorded for this year (${l})`,carryTip:y=>`carried over from ${y}`,
-  noneH:'Looked for, no datable record',missH:'Not collected yet for this year',missP:'This atlas has nothing for these places in this year. It does not mean nothing happened.',
+  unrev:'Not yet reviewed by a person: ',noneH:'Looked for, no datable record',missH:'Not collected yet for this year',missP:'This atlas has nothing for these places in this year. It does not mean nothing happened.',
   src:'Source',annLoad:'Loading the year-by-year entries…',annals:'Year-by-year entries',minus:'One year earlier',plus:'One year later',sep:', '},
  zh:{title:'世界編年史對照',sub:'同一張地圖、同一個年份，看各地同時發生什麼事',prev:'上一個有事件的年份',next:'下一個有事件的年份',year:'年份',range:'納入前後',yrs:n=>n?`${n} 年內的事件`:'只看當年',
   terr:'勢力範圍',all:'全世界',loading:'正在載入所有故事…',
@@ -21,7 +21,7 @@ const T={
   empty:'預留，尚未填入',failed:'無法載入',undated:n=>`這個故事有 ${n} 個事件沒有可對照的年份，未列出。`,other:'其他',bc:y=>y<0?`西元前 ${-y} 年`:`西元 ${y} 年`,
   carryH:'沿用前一段的版圖，不是當年的紀錄',carry:(s,y,n,z)=>`「${s}」到${y}為止，「${n}」從${z}開始。中間這段時間，地圖沿用${y}的版圖（淡色虛線），其間的變化尚未收錄。`,
   carryLeg:l=>`淡色虛線＝沿用前段版圖，非當年紀錄（${l}）`,carryTip:y=>`沿用${y}的版圖`,
-  noneH:'查過，無可考紀錄',missH:'這一年尚未收錄',missP:'本圖還沒有這些地區當年的資料，不代表當時沒有事情發生。',
+  unrev:'內容尚未經人工審閱：',noneH:'查過，無可考紀錄',missH:'這一年尚未收錄',missP:'本圖還沒有這些地區當年的資料，不代表當時沒有事情發生。',
   src:'出處',annLoad:'逐年條目載入中…',annals:'逐年條目',minus:'前一年',plus:'後一年',sep:'、'}
 };
 const t=()=>T[C.lang()], tx=C.tx, esc=C.esc;
@@ -110,7 +110,7 @@ async function load(){
   const spans=WORLD.spans||{};
   S=ATLASES.filter(a=>(window.ATLAS_DATA||{})[a.id]).map(a=>{
     const A=ATLAS_DATA[a.id],evs=A.events.filter(e=>e.date&&Number.isFinite(e.date.y)&&e.date.y!==0),sp=spans[a.id];
-    const s={id:a.id,group:groupOf(a),n:a.label,c:(A.meta||{}).accent||'#777',A,evs,undated:A.events.length-evs.length,leg:!evs.length&&sp?sp:null};
+    const s={id:a.id,reviewed:!!a.reviewed,group:groupOf(a),n:a.label,c:(A.meta||{}).accent||'#777',A,evs,undated:A.events.length-evs.length,leg:!evs.length&&sp?sp:null};
     if(evs.length){s.y=Math.min(...evs.map(e=>e.date.y));s.y2=Math.max(...evs.map(e=>e.date.y2||e.date.y));}
     else if(sp){s.y=sp.y;s.y2=sp.y2;}
     const RG=(window.REGIONS||{})[a.id]||{};
@@ -259,6 +259,9 @@ function panel(){
   if(pending)h+=`<p class="muted small">${t().annLoad}</p>`;
   if(none.length)h+=`<h3 class="gh">${t().noneH}</h3>`+none.map(([g,n])=>`<p class="small"><b>${esc(groupName(g.key))}</b> ${esc(tx(n.why))}</p>`).join('');
   if(miss.length)h+=`<h3 class="gh">${t().missH}</h3><p>${miss.map(g=>esc(groupName(g.key))).join(t().sep)}</p><p class="muted small">${t().missP}</p>`;
+  /* Name what is on screen and has not been read by the site's owner (reviewed:true in ATLASES or ANNALS_FILES). */
+  const raw=[...(AF.some(x=>!x.reviewed&&annalsAt(x.group).length)?[t().annals]:[]),...f.filter(x=>x.s.id&&!x.s.reviewed).map(x=>tx(x.s.n)),...S.filter(s=>s.leg&&!s.reviewed&&near(s.y,s.y2,win)).map(s=>tx(s.n))];
+  if(raw.length)h=h.replace('</h2>',()=>`</h2><p class="muted small">${t().unrev}${raw.map(esc).join(t().sep)}</p>`);
   const o=overlaps();
   if(o.length)h+=`<details class="wev"><summary>${t().over}</summary><div class="ovl">${o.map(x=>`<button class="chip" data-y="${x.a}" data-z="${x.b}">${esc(x.on.map(s=>tx(s.n)).join(' × '))} <span class="muted">${esc(t().bc(x.a))}${x.b!==x.a?'–'+esc(t().bc(x.b)):''}</span></button>`).join('')}</div></details>`;
   if(failed.length)h+=`<div class="warn">${t().failed}: ${failed.map(a=>esc(tx(a.label))).join(', ')}</div>`;

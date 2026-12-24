@@ -32,6 +32,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 header{display:flex;align-items:center;gap:12px 16px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
 header h1{font-family:var(--display);font-weight:700;font-size:22px;margin:0;letter-spacing:.02em;text-wrap:balance}
 header .sub{color:var(--muted);font-size:13px;flex:1;min-width:200px}
+.unrev{display:inline-block;padding:0 7px;border:1px dashed var(--line);border-radius:5px;color:var(--muted);font-size:12px;white-space:nowrap}
+.unrev[hidden]{display:none}
 select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:3px 6px}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .seg button{border:0;background:transparent;padding:5px 12px;font-size:13px}
@@ -183,7 +185,7 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
 <div class="app">
   <header>
     <h1 id="h1"></h1>
-    <span class="sub" id="sub"></span>
+    <span class="sub"><span id="sub"></span> <span class="unrev" id="unrev" hidden></span></span>
     <div class="seg" role="group" aria-label="Language">
       <button id="lz" aria-pressed="true">繁體中文</button>
       <button id="le" aria-pressed="false">English</button>
@@ -249,6 +251,7 @@ window.ATLAS_REGIONS=[
 ];
 /* Registry of stories. Add a line here plus a data file to publish a new atlas.
    region: an id from ATLAS_REGIONS (which part of the menu it sits in); asia also needs country: china | japan | korea | taiwan.
+   reviewed:true  once the site's owner has read the story. Without it the page says the content has not been reviewed by a person.
    from: first year of the story, negative for BCE; the menu sorts each region by it. */
 window.ATLASES=[
   {id:'maya', region:'americas', from:-1000, label:{en:'The Maya',zh:'馬雅文明'}, data:'data/maya.js', geo:'geo/mesoam.js', regions:'geo/regions-maya.js'},
@@ -268,7 +271,7 @@ window.ATLASES=[
   {id:'yuan', region:'asia', country:'china', from:1206, label:{en:'Yuan & the Mongol Empire',zh:'元'}, data:'data/yuan.js', geo:'geo/eurasia.js', regions:'geo/regions-yuan.js'},
   {id:'ming', region:'asia', country:'china', from:1368, label:{en:'Ming',zh:'明'}, data:'data/ming.js', geo:'geo/eastasia.js', regions:'geo/regions-ming.js'},
   {id:'qing', region:'asia', country:'china', from:1644, label:{en:'Qing',zh:'清'}, data:'data/qing.js', geo:'geo/eastasia.js', regions:'geo/regions-qing.js'},
-  {id:'sengoku', region:'asia', country:'japan', from:1467, label:{en:'Sengoku Japan',zh:'日本戰國'}, data:'data/sengoku.js', geo:'geo/japan.js', regions:'geo/regions-sengoku.js'},
+  {id:'sengoku', region:'asia', country:'japan', reviewed:true, from:1467, label:{en:'Sengoku Japan',zh:'日本戰國'}, data:'data/sengoku.js', geo:'geo/japan.js', regions:'geo/regions-sengoku.js'},
   {id:'meiji', region:'asia', country:'japan', from:1853, label:{en:'Meiji Restoration',zh:'明治維新'}, data:'data/meiji.js', geo:'geo/japan.js', regions:'geo/regions-meiji.js'},
   {id:'koxinga', region:'asia', country:'taiwan', from:1624, label:{en:'Koxinga & Shi Lang (Taiwan)',zh:'臺灣明鄭'}, data:'data/koxinga.js', geo:'geo/taiwan.js', regions:'geo/regions-koxinga.js'},
   {id:'odyssey', region:'europe', from:-1194, label:{en:'Trojan War & Odyssey',zh:'特洛伊戰爭與奧德賽'}, data:'data/odyssey.js', geo:'geo/med.js', regions:'geo/regions-odyssey.js'},
@@ -298,7 +301,7 @@ const tx=a=>a==null?'':(Array.isArray(a)?(a[lang==='zh'?1:0]??a[0]):(a[lang]??a.
 
 /* ---------- interface strings (English first, then Taiwan Mandarin) ---------- */
 const UI={
- en:{story:'Stories', otherRegion:'Other', regionEmpty:'No stories in this region yet.', loadFail:'This story could not be loaded.', trad:'Version', tradAll:'Compare', differs:n=>n+' differs', play:'▶ Play', pause:'⏸ Pause', routes:'Routes', rBattle:'This scene (keeps earlier scenes of the same battle)',rTrail:'Trail up to now', rNow:'Current only', rAll:'Show all',
+ en:{story:'Stories', unrev:'Not yet reviewed by a person', otherRegion:'Other', regionEmpty:'No stories in this region yet.', loadFail:'This story could not be loaded.', trad:'Version', tradAll:'Compare', differs:n=>n+' differs', play:'▶ Play', pause:'⏸ Pause', routes:'Routes', rBattle:'This scene (keeps earlier scenes of the same battle)',rTrail:'Trail up to now', rNow:'Current only', rAll:'Show all',
   regions:'Who holds what', follow:'Map follows story', loading:'Loading…',
   tab:{story:'Timeline',place:'Places',people:'People',power:'Balance of power',notes:'Sources & caveats'},
   step:(a,b)=>`${a} / ${b}`, noev:'No events match the current filters.', clear:'Clear filter', filterWho:'Showing events with', filterPlace:'Place',
@@ -310,7 +313,7 @@ const UI={
   uncList:'Everything this atlas flags as uncertain', geoNote:'Coastlines, rivers and lakes are modern (Natural Earth, public domain). Historical coastlines, river courses and lake sizes differed.',
   routeNote:'Routes are schematic: they show direction and sequence, not the exact road taken.', regionNote:'Tinted circles are a simplified stand-in for regions; they are not historical borders.',
   aboutFmt:'About this template', hist:'History', changes:'Map changes at this step', moves:'Who moved', guess:'(conjectured)', scene:(g,n,of)=>`${g?g+' · ':''}scene ${n} of ${of}`, sceneShort:(n,of)=>`${n}/${of}`, jump:'Go to event', none:'—', date:'Date'},
- zh:{story:'故事', otherRegion:'其他', regionEmpty:'這一區目前還沒有故事。', loadFail:'這個故事無法載入。', trad:'版本', tradAll:'對照', differs:n=>n+'不同', play:'▶ 播放', pause:'⏸ 暫停', routes:'路線顯示', rBattle:'只看這一幕（戰役進行中保留前幾幕）',rTrail:'累積到目前', rNow:'只看目前', rAll:'全部',
+ zh:{story:'故事', unrev:'內容尚未經人工審閱', otherRegion:'其他', regionEmpty:'這一區目前還沒有故事。', loadFail:'這個故事無法載入。', trad:'版本', tradAll:'對照', differs:n=>n+'不同', play:'▶ 播放', pause:'⏸ 暫停', routes:'路線顯示', rBattle:'只看這一幕（戰役進行中保留前幾幕）',rTrail:'累積到目前', rNow:'只看目前', rAll:'全部',
   regions:'勢力範圍', follow:'地圖自動跟隨', loading:'載入中…',
   tab:{story:'時間軸',place:'地點',people:'人物',power:'勢力消長',notes:'來源與說明'},
   step:(a,b)=>`${a} / ${b}`, noev:'目前篩選條件下沒有事件。', clear:'清除篩選', filterWho:'只看與此人有關的事件：', filterPlace:'地點',
@@ -367,6 +370,8 @@ function renderNav(){
   }
   const l=subs?inRegion.filter(a=>countryOf(a)===navCountry):inRegion, cur=worldOpen()?null:navStory;
   $('#stories').innerHTML=l.map(a=>`<button data-nav="s-${esc(a.id)}" data-s="${esc(a.id)}" aria-current="${a.id===cur}">${esc(a.label?tx(a.label):a.id)}</button>`).join('')||`<p>${L().regionEmpty}</p>`;
+  const now=ATLASES.find(a=>a.id===navStory);
+  $('#unrev').textContent=L().unrev; $('#unrev').hidden=worldOpen()||!now||!!now.reviewed;
   $('#worldBtn').textContent=L().world; $('#worldBtn').setAttribute('aria-pressed',worldOpen());
   if(f){ const b=$('#nav').querySelector(`[data-nav="${CSS.escape(f)}"]`); if(b) b.focus({preventScroll:true}); }
   const box=$('#stories'), c=box.querySelector('[aria-current="true"]');

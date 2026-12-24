@@ -2,6 +2,7 @@
    src:   the file. Its name without "data/annals-" and ".js" is its key in window.ANNALS.
    group: europe | mideast | americas | asia/china | asia/japan | asia/korea | asia/taiwan (ids from ATLAS_REGIONS in index.html).
    y, y2: optional first and last year. With them the file loads only when the reader opens a year inside the range.
+   reviewed:true once the site's owner has read the file. Without it the page says the entries have not been reviewed by a person.
    Keep a file under about 400 KB. Split a larger one by period, e.g. annals-asia-china-2.js, and give every part y and y2.
 
    File format:
