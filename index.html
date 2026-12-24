@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歷史地緣互動地圖範本</title>
+<meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia and the Americas. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Generic atlas engine. Content lives in data/*.js (one file per story); coastlines in geo/*.js. */
+:root{
+  --bg:#f0eee8; --panel:#fcfbf8; --ink:#1d1b18; --muted:#605a52; --line:#d6d0c4;
+  --sea:#d5e1e4; --land:#f4efe2; --coast:#9aa29b; --grid:#bccbcd; --river:#7fa8bd; --accent:#9a3b22; --accent-ink:#fff;
+  --display:'Cormorant Garamond','Noto Serif TC','Songti TC',serif;
+  --body:'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1214; --panel:#171b1e; --ink:#ebe8e2; --muted:#a49d92; --line:#2c3236;
+    --sea:#13222b; --land:#25292a; --coast:#56605d; --grid:#1d2f38; --river:#3f6c82; --accent:#e5835f; --accent-ink:#1b0d07; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.65}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.app{min-height:100%;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px 16px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+header h1{font-family:var(--display);font-weight:700;font-size:22px;margin:0;letter-spacing:.02em;text-wrap:balance}
+header .sub{color:var(--muted);font-size:13px;flex:1;min-width:200px}
+select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:3px 6px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);font-weight:700}
+.nav{display:flex;align-items:flex-start;gap:8px 16px;padding:8px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+.nav .seg{flex:none}
+.nav .seg button{padding:6px 13px;font-size:14px;white-space:nowrap}
+.nav .seg button+button{border-left:1px solid var(--line)}
+.nav .seg small{font-size:12px;opacity:.75;margin-left:3px;font-variant-numeric:tabular-nums}
+.stories{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-height:36px}
+.stories button,.nav .world{flex:none;border:1px solid transparent;background:transparent;border-radius:8px;padding:5px 10px;font-size:14px;white-space:nowrap}
+.stories button:hover,.nav .world:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.stories button[aria-current="true"],.nav .world[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:700}
+.stories p{margin:0;color:var(--muted);font-size:14px}
+.nav .world{border-color:var(--line)}
+main[hidden]{display:none!important}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(370px,1fr);min-height:0}
+.left{display:flex;flex-direction:column;min-width:0;min-height:0;padding:12px 12px 12px 18px;gap:8px}
+.right{display:flex;flex-direction:column;min-width:0;min-height:0;border-left:1px solid var(--line);background:var(--panel)}
+.bar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12.5px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:12.5px}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c);display:inline-block}
+.chip[aria-pressed="false"]{opacity:.45}
+.chip[aria-pressed="false"] i{background:transparent;box-shadow:inset 0 0 0 2px var(--c)}
+.mapwrap{position:relative;flex:1;min-height:340px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--sea);touch-action:none}
+#map{position:absolute;inset:0;width:100%;height:100%;cursor:grab;display:block}
+#map.drag{cursor:grabbing}
+.land{fill:var(--land);stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke}
+.coast{fill:none;stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.lake{fill:var(--sea);stroke:var(--coast);stroke-width:.8;vector-effect:non-scaling-stroke}
+.river{fill:none;stroke:var(--river);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linejoin:round;opacity:.9}
+.grid{stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.6}
+.region{vector-effect:non-scaling-stroke;transition:fill .7s,fill-opacity .7s,stroke .7s;cursor:pointer}
+.region.chg{animation:chg 1.6s ease-out 2}
+@keyframes chg{0%{stroke-width:5}100%{stroke-width:1.2}}
+@media (prefers-reduced-motion:reduce){.region.chg{animation:none}}
+.em{display:inline-block;vertical-align:-3px;flex:none}
+.moves{margin:8px 0 4px;font-size:13px}.moves .row{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:3px}
+.rlbl{font:600 12px system-ui,sans-serif;fill:#fff}
+.chgbox{margin:8px 0 4px;padding:6px 10px;border-radius:6px;background:color-mix(in srgb,var(--ink) 5%,transparent);font-size:13px}
+.chgbox .row{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:2px}
+.part{font-size:12px;color:var(--muted)}
+.rt{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.rt.now{animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.lbl{font-family:var(--body);font-size:12.5px;font-weight:500;fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.lbl.land-name{fill:var(--muted);font-size:12px;letter-spacing:.2em;opacity:.85}
+.lbl.sea-name{fill:var(--muted);font-style:italic;font-size:13px;letter-spacing:.25em;opacity:.8}
+.lbl.river-name{fill:var(--river);font-style:italic;font-size:11.5px;letter-spacing:.1em}
+.lbl.region-name{font-size:11.5px;font-weight:700;letter-spacing:.08em;opacity:.9}
+.mk{cursor:pointer}
+.pulse{animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pulse,.rt.now{animation:none}}
+.mapctl{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.mapctl .seg{background:var(--panel)}
+.zoom{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.zoom button{border:0;background:transparent;width:32px;height:32px;font-size:18px;line-height:1}
+.zoom button+button{border-top:1px solid var(--line)}
+.maplegend{position:absolute;left:10px;bottom:10px;background:color-mix(in srgb,var(--panel) 92%,transparent);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12px;color:var(--muted);max-width:min(340px,75%)}
+.maplegend .row{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
+.maplegend i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:4px;vertical-align:-1px}
+.datebig{position:absolute;left:10px;top:8px;padding:0 8px;border-radius:6px;background:color-mix(in srgb,var(--sea) 70%,transparent);font-family:var(--display);font-size:30px;font-weight:700;color:var(--ink);opacity:.75;pointer-events:none;font-variant-numeric:tabular-nums}
+.transport{display:flex;align-items:center;gap:8px}
+.tbtn{border:1px solid var(--line);background:var(--panel);border-radius:8px;height:36px;min-width:40px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:13px}
+.tbtn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
+.tbtn:disabled{opacity:.4;cursor:default}
+#slider{flex:1;min-width:80px;accent-color:var(--accent);height:28px}
+.count{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;min-width:56px;text-align:right}
+.opts label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.card{padding:14px 18px;border-bottom:1px solid var(--line);max-height:50vh;overflow:auto;border-top:4px solid var(--c,var(--accent))}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12.5px;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;gap:5px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);font-size:12px;color:var(--ink);white-space:nowrap}
+.badge.c{border-color:var(--c)}
+.badge.fill{background:var(--c);border-color:var(--c);color:#fff}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.card h2{font-family:var(--display);font-size:24px;line-height:1.25;margin:6px 0;text-wrap:balance}
+.card p{margin:0 0 8px;max-width:68ch}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-size:13px}
+.alt{margin:10px 0 6px;padding:8px 12px;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 9%,transparent);border-radius:0 6px 6px 0}
+.alt .h{font-size:12.5px;font-weight:700;color:var(--c);margin-bottom:2px}
+.alt p{margin:0}
+.warn{margin-top:8px;padding:6px 10px;border-left:3px solid #c08a16;background:color-mix(in srgb,#c08a16 12%,transparent);font-size:13px;color:var(--ink)}
+.people{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.people button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:0 8px;font-size:12px;display:inline-flex;gap:4px;align-items:center}
+.people button i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.srcs{font-size:12px;color:var(--muted);margin-top:6px}
+.works{margin:10px 0 6px}.works .h{font-size:13px;font-weight:700;margin-bottom:2px}
+.works figure{margin:0;padding:8px 0;border-top:1px solid var(--line)}
+.works figcaption{font-size:13px;color:var(--muted)}.works figcaption b{color:var(--ink);font-family:var(--display);font-size:16px}
+.works blockquote{margin:4px 0 0;padding-left:12px;border-left:2px solid var(--line);font-family:var(--display);font-size:16px;line-height:1.55}
+.works p{margin:2px 0 0}
+.tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none}
+.tabs button{flex:none;border:0;background:transparent;padding:9px 13px;font-size:13.5px;border-bottom:3px solid transparent;color:var(--muted)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:700}
+.panel{flex:1;overflow:auto;padding:12px 18px 24px;min-height:0}
+.phase{margin:14px 0 4px;font-family:var(--display);font-size:17px;font-weight:700;display:flex;align-items:center;gap:8px}
+.phase:first-child{margin-top:0}
+.phase i{width:12px;height:12px;border-radius:3px;background:var(--c)}
+.ev{display:flex;gap:10px;width:100%;text-align:left;border:0;background:transparent;padding:6px 8px;border-radius:8px;align-items:flex-start}
+.ev:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.ev[aria-current="true"]{background:color-mix(in srgb,var(--c) 18%,transparent);box-shadow:inset 3px 0 0 var(--c)}
+.ev .n{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;min-width:22px;padding-top:2px}
+.ev .tt{font-size:14px;line-height:1.4;flex:1}
+.ev .ww{display:block;font-size:12px;color:var(--muted)}
+.ev .tg{font-size:10.5px;padding:0 5px;border-radius:4px;border:1px solid var(--c);color:var(--c);margin-left:4px;white-space:nowrap;vertical-align:1px}
+h3{font-family:var(--display);font-size:18px;margin:16px 0 6px}
+.panel p,.panel li{max-width:70ch}
+.panel p{margin:6px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:500}
+a{color:var(--accent)}
+.filterbar{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:13px;flex-wrap:wrap}
+.pbar{height:10px;border-radius:3px;background:var(--c);display:inline-block;vertical-align:middle}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
+code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);padding:0 4px;border-radius:4px}
+@media (max-width:1000px){
+  main{display:block}
+  .left{padding:10px 12px}
+  .mapwrap{flex:none;height:56vh;min-height:320px}
+  .right{border-left:0;border-top:1px solid var(--line)}
+  .card{max-height:none}
+  .nav{flex-wrap:wrap;padding:8px 12px}
+  .stories{order:3;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;position:relative}
+  .stories button{min-height:40px}
+  .panel{overflow:visible}
+  header h1{font-size:19px}
+}
+@media (max-width:480px){
+  .nav .seg{flex:1 0 100%}
+  .nav .seg button{flex:1 1 auto;padding:8px 4px;font-size:13px;min-height:40px}
+  .nav .world{flex:1 0 100%;min-height:40px}
+  html[lang="en"] .nav .seg small{display:none}
+  .transport{gap:5px}
+  .transport .tbtn{min-width:0;padding:0 8px;white-space:nowrap;flex:none}
+  #slider{min-width:0;width:0}
+  .opts label{max-width:100%}.opts label>span{flex:none}.opts select{min-width:0;flex:0 1 auto}
+  .count{min-width:0;white-space:nowrap}
+}
+@media (min-width:1001px){ .app{height:100%} main{overflow:hidden} .left,.right{overflow:hidden} }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1 id="h1"></h1>
+    <span class="sub" id="sub"></span>
+    <div class="seg" role="group" aria-label="Language">
+      <button id="lz" aria-pressed="true">繁體中文</button>
+      <button id="le" aria-pressed="false">English</button>
+    </div>
+  </header>
+  <nav class="nav" id="nav">
+    <div class="seg" id="regs" role="group"></div>
+    <div class="stories" id="stories"></div>
+    <button class="world" id="worldBtn"></button>
+  </nav>
+  <main>
+    <section class="left" aria-label="Map">
+      <div class="bar"><span id="lblTrad"></span><div class="seg" id="trads" role="group"></div><div class="chips" id="chips"></div></div>
+      <div class="mapwrap" id="mapwrap">
+        <svg id="map" role="img">
+          <g id="vp"><g id="landg"></g><g id="grid"></g><g id="regions"></g><g id="routes"></g></g>
+          <g id="ov"></g>
+        </svg>
+        <div class="datebig" id="datebig"></div>
+        <div class="mapctl">
+          <div class="seg" id="views" role="group"></div>
+          <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+        </div>
+        <div class="maplegend" id="legend"></div>
+      </div>
+      <div class="transport">
+        <button class="tbtn" id="first" aria-label="First">⏮</button>
+        <button class="tbtn" id="prev" aria-label="Previous">◀</button>
+        <button class="tbtn primary" id="play"></button>
+        <button class="tbtn" id="next" aria-label="Next">▶</button>
+        <button class="tbtn" id="last" aria-label="Last">⏭</button>
+        <input type="range" id="slider" min="0" max="0" value="0" aria-label="Timeline">
+        <span class="count" id="count"></span>
+      </div>
+      <div class="bar opts">
+        <label><span id="o_routes"></span> <select id="routeMode"></select></label>
+        <label><input type="checkbox" id="showRegions" checked><span id="o_regions"></span></label>
+        <label><input type="checkbox" id="follow" checked><span id="o_follow"></span></label>
+      </div>
+    </section>
+    <section class="right" aria-label="Story">
+      <article class="card" id="card" aria-live="polite"></article>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="panel" id="panel" role="tabpanel"></div>
+    </section>
+  </main>
+</div>
+<script>
+/* Regions of the story menu, in display order. To add one, add a line here and use its id as a story's region. */
+window.ATLAS_REGIONS=[
+  {id:'europe', label:{en:'Europe',zh:'歐洲'}},
+  {id:'mideast', label:{en:'Middle East',zh:'中東兩河流域'}},
+  {id:'asia', label:{en:'Asia',zh:'亞洲'}},
+  {id:'americas', label:{en:'Americas',zh:'美洲'}}
+];
+/* Registry of stories. Add a line here plus a data file to publish a new atlas.
+   region: an id from ATLAS_REGIONS (which part of the menu it sits in).
+   from: first year of the story, negative for BCE; the menu sorts each region by it. */
+window.ATLASES=[
+  {id:'maya', region:'americas', from:-1000, label:{en:'The Maya',zh:'馬雅文明'}, data:'data/maya.js', geo:'geo/mesoam.js', regions:'geo/regions-maya.js'},
+  {id:'aztec', region:'americas', from:1325, label:{en:'Aztecs & the Spanish Conquest',zh:'阿茲特克與西班牙征服'}, data:'data/aztec.js', geo:'geo/mesoam.js', regions:'geo/regions-aztec.js'},
+  {id:'inca', region:'americas', from:1200, label:{en:'Inca & the Spanish Conquest',zh:'印加與西班牙征服'}, data:'data/inca.js', geo:'geo/andes.js', regions:'geo/regions-inca.js'},
+  {id:'usrev', region:'americas', from:1763, label:{en:'American Revolution',zh:'美國獨立戰爭'}, data:'data/usrev.js', geo:'geo/usa.js', regions:'geo/regions-usrev.js'},
+  {id:'uscivil', region:'americas', from:1850, label:{en:'American Civil War',zh:'美國南北戰爭'}, data:'data/uscivil.js', geo:'geo/usa.js', regions:'geo/regions-uscivil.js'},
+  {id:'three-kingdoms', region:'asia', from:184, label:{en:'Three Kingdoms',zh:'三國'}, data:'data/three-kingdoms.js', geo:'geo/china.js', regions:'geo/regions-three-kingdoms.js'},
+  {id:'shangzhou', region:'asia', from:-1750, label:{en:'Shang and Zhou',zh:'商周'}, data:'data/shangzhou.js', geo:'geo/china.js', regions:'geo/regions-shangzhou.js'},
+  {id:'han', region:'asia', from:-206, label:{en:'Chu–Han to Eastern Han',zh:'楚漢到兩漢'}, data:'data/han.js', geo:'geo/eastasia.js', regions:'geo/regions-han.js'},
+  {id:'jin16', region:'asia', from:280, label:{en:'Jin and Sixteen Kingdoms',zh:'兩晉十六國'}, data:'data/jin16.js', geo:'geo/eastasia.js', regions:'geo/regions-jin16.js'},
+  {id:'wudai', region:'asia', from:907, label:{en:'Five Dynasties and Ten Kingdoms',zh:'五代十國'}, data:'data/wudai.js', geo:'geo/eastasia.js', regions:'geo/regions-wudai.js'},
+  {id:'korea', region:'asia', from:-108, label:{en:'Korea',zh:'韓國'}, data:'data/korea.js', geo:'geo/korea.js', regions:'geo/regions-korea.js'},
+  {id:'qin', region:'asia', from:-403, label:{en:'Warring States to Qin',zh:'戰國到秦統一'}, data:'data/qin.js', geo:'geo/china.js', regions:'geo/regions-qin.js'},
+  {id:'suitang', region:'asia', from:383, label:{en:'Southern & Northern to Tang',zh:'南北朝到隋唐'}, data:'data/suitang.js', geo:'geo/eastasia.js', regions:'geo/regions-suitang.js'},
+  {id:'song', region:'asia', from:960, label:{en:'Song',zh:'宋'}, data:'data/song.js', geo:'geo/eastasia.js', regions:'geo/regions-song.js'},
+  {id:'yuan', region:'asia', from:1206, label:{en:'Yuan & the Mongol Empire',zh:'元'}, data:'data/yuan.js', geo:'geo/eurasia.js', regions:'geo/regions-yuan.js'},
+  {id:'ming', region:'asia', from:1368, label:{en:'Ming',zh:'明'}, data:'data/ming.js', geo:'geo/eastasia.js', regions:'geo/regions-ming.js'},
+  {id:'qing', region:'asia', from:1644, label:{en:'Qing',zh:'清'}, data:'data/qing.js', geo:'geo/eastasia.js', regions:'geo/regions-qing.js'},
+  {id:'sengoku', region:'asia', from:1467, label:{en:'Sengoku Japan',zh:'日本戰國'}, data:'data/sengoku.js', geo:'geo/japan.js', regions:'geo/regions-sengoku.js'},
+  {id:'meiji', region:'asia', from:1853, label:{en:'Meiji Restoration',zh:'明治維新'}, data:'data/meiji.js', geo:'geo/japan.js', regions:'geo/regions-meiji.js'},
+  {id:'koxinga', region:'asia', from:1624, label:{en:'Koxinga & Shi Lang (Taiwan)',zh:'臺灣明鄭'}, data:'data/koxinga.js', geo:'geo/taiwan.js', regions:'geo/regions-koxinga.js'},
+  {id:'odyssey', region:'europe', from:-1194, label:{en:'Trojan War & Odyssey',zh:'特洛伊戰爭與奧德賽'}, data:'data/odyssey.js', geo:'geo/med.js', regions:'geo/regions-odyssey.js'},
+  {id:'rome', region:'europe', from:-264, label:{en:'Rome: Punic Wars to 476',zh:'羅馬：布匿戰爭到帝國'}, data:'data/rome.js', geo:'geo/europe.js', regions:'geo/regions-rome.js'},
+  {id:'vikings', region:'europe', from:793, label:{en:'The Vikings',zh:'維京時代'}, data:'data/vikings.js', geo:'geo/norse.js', regions:'geo/regions-vikings.js'},
+  {id:'hundred', region:'europe', from:1337, label:{en:'Hundred Years’ War',zh:'英法百年戰爭'}, data:'data/hundred.js', geo:'geo/france.js', regions:'geo/regions-hundred.js'},
+  {id:'franks', region:'europe', from:486, label:{en:'Franks & Byzantium',zh:'法蘭克與拜占庭'}, data:'data/franks.js', geo:'geo/europe.js', regions:'geo/regions-franks.js'},
+  {id:'early', region:'europe', from:1453, label:{en:'Early Modern Europe',zh:'近世歐洲'}, data:'data/early.js', geo:'geo/europe.js', regions:'geo/regions-early.js'},
+  {id:'crusades', region:'europe', from:1095, label:{en:'The Crusades',zh:'十字軍東征'}, data:'data/crusades.js', geo:'geo/crusades.js', regions:'geo/regions-crusades.js'},
+  {id:'napoleon', region:'europe', from:1789, label:{en:'Napoleonic Wars',zh:'拿破崙戰爭'}, data:'data/napoleon.js', geo:'geo/europe.js', regions:'geo/regions-napoleon.js'},
+  {id:'mesopotamia', region:'mideast', from:-5400, label:{en:'Mesopotamia (Sumer to Babylon)',zh:'兩河流域古文明（蘇美到巴比倫）'}, data:'data/mesopotamia.js', geo:'geo/persia.js', regions:'geo/regions-mesopotamia.js'},
+  {id:'caliphate', region:'mideast', from:602, label:{en:'Rise of Islam and the Arab Empire',zh:'伊斯蘭興起與阿拉伯帝國'}, data:'data/caliphate.js', geo:'geo/islam.js', regions:'geo/regions-caliphate.js'},
+  {id:'ottoman', region:'mideast', from:1299, label:{en:'Ottoman Empire',zh:'鄂圖曼帝國'}, data:'data/ottoman.js', geo:'geo/islam.js', regions:'geo/regions-ottoman.js'},
+  {id:'parthia', region:'mideast', from:-323, label:{en:'Seleucids, Parthians and Sasanians',zh:'塞琉古、安息與薩珊'}, data:'data/parthia.js', geo:'geo/islam.js', regions:'geo/regions-parthia.js'},
+  {id:'persia', region:'mideast', from:-559, label:{en:'Persian Empire',zh:'波斯帝國'}, data:'data/persia.js', geo:'geo/persia.js', regions:'geo/regions-persia.js'}
+];
+</script>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);if(a)for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let lang='zh'; try{ if(localStorage.getItem('atlas-lang')==='en') lang='en'; }catch(e){}
+const tx=a=>a==null?'':(Array.isArray(a)?(a[lang==='zh'?1:0]??a[0]):(a[lang]??a.en??''));
+
+/* ---------- interface strings (English first, then Taiwan Mandarin) ---------- */
+const UI={
+ en:{story:'Stories', otherRegion:'Other', regionEmpty:'No stories in this region yet.', loadFail:'This story could not be loaded.', trad:'Version', tradAll:'Compare', differs:n=>n+' differs', play:'▶ Play', pause:'⏸ Pause', routes:'Routes', rBattle:'This scene (keeps earlier scenes of the same battle)',rTrail:'Trail up to now', rNow:'Current only', rAll:'Show all',
+  regions:'Who holds what', follow:'Map follows story', loading:'Loading…',
+  tab:{story:'Timeline',place:'Places',people:'People',power:'Balance of power',notes:'Sources & caveats'},
+  step:(a,b)=>`${a} / ${b}`, noev:'No events match the current filters.', clear:'Clear filter', filterWho:'Showing events with', filterPlace:'Place',
+  placeHint:'Click a marker or a region on the map, or the place line in an event card, to see everything that happened there.',
+  eventsHere:'Events here', heldBy:'Held by (at this point in the timeline)', modern:'Modern location', approx:'approximate location',
+  legend:'Solid line = recorded movement · dashed = uncertain or schematic', alsoIn:'In', onlyIn:'Only in', unc:'Uncertain', sources:'Sources',
+  people:'People in this event', allPeople:'Click a name to follow that person through the timeline.', life:'Life', faction:'Side', works:'What the famous works say', world:'World chronicle', sameTime:'Elsewhere at this time', readSrc:'Source',
+  powerNow:'Regions held at this point', powerHint:'Counts the large regions drawn as tinted circles on the map. Region borders are simplified; see the caveats tab.',
+  uncList:'Everything this atlas flags as uncertain', geoNote:'Coastlines, rivers and lakes are modern (Natural Earth, public domain). Historical coastlines, river courses and lake sizes differed.',
+  routeNote:'Routes are schematic: they show direction and sequence, not the exact road taken.', regionNote:'Tinted circles are a simplified stand-in for regions; they are not historical borders.',
+  aboutFmt:'About this template', hist:'History', changes:'Map changes at this step', moves:'Who moved', guess:'(conjectured)', scene:(g,n,of)=>`${g?g+' · ':''}scene ${n} of ${of}`, sceneShort:(n,of)=>`${n}/${of}`, jump:'Go to event', none:'—', date:'Date'},
+ zh:{story:'故事', otherRegion:'其他', regionEmpty:'這一區目前還沒有故事。', loadFail:'這個故事無法載入。', trad:'版本', tradAll:'對照', differs:n=>n+'不同', play:'▶ 播放', pause:'⏸ 暫停', routes:'路線顯示', rBattle:'只看這一幕（戰役進行中保留前幾幕）',rTrail:'累積到目前', rNow:'只看目前', rAll:'全部',
+  regions:'勢力範圍', follow:'地圖自動跟隨', loading:'載入中…',
+  tab:{story:'時間軸',place:'地點',people:'人物',power:'勢力消長',notes:'來源與說明'},
+  step:(a,b)=>`${a} / ${b}`, noev:'目前篩選條件下沒有事件。', clear:'清除篩選', filterWho:'只看與此人有關的事件：', filterPlace:'地點',
+  placeHint:'點地圖上的標記或勢力圈，或事件卡上的地點，就能看到這個地方發生過的所有事。',
+  eventsHere:'在此發生的事件', heldBy:'控制者（時間軸目前這一刻）', modern:'今日位置', approx:'大略位置',
+  legend:'實線＝史料記載的行動　虛線＝不確定或示意', alsoIn:'見於', onlyIn:'僅見於', unc:'待查證', sources:'來源',
+  people:'相關人物', allPeople:'點人名可以只看與此人有關的事件。', life:'生卒', faction:'陣營', works:'名著怎麼說', world:'世界編年史對照', sameTime:'同一時間的世界', readSrc:'出處',
+  powerNow:'此刻各方控制的區域', powerHint:'統計的是地圖上以色圈表示的大區域。區域範圍經過簡化，詳見「來源與說明」。',
+  uncList:'本圖標記為「待查證」的所有地方', geoNote:'海岸線、河流與湖泊是今日的樣子（Natural Earth，公有領域）。古代的海岸、河道與湖泊大小都不一樣。',
+  routeNote:'路線為示意，表達方向與先後，不是實際走過的道路。', regionNote:'色圈只是簡化的區域示意，不是歷史疆界。',
+  aboutFmt:'關於這個範本', hist:'史實', changes:'這一步的版圖變化', moves:'誰在行軍', guess:'（推測）', scene:(g,n,of)=>`${g?g+'・':''}第 ${n} 幕／共 ${of} 幕`, sceneShort:(n,of)=>`${n}/${of}`, jump:'跳到此事件', none:'—', date:'日期'}
+};
+const L=()=>UI[lang];
+
+/* ---------- state ---------- */
+let A=null, G=null, RG=null, phaseOf={}, ORDER=[], LIST=[], B=null, VIEWS={};
+const st={cur:0,route:'battle',follow:true,regions:true,active:new Set(),trad:'all',who:null,tab:'story',place:null,playing:false,timer:null};
+const view={k:1,x:0,y:0}; let W=800,H=600;
+
+function loadScript(src){return new Promise((ok,bad)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>bad(new Error('load '+src));document.head.appendChild(s);});}
+const loaded={};
+const loadOnce=src=>loaded[src]||(loaded[src]=loadScript(src).catch(e=>{delete loaded[src];throw e;}));
+let loadSeq=0;
+async function loadAtlas(id,evId){
+  const seq=++loadSeq;
+  const reg=ATLASES.find(a=>a.id===id)||ATLASES[0];
+  await loadOnce(reg.geo); await loadOnce(reg.data); if(reg.regions){ try{ await loadOnce(reg.regions); }catch(e){} }
+  if(seq!==loadSeq) return; // another story was picked while this one loaded
+  A=window.ATLAS_DATA[reg.id]; G=window.GEO[A.map.geo]; RG=(window.REGIONS||{})[reg.id]||null;
+  try{history.replaceState(null,'','#'+reg.id);}catch(e){}
+  init();
+  if(evId){ const i=LIST.findIndex(e=>e.id===evId); if(i>=0) go(i); }
+}
+
+/* ---------- story menu: regions (ATLAS_REGIONS), then the stories of the chosen one, oldest first ---------- */
+const REGION_IDS=ATLAS_REGIONS.map(r=>r.id);
+const regionOf=a=>REGION_IDS.includes(a.region)?a.region:'other';
+let navRegion=null, navStory=null;
+function renderNav(){
+  const f=document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.nav;
+  const by=id=>ATLASES.filter(a=>regionOf(a)===id).sort((a,b)=>(a.from??1e9)-(b.from??1e9));
+  const ids=by('other').length?[...REGION_IDS,'other']:REGION_IDS;
+  if(!ids.includes(navRegion)) navRegion='asia';
+  $('#nav').setAttribute('aria-label',L().story);
+  $('#regs').innerHTML=ids.map(id=>`<button data-nav="r-${id}" data-r="${id}" aria-pressed="${id===navRegion}">${esc(id==='other'?L().otherRegion:tx(ATLAS_REGIONS.find(r=>r.id===id).label))} <small>${by(id).length}</small></button>`).join('');
+  const l=by(navRegion), cur=worldOpen()?null:navStory;
+  $('#stories').innerHTML=l.map(a=>`<button data-nav="s-${esc(a.id)}" data-s="${esc(a.id)}" aria-current="${a.id===cur}">${esc(a.label?tx(a.label):a.id)}</button>`).join('')||`<p>${L().regionEmpty}</p>`;
+  $('#worldBtn').textContent=L().world; $('#worldBtn').setAttribute('aria-pressed',worldOpen());
+  if(f){ const b=$('#nav').querySelector(`[data-nav="${CSS.escape(f)}"]`); if(b) b.focus({preventScroll:true}); }
+  const box=$('#stories'), c=box.querySelector('[aria-current="true"]');
+  box.scrollLeft=c?c.offsetLeft-(box.clientWidth-c.offsetWidth)/2:0;
+}
+function markStory(id){ navStory=id; const a=ATLASES.find(x=>x.id===id); if(a) navRegion=regionOf(a); renderNav(); }
+$('#regs').onclick=e=>{ const b=e.target.closest('[data-r]'); if(b){ navRegion=b.dataset.r; renderNav(); } };
+$('#stories').onclick=e=>{ const b=e.target.closest('[data-s]'); if(b){ stop(); openStory(b.dataset.s); } };
+$('#worldBtn').onclick=()=>openWorld();
+
+/* ---------- world chronicle (js/world.js): every story on one map, compared by date.y ---------- */
+window.AtlasCore={lang:()=>lang, tx, esc, load:loadOnce, dateLabel:ev=>dateLabel(ev), open:(id,evId)=>openStory(id,evId)};
+const worldOpen=()=>!!window.WorldView&&WorldView.isOpen();
+async function openWorld(year){
+  stop(); loadSeq++; await loadOnce('js/world.js');
+  $('.app>main').hidden=true;
+  try{history.replaceState(null,'','#world');}catch(e){}
+  const shown=WorldView.show(year); renderNav(); await shown;
+}
+function openStory(id,evId){
+  if(window.WorldView) WorldView.hide(); $('.app>main').hidden=false;
+  markStory(id);
+  $('#card').innerHTML=`<p>${L().loading}</p>`;
+  return loadAtlas(id,evId).catch(()=>{ if(navStory===id) $('#card').innerHTML=`<p>${L().loadFail}</p>`; });
+}
+
+/* ---------- projection: equirectangular scaled by cos(mid-latitude) ---------- */
+function setupProjection(){
+  const [la0,la1,lo0,lo1]=A.map.bbox, C=Math.cos((la0+la1)/2*Math.PI/180), S=40;
+  B=(lat,lon)=>[(lon-lo0)*C*S,(la1-lat)*S];
+  B.S=S; B.C=C;
+}
+const pt=p=>{ if(typeof p==='string'){const q=A.places[p]; if(!q){console.warn('missing place',p);return [0,0];} return q.ll;} return p; };
+
+/* ---------- derived lists ---------- */
+function tradOK(ev){
+  if(st.trad==='all') return true;
+  const t=ev.trad||'both';
+  if(t==='both') return true;
+  if(ev.alt&&ev.alt.trad===st.trad) return true;
+  return t===st.trad;
+}
+function list(){ return ORDER.filter(e=>st.active.has(e.ph)&&tradOK(e)&&(!st.who||(e.who||[]).includes(st.who))); }
+const curEv=()=>LIST[Math.min(st.cur,LIST.length-1)];
+
+/* Territory: apply every `set` from the start of the full story up to the current event. */
+function controlAt(ev){
+  const c=Object.assign({},A.map.control0||{});
+  if(!ev) return c;
+  const upto=ORDER.indexOf(ev);
+  for(let i=0;i<=upto;i++){ const s=ORDER[i].set; if(s) Object.assign(c,s); }
+  return c;
+}
+function dateLabel(ev){
+  const d=ev.date||{}; if(d.label) return tx(d.label);
+  if(d.y==null) return '';
+  const y=d.y<0?(lang==='zh'?`西元前 ${-d.y} 年`:`${-d.y} BC`):(lang==='zh'?`${d.y} 年`:`${d.y}`);
+  const MS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  let s=y;
+  if(d.m) s=lang==='zh'?`${y} ${d.m} 月${d.d?` ${d.d} 日`:''}`:`${d.d?d.d+' ':''}${MS[d.m-1]} ${y}`;
+  if(d.y2){
+    const a=Math.abs(d.y2), cross=d.y<0&&d.y2>0;
+    if(lang==='zh') s=cross?`${s}至西元 ${a} 年`:`${s}–${a} 年`.replace(' 年–','–');
+    else s=cross?`${s} – AD ${a}`:d.y2<0?`${s.replace(/ BC$/,'')}–${a} BC`:`${s}–${a}`;
+  }
+  return (d.approx?(lang==='zh'?'約 ':'c. '):'')+s+(d.note?` · ${tx(d.note)}`:'');
+}
+
+/* ---------- map ---------- */
+function polyPath(str){ return 'M'+str.split(' ').map(p=>{const [lo,la]=p.split(',').map(Number);const b=B(la,lo);return b[0].toFixed(1)+' '+b[1].toFixed(1);}).join('L'); }
+function drawBase(){
+  const g=$('#landg'); g.textContent='';
+  el('path',{d:G.land.map(s=>polyPath(s)+'Z').join(''),class:'land','fill-rule':'evenodd',style:G.coast?'stroke:none':''},g);
+  if(G.coast) el('path',{d:G.coast.map(s=>polyPath(s)+'Z').join(''),class:'coast'},g);
+  (G.lakes||[]).forEach(s=>el('path',{d:polyPath(s)+'Z',class:'lake'},g));
+  (G.rivers||[]).forEach(r=>el('path',{d:polyPath(r[1]),class:'river'},g));
+  const gr=$('#grid'); gr.textContent='';
+  const [la0,la1,lo0,lo1]=A.map.bbox, step=A.map.gridStep||5;
+  for(let lat=Math.ceil(la0/step)*step;lat<=la1;lat+=step){const a=B(lat,lo0),b=B(lat,lo1);el('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],class:'grid'},gr);}
+  for(let lon=Math.ceil(lo0/step)*step;lon<=lo1;lon+=step){const a=B(la1,lon),b=B(la0,lon);el('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],class:'grid'},gr);}
+}
+const svg=$('#map');
+function measure(){const r=$('#mapwrap').getBoundingClientRect();W=Math.max(r.width,200);H=Math.max(r.height,200);}
+function applyVP(){ $('#vp').setAttribute('transform',`translate(${view.x} ${view.y}) scale(${view.k})`); drawOverlay(); }
+function fit(lat0,lat1,lon0,lon1,pad=40,minK=0.04,maxK=60){
+  const a=B(lat1,lon0),b=B(lat0,lon1);
+  const bw=Math.max(b[0]-a[0],1),bh=Math.max(b[1]-a[1],1);
+  let k=Math.min((W-2*pad)/bw,(H-2*pad)/bh); k=Math.max(minK,Math.min(maxK,k));
+  return {k,x:W/2-k*(a[0]+bw/2),y:H/2-k*(a[1]+bh/2)};
+}
+let anim=null;
+function goView(t,instant){
+  if(anim) cancelAnimationFrame(anim);
+  const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(instant||reduce){Object.assign(view,t);applyVP();return;}
+  const s={...view},t0=performance.now(),D=650;
+  const step=now=>{ let u=Math.min(1,(now-t0)/D); u=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;
+    view.k=s.k*Math.pow(t.k/s.k,u); view.x=s.x+(t.x-s.x)*u; view.y=s.y+(t.y-s.y)*u; applyVP();
+    if(u<1) anim=requestAnimationFrame(step); };
+  anim=requestAnimationFrame(step);
+}
+function stopFollow(){ st.follow=false; $('#follow').checked=false; }
+function setPreset(id,instant){ stopFollow(); goView(fit(...VIEWS[id].bbox,20),instant); }
+const routesOf=ev=>(ev.r||[]).map(r=>Array.isArray(r)?{p:r}:r);
+function focusEvent(ev,instant){
+  let la=[],lo=[]; const add=p=>{const q=pt(p);la.push(q[0]);lo.push(q[1]);};
+  add(ev.at); if(ev.zoom){ (ev.units||[]).forEach(u=>add(u.ll)); } else routesOf(ev).forEach(r=>r.p.forEach(add));
+  let a0=Math.min(...la),a1=Math.max(...la),o0=Math.min(...lo),o1=Math.max(...lo);
+  const [minLat,minLon]=ev.zoom||A.map.focusSpan||[4,5.5];
+  const ca=(a0+a1)/2,co=(o0+o1)/2;
+  if(a1-a0<minLat){a0=ca-minLat/2;a1=ca+minLat/2;}
+  if(o1-o0<minLon){o0=co-minLon/2;o1=co+minLon/2;}
+  goView(fit(a0,a1,o0,o1,48,0.04,ev.zoom?400:30),instant);
+}
+let drag=null;
+svg.addEventListener('pointerdown',e=>{ if(e.target.closest('.mk'))return; drag={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y,moved:false}; svg.setPointerCapture(e.pointerId); svg.classList.add('drag'); });
+svg.addEventListener('pointermove',e=>{ if(!drag)return; const dx=e.clientX-drag.x,dy=e.clientY-drag.y; if(Math.abs(dx)+Math.abs(dy)>3)drag.moved=true; view.x=drag.vx+dx;view.y=drag.vy+dy;applyVP(); });
+const endDrag=()=>{ if(drag&&drag.moved) stopFollow(); drag=null; svg.classList.remove('drag'); };
+svg.addEventListener('pointerup',endDrag); svg.addEventListener('pointercancel',endDrag);
+function zoomAt(f,cx,cy){ stopFollow(); const nk=Math.max(0.04,Math.min(60,view.k*f)),r=nk/view.k; view.x=cx-(cx-view.x)*r; view.y=cy-(cy-view.y)*r; view.k=nk; applyVP(); }
+svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();zoomAt(e.deltaY<0?1.25:0.8,e.clientX-r.left,e.clientY-r.top);},{passive:false});
+$('#zin').onclick=()=>zoomAt(1.4,W/2,H/2); $('#zout').onclick=()=>zoomAt(1/1.4,W/2,H/2);
+
+const facColor=f=>(A.factions[f]||{}).c||'var(--muted)';
+const evColor=ev=>(ev.side&&ev.side[0]&&A.factions[ev.side[0]])?facColor(ev.side[0]):phaseOf[ev.ph].c;
+function visibleEvents(){
+  const cur=Math.min(st.cur,LIST.length-1);
+  if(st.route==='all') return LIST.slice();
+  if(st.route==='now') return LIST.slice(cur,cur+1);
+  if(st.route==='battle'){ const c=LIST[cur]; if(!c) return []; return c.grp?LIST.slice(0,cur+1).filter(e=>e.grp===c.grp):[c]; }
+  return LIST.slice(0,cur+1);
+}
+function partInfo(ev){ const all=ORDER.filter(e=>e.grp===ev.grp); const g=(A.groups||{})[ev.grp]; return {n:all.indexOf(ev)+1,of:all.length,name:g?tx(g):''}; }
+function prevEvent(ev){ const i=ORDER.indexOf(ev); return i>0?ORDER[i-1]:null; }
+/* Regions whose controller changed at this event (compared with the event just before it in story order). */
+function changesAt(ev){
+  if(!ev||!ev.set) return [];
+  const before=controlAt(prevEvent(ev)), after=controlAt(ev);
+  return Object.keys(ev.set).filter(k=>A.places[k]&&before[k]!==after[k]).map(k=>({k,from:before[k],to:after[k]}));
+}
+/* Faction emblem: {svg:'markup in a 100×100 box'} = crest on a disc, {txt:'曹'} = banner with a character. */
+function emblem(f,size){
+  const F=A.factions[f]; if(!F||!F.em) return '';
+  const c=F.c, e=F.em, s=size||18;
+  if(e.txt){
+    const t=esc(e.txt), lines=t.split('\n'), n=Math.max(...lines.map(l=>[...l].length)), fs=lines.length>1?Math.min(64/lines.length,90/n):(n>1?90/n:66);
+    return `<svg class="em" width="${s}" height="${s}" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="10" fill="${c}"/><rect x="4" y="4" width="92" height="92" rx="10" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4"/>${lines.map((l,i)=>`<text x="50" y="${50+(i-(lines.length-1)/2)*fs*1.05}" dy=".36em" text-anchor="middle" font-size="${fs}" font-weight="700" fill="#fff" font-family="'Noto Serif TC',serif">${l}</text>`).join('')}</svg>`;
+  }
+  return `<svg class="em" width="${s}" height="${s}" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#fbf8f1" stroke="${c}" stroke-width="5"/><g fill="#1d1b18" stroke="none" transform="translate(50 50) scale(.78) translate(-50 -50)">${e.svg}</g></svg>`;
+}
+/* What famous works say about an event: works:[{work:[en,zh], author:[en,zh], says:[en,zh], quote, src}].
+   quote is optional: a string in the original language, or an [en, zh] pair. src is a link, or an id in A.sources. */
+function worksHtml(ev){
+  const s=a=>typeof a==='string'?a:tx(a), ws=ev.works||[]; if(!ws.length) return '';
+  return `<div class="works"><div class="h">${L().works}</div>${ws.map(w=>{
+    const u=(A.sources[w.src]||{}).url||w.src, ok=/^https?:/.test(u||''), q=s(w.quote);
+    return `<figure><figcaption><b>${esc(s(w.work))}</b>${w.author?' · '+esc(s(w.author)):''}${ok?` · <a href="${esc(u)}" target="_blank" rel="noopener">${L().readSrc}</a>`:''}</figcaption><p>${esc(s(w.says))}</p>${q?`<blockquote>${esc(q)}</blockquote>`:''}</figure>`;}).join('')}</div>`;
+}
+/* Who led a route: r.by is a person id, a list of ids, or a [en, zh] text pair. */
+function routeBy(r){ if(!r.by) return ''; const one=b=>A.people&&A.people[b]?tx(A.people[b].n):b;
+  if(Array.isArray(r.by)&&r.by.length===2&&!(A.people||{})[r.by[0]]&&/[^\x00-\x7f]/.test(r.by[1]||'')) return tx(r.by);
+  return (Array.isArray(r.by)?r.by:[r.by]).map(one).join(lang==='zh'?'、':', '); }
+function facBadge(f){ const F=A.factions[f]; if(!F) return ''; const em=emblem(f,16); return `<span class="badge c" style="--c:${F.c}">${em||'<i></i>'}${esc(tx(F.n))}</span>`; }
+function drawRegions(){
+  const g=$('#regions'); g.textContent='';
+  if(!st.regions||!LIST.length) return;
+  const ev=curEv(), ctl=controlAt(ev), chg=new Set(changesAt(ev).map(c=>c.k));
+  const inv=new Set([ev.at].concat(routesOf(ev).flatMap(r=>r.p.filter(p=>typeof p==='string'))));
+  Object.entries(A.places).forEach(([k,P])=>{
+    if(P.k!=='region') return;
+    const f=ctl[k], c=f?facColor(f):'var(--muted)';
+    let node;
+    if(RG&&RG[k]){
+      node=el('path',{d:RG[k].map(r=>polyPath(r)+'Z').join(''),'fill-rule':'evenodd'},g);
+    } else {
+      const [x,y]=B(P.ll[0],P.ll[1]); node=el('circle',{cx:x,cy:y,r:(P.r||1.5)*B.S},g);
+    }
+    node.setAttribute('class','region'+(chg.has(k)?' chg':''));
+    node.style.fill=c; node.style.fillOpacity=f?(chg.has(k)?.5:.3):.06;
+    node.style.stroke=chg.has(k)?'var(--ink)':c; node.style.strokeOpacity=f?.75:.3;
+    node.setAttribute('stroke-width',chg.has(k)?2.4:1.2);
+    if(!f) node.setAttribute('stroke-dasharray','3 4');
+    const t=document.createElementNS(NS,'title'); t.textContent=tx(P.n)+(f?' · '+tx(A.factions[f].n):''); node.appendChild(t);
+    node.addEventListener('click',()=>openPlace(k));
+  });
+}
+function drawRoutes(){
+  const g=$('#routes'); g.textContent='';
+  if(!LIST.length) return;
+  const cur=curEv(), tactical=!!(cur&&cur.zoom&&cur.units);
+  visibleEvents().forEach(ev=>{
+    routesOf(ev).forEach(r=>{
+      const pts=r.p.map(p=>{const q=pt(p);return B(q[0],q[1]);});
+      const isNow=ev===cur, col=r.f?facColor(r.f):evColor(ev);
+      const pl=el('polyline',{points:pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' '),class:'rt'+(isNow?' now':''),stroke:col,'stroke-width':isNow?3.4:2.2,opacity:isNow?1:(tactical?0.12:0.45)},g);
+      if(r.g||ev.dash) pl.setAttribute('stroke-dasharray','4 7');
+      else if(isNow) pl.setAttribute('stroke-dasharray','8 6');
+    });
+  });
+}
+function drawOverlay(){
+  const ov=$('#ov'); ov.textContent=''; if(!A) return;
+  const sc=(lat,lon)=>{const b=B(lat,lon);return [b[0]*view.k+view.x,b[1]*view.k+view.y];};
+  const boxes=[];
+  const free=(x,y,w,h)=>{ if(x<0||y<0||x+w>W||y+h>H) return false; return !boxes.some(b=>x<b[0]+b[2]&&x+w>b[0]&&y<b[1]+b[3]&&y+h>b[1]); };
+  const label=(cls,x,y,text,anchor='start',fill)=>{
+    const w=[...text].reduce((s,ch)=>s+(ch.charCodeAt(0)>255?13:6.8),0)+6, h=16;
+    const bx=anchor==='start'?x:anchor==='end'?x-w:x-w/2;
+    if(!free(bx,y-12,w,h)) return false;
+    boxes.push([bx,y-12,w,h]);
+    const t=el('text',{x,y,class:'lbl '+cls,'text-anchor':anchor},ov); if(fill) t.setAttribute('fill',fill); t.textContent=text; return true;
+  };
+  const evs=visibleEvents(), cur=LIST.length?curEv():null;
+  // tactical positions for the current scene
+  if(cur&&cur.units) cur.units.forEach(u=>{
+    const [x,y]=sc(u.ll[0],u.ll[1]); if(x<-20||y<-20||x>W+20||y>H+20) return;
+    const col=facColor(u.f); const gg=el('g',{transform:`translate(${x} ${y})`},ov);
+    el('line',{x1:0,y1:0,x2:0,y2:-22,stroke:'var(--ink)','stroke-width':1.4},gg);
+    const fl=el('g',{transform:'translate(0 -22)'},gg);
+    if(A.factions[u.f]&&A.factions[u.f].em) fl.innerHTML=emblem(u.f,16).replace('<svg ','<svg x="0" y="0" ');
+    else el('rect',{x:0,y:0,width:14,height:10,fill:col},fl);
+    el('circle',{r:3,fill:col,stroke:'var(--sea)','stroke-width':1},gg);
+    if(u.x) el('path',{d:'M-6 -6L6 6M-6 6L6 -6',stroke:'#b0261b','stroke-width':2.6,'stroke-linecap':'round'},gg);
+    const name=tx(u.n); if(!label('',x+19,y-10,name,'start')) label('',x-6,y+14,name,'end');
+  });
+  // who is moving: a small tag on each labelled route of the visible events (current scene first)
+  [...evs].reverse().forEach(ev=>routesOf(ev).forEach(r=>{
+    if(!r.by) return; const name=routeBy(r); if(!name) return;
+    const pts=r.p.map(q=>{const a=pt(q);return sc(a[0],a[1]);}); if(pts.length<2) return;
+    let L0=0; const seg=[]; for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(d);L0+=d;}
+    if(L0<30) return; let goal=L0*0.5,i=0; while(i<seg.length-1&&goal>seg[i]){goal-=seg[i];i++;}
+    const f=seg[i]?goal/seg[i]:0, x=pts[i][0]+(pts[i+1][0]-pts[i][0])*f, y=pts[i][1]+(pts[i+1][1]-pts[i][1])*f;
+    const w=[...name].reduce((s2,ch)=>s2+(ch.charCodeAt(0)>255?12.5:6.6),0)+10, h=17, bx=x-w/2, by=y-h/2;
+    if(!free(bx,by,w,h)) return; boxes.push([bx,by,w,h]);
+    const isNow=ev===cur; const g=el('g',{opacity:isNow?1:0.7},ov);
+    el('rect',{x:bx,y:by,width:w,height:h,rx:8.5,fill:r.f?facColor(r.f):evColor(ev),stroke:'#fff','stroke-width':1.2},g);
+    const t=el('text',{x,y:y+4.3,class:'rlbl','text-anchor':'middle'},g); t.textContent=name;
+  }));
+  // markers first (priority), then region names, then geography
+  const prio=[], seen=new Set();
+  if(cur){prio.push(cur.at);seen.add(cur.at);}
+  for(let i=evs.length-1;i>=0;i--){ const a=evs[i].at; if(!seen.has(a)){seen.add(a);prio.push(a);} }
+  if(st.place&&!seen.has(st.place)) prio.push(st.place);
+  const ctl=st.regions&&cur?controlAt(cur):{};
+  prio.forEach(key=>{
+    const P=A.places[key]; if(!P) return; const [x,y]=sc(P.ll[0],P.ll[1]);
+    if(x<-20||y<-20||x>W+20||y>H+20) return;
+    const g=el('g',{class:'mk',transform:`translate(${x} ${y})`,tabindex:'0',role:'button','aria-label':tx(P.n)},ov);
+    const isCur=cur&&cur.at===key, col=isCur?evColor(cur):'var(--ink)';
+    if(isCur) el('circle',{r:12,fill:'none',stroke:col,'stroke-width':2,class:'pulse'},g);
+    el('circle',{r:16,fill:'transparent'},g);
+    if(P.cert===0) el('circle',{r:isCur?6.5:5,fill:'var(--sea)',stroke:col,'stroke-width':2,'stroke-dasharray':'2.5 2'},g);
+    else if(P.k==='battle') el('path',{d:'M-5 -5L5 5M-5 5L5 -5',stroke:col,'stroke-width':isCur?3:2.2,'stroke-linecap':'round'},g);
+    else el('circle',{r:isCur?6:4.5,fill:col,stroke:'var(--sea)','stroke-width':1.5},g);
+    g.addEventListener('click',()=>openPlace(key));
+    g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPlace(key);}});
+    const name=tx(P.n);
+    if(!label('',x+10,y+4,name,'start')) label('',x-10,y+4,name,'end');
+  });
+  if(st.regions){
+    Object.entries(A.places).forEach(([k,P])=>{
+      if(P.k!=='region') return; const [x,y]=sc(P.ll[0],P.ll[1]); const f=ctl[k];
+      if(label('region-name',x+(f&&A.factions[f].em?8:0),y+4,tx(P.n),'middle',f?facColor(f):'var(--muted)')&&f&&A.factions[f].em){
+        const w=[...tx(P.n)].reduce((s,ch)=>s+(ch.charCodeAt(0)>255?12:6.4),0);
+        const gg=el('g',{transform:`translate(${x+8-w/2-18} ${y-9})`},ov); gg.innerHTML=emblem(f,15);
+      }
+    });
+  }
+  (A.map.labels||[]).forEach(s=>{ const [x,y]=sc(s.ll[0],s.ll[1]); label((s.k||'land')+'-name',x,y,tx(s.n),'middle'); });
+  // chevrons
+  evs.forEach(ev=>{
+    routesOf(ev).forEach(r=>{
+      const col=r.f?facColor(r.f):evColor(ev);
+      const p=r.p.map(q=>{const z=pt(q);return sc(z[0],z[1]);});
+      for(let i=0;i<p.length-1;i++){
+        const dx=p[i+1][0]-p[i][0],dy=p[i+1][1]-p[i][1],len=Math.hypot(dx,dy); if(len<46) continue;
+        el('path',{d:'M-5 -5 L4 0 L-5 5 Z',fill:col,opacity:ev===cur?1:.55,transform:`translate(${p[i][0]+dx/2} ${p[i][1]+dy/2}) rotate(${Math.atan2(dy,dx)*180/Math.PI})`},ov);
+      }
+    });
+  });
+}
+
+/* ---------- controls ---------- */
+function buildTrads(){
+  const box=$('#trads'); box.textContent='';
+  const multi=Object.keys(A.traditions).length>1; box.style.display=$('#lblTrad').style.display=multi?'':'none'; if(!multi) return;
+  const opts=[['all',L().tradAll]].concat(Object.entries(A.traditions).map(([k,t])=>[k,tx(t.short||t.n)]));
+  opts.forEach(([k,n])=>{ const b=document.createElement('button'); b.textContent=n; b.setAttribute('aria-pressed',st.trad===k); b.onclick=()=>{st.trad=k;relist();}; box.appendChild(b); });
+}
+function buildChips(){
+  const c=$('#chips'); c.textContent='';
+  A.phases.forEach(p=>{
+    const b=document.createElement('button'); b.className='chip'; b.style.setProperty('--c',p.c);
+    b.setAttribute('aria-pressed',st.active.has(p.id)); b.innerHTML=`<i></i>${esc(tx(p.n))}`;
+    b.title=lang==='zh'?'點一下切換，雙擊只看這一段':'Click to toggle, double-click to show only this phase';
+    b.onclick=()=>{ if(st.active.has(p.id)){ if(st.active.size>1) st.active.delete(p.id); } else st.active.add(p.id); relist(); };
+    b.ondblclick=()=>{st.active=new Set([p.id]);relist();};
+    c.appendChild(b);
+  });
+}
+function relist(keepId){
+  const id=keepId||(LIST.length?curEv().id:null);
+  LIST=list();
+  let i=LIST.findIndex(e=>e.id===id);
+  if(i<0){ const pos=ORDER.findIndex(e=>e.id===id); i=LIST.findIndex(e=>ORDER.indexOf(e)>=pos); if(i<0) i=LIST.length-1; if(i<0)i=0; }
+  st.cur=i; buildTrads(); buildChips(); renderAll(true);
+}
+function tradBadge(k,prefix){ const t=A.traditions[k]; if(!t) return ''; return `<span class="badge c" style="--c:${t.c}"><i></i>${prefix?esc(prefix)+' ':''}${esc(tx(t.short||t.n))}</span>`; }
+function peopleChips(ids){
+  return `<div class="people">${(ids||[]).map(id=>{const P=A.people[id]; if(!P) return ''; return `<button data-who="${id}" style="--c:${facColor(P.f)}"><i></i>${esc(tx(P.n))}</button>`;}).join('')}</div>`;
+}
+function wirePeople(root){ root.querySelectorAll('[data-who]').forEach(b=>b.onclick=()=>{ st.who=b.dataset.who; st.tab='story'; renderTabs(); relist(); }); }
+function renderCard(){
+  const card=$('#card');
+  if(!LIST.length){ card.innerHTML=`<p>${L().noev}</p>`; return; }
+  const ev=curEv(), ph=phaseOf[ev.ph], P=A.places[ev.at]||{n:['?','?'],ll:[0,0]};
+  card.style.setProperty('--c',evColor(ev));
+  const t=ev.trad||'both';
+  // Which text leads: in a single-version view, show that version's text first.
+  const altFirst=ev.alt&&st.trad!=='all'&&st.trad===ev.alt.trad;
+  const main={t:ev.t,d:ev.d,trad:t==='both'?Object.keys(A.traditions)[0]:t};
+  const lead=altFirst?{t:ev.alt.t||ev.t,d:ev.alt.d,trad:ev.alt.trad}:main;
+  const other=ev.alt?(altFirst?main:{t:ev.alt.t,d:ev.alt.d,trad:ev.alt.trad}):null;
+  let badges='';
+  if(t==='both') badges='';
+  else if(ev.alt) badges=`<span class="badge c" style="--c:${A.traditions[ev.alt.trad].c}"><i></i>${esc(L().differs(tx(A.traditions[ev.alt.trad].short||A.traditions[ev.alt.trad].n)))}</span>`;
+  else badges=tradBadge(t, Object.keys(A.traditions).length>1?L().onlyIn:'');
+  const sides=(ev.side||[]).map(facBadge).join('');
+  const chg=changesAt(ev);
+  const chgHtml=chg.length?`<div class="chgbox"><strong>${L().changes}</strong>${chg.map(c=>`<div class="row">${esc(tx(A.places[c.k].n))}：${c.from?facBadge(c.from):L().none} → ${c.to?facBadge(c.to):L().none}</div>`).join('')}</div>`:'';
+  const mv=routesOf(ev).filter(r=>r.by);
+  const mvHtml=mv.length?`<div class="moves"><strong>${L().moves}</strong>${mv.map(r=>{const pts=r.p.filter(q=>typeof q==='string'&&A.places[q]).map(q=>tx(A.places[q].n));
+    return `<div class="row"><span class="badge c" style="--c:${r.f?facColor(r.f):evColor(ev)}">${r.f&&A.factions[r.f]&&A.factions[r.f].em?emblem(r.f,14):'<i></i>'}${esc(routeBy(r))}</span><span class="muted">${esc(pts.length>1?pts[0]+' → '+pts[pts.length-1]:(pts[0]||''))}${r.g?' '+L().guess:''}</span></div>`;}).join('')}</div>`:'';
+  const part=ev.grp?partInfo(ev):null;
+  const srcs=(ev.src||[]).map(s=>A.sources[s]?`<a href="${esc(A.sources[s].url||'#')}" target="_blank" rel="noopener">${esc(tx(A.sources[s].n))}</a>`:'').filter(Boolean).join(' · ');
+  card.innerHTML=
+   `<div class="meta"><span class="badge c" style="--c:${ph.c}"><i></i>${esc(tx(ph.n))}</span><span>${esc(dateLabel(ev))}</span>${badges}</div>
+    ${part?`<div class="part">${esc(L().scene(part.name,part.n,part.of))}</div>`:''}
+    <h2>${esc(tx(lead.t))}</h2>
+    <p>${esc(tx(lead.d))}</p>
+    ${other?`<div class="alt" style="--c:${A.traditions[other.trad].c}"><div class="h">${esc(tx(A.traditions[other.trad].n))}${other.t&&other.t!==lead.t?' · '+esc(tx(other.t)):''}</div><p>${esc(tx(other.d))}</p></div>`:''}
+    ${worksHtml(ev)}
+    ${mvHtml}
+    ${chgHtml}
+    <div class="meta" style="margin-top:6px">${sides}</div>
+    ${ev.who&&ev.who.length?peopleChips(ev.who):''}
+    <button class="linkbtn" id="cardPlace">📍 ${esc(tx(P.n))}</button>${ev.date&&ev.date.y?` · <button class="linkbtn" id="cardWorld">${L().sameTime}</button>`:''}
+    ${P.cert===0?`<div class="warn">⚠ ${esc(tx(P.note)||L().approx)}</div>`:''}
+    ${ev.unc?`<div class="warn"><strong>⚠ ${L().unc}：</strong>${esc(tx(ev.unc))}</div>`:''}
+    ${srcs?`<div class="srcs">${L().sources}: ${srcs}</div>`:''}`;
+  $('#cardPlace').onclick=()=>openPlace(ev.at);
+  if($('#cardWorld')) $('#cardWorld').onclick=()=>openWorld(ev.date.y);
+  wirePeople(card);
+}
+function renderTabs(){
+  const t=$('#tabs'); t.textContent='';
+  ['story','place','people','power','notes'].forEach(id=>{
+    const b=document.createElement('button'); b.setAttribute('role','tab');
+    b.setAttribute('aria-selected',st.tab===id); b.textContent=L().tab[id];
+    b.onclick=()=>{st.tab=id;renderTabs();renderPanel();}; t.appendChild(b);
+  });
+}
+function renderPanel(){ const p=$('#panel'); p.textContent=''; ({story:panelStory,place:panelPlace,people:panelPeople,power:panelPower,notes:panelNotes})[st.tab](p); }
+function evButton(ev,i,num){
+  const b=document.createElement('button'); b.className='ev'+(i!=null&&i<st.cur?' past':''); b.style.setProperty('--c',evColor(ev));
+  if(i===st.cur) b.setAttribute('aria-current','true');
+  const t=ev.trad||'both'; let tag='';
+  const tr=A.traditions, keys=Object.keys(tr);
+  if(keys.length>1){ if(t!=='both'&&!ev.alt) tag=`<span class="tg" style="--c:${tr[t].c}">${esc(tx(tr[t].short||tr[t].n))}</span>`; else if(ev.alt) tag=`<span class="tg" style="--c:${tr[ev.alt.trad].c}">${esc(L().differs(tx(tr[ev.alt.trad].short||tr[ev.alt.trad].n)))}</span>`; }
+  const pi=ev.grp?partInfo(ev):null;
+  b.innerHTML=`<span class="n">${num}</span><span class="tt">${pi?`<span class="part">${esc(L().sceneShort(pi.n,pi.of))} </span>`:''}${esc(tx(ev.t))}${tag}${ev.unc?' <span title="'+esc(L().unc)+'">⚠</span>':''}<span class="ww">${esc(dateLabel(ev))} · ${esc(tx((A.places[ev.at]||{}).n))}</span></span>`;
+  return b;
+}
+function panelStory(p){
+  if(st.who){
+    const P=A.people[st.who]; const f=document.createElement('div'); f.className='filterbar';
+    f.innerHTML=`${L().filterWho} <span class="badge c" style="--c:${facColor(P.f)}"><i></i>${esc(tx(P.n))}</span>`;
+    const b=document.createElement('button'); b.className='linkbtn'; b.textContent=L().clear; b.onclick=()=>{st.who=null;relist();}; f.appendChild(b); p.appendChild(f);
+  }
+  let lastPh=null;
+  LIST.forEach((ev,i)=>{
+    if(ev.ph!==lastPh){ lastPh=ev.ph; const ph=phaseOf[ev.ph]; const h=document.createElement('div'); h.className='phase'; h.style.setProperty('--c',ph.c); h.innerHTML=`<i></i>${esc(tx(ph.n))}${ph.span?` <span class="muted small" style="font-family:var(--body);font-weight:400">${esc(tx(ph.span))}</span>`:''}`; p.appendChild(h); }
+    const b=evButton(ev,i,i+1); b.onclick=()=>go(i); p.appendChild(b);
+  });
+  if(!LIST.length) p.innerHTML+=`<p>${L().noev}</p>`;
+  const c=p.querySelector('[aria-current]'); if(c) requestAnimationFrame(()=>{ // scroll the list only, never the page (on phones the panel does not scroll by itself)
+    const o=c.getBoundingClientRect(), q=p.getBoundingClientRect(); if(o.top<q.top) p.scrollTop-=q.top-o.top; else if(o.bottom>q.bottom) p.scrollTop+=o.bottom-q.bottom; });
+}
+function jumpTo(ev){ const i=LIST.findIndex(e=>e.id===ev.id); if(i>=0){ go(i); return; } st.active.add(ev.ph); st.trad='all'; st.who=null; relist(ev.id); }
+function panelPlace(p){
+  if(!st.place){ p.innerHTML=`<p>${L().placeHint}</p>`; return; }
+  const P=A.places[st.place]; const ctl=LIST.length?controlAt(curEv()):{};
+  p.innerHTML=`<h3 style="margin-top:0">${esc(tx(P.n))}</h3>
+   <p class="muted small">${P.ll[0].toFixed(2)}°N, ${P.ll[1].toFixed(2)}°E${P.cert===0?' · '+L().approx:''}${P.mod?`<br>${L().modern}: ${esc(tx(P.mod))}`:''}</p>
+   ${P.note?`<div class="warn">⚠ ${esc(tx(P.note))}</div>`:''}
+   ${P.k==='region'?`<p>${L().heldBy}: ${ctl[st.place]?`<span class="badge c" style="--c:${facColor(ctl[st.place])}"><i></i>${esc(tx(A.factions[ctl[st.place]].n))}</span>`:L().none}</p>`:''}
+   ${P.d?`<p>${esc(tx(P.d))}</p>`:''}
+   <h3>${L().eventsHere}</h3>`;
+  const evs=ORDER.filter(e=>e.at===st.place||(e.set&&st.place in e.set));
+  if(!evs.length) p.insertAdjacentHTML('beforeend','<p>—</p>');
+  evs.forEach(ev=>{ const b=evButton(ev,null,'•'); b.onclick=()=>jumpTo(ev); p.appendChild(b); });
+}
+function panelPeople(p){
+  if(!Object.keys(A.people).length){ p.innerHTML=`<p class="muted">${lang==='zh'?'這個故事還沒有填入人物資料。':'No people have been added to this story yet.'}</p>`; return; }
+  p.innerHTML=`<p class="muted small">${L().allPeople}</p>`;
+  const byF={}; Object.entries(A.people).forEach(([id,P])=>{(byF[P.f]=byF[P.f]||[]).push([id,P]);});
+  Object.keys(A.factions).forEach(f=>{
+    if(!byF[f]) return;
+    p.insertAdjacentHTML('beforeend',`<div class="phase" style="--c:${facColor(f)}">${emblem(f,20)||'<i></i>'}${esc(tx(A.factions[f].n))}</div>`);
+    const t=document.createElement('table');
+    byF[f].forEach(([id,P])=>{
+      const n=ORDER.filter(e=>(e.who||[]).includes(id)).length;
+      t.insertAdjacentHTML('beforeend',`<tr><td style="width:38%"><button class="linkbtn" data-who="${id}">${esc(tx(P.n))}</button><br><span class="muted small">${esc(P.life||'')}</span></td><td class="small">${esc(tx(P.role))}${P.fic?` <span class="badge c" style="--c:${A.traditions[P.fic].c}"><i></i>${esc(tx(A.traditions[P.fic].short||A.traditions[P.fic].n))}</span>`:''}<br><span class="muted">${n} ${lang==='zh'?'個事件':'events'}</span></td></tr>`);
+    });
+    p.appendChild(t);
+  });
+  wirePeople(p);
+}
+function panelPower(p){
+  if(!LIST.length){p.innerHTML=`<p>${L().noev}</p>`;return;}
+  if(!Object.values(A.places).some(P=>P.k==='region')){ p.innerHTML=`<p class="muted">${lang==='zh'?'這個故事還沒有設定區域與勢力變化。':'No regions or territorial changes have been set for this story yet.'}</p>`; return; }
+  const ev=curEv(), ctl=controlAt(ev); const cnt={};
+  Object.entries(ctl).forEach(([k,f])=>{ if(A.places[k]&&A.places[k].k==='region') (cnt[f]=cnt[f]||[]).push(k); });
+  const total=Object.values(A.places).filter(P=>P.k==='region').length;
+  p.innerHTML=`<h3 style="margin-top:0">${L().powerNow}</h3><p class="muted small">${esc(dateLabel(ev))} · ${esc(tx(ev.t))}</p>`;
+  const t=document.createElement('table');
+  Object.entries(cnt).sort((a,b)=>b[1].length-a[1].length).forEach(([f,ks])=>{
+    t.insertAdjacentHTML('beforeend',`<tr><td style="width:34%">${facBadge(f)}</td><td><span class="pbar" style="--c:${facColor(f)};width:${Math.max(6,ks.length/total*100)}%"></span> ${ks.length}<br><span class="muted small">${ks.map(k=>esc(tx(A.places[k].n))).join('、')}</span></td></tr>`);
+  });
+  p.appendChild(t);
+  p.insertAdjacentHTML('beforeend',`<p class="muted small">${L().powerHint}</p>`);
+  if(A.power) p.insertAdjacentHTML('beforeend',`<h3>${esc(tx(A.power.title))}</h3>${A.power.body.map(x=>`<p>${esc(tx(x))}</p>`).join('')}`);
+}
+function panelNotes(p){
+  const zh=lang==='zh';
+  let h=`<h3 style="margin-top:0">${zh?'這份地圖怎麼讀':'How to read this atlas'}</h3>${(A.intro||[]).map(x=>`<p>${esc(tx(x))}</p>`).join('')}`;
+  h+=`<h3>${zh?'版本':'Versions'}</h3><table>${Object.values(A.traditions).map(t=>`<tr><td style="width:34%"><span class="badge c" style="--c:${t.c}"><i></i>${esc(tx(t.n))}</span></td><td class="small">${esc(tx(t.d))}</td></tr>`).join('')}</table>`;
+  h+=`<h3>${L().sources}</h3><ul>${Object.values(A.sources).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(tx(s.n))}</a></li>`).join('')}</ul>`;
+  const unc=ORDER.filter(e=>e.unc);
+  h+=`<h3>${L().uncList} (${unc.length})</h3><div id="uncl"></div>`;
+  h+=`<h3>${zh?'請留意':'Caveats'}</h3><ul>${(A.caveats||[]).map(x=>`<li>${esc(tx(x))}</li>`).join('')}<li>${L().geoNote}</li><li>${L().routeNote}</li><li>${L().regionNote}</li></ul>`;
+  h+=`<h3>${L().aboutFmt}</h3><p class="small">${zh?'這個頁面是一個通用範本：畫面程式只有一份，每個故事是一個資料檔（人物、勢力、地點、路線、事件、來源、版本）。同一個畫面可以載入特洛伊戰爭、三國、戰國，或從小說文本整理出的資料。右上角「故事」可以切換。':'This page is a reusable template: one renderer, and one data file per story (people, factions, places, routes, events, sources, versions). The same screen can load the Trojan War, the Three Kingdoms, the Sengoku period, or data extracted from a novel. Switch stories with the "Story" menu at the top.'}</p>`;
+  p.innerHTML=h;
+  const u=$('#uncl'); unc.forEach(ev=>{ const b=evButton(ev,null,'⚠'); b.querySelector('.ww').textContent=tx(ev.unc); b.onclick=()=>jumpTo(ev); u.appendChild(b); });
+}
+
+/* ---------- navigation ---------- */
+function go(i,fromPlay){ if(!LIST.length) return; st.cur=Math.max(0,Math.min(LIST.length-1,i)); renderAll(false); if(!fromPlay&&st.playing) stop(); }
+function renderAll(instant){
+  $('#slider').max=Math.max(0,LIST.length-1); $('#slider').value=st.cur;
+  $('#count').textContent=L().step(LIST.length?st.cur+1:0,LIST.length);
+  $('#first').disabled=$('#prev').disabled=st.cur<=0;
+  $('#next').disabled=$('#last').disabled=st.cur>=LIST.length-1;
+  $('#datebig').textContent=LIST.length?(curEv().date&&curEv().date.big?tx(curEv().date.big):(curEv().date&&curEv().date.y!=null?(curEv().date.y<0?(lang==='zh'?'前 '+(-curEv().date.y):(-curEv().date.y)+' BC'):curEv().date.y):'')):'';
+  renderCard(); renderPanel(); drawRegions(); drawRoutes(); renderLegend();
+  if(LIST.length&&st.follow) focusEvent(curEv(),instant); else drawOverlay();
+}
+function renderLegend(){
+  const ctl=LIST.length?controlAt(curEv()):{}; const fs=[...new Set(Object.values(ctl))];
+  $('#legend').innerHTML=`<div>${L().legend}</div>${st.regions&&fs.length?`<div class="row" style="margin-top:3px">${fs.map(f=>`<span>${emblem(f,14)||`<i style="--c:${facColor(f)}"></i>`} ${esc(tx(A.factions[f].short||A.factions[f].n))}</span>`).join('')}</div>`:''}`;
+}
+function openPlace(key){ st.place=key; st.tab='place'; renderTabs(); renderPanel(); drawOverlay(); if(window.innerWidth<=1000) $('#tabs').scrollIntoView({behavior:'smooth',block:'start'}); }
+function stop(){ st.playing=false; clearInterval(st.timer); $('#play').textContent=L().play; }
+function togglePlay(){
+  if(st.playing){stop();return;}
+  if(st.cur>=LIST.length-1) st.cur=0;
+  st.playing=true; $('#play').textContent=L().pause; go(st.cur,true);
+  st.timer=setInterval(()=>{ if(st.cur>=LIST.length-1){stop();return;} go(st.cur+1,true); },5200);
+}
+$('#play').onclick=togglePlay;
+$('#next').onclick=()=>go(st.cur+1); $('#prev').onclick=()=>go(st.cur-1);
+$('#first').onclick=()=>go(0); $('#last').onclick=()=>go(LIST.length-1);
+$('#slider').oninput=e=>go(+e.target.value);
+document.addEventListener('keydown',e=>{
+  if(worldOpen()) return;
+  if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)&&document.activeElement.type!=='checkbox')return;
+  if(e.key==='ArrowRight')go(st.cur+1); else if(e.key==='ArrowLeft')go(st.cur-1);
+});
+$('#follow').onchange=e=>{st.follow=e.target.checked; if(st.follow&&LIST.length)focusEvent(curEv());};
+$('#showRegions').onchange=e=>{st.regions=e.target.checked; drawRegions(); drawOverlay(); renderLegend();};
+$('#routeMode').onchange=e=>{st.route=e.target.value;drawRoutes();drawOverlay();};
+
+/* ---------- language ---------- */
+function setLang(l,first){
+  lang=l; try{localStorage.setItem('atlas-lang',l);}catch(e){}
+  document.documentElement.lang=l==='zh'?'zh-Hant-TW':'en';
+  $('#lz').setAttribute('aria-pressed',l==='zh'); $('#le').setAttribute('aria-pressed',l==='en');
+  $('#lblTrad').textContent=L().trad;
+  renderNav();
+  if(!A){ if(worldOpen()) WorldView.render(); return; }
+  $('#h1').textContent=tx(A.meta.title); $('#sub').textContent=tx(A.meta.sub); document.title=tx(A.meta.title);
+  $('#map').setAttribute('aria-label',tx(A.meta.title));
+  $('#play').textContent=st.playing?L().pause:L().play;
+  $('#o_routes').textContent=L().routes; $('#o_follow').textContent=L().follow; $('#o_regions').textContent=L().regions;
+  $('#routeMode').innerHTML=`<option value="battle">${L().rBattle}</option><option value="trail">${L().rTrail}</option><option value="now">${L().rNow}</option><option value="all">${L().rAll}</option>`;
+  $('#routeMode').value=st.route;
+  const v=$('#views'); v.textContent='';
+  Object.entries(VIEWS).forEach(([id,vw])=>{const b=document.createElement('button');b.textContent=tx(vw.n);b.onclick=()=>setPreset(id);v.appendChild(b);});
+  buildTrads(); buildChips(); renderTabs(); if(!first) renderAll(true);
+  if(worldOpen()) WorldView.render();
+}
+$('#lz').onclick=()=>setLang('zh'); $('#le').onclick=()=>setLang('en');
+
+function init(){
+  phaseOf={}; A.phases.forEach(p=>phaseOf[p.id]=p);
+  ORDER=A.events.slice(); VIEWS=A.map.views||{};
+  if(A.meta.accent) document.documentElement.style.setProperty('--accent',A.meta.accent);
+  Object.assign(st,{cur:0,active:new Set(A.phases.map(p=>p.id)),trad:'all',who:null,place:null,tab:'story',follow:true});
+  $('#follow').checked=true;
+  setupProjection(); measure(); drawBase();
+  LIST=list(); setLang(lang,true); renderAll(true);
+}
+new ResizeObserver(()=>{ if(!A) return; measure(); if(st.follow&&LIST.length)focusEvent(curEv(),true); else applyVP();}).observe($('#mapwrap'));
+window.ATLAS_DATA=window.ATLAS_DATA||{}; window.GEO=window.GEO||{};
+setLang(lang,true);
+const want=(location.hash||'').slice(1);
+window.atlasDebug={go:id=>go(LIST.findIndex(e=>e.id===id)),list:()=>LIST.map(e=>e.id)};
+(want==='world'?openWorld():openStory(ATLASES.some(a=>a.id===want)?want:ATLASES[0].id)).catch(err=>{$('#card').innerHTML='<p>'+esc(err.message)+'</p>';});
+})();
+</script>
+</body>
+</html>

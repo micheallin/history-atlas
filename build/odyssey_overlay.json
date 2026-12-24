@@ -1,0 +1,1641 @@
+{
+"factions": {
+"mycenae": {
+"n": [
+"Mycenae (Agamemnon)",
+"邁錫尼（阿伽門農）"
+],
+"short": [
+"Mycenae",
+"邁錫尼"
+],
+"c": "#b23a2e"
+},
+"sparta": {
+"n": [
+"Sparta (Menelaus)",
+"斯巴達（墨涅拉俄斯）"
+],
+"short": [
+"Sparta",
+"斯巴達"
+],
+"c": "#d0812a"
+},
+"argos": {
+"n": [
+"Argos and Tiryns (Diomedes)",
+"阿爾戈斯與提林斯（狄俄墨得斯）"
+],
+"short": [
+"Argos",
+"阿爾戈斯"
+],
+"c": "#c4a02e"
+},
+"pylos": {
+"n": [
+"Pylos (Nestor)",
+"皮洛斯（涅斯托爾）"
+],
+"short": [
+"Pylos",
+"皮洛斯"
+],
+"c": "#7a9a3a"
+},
+"ithaca": {
+"n": [
+"Ithaca and the Kephallenians (Odysseus)",
+"伊薩卡與克法利尼亞人（奧德修斯）"
+],
+"short": [
+"Ithaca",
+"伊薩卡"
+],
+"c": "#2a6fb0"
+},
+"myrmidons": {
+"n": [
+"Phthia and the Myrmidons (Achilles, later Neoptolemus)",
+"弗提亞與密爾彌冬人（阿基里斯，後為涅俄普托勒摩斯）"
+],
+"short": [
+"Myrmidons",
+"密爾彌冬"
+],
+"c": "#3a9a7a"
+},
+"salamis": {
+"n": [
+"Salamis (Ajax and Teucer)",
+"薩拉米斯（大埃阿斯與透克洛斯）"
+],
+"short": [
+"Salamis",
+"薩拉米斯"
+],
+"c": "#8a5a9a"
+},
+"athens": {
+"n": [
+"Athens (Menestheus)",
+"雅典（墨涅斯透斯）"
+],
+"short": [
+"Athens",
+"雅典"
+],
+"c": "#5a7fa8"
+},
+"locris": {
+"n": [
+"Locris (Ajax the Lesser)",
+"洛克里斯（小埃阿斯）"
+],
+"short": [
+"Locris",
+"洛克里斯"
+],
+"c": "#9a7a5a"
+},
+"crete": {
+"n": [
+"Crete (Idomeneus)",
+"克里特（伊多墨紐斯）"
+],
+"short": [
+"Crete",
+"克里特"
+],
+"c": "#b05a7a"
+},
+"troy": {
+"n": [
+"Troy and its allies (Priam)",
+"特洛伊及其盟友（普里阿摩斯）"
+],
+"short": [
+"Troy",
+"特洛伊"
+],
+"c": "#6b4f2a"
+},
+"thrace": {
+"n": [
+"Thracians and Cicones (Trojan allies)",
+"色雷斯人與喀孔涅斯人（特洛伊盟友）"
+],
+"short": [
+"Thracians",
+"色雷斯"
+],
+"c": "#8f6f4f"
+},
+"mysia": {
+"n": [
+"Mysia (Telephus)",
+"密細亞（忒勒福斯）"
+],
+"short": [
+"Mysia",
+"密細亞"
+],
+"c": "#a0884a"
+},
+"cyprus": {
+"n": [
+"Cyprus (Cinyras)",
+"賽普勒斯（喀倪拉斯）"
+],
+"short": [
+"Cyprus",
+"賽普勒斯"
+],
+"c": "#4f8f9f"
+},
+"aegisthus": {
+"n": [
+"Aegisthus and Clytemnestra",
+"埃癸斯托斯與克呂泰涅斯特拉"
+],
+"short": [
+"Aegisthus",
+"埃癸斯托斯"
+],
+"c": "#5a2a2a"
+},
+"suitors": {
+"n": [
+"The suitors in Ithaca",
+"伊薩卡的求婚者"
+],
+"short": [
+"Suitors",
+"求婚者"
+],
+"c": "#7a7a8a"
+},
+"aeneas": {
+"n": [
+"Trojan exiles (Aeneas)",
+"特洛伊流亡者（埃涅阿斯）"
+],
+"short": [
+"Aeneas",
+"埃涅阿斯"
+],
+"c": "#9a6a3a"
+},
+"ruin": {
+"n": [
+"Troy destroyed",
+"特洛伊已毀"
+],
+"short": [
+"Troy (ruined)",
+"特洛伊（已毀）"
+],
+"c": "#3d3a36"
+},
+"other": {
+"n": [
+"Other peoples and kings",
+"其他民族與王國"
+],
+"short": [
+"Others",
+"其他"
+],
+"c": "#a59f94"
+}
+},
+"people": {
+"agamemnon": {
+"n": [
+"Agamemnon",
+"阿伽門農"
+],
+"f": "mycenae",
+"role": [
+"King of Mycenae and commander of the Greek army",
+"邁錫尼國王，希臘聯軍統帥"
+]
+},
+"menelaus": {
+"n": [
+"Menelaus",
+"墨涅拉俄斯"
+],
+"f": "sparta",
+"role": [
+"King of Sparta, Helen's husband",
+"斯巴達國王，海倫之夫"
+]
+},
+"helen": {
+"n": [
+"Helen",
+"海倫"
+],
+"f": "sparta",
+"role": [
+"Queen of Sparta whose flight with Paris starts the war",
+"斯巴達王后，她與帕里斯私奔引發戰爭"
+]
+},
+"odysseus": {
+"n": [
+"Odysseus",
+"奧德修斯"
+],
+"f": "ithaca",
+"role": [
+"King of Ithaca, hero of the Odyssey",
+"伊薩卡國王，《奧德賽》主角"
+]
+},
+"penelope": {
+"n": [
+"Penelope",
+"潘妮洛普"
+],
+"f": "ithaca",
+"role": [
+"Odysseus's wife, who holds off the suitors",
+"奧德修斯之妻，拖住求婚者"
+]
+},
+"telemachus": {
+"n": [
+"Telemachus",
+"特勒馬科斯"
+],
+"f": "ithaca",
+"role": [
+"Odysseus's son",
+"奧德修斯之子"
+]
+},
+"achilles": {
+"n": [
+"Achilles",
+"阿基里斯"
+],
+"f": "myrmidons",
+"role": [
+"Leader of the Myrmidons, greatest Greek warrior",
+"密爾彌冬人的首領，希臘第一勇士"
+]
+},
+"patroclus": {
+"n": [
+"Patroclus",
+"帕特羅克洛斯"
+],
+"f": "myrmidons",
+"role": [
+"Achilles's companion, killed by Hector",
+"阿基里斯的摯友，被赫克托耳所殺"
+]
+},
+"neoptolemus": {
+"n": [
+"Neoptolemus",
+"涅俄普托勒摩斯"
+],
+"f": "myrmidons",
+"role": [
+"Achilles's son, later king in Epirus",
+"阿基里斯之子，後在伊庇魯斯為王"
+]
+},
+"nestor": {
+"n": [
+"Nestor",
+"涅斯托爾"
+],
+"f": "pylos",
+"role": [
+"Aged king of Pylos and counsellor",
+"皮洛斯的老國王，聯軍的智囊"
+]
+},
+"ajax": {
+"n": [
+"Ajax (the Great)",
+"大埃阿斯"
+],
+"f": "salamis",
+"role": [
+"Lord of Salamis, second only to Achilles",
+"薩拉米斯之主，勇武僅次於阿基里斯"
+]
+},
+"teucer": {
+"n": [
+"Teucer",
+"透克洛斯"
+],
+"f": "salamis",
+"role": [
+"Archer, Ajax's half-brother; founder of Salamis in Cyprus",
+"弓箭手，大埃阿斯的異母弟，賽普勒斯薩拉米斯的建立者"
+]
+},
+"diomedes": {
+"n": [
+"Diomedes",
+"狄俄墨得斯"
+],
+"f": "argos",
+"role": [
+"King of Argos",
+"阿爾戈斯國王"
+]
+},
+"idomeneus": {
+"n": [
+"Idomeneus",
+"伊多墨紐斯"
+],
+"f": "crete",
+"role": [
+"King of Crete",
+"克里特國王"
+]
+},
+"menestheus": {
+"n": [
+"Menestheus",
+"墨涅斯透斯"
+],
+"f": "athens",
+"role": [
+"Leader of the Athenians",
+"雅典人的首領"
+]
+},
+"ajaxl": {
+"n": [
+"Ajax the Lesser",
+"小埃阿斯"
+],
+"f": "locris",
+"role": [
+"Leader of the Locrians, drowned on the way home",
+"洛克里斯人的首領，返航途中溺斃"
+]
+},
+"palamedes": {
+"n": [
+"Palamedes",
+"帕拉墨得斯"
+],
+"f": "other",
+"role": [
+"Son of Nauplius of Euboea, framed by Odysseus",
+"優卑亞的瑙普利奧斯之子，遭奧德修斯陷害"
+]
+},
+"philoctetes": {
+"n": [
+"Philoctetes",
+"菲羅克忒忒斯"
+],
+"f": "other",
+"role": [
+"Holder of Heracles's bow, left on Lemnos",
+"持有海克力斯之弓，被留在利姆諾斯島"
+]
+},
+"priam": {
+"n": [
+"Priam",
+"普里阿摩斯"
+],
+"f": "troy",
+"role": [
+"King of Troy",
+"特洛伊國王"
+]
+},
+"hector": {
+"n": [
+"Hector",
+"赫克托耳"
+],
+"f": "troy",
+"role": [
+"Priam's eldest son and Troy's champion",
+"普里阿摩斯的長子，特洛伊第一勇士"
+]
+},
+"paris": {
+"n": [
+"Paris (Alexandros)",
+"帕里斯（亞歷山德羅斯）"
+],
+"f": "troy",
+"role": [
+"Priam's son who takes Helen",
+"普里阿摩斯之子，帶走海倫"
+]
+},
+"aeneas": {
+"n": [
+"Aeneas",
+"埃涅阿斯"
+],
+"f": "aeneas",
+"role": [
+"Trojan prince who escapes the sack",
+"逃出陷落之城的特洛伊王子"
+]
+},
+"telephus": {
+"n": [
+"Telephus",
+"忒勒福斯"
+],
+"f": "mysia",
+"role": [
+"King of Mysia, wounded and healed by Achilles",
+"密細亞國王，被阿基里斯所傷又由他治癒"
+]
+},
+"cinyras": {
+"n": [
+"Cinyras",
+"喀倪拉斯"
+],
+"f": "cyprus",
+"role": [
+"King of Cyprus who promises ships and sends almost none",
+"賽普勒斯國王，答應派船卻幾乎沒派"
+]
+},
+"aegisthus": {
+"n": [
+"Aegisthus",
+"埃癸斯托斯"
+],
+"f": "aegisthus",
+"role": [
+"Usurper who kills Agamemnon",
+"殺害阿伽門農的篡位者"
+]
+},
+"antinous": {
+"n": [
+"Antinous",
+"安提諾俄斯"
+],
+"f": "suitors",
+"role": [
+"Leader of the suitors",
+"求婚者的首領"
+]
+}
+},
+"regions": {
+"r_mycenae": {
+"ll": [
+37.85,
+22.75
+],
+"k": "region",
+"n": [
+"Mycenae and Corinth",
+"邁錫尼與科林斯"
+],
+"seeds": [
+[
+37.73,
+22.76
+],
+[
+37.9,
+22.9
+],
+[
+38.0,
+22.6
+]
+],
+"reach": 0.2
+},
+"r_argos": {
+"ll": [
+37.6,
+22.85
+],
+"k": "region",
+"n": [
+"Argos and Tiryns",
+"阿爾戈斯與提林斯"
+],
+"seeds": [
+[
+37.63,
+22.72
+],
+[
+37.5,
+23.0
+]
+],
+"reach": 0.2
+},
+"r_sparta": {
+"ll": [
+36.95,
+22.5
+],
+"k": "region",
+"n": [
+"Laconia (Sparta)",
+"拉科尼亞（斯巴達）"
+],
+"seeds": [
+[
+37.07,
+22.43
+],
+[
+36.7,
+22.6
+]
+],
+"reach": 0.25
+},
+"r_pylos": {
+"ll": [
+37.1,
+21.75
+],
+"k": "region",
+"n": [
+"Messenia (Pylos)",
+"美塞尼亞（皮洛斯）"
+],
+"seeds": [
+[
+36.95,
+21.7
+],
+[
+37.3,
+21.75
+]
+],
+"reach": 0.22
+},
+"r_ithaca": {
+"ll": [
+38.2,
+20.6
+],
+"k": "region",
+"n": [
+"Ithaca, Kephallenia and Zakynthos",
+"伊薩卡、克法利尼亞與札金索斯"
+],
+"seeds": [
+[
+38.37,
+20.72
+],
+[
+38.2,
+20.5
+],
+[
+37.8,
+20.85
+]
+],
+"reach": 0.22
+},
+"r_phthia": {
+"ll": [
+39.1,
+22.5
+],
+"k": "region",
+"n": [
+"Phthia",
+"弗提亞"
+],
+"seeds": [
+[
+39.15,
+22.4
+],
+[
+39.0,
+22.8
+]
+],
+"reach": 0.25
+},
+"r_salamis": {
+"ll": [
+37.93,
+23.48
+],
+"k": "region",
+"n": [
+"Salamis",
+"薩拉米斯"
+],
+"seeds": [
+[
+37.93,
+23.48
+]
+],
+"reach": 0.12
+},
+"r_athens": {
+"ll": [
+38.05,
+23.8
+],
+"k": "region",
+"n": [
+"Attica (Athens)",
+"阿提卡（雅典）"
+],
+"seeds": [
+[
+37.98,
+23.73
+],
+[
+38.2,
+23.95
+]
+],
+"reach": 0.2
+},
+"r_locris": {
+"ll": [
+38.65,
+22.8
+],
+"k": "region",
+"n": [
+"Locris",
+"洛克里斯"
+],
+"seeds": [
+[
+38.65,
+22.8
+]
+],
+"reach": 0.22
+},
+"r_crete": {
+"ll": [
+35.25,
+24.9
+],
+"k": "region",
+"n": [
+"Crete",
+"克里特"
+],
+"seeds": [
+[
+35.25,
+25.15
+],
+[
+35.3,
+24.2
+],
+[
+35.15,
+26.0
+]
+],
+"reach": 0.3
+},
+"r_troad": {
+"ll": [
+39.85,
+26.5
+],
+"k": "region",
+"n": [
+"The Troad",
+"特洛阿德"
+],
+"seeds": [
+[
+39.95,
+26.3
+],
+[
+39.7,
+26.8
+],
+[
+40.15,
+26.9
+]
+],
+"reach": 0.3
+},
+"r_mysia": {
+"ll": [
+39.3,
+27.4
+],
+"k": "region",
+"n": [
+"Mysia",
+"密細亞"
+],
+"seeds": [
+[
+39.1,
+27.05
+],
+[
+39.4,
+27.7
+]
+],
+"reach": 0.35
+},
+"r_thrace": {
+"ll": [
+40.95,
+26.0
+],
+"k": "region",
+"n": [
+"Thrace",
+"色雷斯"
+],
+"seeds": [
+[
+40.87,
+25.5
+],
+[
+41.0,
+26.6
+]
+],
+"reach": 0.35
+},
+"r_cyprus": {
+"ll": [
+35.0,
+33.2
+],
+"k": "region",
+"n": [
+"Cyprus",
+"賽普勒斯"
+],
+"seeds": [
+[
+35.0,
+33.2
+],
+[
+35.2,
+33.9
+],
+[
+34.8,
+32.6
+]
+],
+"reach": 0.3
+},
+"r_epirus": {
+"ll": [
+39.5,
+20.75
+],
+"k": "region",
+"n": [
+"Epirus",
+"伊庇魯斯"
+],
+"seeds": [
+[
+39.6,
+20.8
+],
+[
+39.3,
+20.5
+]
+],
+"reach": 0.3
+},
+"r_latium": {
+"ll": [
+41.65,
+12.65
+],
+"k": "region",
+"n": [
+"Latium",
+"拉丁姆"
+],
+"seeds": [
+[
+41.55,
+12.5
+],
+[
+41.85,
+12.8
+]
+],
+"reach": 0.3
+},
+"r_italyS": {
+"ll": [
+40.6,
+16.9
+],
+"k": "region",
+"n": [
+"Southern Italy (Daunia, Calabria)",
+"南義大利（道尼亞、卡拉布里亞）"
+],
+"seeds": [
+[
+41.5,
+15.6
+],
+[
+40.35,
+18.1
+],
+[
+39.3,
+16.4
+]
+],
+"reach": 0.35
+}
+},
+"newpl": {
+"argos_city": {
+"ll": [
+37.63,
+22.72
+],
+"k": "city",
+"n": [
+"Argos",
+"阿爾戈斯"
+]
+}
+},
+"control0": {
+"r_mycenae": "mycenae",
+"r_argos": "argos",
+"r_sparta": "sparta",
+"r_pylos": "pylos",
+"r_ithaca": "ithaca",
+"r_phthia": "myrmidons",
+"r_salamis": "salamis",
+"r_athens": "athens",
+"r_locris": "locris",
+"r_crete": "crete",
+"r_troad": "troy",
+"r_mysia": "mysia",
+"r_thrace": "thrace",
+"r_cyprus": "cyprus",
+"r_epirus": "other",
+"r_latium": "other",
+"r_italyS": "other"
+},
+"events": {
+"zeus": {
+"side": []
+},
+"paris": {
+"side": [
+"troy"
+],
+"who": [
+"paris"
+]
+},
+"oath": {
+"side": [
+"sparta",
+"ithaca",
+"mycenae"
+],
+"who": [
+"helen",
+"odysseus",
+"menelaus",
+"agamemnon"
+]
+},
+"skyros": {
+"side": [
+"myrmidons"
+],
+"who": [
+"achilles"
+]
+},
+"sparta": {
+"side": [
+"troy",
+"sparta"
+],
+"who": [
+"paris",
+"menelaus",
+"helen"
+]
+},
+"elope": {
+"side": [
+"troy",
+"sparta"
+],
+"who": [
+"paris",
+"helen"
+]
+},
+"embassy": {
+"side": [
+"sparta",
+"ithaca",
+"troy"
+],
+"who": [
+"menelaus",
+"odysseus",
+"priam"
+]
+},
+"mad": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus",
+"palamedes",
+"telemachus"
+]
+},
+"aulis1": {
+"side": [
+"mycenae",
+"sparta",
+"ithaca",
+"myrmidons",
+"pylos",
+"salamis",
+"argos",
+"crete",
+"athens",
+"locris"
+],
+"who": [
+"agamemnon",
+"menelaus",
+"achilles",
+"odysseus",
+"nestor",
+"ajax",
+"diomedes",
+"idomeneus"
+]
+},
+"omen": {
+"side": [
+"mycenae"
+],
+"who": [
+"agamemnon"
+]
+},
+"mysia": {
+"side": [
+"myrmidons",
+"mysia"
+],
+"who": [
+"achilles",
+"telephus"
+]
+},
+"storm1": {
+"side": [
+"myrmidons"
+],
+"who": [
+"achilles"
+]
+},
+"telephus": {
+"side": [
+"mysia",
+"mycenae"
+],
+"who": [
+"telephus",
+"achilles",
+"agamemnon"
+]
+},
+"iphigenia": {
+"side": [
+"mycenae"
+],
+"who": [
+"agamemnon"
+]
+},
+"sail": {
+"side": [
+"mycenae"
+],
+"who": [
+"agamemnon"
+]
+},
+"philoc": {
+"side": [
+"mycenae",
+"ithaca"
+],
+"who": [
+"philoctetes",
+"odysseus"
+]
+},
+"land": {
+"side": [
+"mycenae",
+"troy"
+],
+"who": [
+"hector",
+"achilles"
+]
+},
+"raids": {
+"side": [
+"myrmidons",
+"troy"
+],
+"who": [
+"achilles"
+]
+},
+"ajax": {
+"side": [
+"salamis",
+"thrace"
+],
+"who": [
+"ajax"
+]
+},
+"palam": {
+"side": [
+"ithaca"
+],
+"who": [
+"palamedes",
+"odysseus"
+]
+},
+"mutiny": {
+"side": [
+"mycenae"
+],
+"who": [
+"agamemnon"
+]
+},
+"quarrel": {
+"side": [
+"mycenae",
+"myrmidons"
+],
+"who": [
+"agamemnon",
+"achilles"
+]
+},
+"duel": {
+"side": [
+"sparta",
+"troy"
+],
+"who": [
+"menelaus",
+"paris",
+"hector"
+]
+},
+"patroclus": {
+"side": [
+"myrmidons",
+"troy"
+],
+"who": [
+"patroclus",
+"hector"
+]
+},
+"hector": {
+"side": [
+"myrmidons",
+"troy"
+],
+"who": [
+"achilles",
+"hector",
+"priam"
+]
+},
+"achdeath": {
+"side": [
+"myrmidons",
+"troy"
+],
+"who": [
+"achilles",
+"paris"
+]
+},
+"arms": {
+"side": [
+"salamis",
+"ithaca"
+],
+"who": [
+"ajax",
+"odysseus"
+]
+},
+"phil2": {
+"side": [
+"ithaca",
+"argos",
+"troy"
+],
+"who": [
+"philoctetes",
+"odysseus",
+"diomedes",
+"paris"
+]
+},
+"helenus": {
+"side": [
+"ithaca",
+"troy"
+],
+"who": [
+"odysseus"
+]
+},
+"neop": {
+"side": [
+"myrmidons",
+"ithaca"
+],
+"who": [
+"neoptolemus",
+"odysseus"
+]
+},
+"palladium": {
+"side": [
+"ithaca",
+"argos",
+"troy"
+],
+"who": [
+"odysseus",
+"diomedes"
+]
+},
+"horse": {
+"side": [
+"ithaca",
+"troy"
+],
+"who": [
+"odysseus"
+]
+},
+"laocoon": {
+"side": [
+"troy"
+],
+"who": [
+"priam"
+]
+},
+"sack": {
+"side": [
+"mycenae",
+"myrmidons",
+"troy",
+"aeneas"
+],
+"who": [
+"agamemnon",
+"menelaus",
+"neoptolemus",
+"priam",
+"aeneas",
+"helen"
+],
+"set": {
+"r_troad": "ruin"
+}
+},
+"wrath": {
+"side": [
+"mycenae",
+"sparta",
+"locris"
+],
+"who": [
+"agamemnon",
+"menelaus",
+"ajaxl"
+]
+},
+"menelaus": {
+"side": [
+"sparta"
+],
+"who": [
+"menelaus",
+"helen"
+]
+},
+"caph": {
+"side": [
+"locris"
+],
+"who": [
+"ajaxl"
+]
+},
+"agamemnon": {
+"side": [
+"mycenae",
+"aegisthus"
+],
+"who": [
+"agamemnon",
+"aegisthus"
+],
+"set": {
+"r_mycenae": "aegisthus"
+},
+"unc": [
+"Orestes later kills Aegisthus and takes back his father's throne; that later change is not shown.",
+"後來奧瑞斯特斯殺死埃癸斯托斯、奪回父親的王位；這個後續變化沒有畫出來。"
+]
+},
+"neopret": {
+"side": [
+"myrmidons"
+],
+"who": [
+"neoptolemus"
+],
+"set": {
+"r_epirus": "myrmidons"
+}
+},
+"teucer": {
+"side": [
+"salamis"
+],
+"who": [
+"teucer"
+],
+"set": {
+"r_cyprus": "salamis"
+},
+"unc": [
+"Teucer founds one city, Salamis, on the east coast of Cyprus; the whole island is coloured for simplicity.",
+"透克洛斯只在賽普勒斯東岸建立薩拉米斯一城；為了簡化，整座島都標上他的顏色。"
+]
+},
+"ithaca0": {
+"side": [
+"suitors",
+"ithaca"
+],
+"who": [
+"antinous",
+"penelope",
+"telemachus"
+],
+"set": {
+"r_ithaca": "suitors"
+},
+"unc": [
+"The suitors never rule Ithaca formally; the colour shows that they, not Odysseus's family, hold power in his house.",
+"求婚者從未正式統治伊薩卡；顏色表示掌握奧德修斯家中實權的是他們，而不是奧德修斯一家。"
+]
+},
+"telemachy": {
+"side": [
+"ithaca",
+"pylos"
+],
+"who": [
+"telemachus",
+"nestor"
+]
+},
+"menelaus2": {
+"side": [
+"ithaca",
+"sparta"
+],
+"who": [
+"telemachus",
+"menelaus",
+"helen"
+]
+},
+"scheria": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"home": {
+"side": [
+"ithaca",
+"suitors"
+],
+"who": [
+"odysseus",
+"telemachus",
+"penelope"
+]
+},
+"slaughter": {
+"side": [
+"ithaca",
+"suitors"
+],
+"who": [
+"odysseus",
+"telemachus",
+"antinous",
+"penelope"
+],
+"set": {
+"r_ithaca": "ithaca"
+}
+},
+"laertes": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus",
+"telemachus"
+]
+},
+"telegony1": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"telegony2": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus",
+"telemachus",
+"penelope"
+]
+},
+"aeneas": {
+"side": [
+"aeneas"
+],
+"who": [
+"aeneas"
+],
+"set": {
+"r_latium": "aeneas"
+}
+},
+"cicones": {
+"side": [
+"ithaca",
+"thrace"
+],
+"who": [
+"odysseus"
+]
+},
+"lotus": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"cyclops": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"aeolus": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"laest": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"circe": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"hades": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"sirens": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"helios": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+},
+"calypso": {
+"side": [
+"ithaca"
+],
+"who": [
+"odysseus"
+]
+}
+},
+"newev": {
+"after": "teucer",
+"ev": {
+"id": "exiles",
+"ph": "returns",
+"date": {
+"label": [
+"After the fall (later tradition)",
+"陷落之後（後世傳說）"
+]
+},
+"at": "argos_city",
+"side": [
+"argos",
+"crete"
+],
+"who": [
+"diomedes",
+"idomeneus"
+],
+"src": [
+"Trojan_War"
+],
+"t": [
+"Diomedes and Idomeneus lose their thrones",
+"狄俄墨得斯與伊多墨紐斯失去王位"
+],
+"d": [
+"In later tradition, Nauplius's revenge reaches the homes of the Greek kings too. Diomedes finds his wife Aegialeia has taken a lover and plots against him, so he leaves Argos and settles in Daunia in Italy. Idomeneus, caught in a storm, vows to sacrifice the first living thing he meets on Crete; it is his own son, and he is driven out and settles in Calabria.",
+"依後世傳說，瑙普利奧斯的報復也波及希臘諸王的家中。狄俄墨得斯發現妻子埃癸阿勒亞有了情人並圖謀害他，於是離開阿爾戈斯，到義大利的道尼亞定居。伊多墨紐斯遇到風暴，發誓獻祭回到克里特後遇見的第一個生物，結果是自己的兒子，他因此被逐，到卡拉布里亞定居。"
+],
+"r": [
+{
+"p": [
+"argos_city",
+[
+37.0,
+21.0
+],
+[
+38.6,
+18.6
+],
+[
+41.4,
+16.2
+]
+],
+"f": "argos",
+"g": 1
+},
+{
+"p": [
+"crete",
+[
+36.5,
+22.0
+],
+[
+38.5,
+18.5
+],
+[
+39.5,
+16.8
+]
+],
+"f": "crete",
+"g": 1
+}
+],
+"set": {
+"r_argos": "other",
+"r_crete": "other",
+"r_italyS": "argos"
+},
+"unc": [
+"Not in Homer: in Odyssey book 3, Nestor says Diomedes and Idomeneus both reached home safely. These exile stories come from later writers. Southern Italy is coloured for Diomedes only as a pointer; Idomeneus settled there too.",
+"荷馬沒有這段：《奧德賽》第三卷中涅斯托爾說狄俄墨得斯與伊多墨紐斯都平安回家。流亡的故事出自後世作家。南義大利標成狄俄墨得斯的顏色只是示意，伊多墨紐斯也定居在那裡。"
+]
+}
+},
+"intro": [
+[
+"The Trojan War and the Odyssey in the same template as the historical atlases. Each Greek kingdom and the Trojan side has its own colour, and the map changes as kings are killed, overthrown or driven into exile, or as Troy falls.",
+"以與歷史地圖相同的範本呈現特洛伊戰爭與《奧德賽》。希臘各王國與特洛伊一方各有顏色；隨著國王被殺、被篡位、流亡或特洛伊陷落，地圖跟著變化。"
+]
+],
+"caveats": [
+[
+"These are legendary kingdoms. Their borders follow the Catalogue of Ships in Iliad book 2 only roughly, and the shapes are approximate.",
+"這些是傳說中的王國。邊界只大致依照《伊利亞德》第二卷的〈船表〉，形狀是近似範圍。"
+],
+[
+"No emblems are shown: Bronze Age Greek kingdoms had no heraldry, and the shield designs on later vase paintings vary from painter to painter.",
+"這裡不放徽章：青銅時代的希臘王國沒有紋章，後世陶瓶畫上的盾牌圖案也因畫家而異。"
+],
+[
+"The original site's extra tabs (dating chart, epic list, \"as the poem tells it\" order) are not part of the generic template yet.",
+"原網站的額外分頁（年代圖、史詩列表、「依史詩敘述順序」）目前還不在通用範本裡。"
+]
+]
+}

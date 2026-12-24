@@ -1,0 +1,1 @@
+cd /tmp/w/am; node build.js $1 /tmp/w/site/data && node /mnt/project-files/atlas-template/build/validate.js /tmp/w/site/data/$1.js $1 && python3 -I /tmp/w/src/usreg.py $1 /tmp/w/site/geo/usa.js /tmp/w/site/geo/regions-$1.js /tmp/w/src/$1.json
