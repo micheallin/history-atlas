@@ -21,6 +21,7 @@ window.ANNALS_FILES=[
   {src:'data/annals-europe-2.js', group:'europe', y:-264, y2:476},
   {src:'data/annals-mideast.js', group:'mideast', y:603, y2:1945},
   {src:'data/annals-mideast-2.js', group:'mideast', y:-2112, y2:602},
+  {src:'data/annals-mideast-3.js', group:'mideast', y:1946, y2:2026},
   {src:'data/annals-asia-china.js', group:'asia/china', y:-900, y2:220},
   {src:'data/annals-asia-china-2.js', group:'asia/china', y:221, y2:959},
   {src:'data/annals-asia-china-3.js', group:'asia/china', y:960, y2:1367},
