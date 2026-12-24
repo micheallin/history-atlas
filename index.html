@@ -237,12 +237,13 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
 <script>
 /* Regions of the story menu, in display order. To add one, add a line here and use its id as a story's region.
    countries: optional split of a region; its stories then also need country:'<id>'.
-   area [south,north,west,east]: on the world map, that country's own story draws this ground instead of a neighbour's story. */
+   area [south,north,west,east]: on the world map, that country's own story draws this ground instead of a neighbour's story.
+   Where areas overlap the smallest one counts, so China's wide box does not swallow Korea or Taiwan. */
 window.ATLAS_REGIONS=[
   {id:'europe', label:{en:'Europe',zh:'歐洲'}},
   {id:'mideast', label:{en:'Middle East',zh:'中東兩河流域'}},
   {id:'asia', label:{en:'Asia',zh:'亞洲'}, countries:[
-    {id:'china', label:{en:'China',zh:'中國'}},
+    {id:'china', label:{en:'China',zh:'中國'}, area:[18,54,75,135]},
     {id:'japan', label:{en:'Japan',zh:'日本'}, area:[30,46,129.5,146]},
     {id:'korea', label:{en:'Korea',zh:'韓國'}, area:[33,43,124.5,129.5]},
     {id:'taiwan', label:{en:'Taiwan',zh:'台灣'}, area:[21.8,25.4,119.3,122.1]}
@@ -296,6 +297,7 @@ window.ATLASES=[
   {id:'caliphate', region:'mideast', from:602, label:{en:'Rise of Islam and the Arab Empire',zh:'伊斯蘭興起與阿拉伯帝國'}, data:'data/caliphate.js', geo:'geo/islam.js', regions:'geo/regions-caliphate.js'},
   {id:'ottoman', region:'mideast', from:1299, label:{en:'Ottoman Empire',zh:'鄂圖曼帝國'}, data:'data/ottoman.js', geo:'geo/islam.js', regions:'geo/regions-ottoman.js'},
   {id:'iran', region:'mideast', from:1501, label:{en:'Iran: how it came to this',zh:'伊朗：怎麼走到今天'}, data:'data/iran.js', geo:'geo/islam.js', regions:'geo/regions-iran.js'},
+  {id:'mideastwars', region:'mideast', from:1916, label:{en:'Middle East conflicts that shook the world',zh:'撼動世界的中東衝突'}, data:'data/mideastwars.js', geo:'geo/islam.js', regions:'geo/regions-mideastwars.js'},
   {id:'parthia', region:'mideast', from:-323, label:{en:'Seleucids, Parthians and Sasanians',zh:'塞琉古、安息與薩珊'}, data:'data/parthia.js', geo:'geo/islam.js', regions:'geo/regions-parthia.js'},
   {id:'persia', region:'mideast', from:-559, label:{en:'Persian Empire',zh:'波斯帝國'}, data:'data/persia.js', geo:'geo/persia.js', regions:'geo/regions-persia.js'}
 ];

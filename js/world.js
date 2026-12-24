@@ -139,7 +139,8 @@ const rank=k=>{const i=GROUPS.findIndex(g=>g.key===k);return i<0?GROUPS.length:i
 const groupName=k=>{const g=GROUPS.find(x=>x.key===k);return !g?t().other:g.region?tx(g.region)+(C.lang()==='zh'?'・':' · ')+tx(g.label):tx(g.label);};
 /* The country whose own ground a region outline stands on, judged by its middle point. */
 function homeOf(polys){let n=0,la=0,lo=0;polys.forEach(s=>s.split(' ').forEach(q=>{const [x,y]=q.split(',').map(Number);lo+=x;la+=y;n++;}));la/=n;lo/=n;
-  const g=GROUPS.find(({area:a})=>a&&la>=a[0]&&la<=a[1]&&lo>=a[2]&&lo<=a[3]);return g?g.key:null;}
+  const size=a=>(a[1]-a[0])*(a[3]-a[2]);
+  const g=GROUPS.filter(({area:a})=>a&&la>=a[0]&&la<=a[1]&&lo>=a[2]&&lo<=a[3]).sort((x,y)=>size(x.area)-size(y.area))[0];return g?g.key:null;}
 /* ---------- gaps between stories ----------
    When a story ends and the next story of the same group covering the same ground starts later, the map keeps the
    last known territory, drawn pale and dashed, up to CARRY_MAX years. Longer gaps stay blank and are named in the panel. */
@@ -192,12 +193,17 @@ function drawTerr(){
   const g=$('#wterr');g.textContent='';if(!terr)return;
   const draw=(s,y,old)=>{const c=control(s,y);
     s.reg.forEach(([k,p,d,cells,home])=>{const f=s.A.factions[c[k]];if(!f)return;
-      if(home&&home!==s.group&&told.has(home))return; // that country's own story draws it
+      if(home&&home!==s.group&&told.has(home)&&toldBy(home,cells))return; // that country's own story draws it
       if(old&&cells.size&&shared(cells,now)>.5)return;
       const e=el('path',{d,'fill-rule':'evenodd','vector-effect':'non-scaling-stroke','stroke-width':old?1.2:.8,'stroke-opacity':old?.8:.7,'fill-opacity':old?.16:.38},g);
       if(old){e.setAttribute('stroke-dasharray','5 4');e.setAttribute('class','carried');}
       e.style.fill=e.style.stroke=f.c;el('title',{},e).textContent=tx(p.n)+' · '+tx(f.n)+(old?' · '+t().carryTip(t().bc(y)):'');});};
-  const L=S.filter(s=>s.A&&active(s)),now=new Set(L.flatMap(s=>[...s.cells])),told=new Set(L.map(s=>s.group));
+  const L=S.filter(s=>s.A&&active(s)),now=new Set(L.flatMap(s=>[...s.cells]));
+  /* What each country's own stories draw on its own ground this year. A neighbour's outline gives way only where that covers it, so no hole opens. */
+  const told=new Map();
+  L.forEach(s=>{const c=control(s,Y),m=told.get(s.group)||told.set(s.group,new Set()).get(s.group);
+    s.reg.forEach(([k,,,cells,home])=>{if(s.A.factions[c[k]]&&(!home||home===s.group))cells.forEach(q=>m.add(q));});});
+  const toldBy=(g,cells)=>{let n=0;cells.forEach(q=>{if(told.get(g).has(q))n++;});return cells.size>0&&n>=cells.size/2;}; // outlines too small to measure (Hong Kong, Dalian) stay, drawn on top
   carried().forEach(s=>draw(s,s.y2,true)); L.forEach(s=>draw(s,Y,false));
 }
 const where=(s,e)=>s.A?s.A.places[e.at]:(e.ll?{ll:e.ll,n:e.n||['','']}:null);
