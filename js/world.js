@@ -64,6 +64,11 @@ const v={k:1,x:0,y:0};let W=800,H=500;
 const K=Math.cos(35*Math.PI/180)*10, P=(la,lo)=>[(lo+180)*K,(85-la)*10];
 const $=s=>root.querySelector(s);
 const path=s=>'M'+s.split(' ').map(q=>{const [lo,la]=q.split(',').map(Number),p=P(la,lo);return p[0].toFixed(1)+' '+p[1].toFixed(1);}).join('L')+'Z';
+/* A story map may run past the date line and count longitudes below -180 (Tokyo = -220.3). Bring them back to this map.
+   An outline moves as a whole, judged by its middle, so one that crosses the date line keeps its shape. */
+const lon=x=>x<-180?x+360:x;
+const wrap=str=>{const q=str.split(' ').map(a=>a.split(',').map(Number));
+  return q.reduce((n,a)=>n+a[0],0)/q.length<-180?q.map(([x,y])=>+(x+360).toFixed(4)+','+y).join(' '):str;};
 /* Years on a continuous axis: 1 BC (-1) and AD 1 are neighbours. */
 const ax=y=>y<0?y+1:y, un=a=>a<=0?a-1:a;
 const pct=y=>(ax(y)-ax(R0))/(ax(R1)-ax(R0))*100;
@@ -114,7 +119,8 @@ async function load(){
     if(evs.length){s.y=Math.min(...evs.map(e=>e.date.y));s.y2=Math.max(...evs.map(e=>e.date.y2||e.date.y));}
     else if(sp){s.y=sp.y;s.y2=sp.y2;}
     const RG=(window.REGIONS||{})[a.id]||{};
-    s.reg=Object.entries(A.places).filter(([k,p])=>p.k==='region'&&RG[k]).map(([k,p])=>[k,p,RG[k].map(path).join(''),cellsOf(RG[k]),homeOf(RG[k])]);
+    s.reg=Object.entries(A.places).filter(([k,p])=>p.k==='region'&&p.world!==false&&RG[k]) // world:false = drawn in the story only
+      .map(([k,p])=>{const o=RG[k].map(wrap);return [k,p,o.map(path).join(''),cellsOf(o),homeOf(o)];});
     s.cells=new Set(s.reg.flatMap(q=>[...q[3]]));
     return s;}).filter(s=>s.y!=null);
   S.sort((a,b)=>rank(a.group)-rank(b.group)||a.y-b.y); findGaps();
@@ -201,7 +207,7 @@ function drawMarks(){
   const g=$('#wov');g.textContent='';if(Y==null)return;const boxes=[],pts=new Map();
   const ann=GROUPS.map(g=>({s:{id:'annals/'+g.key,c:'#5d6b73',A:null},l:annalsAt(g.key).filter(e=>e.ll)}));
   [...found(),...ann].forEach(({s,l})=>l.forEach((e,i)=>{const p=where(s,e);if(!p)return;const k=s.id+'|'+(e.at||e.id||i),o=pts.get(k),dist=Math.abs(ax(e.date.y)-ax(Y));if(!o||dist<o.dist)pts.set(k,{s,e,p,dist});}));
-  const L=[...pts.values()].sort((a,b)=>a.dist-b.dist).map(o=>{const q=P(o.p.ll[0],o.p.ll[1]);o.x=q[0]*v.k+v.x;o.y=q[1]*v.k+v.y;return o;}).filter(o=>o.x>0&&o.y>0&&o.x<W&&o.y<H);
+  const L=[...pts.values()].sort((a,b)=>a.dist-b.dist).map(o=>{const q=P(o.p.ll[0],lon(o.p.ll[1]));o.x=q[0]*v.k+v.x;o.y=q[1]*v.k+v.y;return o;}).filter(o=>o.x>0&&o.y>0&&o.x<W&&o.y<H);
   L.forEach(o=>boxes.push([o.x-6,o.y-9,12]));
   L.forEach(({s,e,x,y})=>{
     const m=el('g',{class:'mk',transform:`translate(${x} ${y})`,tabindex:0,role:'button','aria-label':tx(e.t)},g);
