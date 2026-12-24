@@ -17,7 +17,8 @@
    A year in neither items, none nor a story shows as "not collected yet". Never fill a year with anything a source does not say.
    Check a file with: node build/validate_annals.js data/annals-asia-china.js */
 window.ANNALS_FILES=[
-  {src:'data/annals-europe.js', group:'europe'},
+  {src:'data/annals-europe.js', group:'europe', y:477, y2:1945},
+  {src:'data/annals-europe-2.js', group:'europe', y:-264, y2:476},
   {src:'data/annals-mideast.js', group:'mideast', y:603, y2:1945},
   {src:'data/annals-mideast-2.js', group:'mideast', y:-2112, y2:602},
   {src:'data/annals-asia-china.js', group:'asia/china', y:-900, y2:220},
@@ -26,6 +27,7 @@ window.ANNALS_FILES=[
   {src:'data/annals-asia-china-4.js', group:'asia/china', y:1368, y2:1911},
   {src:'data/annals-asia-china-5.js', group:'asia/china', y:1912, y2:1945},
   {src:'data/annals-asia-japan.js', group:'asia/japan', y:57, y2:887},
+  {src:'data/annals-asia-japan-3.js', group:'asia/japan', y:1868, y2:1945},
   {src:'data/annals-asia-korea.js', group:'asia/korea', y:-900, y2:935},
   {src:'data/annals-asia-korea-2.js', group:'asia/korea', y:936, y2:1391},
   {src:'data/annals-asia-korea-3.js', group:'asia/korea', y:1392, y2:1945},
