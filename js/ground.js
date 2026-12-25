@@ -21,10 +21,12 @@ const groupOf=a=>{const k=GROUPS.find(g=>g.key===a.region||g.key===a.region+'/'+
 function homeOf(polys){let n=0,la=0,lo=0;polys.forEach(s=>s.split(' ').forEach(q=>{const [x,y]=q.split(',').map(Number);lo+=x;la+=y;n++;}));la/=n;lo/=n;
   const size=a=>(a[1]-a[0])*(a[3]-a[2]);
   const g=GROUPS.filter(({area:a})=>a&&la>=a[0]&&la<=a[1]&&lo>=a[2]&&lo<=a[3]).sort((x,y)=>size(x.area)-size(y.area))[0];return g?g.key:null;}
-/* Regions of a loaded story: [{k, place, polys, cells, home}]. world:false = drawn in the story only. */
-function regionsOf(id){const A=ATLAS_DATA[id],RG=(window.REGIONS||{})[id]||{};
-  return Object.entries(A.places).filter(([k,p])=>p.k==='region'&&p.world!==false&&RG[k])
-    .map(([k,p])=>{const polys=RG[k].map(wrap);return {k,p,polys,cells:cellsOf(polys),home:homeOf(polys)};});}
+/* Regions of a loaded story: [{k, place, polys, cells, home}]. world:false = drawn in the story only.
+   Measuring outlines takes time, so js/world.js goes through outlinesOf in small steps; regionsOf does it in one go. */
+function outlinesOf(id){const A=ATLAS_DATA[id],RG=(window.REGIONS||{})[id]||{};
+  return Object.entries(A.places).filter(([k,p])=>p.k==='region'&&p.world!==false&&RG[k]).map(([k,p])=>[k,p,RG[k]]);}
+const measure=([k,p,raw])=>{const polys=raw.map(wrap);return {k,p,polys,cells:cellsOf(polys),home:homeOf(polys)};};
+const regionsOf=id=>outlinesOf(id).map(measure);
 /* Present-day countries that exist in year y (data/states.js, geo/countries.js). */
 let ST=null;
 function statesAt(y){
@@ -53,5 +55,5 @@ async function around(own,y,load){
       r.cells.forEach(q=>taken.add(q));out.push({polys:r.polys,cells:r.cells,f,c:f.c,p:r.p,key:o.a.id+':'+c[r.k]});});}
   return out;
 }
-window.Ground={wrap,cellsOf,count,control,GROUPS,groupOf,homeOf,regionsOf,statesAt,around};
+window.Ground={wrap,cellsOf,count,control,GROUPS,groupOf,homeOf,outlinesOf,measure,regionsOf,statesAt,around};
 })();

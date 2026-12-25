@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>歷史地緣互動地圖範本</title>
+<title>歷史互動網站</title>
+<script>
+/* Light, dark or as the system: set before the first paint. The reader's choice is kept in localStorage 'atlas-scheme'. */
+(function(){
+  const q=matchMedia('(prefers-color-scheme:dark)'),d=document.documentElement;
+  const S=window.AtlasScheme={get:()=>{try{const v=localStorage.getItem('atlas-scheme');return v==='light'||v==='dark'?v:'system';}catch(e){return S.now||'system';}},
+    set:v=>{S.now=v;try{localStorage.setItem('atlas-scheme',v);}catch(e){} S.apply();},
+    apply:()=>{const v=S.get(),host=d.dataset.theme;d.dataset.scheme=v!=='system'?v:host==='light'||host==='dark'?host:q.matches?'dark':'light';}};
+  S.apply(); q.addEventListener('change',S.apply); new MutationObserver(S.apply).observe(d,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
 <meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia, Southeast Asia, South Asia, Africa and the Americas. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,16 +22,15 @@
 /* Generic atlas engine. Content lives in data/*.js (one file per story); coastlines in geo/*.js. */
 :root{
   --bg:#f0eee8; --panel:#fcfbf8; --ink:#1d1b18; --muted:#605a52; --line:#d6d0c4;
-  --sea:#d5e1e4; --land:#f4efe2; --coast:#9aa29b; --grid:#bccbcd; --river:#7fa8bd; --accent:#9a3b22; --accent-ink:#fff;
+  --sea:#d5e1e4; --land:#f4efe2; --coast:#9aa29b; --grid:#bccbcd; --river:#7fa8bd; --accent:var(--story,#9a3b22); --accent-ink:#fff;
   --display:'Cormorant Garamond','Noto Serif TC','Songti TC',serif;
   --body:'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif;
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0f1214; --panel:#171b1e; --ink:#ebe8e2; --muted:#a49d92; --line:#2c3236;
-    --sea:#13222b; --land:#25292a; --coast:#56605d; --grid:#1d2f38; --river:#3f6c82; --accent:#e5835f; --accent-ink:#1b0d07; color-scheme:dark;
-  }
+:root[data-scheme="dark"]{
+  --bg:#0f1214; --panel:#171b1e; --ink:#ebe8e2; --muted:#a49d92; --line:#2c3236;
+  --sea:#13222b; --land:#25292a; --coast:#56605d; --grid:#1d2f38; --river:#3f6c82; --accent-ink:#14100d; color-scheme:dark;
+  --accent:color-mix(in srgb,var(--story,#e0673f) 55%,#fff); /* a story's own colour is chosen for light paper; lift it for dark */
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
@@ -31,7 +40,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .app{min-height:100%;display:flex;flex-direction:column}
 header{display:flex;align-items:center;gap:12px 16px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
 header h1{font-family:var(--display);font-weight:700;font-size:22px;margin:0;letter-spacing:.02em;text-wrap:balance}
-header .sub{color:var(--muted);font-size:13px;flex:1;min-width:200px}
+header .tag{color:var(--muted);font-size:13px;flex:1;min-width:0}
+.storyhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;padding:7px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+.storyhead h2{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.3;margin:0;text-wrap:balance}
+.storyhead .sub{color:var(--muted);font-size:13px;flex:1;min-width:200px}
 .unrev{display:inline-block;padding:0 7px;border:1px dashed var(--line);border-radius:5px;color:var(--muted);font-size:12px;white-space:nowrap}
 .unrev[hidden]{display:none}
 select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:3px 6px}
@@ -167,9 +179,16 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
   .stories{order:4;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;position:relative}
   .stories button{min-height:40px}
   .panel{overflow:visible}
-  header h1{font-size:19px}
+  header{padding:8px 12px}
+  header h1{font-size:20px}
+  .storyhead{padding:7px 12px}
+  .storyhead h2{font-size:19px}
 }
 @media (max-width:480px){
+  header{gap:6px 8px}
+  header h1{flex:1 0 100%}
+  header .tag{display:none}
+  header .seg button{padding:7px 11px}
   .nav .seg{flex:1 0 100%}
   .nav .seg button{flex:1 1 auto;padding:8px 4px;font-size:13px;min-height:40px}
   .nav .world{flex:1 0 100%;min-height:40px;order:5}
@@ -186,8 +205,9 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
 <body>
 <div class="app">
   <header>
-    <h1 id="h1"></h1>
-    <span class="sub"><span id="sub"></span> <span class="unrev" id="unrev" hidden></span></span>
+    <h1 id="site"></h1>
+    <span class="tag" id="tag"></span>
+    <div class="seg" id="scheme" role="group"></div>
     <div class="seg" role="group" aria-label="Language">
       <button id="lz" aria-pressed="true">繁體中文</button>
       <button id="le" aria-pressed="false">English</button>
@@ -199,6 +219,7 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
     <div class="stories" id="stories"></div>
     <button class="world" id="worldBtn"></button>
   </nav>
+  <div class="storyhead"><h2 id="h1"></h2><span class="sub"><span id="sub"></span> <span class="unrev" id="unrev" hidden></span></span></div>
   <main>
     <section class="left" aria-label="Map">
       <div class="bar"><span id="lblTrad"></span><div class="seg" id="trads" role="group"></div><div class="chips" id="chips"></div></div>
@@ -375,7 +396,7 @@ const tx=a=>a==null?'':(Array.isArray(a)?(a[lang==='zh'?1:0]??a[0]):(a[lang]??a.
 
 /* ---------- interface strings (English first, then Taiwan Mandarin) ---------- */
 const UI={
- en:{story:'Stories', unrev:'Not yet reviewed by a person', otherRegion:'Other', regionEmpty:'No stories in this region yet.', whole:'Whole region', wholeHint:'Every story of this region on one map. Pick a country above to open a single story.', aroundTip:'neighbour, from its own story', loadFail:'This story could not be loaded.', trad:'Version', tradAll:'Compare', differs:n=>n+' differs', play:'▶ Play', pause:'⏸ Pause', routes:'Routes', rBattle:'This scene (keeps earlier scenes of the same battle)',rTrail:'Trail up to now', rNow:'Current only', rAll:'Show all',
+ en:{site:'Interactive History', tag:'Stories from every region, step by step on the map', scheme:'Colours', schemes:{light:'Light',dark:'Dark',system:'System'}, story:'Stories', unrev:'Not yet reviewed by a person', otherRegion:'Other', regionEmpty:'No stories in this region yet.', whole:'Whole region', wholeHint:'Every story of this region on one map. Pick a country above to open a single story.', aroundTip:'neighbour, from its own story', loadFail:'This story could not be loaded.', trad:'Version', tradAll:'Compare', differs:n=>n+' differs', play:'▶ Play', pause:'⏸ Pause', routes:'Routes', rBattle:'This scene (keeps earlier scenes of the same battle)',rTrail:'Trail up to now', rNow:'Current only', rAll:'Show all',
   regions:'Who holds what', follow:'Map follows story', loading:'Loading…',
   tab:{story:'Timeline',place:'Places',people:'People',power:'Balance of power',notes:'Sources & caveats'},
   step:(a,b)=>`${a} / ${b}`, noev:'No events match the current filters.', clear:'Clear filter', filterWho:'Showing events with', filterPlace:'Place',
@@ -387,7 +408,7 @@ const UI={
   uncList:'Everything this atlas flags as uncertain', geoNote:'Coastlines, rivers and lakes are modern (Natural Earth, public domain). Historical coastlines, river courses and lake sizes differed.',
   routeNote:'Routes are schematic: they show direction and sequence, not the exact road taken.', regionNote:'Tinted circles are a simplified stand-in for regions; they are not historical borders.',
   aboutFmt:'About this template', hist:'History', changes:'Map changes at this step', moves:'Who moved', guess:'(conjectured)', scene:(g,n,of)=>`${g?g+' · ':''}scene ${n} of ${of}`, sceneShort:(n,of)=>`${n}/${of}`, jump:'Go to event', none:'—', date:'Date'},
- zh:{story:'故事', unrev:'內容尚未經人工審閱', otherRegion:'其他', regionEmpty:'這一區目前還沒有故事。', whole:'整區一起看', wholeHint:'這一區的故事都在同一張地圖上。要看單一故事，請在上面選國家或地區。', aroundTip:'鄰國，取自該國的故事', loadFail:'這個故事無法載入。', trad:'版本', tradAll:'對照', differs:n=>n+'不同', play:'▶ 播放', pause:'⏸ 暫停', routes:'路線顯示', rBattle:'只看這一幕（戰役進行中保留前幾幕）',rTrail:'累積到目前', rNow:'只看目前', rAll:'全部',
+ zh:{site:'歷史互動網站', tag:'各地區的歷史故事，在地圖上一步一步看', scheme:'配色', schemes:{light:'白天',dark:'黑暗',system:'隨系統'}, story:'故事', unrev:'內容尚未經人工審閱', otherRegion:'其他', regionEmpty:'這一區目前還沒有故事。', whole:'整區一起看', wholeHint:'這一區的故事都在同一張地圖上。要看單一故事，請在上面選國家或地區。', aroundTip:'鄰國，取自該國的故事', loadFail:'這個故事無法載入。', trad:'版本', tradAll:'對照', differs:n=>n+'不同', play:'▶ 播放', pause:'⏸ 暫停', routes:'路線顯示', rBattle:'只看這一幕（戰役進行中保留前幾幕）',rTrail:'累積到目前', rNow:'只看目前', rAll:'全部',
   regions:'勢力範圍', follow:'地圖自動跟隨', loading:'載入中…',
   tab:{story:'時間軸',place:'地點',people:'人物',power:'勢力消長',notes:'來源與說明'},
   step:(a,b)=>`${a} / ${b}`, noev:'目前篩選條件下沒有事件。', clear:'清除篩選', filterWho:'只看與此人有關的事件：', filterPlace:'地點',
@@ -407,7 +428,8 @@ let A=null, G=null, RG=null, phaseOf={}, ORDER=[], LIST=[], B=null, VIEWS={};
 const st={cur:0,route:'battle',follow:true,regions:true,active:new Set(),trad:'all',who:null,tab:'story',place:null,playing:false,timer:null};
 const view={k:1,x:0,y:0}; let W=800,H=600;
 
-function loadScript(src){return new Promise((ok,bad)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>bad(new Error('load '+src));document.head.appendChild(s);});}
+/* A file that never answers counts as failed after 30 s, so nothing waits on it for ever. */
+function loadScript(src){return new Promise((ok,bad)=>{const s=document.createElement('script');s.src=src;const t=setTimeout(()=>bad(new Error('timeout '+src)),30000);s.onload=()=>{clearTimeout(t);ok();};s.onerror=()=>bad(new Error('load '+src));document.head.appendChild(s);});}
 const loaded={};
 const loadOnce=src=>loaded[src]||(loaded[src]=loadScript(src).catch(e=>{delete loaded[src];throw e;}));
 let loadSeq=0;
@@ -459,7 +481,7 @@ $('#stories').onclick=e=>{ const b=e.target.closest('[data-s]'); if(b){ stop(); 
 $('#worldBtn').onclick=()=>openWorld();
 
 /* ---------- world chronicle (js/world.js): every story on one map, compared by date.y ---------- */
-window.AtlasCore={lang:()=>lang, tx, esc, load:loadOnce, dateLabel:ev=>dateLabel(ev), open:(id,evId)=>openStory(id,evId)};
+window.AtlasCore={lang:()=>lang, pageTitle:n=>pageTitle(n), tx, esc, load:loadOnce, dateLabel:ev=>dateLabel(ev), open:(id,evId)=>openStory(id,evId)};
 const worldOpen=()=>!!window.WorldView&&WorldView.isOpen();
 async function openWorld(year,region){
   /* a region's page opens at the year the reader is looking at */
@@ -971,14 +993,21 @@ $('#showRegions').onchange=e=>{st.regions=e.target.checked; drawRegions(); drawO
 $('#routeMode').onchange=e=>{st.route=e.target.value;drawRoutes();drawOverlay();};
 
 /* ---------- language ---------- */
+const pageTitle=n=>n?n+(lang==='zh'?'｜':' | ')+L().site:L().site;
+function renderSite(){
+  $('#site').textContent=L().site; $('#tag').textContent=L().tag; if(!A&&!worldOpen()) document.title=L().site;
+  const b=$('#scheme'); b.setAttribute('aria-label',L().scheme);
+  b.innerHTML=Object.entries(L().schemes).map(([k,n])=>`<button data-v="${k}" aria-pressed="${k===AtlasScheme.get()}">${esc(n)}</button>`).join('');
+}
+$('#scheme').onclick=e=>{ const b=e.target.closest('[data-v]'); if(!b) return; const v=b.dataset.v; AtlasScheme.set(v); renderSite(); $(`#scheme [data-v="${v}"]`).focus(); };
 function setLang(l,first){
   lang=l; try{localStorage.setItem('atlas-lang',l);}catch(e){}
   document.documentElement.lang=l==='zh'?'zh-Hant-TW':'en';
   $('#lz').setAttribute('aria-pressed',l==='zh'); $('#le').setAttribute('aria-pressed',l==='en');
-  $('#lblTrad').textContent=L().trad;
+  $('#lblTrad').textContent=L().trad; renderSite();
   renderNav();
   if(!A){ if(worldOpen()) WorldView.render(); return; }
-  $('#h1').textContent=tx(A.meta.title); $('#sub').textContent=tx(A.meta.sub); document.title=tx(A.meta.title);
+  $('#h1').textContent=tx(A.meta.title); $('#sub').textContent=tx(A.meta.sub); document.title=pageTitle(tx(A.meta.title));
   $('#map').setAttribute('aria-label',tx(A.meta.title));
   $('#play').textContent=st.playing?L().pause:L().play;
   $('#o_routes').textContent=L().routes; $('#o_follow').textContent=L().follow; $('#o_regions').textContent=L().regions;
@@ -994,7 +1023,7 @@ $('#lz').onclick=()=>setLang('zh'); $('#le').onclick=()=>setLang('en');
 function init(){
   phaseOf={}; A.phases.forEach(p=>phaseOf[p.id]=p);
   ORDER=A.events.slice(); VIEWS=A.map.views||{};
-  if(A.meta.accent) document.documentElement.style.setProperty('--accent',A.meta.accent);
+  if(A.meta.accent) document.documentElement.style.setProperty('--story',A.meta.accent);
   Object.assign(st,{cur:0,active:new Set(A.phases.map(p=>p.id)),trad:'all',who:null,place:null,tab:'story',follow:true});
   $('#follow').checked=true;
   OWN={}; AR={key:null,l:[]};
