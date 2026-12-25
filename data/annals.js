@@ -1,6 +1,6 @@
 /* Year-by-year annals shown on the world chronicle page (js/world.js). One line per file.
    src:   the file. Its name without "data/annals-" and ".js" is its key in window.ANNALS.
-   group: europe | mideast | americas | asia/china | asia/japan | asia/korea | asia/taiwan (ids from ATLAS_REGIONS in index.html).
+   group: europe | mideast, or region/country where the region is split: asia/china, seasia/mainland, americas/north (ids from ATLAS_REGIONS in index.html).
    y, y2: optional first and last year. With them the file loads only when the reader opens a year inside the range.
    reviewed:true once the site's owner has read the file. Without it the page says the entries have not been reviewed by a person.
    Keep a file under about 400 KB. Split a larger one by period, e.g. annals-asia-china-2.js, and give every part y and y2.
@@ -34,5 +34,7 @@ window.ANNALS_FILES=[
   {src:'data/annals-asia-korea-2.js', group:'asia/korea', y:936, y2:1391},
   {src:'data/annals-asia-korea-3.js', group:'asia/korea', y:1392, y2:1945},
   {src:'data/annals-asia-taiwan.js', group:'asia/taiwan'},
-  {src:'data/annals-americas.js', group:'americas'}
+  {src:'data/annals-americas-north.js', group:'americas/north'},
+  {src:'data/annals-americas-central.js', group:'americas/central'},
+  {src:'data/annals-americas-south.js', group:'americas/south'}
 ];
