@@ -1,26 +1,32 @@
 /* World chronicle page: one map, one year, every story. Opened by index.html through window.WorldView.
-   It reads each story's data file and compares events by date.y (negative = BCE, no year 0). */
+   It reads each story's data file and compares events by date.y (negative = BCE, no year 0).
+   With a region id (address #world/asia) it becomes that region's page: its own stories, years and entries,
+   while the map still shades the neighbours. Needs js/ground.js. */
 (function(){
 'use strict';
-const C=window.AtlasCore, NS='http://www.w3.org/2000/svg';
+const C=window.AtlasCore, Gr=window.Ground, NS='http://www.w3.org/2000/svg';
 const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
 const T={
  en:{title:'World chronicle',sub:'One map, one year: what was happening in different places at the same time',prev:'Previous year with an event',next:'Next year with an event',year:'Year',range:'Include events within',yrs:n=>n?`± ${n} years`:'this year only',
   terr:'Who holds what',all:'World',loading:'Loading every story…',
-  open:'Open in story',openStory:'Open this story',legend:'Shading = territory in that year, simplified from each story. A marker = an event in this period.',
+  open:'Open in story',openStory:'Open this story',legend:'Shading = territory that year, simplified. Dot = event.',
   over:'Stories that share the same years',world:'World events',
   empty:'Reserved: no entries yet',failed:'Could not load',undated:n=>`${n} events in this story have no calendar year and are not shown.`,other:'Other',bc:y=>y<0?`${-y} BC`:`AD ${y}`,
-  carryH:'Carried over, not recorded for this year',carry:(s,y,n,z)=>`${s} ends in ${y} and ${n} begins in ${z}. In between, the map keeps the territory of ${y} (pale, dashed). Changes in those years are not recorded here yet.`,
-  carryLeg:l=>`Pale, dashed = carried over, not recorded for this year (${l})`,carryTip:y=>`carried over from ${y}`,
+  regT:r=>`${r}: the whole region`,regS:r=>`Every story of the region on one map, year by year. Shading of neighbouring areas is shown too.`,zone:'Area shown',
+  stLeg:'Whole country = no story for this year, today’s border',stTip:'today’s border, no story for this year',
+  carryH:'Carried over, not recorded for this year',carry:'No data for these places in this year. The map keeps the last territory of an earlier story (pale, dashed); later changes are not recorded here yet: ',
+  carryLeg:'Pale, dashed = last territory of an earlier story',carryTip:y=>`carried over from ${y}`,
   unrev:'Not yet reviewed by a person: ',noneH:'Looked for, no datable record',missH:'Not collected yet for this year',missP:'This atlas has nothing for these places in this year. It does not mean nothing happened.',
   src:'Source',annLoad:'Loading the year-by-year entries…',annals:'Year-by-year entries',minus:'One year earlier',plus:'One year later',sep:', '},
  zh:{title:'世界編年史對照',sub:'同一張地圖、同一個年份，看各地同時發生什麼事',prev:'上一個有事件的年份',next:'下一個有事件的年份',year:'年份',range:'納入前後',yrs:n=>n?`${n} 年內的事件`:'只看當年',
   terr:'勢力範圍',all:'全世界',loading:'正在載入所有故事…',
-  open:'在故事中查看',openStory:'開啟這個故事',legend:'色塊＝當年的勢力範圍（取自各故事，已簡化）　標記＝這段時間的事件',
+  open:'在故事中查看',openStory:'開啟這個故事',legend:'色塊＝當年勢力範圍（已簡化）　圓點＝事件',
   over:'年代重疊的故事',world:'世界大事',
   empty:'預留，尚未填入',failed:'無法載入',undated:n=>`這個故事有 ${n} 個事件沒有可對照的年份，未列出。`,other:'其他',bc:y=>y<0?`西元前 ${-y} 年`:`西元 ${y} 年`,
-  carryH:'沿用前一段的版圖，不是當年的紀錄',carry:(s,y,n,z)=>`「${s}」到${y}為止，「${n}」從${z}開始。中間這段時間，地圖沿用${y}的版圖（淡色虛線），其間的變化尚未收錄。`,
-  carryLeg:l=>`淡色虛線＝沿用前段版圖，非當年紀錄（${l}）`,carryTip:y=>`沿用${y}的版圖`,
+  regT:r=>`${r}整區`,regS:r=>`把這一區所有故事放在同一張地圖，逐年一起看；鄰近區域的版圖也會畫出來`,zone:'顯示範圍',
+  stLeg:'整塊國家＝當年沒有故事，畫今日國界',stTip:'以今日國界示意，當年還沒有故事',
+  carryH:'沿用前一段的版圖，不是當年的紀錄',carry:'這些故事已經結束，之後的資料還沒有收錄。地圖先畫它們最後的版圖（淡色虛線），其間的變化沒有反映：',
+  carryLeg:'淡色虛線＝沿用前段故事的版圖',carryTip:y=>`沿用${y}的版圖`,
   unrev:'內容尚未經人工審閱：',noneH:'查過，無可考紀錄',missH:'這一年尚未收錄',missP:'本圖還沒有這些地區當年的資料，不代表當時沒有事情發生。',
   src:'出處',annLoad:'逐年條目載入中…',annals:'逐年條目',minus:'前一年',plus:'後一年',sep:'、'}
 };
@@ -59,16 +65,12 @@ const css=`
 #world .ovl{display:flex;flex-wrap:wrap;gap:6px}
 #world .yr{width:92px;font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
 @media (max-width:1000px){#world .lanes{max-height:none}#world .lane,#world .lgrp{grid-template-columns:104px minmax(0,1fr)}#world .yb{width:40px;height:40px}}`;
-let root,S=[],Y=null,win=5,terr=true,hit=null,ready=null,moved=false,failed=[],YEARS=[],R0=-600,R1=1900;
+let root,S=[],Y=null,win=5,terr=true,hit=null,ready=null,moved=false,failed=[],ALLY=[],YEARS=[],scope=null,vkey='old',R0=-600,R1=1900;
 const v={k:1,x:0,y:0};let W=800,H=500;
 const K=Math.cos(35*Math.PI/180)*10, P=(la,lo)=>[(lo+180)*K,(85-la)*10];
 const $=s=>root.querySelector(s);
 const path=s=>'M'+s.split(' ').map(q=>{const [lo,la]=q.split(',').map(Number),p=P(la,lo);return p[0].toFixed(1)+' '+p[1].toFixed(1);}).join('L')+'Z';
-/* A story map may run past the date line and count longitudes below -180 (Tokyo = -220.3). Bring them back to this map.
-   An outline moves as a whole, judged by its middle, so one that crosses the date line keeps its shape. */
 const lon=x=>x<-180?x+360:x;
-const wrap=str=>{const q=str.split(' ').map(a=>a.split(',').map(Number));
-  return q.reduce((n,a)=>n+a[0],0)/q.length<-180?q.map(([x,y])=>+(x+360).toFixed(4)+','+y).join(' '):str;};
 /* Years on a continuous axis: 1 BC (-1) and AD 1 are neighbours. */
 const ax=y=>y<0?y+1:y, un=a=>a<=0?a-1:a;
 const pct=y=>(ax(y)-ax(R0))/(ax(R1)-ax(R0))*100;
@@ -78,7 +80,7 @@ function build(){
   document.head.insertAdjacentHTML('beforeend',`<style>${css}</style>`);
   root=document.createElement('main'); root.id='world'; root.hidden=true;
   root.innerHTML=`<section class="left"><div class="mapwrap"><svg id="wmap" role="img"><g id="wvp"><g id="wland"></g><g id="wterr"></g></g><g id="wov"></g></svg>
-   <div class="datebig" id="wbig"></div><div class="mapctl"><div class="seg" id="wviews"></div><div class="zoom"><button id="wzin" aria-label="Zoom in">+</button><button id="wzout" aria-label="Zoom out">−</button></div></div><div class="maplegend" id="wleg"></div></div>
+   <div class="datebig" id="wbig"></div><div class="mapctl"><select id="wviews"></select><div class="zoom"><button id="wzin" aria-label="Zoom in">+</button><button id="wzout" aria-label="Zoom out">−</button></div></div><div class="maplegend" id="wleg"></div></div>
    <div class="transport"><button class="tbtn" id="wprev">◀</button><button class="tbtn" id="wnext">▶</button><input type="range" id="wslider" style="flex:1;min-width:80px;accent-color:var(--accent);height:28px"></div>
    <div class="bar"><span><label for="wyear" id="wly"></label> <button class="yb" id="wm1">−</button> <input class="yr" id="wyear" type="number" step="1"> <button class="yb" id="wp1">+</button></span><label><span id="wlr"></span> <select id="wwin"></select></label><label><input type="checkbox" id="wt" checked> <span id="wlt"></span></label></div>
    <div class="lanes" id="wlanes"></div></section><section class="right"><div class="panel" id="wpanel" aria-live="polite"></div></section>`;
@@ -100,13 +102,13 @@ function build(){
   $('#wwin').onchange=e=>{win=+e.target.value;render();};
   $('#wt').onchange=e=>{terr=e.target.checked;render();};
   
-  new ResizeObserver(()=>{if(root.hidden)return;const r=svg.getBoundingClientRect();if(!r.width)return;W=r.width;H=r.height;if(moved)apply();else fit(...VIEW.old);}).observe($('.mapwrap'));
+  new ResizeObserver(()=>{if(root.hidden)return;const r=svg.getBoundingClientRect();if(!r.width)return;W=r.width;H=r.height;if(moved)apply();else fit(...VIEW[vkey]);}).observe($('.mapwrap'));
 }
-const VIEW={all:[-56,78,-170,180],old:[2,60,-12,150]};
+const VIEW={all:[-56,78,-170,180],old:[2,60,-12,150]};(window.ATLAS_REGIONS||[]).forEach(q=>{if(q.view)VIEW[q.id]=q.view;});
 function fit(a,b,c,e){const p=P(b,c),q=P(a,e),k=Math.min((W-20)/(q[0]-p[0]),(H-20)/(q[1]-p[1]));v.k=k;v.x=W/2-k*(p[0]+q[0])/2;v.y=H/2-k*(p[1]+q[1])/2;apply();}
 
 async function load(){
-  await Promise.all([C.load('geo/world.js'),C.load('data/world.js'),C.load('data/annals.js').catch(()=>{})]);
+  await Promise.all([C.load('geo/countries.js').catch(()=>{}),C.load('data/states.js').catch(()=>{}),C.load('geo/world.js'),C.load('data/world.js'),C.load('data/annals.js').catch(()=>{})]);
   AF=(window.ANNALS_FILES||[]).map(f=>Object.assign({},f));
   await Promise.all(ATLASES.map(async a=>{
     try{await C.load(a.data);}catch(e){failed.push(a);return;}
@@ -118,38 +120,35 @@ async function load(){
     const s={id:a.id,reviewed:!!a.reviewed,group:groupOf(a),n:a.label,c:(A.meta||{}).accent||'#777',A,evs,undated:A.events.length-evs.length,leg:!evs.length&&sp?sp:null};
     if(evs.length){s.y=Math.min(...evs.map(e=>e.date.y));s.y2=Math.max(...evs.map(e=>e.date.y2||e.date.y));}
     else if(sp){s.y=sp.y;s.y2=sp.y2;}
-    const RG=(window.REGIONS||{})[a.id]||{};
-    s.reg=Object.entries(A.places).filter(([k,p])=>p.k==='region'&&p.world!==false&&RG[k]) // world:false = drawn in the story only
-      .map(([k,p])=>{const o=RG[k].map(wrap);return [k,p,o.map(path).join(''),cellsOf(o),homeOf(o)];});
+    s.reg=Gr.regionsOf(a.id).map(q=>[q.k,q.p,q.polys.map(path).join(''),q.cells,q.home]);
     s.cells=new Set(s.reg.flatMap(q=>[...q[3]]));
     return s;}).filter(s=>s.y!=null);
   S.sort((a,b)=>rank(a.group)-rank(b.group)||a.y-b.y); findGaps();
   const we=(WORLD.events||[]).filter(e=>e.date&&e.date.y);
   if(we.length)S.push({id:null,n:[T.en.world,T.zh.world],c:'#5d6b73',evs:we,reg:[],undated:0,A:null,y:we.length?Math.min(...we.map(e=>e.date.y)):null,y2:we.length?Math.max(...we.map(e=>e.date.y2||e.date.y)):null});
-  const ys=S.flatMap(s=>s.y==null?[]:[s.y,s.y2]);
-  R0=un(Math.floor((ax(Math.min(...ys))-20)/50)*50);R1=Math.ceil((Math.max(...ys)+10)/50)*50;
-  YEARS=[...new Set(S.flatMap(s=>s.evs.map(e=>e.date.y)))].sort((a,b)=>a-b);
-  const sl=$('#wslider');sl.min=ax(R0);sl.max=ax(R1);
+  ALLY=[...new Set(S.flatMap(s=>s.evs.map(e=>e.date.y)))].sort((a,b)=>a-b); span();
   $('#wland').innerHTML=`<path class="land" fill-rule="evenodd" d="${GEO.world.land.map(path).join('')}"/>`;
 }
+/* The years on the slider and the timeline: from the first story shown to the last year that has anything in it, never beyond. */
+function span(){
+  const ys=mine().flatMap(s=>s.y==null?[]:[s.y,s.y2]);if(!ys.length)return;
+  R0=un(Math.floor((ax(Math.min(...ys))-20)/50)*50);R1=Math.max(...S.flatMap(s=>s.y==null?[]:[s.y2]));
+  YEARS=scope?[...new Set([...mine().flatMap(s=>s.evs.map(e=>e.date.y)),...ann()])].sort((a,b)=>a-b):[...new Set([...ALLY,...ann()])].sort((a,b)=>a-b);
+  const sl=$('#wslider');sl.min=ax(R0);sl.max=ax(R1);lanesFor='';OV=null;
+}
+const ann=()=>[...AIDX].flatMap(([k,g])=>inScope(k)?g.start:[]);
 /* ---------- groups: a region, or a country where the region is split (ATLAS_REGIONS) ---------- */
-const GROUPS=(window.ATLAS_REGIONS||[]).flatMap(r=>r.countries?r.countries.map(c=>({key:r.id+'/'+c.id,label:c.label,region:r.label,area:c.area})):[{key:r.id,label:r.label}]);
-const groupOf=a=>{const k=GROUPS.find(g=>g.key===a.region||g.key===a.region+'/'+a.country);return k?k.key:'other';};
+const GROUPS=Gr.GROUPS, groupOf=Gr.groupOf;
+const inScope=k=>!scope||GROUPS.some(g=>g.key===k&&g.rid===scope);
+const shownGroups=()=>GROUPS.filter(g=>!scope||g.rid===scope);
+/* The stories this page is about: all of them, or the chosen region's. */
+const mine=()=>scope?S.filter(s=>s.id&&inScope(s.group)):S;
 const rank=k=>{const i=GROUPS.findIndex(g=>g.key===k);return i<0?GROUPS.length:i;};
 const groupName=k=>{const g=GROUPS.find(x=>x.key===k);return !g?t().other:g.region?tx(g.region)+(C.lang()==='zh'?'・':' · ')+tx(g.label):tx(g.label);};
-/* The country whose own ground a region outline stands on, judged by its middle point. */
-function homeOf(polys){let n=0,la=0,lo=0;polys.forEach(s=>s.split(' ').forEach(q=>{const [x,y]=q.split(',').map(Number);lo+=x;la+=y;n++;}));la/=n;lo/=n;
-  const size=a=>(a[1]-a[0])*(a[3]-a[2]);
-  const g=GROUPS.filter(({area:a})=>a&&la>=a[0]&&la<=a[1]&&lo>=a[2]&&lo<=a[3]).sort((x,y)=>size(x.area)-size(y.area))[0];return g?g.key:null;}
-/* ---------- gaps between stories ----------
-   When a story ends and the next story of the same group covering the same ground starts later, the map keeps the
-   last known territory, drawn pale and dashed, up to CARRY_MAX years. Longer gaps stay blank and are named in the panel. */
-const CARRY_MAX=150, SAME_AREA=.35;
-/* 1-degree cells covered by region outlines, enough to tell whether two stories share the same ground. */
-function cellsOf(polys){const out=new Set();polys.forEach(str=>{const q=str.split(' ').map(x=>x.split(',').map(Number)),la=q.map(p=>p[1]);
-  for(let y=Math.ceil(Math.min(...la)-.5)+.5;y<Math.max(...la);y++){const xs=[];
-    q.forEach((p,i)=>{const n=q[(i+1)%q.length];if((p[1]>y)!==(n[1]>y))xs.push(p[0]+(y-p[1])/(n[1]-p[1])*(n[0]-p[0]));});xs.sort((a,b)=>a-b);
-    for(let i=0;i+1<xs.length;i+=2)for(let x=Math.ceil(xs[i]-.5)+.5;x<xs[i+1];x++)out.add(x+','+y);}});return out;}
+/* ---------- when a story ends ----------
+   Its ground keeps the last known territory, pale and dashed, until another story covers it, up to CARRY_MAX years.
+   From the modern age on, data/states.js names the country instead (js/ground.js statesAt). */
+const CARRY_MAX=165, SAME_AREA=.35;
 function shared(a,b){let n=0;a.forEach(c=>{if(b.has(c))n++;});return n/(Math.min(a.size,b.size)||1);}
 function findGaps(){
   const L=S.filter(s=>s.id&&s.evs.length);
@@ -157,19 +156,19 @@ function findGaps(){
     const len=n?ax(n.y)-ax(s.y2)-1:0;s.carry=len>0&&len<=CARRY_MAX?n:null;});
 }
 const active=s=>s.evs.length>0&&Y>=s.y&&Y<=s.y2;
-const carried=()=>S.filter(s=>s.carry&&Y>s.y2&&Y<s.carry.y);
+let OLD=[],BASE=false,HOLD=new Map(); // filled by drawTerr: ended stories still on the map, whether present-day outlines are used, and holder names
 /* ---------- year-by-year annals (data/annals.js lists the files; format is described there) ---------- */
 let AF=[],AIDX=new Map(),lanesFor='';   // AIDX: group -> {by: Map(year -> entries), none: [ranges]}
 const inFile=(f,y)=>f.y==null||(ax(y)>=ax(f.y)&&ax(y)<=ax(f.y2));
 function addAnnals(f){
   const A=(window.ANNALS||{})[f.src.replace(/^.*annals-|\.js$/g,'')];if(!A)return;
-  const g=AIDX.get(f.group)||{by:new Map(),none:[]};AIDX.set(f.group,g);
+  const g=AIDX.get(f.group)||{by:new Map(),none:[],start:[]};AIDX.set(f.group,g);
   (A.items||[]).forEach(e=>{const d=e.date;if(!d||!d.y||!e.t)return;
     e.links=[].concat(e.src||[]).map(k=>(A.sources||{})[k]||{u:k}).filter(x=>/^https:/.test(x.u||''));
     for(let a=ax(d.y);a<=ax(d.y2||d.y);a++){const y=un(a);if(!g.by.has(y))g.by.set(y,[]);g.by.get(y).push(e);}});
   g.none.push(...(A.none||[]));
-  YEARS=[...new Set([...YEARS,...(A.items||[]).map(e=>e.date&&e.date.y).filter(Boolean)])].sort((a,b)=>a-b);
-  lanesFor='';
+  g.start.push(...(A.items||[]).map(e=>e.date&&e.date.y).filter(Boolean));
+  span();
 }
 /* Load only the files that cover the year on screen; draw again when they arrive. */
 function needAnnals(){
@@ -187,31 +186,50 @@ function annalBars(k){
   [...on].sort((a,b)=>a-b).forEach(i=>{const l=bars[bars.length-1];if(l&&l[1]===i)l[1]=i+1;else bars.push([i,i+1]);});
   return bars.map(([a,b])=>`<b style="left:${a/N*100}%;width:${(b-a)/N*100}%"></b>`).join('');
 }
-/* Control in year y: starting state plus every change dated up to that year. */
-function control(s,y){const c=Object.assign({},(s.A.map||{}).control0);s.A.events.forEach(e=>{if(e.set&&e.date&&e.date.y<=y)Object.assign(c,e.set);});return c;}
+const control=(s,y)=>Gr.control(s.A,y);
 function drawTerr(){
-  const g=$('#wterr');g.textContent='';if(!terr)return;
-  const draw=(s,y,old)=>{const c=control(s,y);
-    s.reg.forEach(([k,p,d,cells,home])=>{const f=s.A.factions[c[k]];if(!f)return;
-      if(home&&home!==s.group&&told.has(home)&&toldBy(home,cells))return; // that country's own story draws it
-      if(old&&cells.size&&shared(cells,now)>.5)return;
-      const e=el('path',{d,'fill-rule':'evenodd','vector-effect':'non-scaling-stroke','stroke-width':old?1.2:.8,'stroke-opacity':old?.8:.7,'fill-opacity':old?.16:.38},g);
-      if(old){e.setAttribute('stroke-dasharray','5 4');e.setAttribute('class','carried');}
-      e.style.fill=e.style.stroke=f.c;el('title',{},e).textContent=tx(p.n)+' · '+tx(f.n)+(old?' · '+t().carryTip(t().bc(y)):'');});};
-  const L=S.filter(s=>s.A&&active(s)),now=new Set(L.flatMap(s=>[...s.cells]));
+  const g=$('#wterr');g.textContent='';OLD=[];BASE=false;HOLD=new Map();if(!terr||Y==null)return;
+  const L=S.filter(s=>s.A&&active(s)),now=new Set(),painted=new Set(),base=new Set();
+  const paint=(d,c,title,o)=>{const e=el('path',{d,'fill-rule':'evenodd','vector-effect':'non-scaling-stroke','stroke-width':.8,'stroke-opacity':.7,'fill-opacity':.38,...o},g);
+    e.style.fill=e.style.stroke=c;el('title',{},e).textContent=title;};
+  const top=new Map(),hold=(id,n,c,cells)=>cells.forEach(q=>top.set(q,{id,n,c})); // whoever is drawn last on a spot is the one the map names
   /* What each country's own stories draw on its own ground this year. A neighbour's outline gives way only where that covers it, so no hole opens. */
   const told=new Map();
-  L.forEach(s=>{const c=control(s,Y),m=told.get(s.group)||told.set(s.group,new Set()).get(s.group);
-    s.reg.forEach(([k,,,cells,home])=>{if(s.A.factions[c[k]]&&(!home||home===s.group))cells.forEach(q=>m.add(q));});});
-  const toldBy=(g,cells)=>{let n=0;cells.forEach(q=>{if(told.get(g).has(q))n++;});return cells.size>0&&n>=cells.size/2;}; // outlines too small to measure (Hong Kong, Dalian) stay, drawn on top
-  carried().forEach(s=>draw(s,s.y2,true)); L.forEach(s=>draw(s,Y,false));
+  L.forEach(s=>{const c=s.ctl=control(s,Y),m=told.get(s.group)||told.set(s.group,new Set()).get(s.group);
+    s.reg.forEach(([k,,,cells,home])=>{if(k in c)cells.forEach(q=>now.add(q)); // a place this story has spoken of, held or not
+      if(!s.A.factions[c[k]])return;cells.forEach(q=>painted.add(q));if(!home||home===s.group)cells.forEach(q=>m.add(q));});});
+  const toldBy=(k,cells)=>cells.size>0&&Gr.count(cells,told.get(k))>=cells.size/2; // outlines too small to measure (Hong Kong, Dalian) stay, drawn on top
+  /* 1. countries that exist this year but have no story on (part of) their ground */
+  Gr.statesAt(Y).forEach(s=>{let all=0,open=0;s.parts.forEach(p=>{all+=p.cells.size;open+=p.cells.size-Gr.count(p.cells,painted);});
+    const need=p=>{const n=p.cells.size,o=n-Gr.count(p.cells,painted);return n?o>=n*.3||o>=40:open>=all*.5;};
+    const l=s.parts.filter(need);if(!l.length)return;BASE=true;
+    paint(l.flatMap(p=>p.rings.map(path)).join(''),s.c,tx(s.n)+' · '+t().stTip);
+    l.forEach(p=>{p.cells.forEach(q=>base.add(q));hold(tx(s.n),s.n,s.c,p.cells);});});
+  /* 2. the last territory of ended stories, newest first, where nothing else is known */
+  const seen=new Set([...now,...base]);
+  S.filter(s=>s.A&&s.evs.length&&Y>s.y2&&ax(Y)-ax(s.y2)<=CARRY_MAX).sort((a,b)=>b.y2-a.y2).forEach(s=>{const c=control(s,s.y2),add=[];
+    s.reg.forEach(([k,p,d,cells])=>{const f=s.A.factions[c[k]];if(!f||!cells.size||Gr.count(cells,seen)>cells.size*.5)return;
+      paint(d,f.c,tx(p.n)+' · '+tx(f.n)+' · '+t().carryTip(t().bc(s.y2)),{'stroke-width':1.2,'stroke-opacity':.8,'fill-opacity':.16,'stroke-dasharray':'5 4',class:'carried'});add.push(cells);hold(tx(f.short||f.n),f.short||f.n,f.c,cells);});
+    if(add.length){OLD.push(s);add.forEach(q=>q.forEach(z=>seen.add(z)));}});
+  /* 3. the stories that cover this year. Where two overlap the upper one replaces the lower instead of mixing colours:
+        later-starting stories lie above earlier ones, a country's own ground above that, tiny places on top. */
+  const jobs=[];L.slice().sort((a,b)=>a.y-b.y).forEach((s,i)=>s.reg.forEach(([k,p,d,cells,home])=>{const f=s.A.factions[s.ctl[k]];if(!f)return;
+    if(home&&home!==s.group&&told.has(home)&&toldBy(home,cells))return; // that country's own story draws it
+    if(home&&home!==s.group&&cells.size&&Gr.count(cells,base)>=cells.size/2)return; // nor does a neighbour's sketch cover the country's present-day outline
+    jobs.push({p,d,cells,f,z:(cells.size?home===s.group?1e3:0:2e3)+i});}));
+  jobs.sort((a,b)=>a.z-b.z).forEach(({p,d,cells,f})=>{
+    if(cells.size?[...cells].some(q=>top.has(q)):BASE)el('path',{d,'fill-rule':'evenodd',class:'land',style:'stroke:none'},g);
+    paint(d,f.c,tx(p.n)+' · '+tx(f.n));hold(tx(f.short||f.n),f.short||f.n,f.c,cells);});
+  top.forEach(({id,n,c},q)=>{(HOLD.get(id)||HOLD.set(id,{n,c,cells:[]}).get(id)).cells.push(q);});
+  HOLD.forEach(h=>{let x=0,y=0;const q=h.cells.map(z=>z.split(',').map(Number));q.forEach(z=>{x+=z[0];y+=z[1];});x/=q.length;y/=q.length;
+    h.size=q.length;h.at=q.reduce((a,b)=>(b[0]-x)**2+(b[1]-y)**2<(a[0]-x)**2+(a[1]-y)**2?b:a);});
 }
 const where=(s,e)=>s.A?s.A.places[e.at]:(e.ll?{ll:e.ll,n:e.n||['','']}:null);
-const found=()=>S.map(s=>({s,l:s.evs.filter(e=>near(e.date.y,e.date.y2||e.date.y,win))})).filter(x=>x.l.length);
+const found=()=>mine().map(s=>({s,l:s.evs.filter(e=>near(e.date.y,e.date.y2||e.date.y,win))})).filter(x=>x.l.length);
 function apply(){$('#wvp').setAttribute('transform',`translate(${v.x} ${v.y}) scale(${v.k})`);drawMarks();}
 function drawMarks(){
   const g=$('#wov');g.textContent='';if(Y==null)return;const boxes=[],pts=new Map();
-  const ann=GROUPS.map(g=>({s:{id:'annals/'+g.key,c:'#5d6b73',A:null},l:annalsAt(g.key).filter(e=>e.ll)}));
+  const ann=shownGroups().map(g=>({s:{id:'annals/'+g.key,c:'#5d6b73',A:null},l:annalsAt(g.key).filter(e=>e.ll)}));
   [...found(),...ann].forEach(({s,l})=>l.forEach((e,i)=>{const p=where(s,e);if(!p)return;const k=s.id+'|'+(e.at||e.id||i),o=pts.get(k),dist=Math.abs(ax(e.date.y)-ax(Y));if(!o||dist<o.dist)pts.set(k,{s,e,p,dist});}));
   const L=[...pts.values()].sort((a,b)=>a.dist-b.dist).map(o=>{const q=P(o.p.ll[0],lon(o.p.ll[1]));o.x=q[0]*v.k+v.x;o.y=q[1]*v.k+v.y;return o;}).filter(o=>o.x>0&&o.y>0&&o.x<W&&o.y<H);
   L.forEach(o=>boxes.push([o.x-6,o.y-9,12]));
@@ -223,6 +241,11 @@ function drawMarks(){
     const txt=tx(e.t),w=[...txt].reduce((n,ch)=>n+(ch.charCodeAt(0)>255?13:6.8),0)+6;
     for(const bx of [x+9,x-9-w]){if(bx<0||bx+w>W||boxes.some(b=>bx<b[0]+b[2]&&bx+w>b[0]&&y-9<b[1]+18&&y+9>b[1]))continue;boxes.push([bx,y-9,w]);el('text',{x:bx,y:y+4,class:'lbl'},g).textContent=txt;break;}
   });
+  /* names of the holders, biggest first, where there is room */
+  [...HOLD.values()].sort((a,b)=>b.size-a.size).forEach(h=>{const q=P(h.at[1],lon(h.at[0])),x=q[0]*v.k+v.x,y=q[1]*v.k+v.y,txt=tx(h.n);
+    const w=[...txt].reduce((n,ch)=>n+(ch.charCodeAt(0)>255?13:6.8),0)+6,bx=x-w/2;
+    if(Math.sqrt(h.size)*10*v.k<w*.6||bx<0||bx+w>W||y<12||y>H-6||boxes.some(b=>bx<b[0]+b[2]&&bx+w>b[0]&&y-9<b[1]+18&&y+9>b[1]))return;
+    boxes.push([bx,y-9,w]);el('text',{x,y:y+4,class:'lbl region-name','text-anchor':'middle',fill:h.c},g).textContent=txt;});
 }
 function lanes(){
   const b=$('#wlanes'),want=C.lang();
@@ -234,7 +257,7 @@ function lanes(){
     r.querySelector('.trk').onclick=e=>{const q=e.currentTarget.getBoundingClientRect();set(un(Math.round(ax(R0)+(e.clientX-q.left)/q.width*span)));};return r;};
   row(`<span></span><div class="trk">${tk}</div>`);
   let gk;
-  S.forEach(s=>{if(s.id&&s.group!==gk){gk=s.group;const h=document.createElement('div');h.className='lgrp';h.innerHTML=`<span>${esc(groupName(gk))}</span><div class="trk ann" title="${t().annals}">${annalBars(gk)}</div>`;b.appendChild(h);}
+  mine().forEach(s=>{if(s.id&&s.group!==gk){gk=s.group;const h=document.createElement('div');h.className='lgrp';h.innerHTML=`<span>${esc(groupName(gk))}</span><div class="trk ann" title="${t().annals}">${annalBars(gk)}</div>`;b.appendChild(h);}
     const has=s.y!=null;
     const r=row(`<button title="${esc(tx(s.n))}">${esc(tx(s.n))}</button><div class="trk" style="--c:${esc(s.c)}">${has?`<i class="${s.leg?'leg':''}" style="left:${pct(s.y)}%;width:${pct(s.y2)-pct(s.y)}%"></i>${s.carry?`<i class="gap" style="left:${pct(s.y2)}%;width:${pct(s.carry.y)-pct(s.y2)}%"></i>`:''}`:`<em>${t().empty}</em>`}<u></u></div>`);r.dataset.a=has?ax(s.y):'';r.dataset.b=has?ax(s.y2):'';
     r.querySelector('button').onclick=()=>{if(has)set(s.y);};});
@@ -246,7 +269,7 @@ function cursor(){const y=ax(Y),x=pct(Y)+'%';
 let OV=null;
 function overlaps(){return OV||(OV=findOverlaps());}
 function findOverlaps(){
-  const L=S.filter(s=>s.y!=null&&s.id),cut=[...new Set(L.flatMap(s=>[ax(s.y),ax(s.y2)+1]))].sort((a,b)=>a-b),seg=[];
+  const L=mine().filter(s=>s.y!=null&&s.id),cut=[...new Set(L.flatMap(s=>[ax(s.y),ax(s.y2)+1]))].sort((a,b)=>a-b),seg=[];
   for(let i=0;i<cut.length-1;i++){const on=L.filter(s=>ax(s.y)<=cut[i]&&ax(s.y2)>=cut[i+1]-1);seg.push({a:un(cut[i]),b:un(cut[i+1]-1),on});}
   const sub=(x,z)=>z&&z.on.length>x.on.length&&x.on.every(s=>z.on.includes(s));
   return seg.filter((x,i)=>x.on.length>1&&!sub(x,seg[i-1])&&!sub(x,seg[i+1]));
@@ -254,25 +277,24 @@ function findOverlaps(){
 function panel(){
   const p=$('#wpanel'),f=found();
   let h=`<h2>${esc(t().bc(Y))}</h2>`;
-  const old=carried();
-  if(old.length)h+=`<div class="warn"><b>${t().carryH}</b>${old.map(s=>`<div>${esc(t().carry(tx(s.n),t().bc(s.y2),tx(s.carry.n),t().bc(s.carry.y)))}</div>`).join('')}</div>`;
+  if(OLD.length)h+=`<div class="warn"><b>${t().carryH}</b><div>${esc(t().carry)}${OLD.map(s=>esc(`${tx(s.n)} (${t().bc(s.y2)})`)).join(t().sep)}</div></div>`;
   const evs=({s,l})=>{h+=`<div class="phase" style="--c:${esc(s.c)}"><i></i>${esc(tx(s.n))}</div>`;
     l.slice().sort((a,b)=>a.date.y-b.date.y).forEach(e=>{const w=where(s,e);h+=`<details class="wev${hit===e?' hit':''}"${hit===e?' open':''} style="--c:${esc(s.c)}"><summary><b>${esc(tx(e.t))}</b> <span class="muted small">${esc(C.dateLabel(e))}${w?' · '+esc(tx(w.n)):''}</span></summary><p>${esc(tx(e.d))}</p>${s.id?`<button class="linkbtn" data-s="${esc(s.id)}" data-e="${esc(e.id)}">${t().open}</button>`:(/^https?:/.test(e.src||'')?`<a href="${esc(e.src)}" target="_blank" rel="noopener">${esc(e.src)}</a>`:'')}</details>`;});
     if(s.undated)h+=`<p class="muted small">${t().undated(s.undated)}</p>`;};
   const entry=e=>{const d=e.date,more=d.m||d.y2||d.approx||d.label||d.note?C.dateLabel(e):'';
     return `<div class="an${hit===e?' hit':''}"><b>${esc(tx(e.t))}</b>${more?` <span class="muted small">${esc(more)}</span>`:''}<p>${esc(tx(e.d))}</p><span class="small">${e.links.map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n?tx(x.n):t().src)}</a>`).join(' · ')}</span></div>`;};
   const none=[],miss=[],pending=AF.some(x=>x.state==='loading');
-  GROUPS.forEach(g=>{const own=f.filter(x=>x.s.id&&x.s.group===g.key),an=annalsAt(g.key);
+  shownGroups().forEach(g=>{const own=f.filter(x=>x.s.id&&x.s.group===g.key),an=annalsAt(g.key);
     if(!an.length&&!own.some(x=>x.l.some(exact))){const n=noneAt(g.key);if(n)none.push([g,n]);else if(!AF.some(x=>x.group===g.key&&x.state==='loading'))miss.push(g);}
     if(!an.length&&!own.length)return;
     h+=`<h3 class="gh">${esc(groupName(g.key))}</h3>`+an.map(entry).join('');own.forEach(evs);});
-  f.filter(x=>!GROUPS.some(g=>x.s.group===g.key)).forEach(evs);
-  S.filter(s=>s.leg&&near(s.y,s.y2,win)).forEach(s=>{h+=`<div class="phase" style="--c:${esc(s.c)}"><i></i>${esc(tx(s.n))}</div><div class="warn">${esc(tx(s.leg.note))}</div><p><button class="linkbtn" data-s="${esc(s.id)}">${t().openStory}</button></p>`;});
+  if(!scope)f.filter(x=>!GROUPS.some(g=>x.s.group===g.key)).forEach(evs);
+  mine().filter(s=>s.leg&&near(s.y,s.y2,win)).forEach(s=>{h+=`<div class="phase" style="--c:${esc(s.c)}"><i></i>${esc(tx(s.n))}</div><div class="warn">${esc(tx(s.leg.note))}</div><p><button class="linkbtn" data-s="${esc(s.id)}">${t().openStory}</button></p>`;});
   if(pending)h+=`<p class="muted small">${t().annLoad}</p>`;
   if(none.length)h+=`<h3 class="gh">${t().noneH}</h3>`+none.map(([g,n])=>`<p class="small"><b>${esc(groupName(g.key))}</b> ${esc(tx(n.why))}</p>`).join('');
   if(miss.length)h+=`<h3 class="gh">${t().missH}</h3><p>${miss.map(g=>esc(groupName(g.key))).join(t().sep)}</p><p class="muted small">${t().missP}</p>`;
   /* Name what is on screen and has not been read by the site's owner (reviewed:true in ATLASES or ANNALS_FILES). */
-  const raw=[...(AF.some(x=>!x.reviewed&&annalsAt(x.group).length)?[t().annals]:[]),...f.filter(x=>x.s.id&&!x.s.reviewed).map(x=>tx(x.s.n)),...S.filter(s=>s.leg&&!s.reviewed&&near(s.y,s.y2,win)).map(s=>tx(s.n))];
+  const raw=[...(AF.some(x=>!x.reviewed&&inScope(x.group)&&annalsAt(x.group).length)?[t().annals]:[]),...f.filter(x=>x.s.id&&!x.s.reviewed).map(x=>tx(x.s.n)),...mine().filter(s=>s.leg&&!s.reviewed&&near(s.y,s.y2,win)).map(s=>tx(s.n))];
   if(raw.length)h=h.replace('</h2>',()=>`</h2><p class="muted small">${t().unrev}${raw.map(esc).join(t().sep)}</p>`);
   const o=overlaps();
   if(o.length)h+=`<details class="wev"><summary>${t().over}</summary><div class="ovl">${o.map(x=>`<button class="chip" data-y="${x.a}" data-z="${x.b}">${esc(x.on.map(s=>tx(s.n)).join(' × '))} <span class="muted">${esc(t().bc(x.a))}${x.b!==x.a?'–'+esc(t().bc(x.b)):''}</span></button>`).join('')}</div></details>`;
@@ -285,23 +307,27 @@ function panel(){
 function set(y){Y=un(Math.max(ax(R0),Math.min(ax(R1),ax(y))));hit=null;render();$('#wpanel').scrollTop=0;}
 function render(){
   if(!root||root.hidden)return;
-  document.querySelector('#h1').textContent=t().title;document.querySelector('#sub').textContent=t().sub;document.title=t().title;
+  const rg=scope&&ATLAS_REGIONS.find(q=>q.id===scope),ttl=rg?t().regT(tx(rg.label)):t().title;
+  document.querySelector('#h1').textContent=ttl;document.querySelector('#sub').textContent=rg?t().regS(tx(rg.label)):t().sub;document.title=ttl;
   $('#wmap').setAttribute('aria-label',t().title);
-  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;{const old=Y==null||!terr?[]:carried();$('#wleg').textContent=t().legend+(old.length?'　'+t().carryLeg(old.map(s=>tx(s.n)+' '+t().bc(s.y2)).join('、')):'');}
+  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();$('#wleg').textContent=[t().legend,BASE?t().stLeg:'',OLD.length?t().carryLeg:''].filter(Boolean).join('　');
   ['prev','next'].forEach(k=>{const b=$('#w'+k);b.title=t()[k];b.setAttribute('aria-label',t()[k]);});
   [['#wm1','minus'],['#wp1','plus']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});
   $('#wslider').setAttribute('aria-label',t().year);
   $('#wwin').innerHTML=[0,5,10,25,50].map(n=>`<option value="${n}">${t().yrs(n)}</option>`).join('');$('#wwin').value=win;
-  const vw=$('#wviews');vw.textContent='';[['old',{en:'Eurasia',zh:'歐亞'}],['all',{en:T.en.all,zh:T.zh.all}]].forEach(([k,n])=>{const b=document.createElement('button');b.textContent=tx(n);b.onclick=()=>{moved=true;fit(...VIEW[k]);};vw.appendChild(b);});
+  {const vw=$('#wviews');vw.setAttribute('aria-label',t().zone);vw.innerHTML=[['old',{en:'Eurasia',zh:'歐亞'}],['all',{en:T.en.all,zh:T.zh.all}],...ATLAS_REGIONS.filter(q=>q.view).map(q=>[q.id,q.label])].map(([k,n])=>`<option value="${k}">${esc(tx(n))}</option>`).join('');vw.value=vkey;vw.onchange=()=>{vkey=vw.value;moved=false;fit(...VIEW[vkey]);};}
   if(Y==null){$('#wpanel').innerHTML=`<p>${t().loading}</p>`;return;}
   $('#wbig').textContent=t().bc(Y);$('#wslider').value=ax(Y);$('#wyear').value=Y;
   $('#wprev').disabled=!YEARS.some(y=>y<Y);$('#wnext').disabled=!YEARS.some(y=>y>Y);
-  needAnnals();lanes();panel();drawTerr();drawMarks();
+  needAnnals();lanes();panel();drawMarks();
 }
 window.WorldView={
-  async show(year){if(!root)build();root.hidden=false;render();
+  /* region: an id from ATLAS_REGIONS for that region's page, or nothing for the whole world */
+  async show(year,region){if(!root)build();root.hidden=false;
+    const to=region&&VIEW[region]?region:null,go=to!==scope||!ready;scope=to;if(go){vkey=scope||'old';moved=false;if(S.length)span();if(W)fit(...VIEW[vkey]);}render();
     try{await(ready=ready||load());}catch(e){ready=null;$('#wpanel').innerHTML=`<p>${t().failed}: ${esc(e.message)}</p>`;return;}
-    if(Number.isFinite(year)&&year)set(year);else if(Y==null)set(YEARS.find(y=>y>=1590)||YEARS[0]);else render();},
-  hide(){if(root)root.hidden=true;}, render, gaps:()=>S.filter(s=>s.carry).map(s=>[s.id,s.y2,s.carry.id,s.carry.y]), isOpen:()=>!!root&&!root.hidden, set
+    if(Number.isFinite(year)&&year)set(year);else if(Y==null)set(YEARS.find(y=>y>=1590)||YEARS[0]);else set(Y);},
+  hide(){if(root)root.hidden=true;}, render, gaps:()=>S.filter(s=>s.carry).map(s=>[s.id,s.y2,s.carry.id,s.carry.y]), isOpen:()=>!!root&&!root.hidden, scope:()=>scope, year:()=>Y, set,
+  ground:()=>[...HOLD].flatMap(([k,h])=>h.cells.map(q=>[q,tx(h.n)])), holders:()=>[...HOLD.values()].map(h=>[tx(h.n),h.size])
 };
 })();

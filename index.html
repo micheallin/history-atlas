@@ -38,19 +38,19 @@ select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid va
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .seg button{border:0;background:transparent;padding:5px 12px;font-size:13px}
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);font-weight:700}
-.nav{display:flex;align-items:flex-start;gap:8px 16px;padding:8px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+.nav{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 16px;padding:8px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
 .nav .seg{flex:none}
 .nav .seg[hidden]{display:none}
 #subs button[aria-pressed="true"]{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
 .nav .seg button{padding:6px 13px;font-size:14px;white-space:nowrap}
 .nav .seg button+button{border-left:1px solid var(--line)}
 .nav .seg small{font-size:12px;opacity:.75;margin-left:3px;font-variant-numeric:tabular-nums}
-.stories{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-height:36px}
+.stories{order:4;flex:1 0 100%;min-width:0;display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-height:36px}
 .stories button,.nav .world{flex:none;border:1px solid transparent;background:transparent;border-radius:8px;padding:5px 10px;font-size:14px;white-space:nowrap}
 .stories button:hover,.nav .world:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
 .stories button[aria-current="true"],.nav .world[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:700}
 .stories p{margin:0;color:var(--muted);font-size:14px}
-.nav .world{border-color:var(--line)}
+.nav .world{border-color:var(--line);margin-left:auto}
 main[hidden]{display:none!important}
 main{flex:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(370px,1fr);min-height:0}
 .left{display:flex;flex-direction:column;min-width:0;min-height:0;padding:12px 12px 12px 18px;gap:8px}
@@ -69,6 +69,8 @@ main{flex:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(370px,1fr
 .lake{fill:var(--sea);stroke:var(--coast);stroke-width:.8;vector-effect:non-scaling-stroke}
 .river{fill:none;stroke:var(--river);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linejoin:round;opacity:.9}
 .grid{stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.6}
+.around{vector-effect:non-scaling-stroke;stroke-width:1;stroke-opacity:.5;fill-opacity:.2}
+.mapctl select{font:inherit;font-size:13.5px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
 .region{vector-effect:non-scaling-stroke;transition:fill .7s,fill-opacity .7s,stroke .7s;cursor:pointer}
 .region.chg{animation:chg 1.6s ease-out 2}
 @keyframes chg{0%{stroke-width:5}100%{stroke-width:1.2}}
@@ -237,24 +239,26 @@ code{font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);pa
 <script>
 /* Regions of the story menu, in display order. To add one, add a line here and use its id as a story's region.
    countries: optional split of a region; its stories then also need country:'<id>'.
+   view [south,north,west,east]: what the region's own page (js/world.js, #world/<id>) shows at first.
+   around:true: that country's story maps also shade the neighbours, taken from the neighbours' own stories of the same year.
    area [south,north,west,east]: on the world map, that country's own story draws this ground instead of a neighbour's story.
    Where areas overlap the smallest one counts, so China's wide box does not swallow Korea or Taiwan. */
 window.ATLAS_REGIONS=[
-  {id:'europe', label:{en:'Europe',zh:'歐洲'}},
-  {id:'mideast', label:{en:'Middle East',zh:'中東兩河流域'}},
-  {id:'asia', label:{en:'Asia',zh:'亞洲'}, countries:[
+  {id:'europe', view:[35,67,-14,45], label:{en:'Europe',zh:'歐洲'}},
+  {id:'mideast', view:[12,43,24,66], label:{en:'Middle East',zh:'中東兩河流域'}},
+  {id:'asia', view:[17,55,72,148], label:{en:'Asia',zh:'亞洲'}, countries:[
     {id:'china', label:{en:'China',zh:'中國'}, area:[18,54,75,135]},
-    {id:'japan', label:{en:'Japan',zh:'日本'}, area:[30,46,129.5,146]},
-    {id:'korea', label:{en:'Korea',zh:'韓國'}, area:[33,43,124.5,129.5]},
-    {id:'taiwan', label:{en:'Taiwan',zh:'台灣'}, area:[21.8,25.4,119.3,122.1]}
+    {id:'japan', around:true, label:{en:'Japan',zh:'日本'}, area:[30,46,129.5,146]},
+    {id:'korea', around:true, label:{en:'Korea',zh:'韓國'}, area:[33,43,124.5,129.5]},
+    {id:'taiwan', around:true, label:{en:'Taiwan',zh:'台灣'}, area:[21.8,25.4,119.3,122.1]}
   ]},
-  {id:'seasia', label:{en:'Southeast Asia',zh:'東南亞'}, countries:[
+  {id:'seasia', view:[-11,29,91,142], label:{en:'Southeast Asia',zh:'東南亞'}, countries:[
     {id:'mainland', label:{en:'Mainland',zh:'中南半島'}},
     {id:'islands', label:{en:'Islands & Malaya',zh:'馬來亞與海島'}},
     {id:'early', label:{en:'Early kingdoms',zh:'早期王國'}}
   ]},
-  {id:'southasia', label:{en:'South Asia',zh:'南亞'}},
-  {id:'africa', label:{en:'Africa',zh:'非洲'}, countries:[
+  {id:'southasia', view:[5,38,60,98], label:{en:'South Asia',zh:'南亞'}},
+  {id:'africa', view:[-36,38,-19,53], label:{en:'Africa',zh:'非洲'}, countries:[
     {id:'north', label:{en:'North Africa',zh:'北非'}},
     {id:'nile', label:{en:'Northeast Africa',zh:'東北非'}},
     {id:'west', label:{en:'West Africa',zh:'西非'}},
@@ -262,7 +266,7 @@ window.ATLAS_REGIONS=[
     {id:'south', label:{en:'Southern Africa',zh:'南部非洲'}},
     {id:'whole', label:{en:'All Africa',zh:'全非洲'}}
   ]},
-  {id:'americas', label:{en:'Americas',zh:'美洲'}, countries:[
+  {id:'americas', view:[-56,72,-168,-34], label:{en:'Americas',zh:'美洲'}, countries:[
     {id:'north', label:{en:'North America',zh:'北美'}},
     {id:'central', label:{en:'Mexico & Central America',zh:'墨西哥與中美洲'}},
     {id:'south', label:{en:'South America',zh:'南美'}}
@@ -370,7 +374,7 @@ const tx=a=>a==null?'':(Array.isArray(a)?(a[lang==='zh'?1:0]??a[0]):(a[lang]??a.
 
 /* ---------- interface strings (English first, then Taiwan Mandarin) ---------- */
 const UI={
- en:{story:'Stories', unrev:'Not yet reviewed by a person', otherRegion:'Other', regionEmpty:'No stories in this region yet.', loadFail:'This story could not be loaded.', trad:'Version', tradAll:'Compare', differs:n=>n+' differs', play:'▶ Play', pause:'⏸ Pause', routes:'Routes', rBattle:'This scene (keeps earlier scenes of the same battle)',rTrail:'Trail up to now', rNow:'Current only', rAll:'Show all',
+ en:{story:'Stories', unrev:'Not yet reviewed by a person', otherRegion:'Other', regionEmpty:'No stories in this region yet.', whole:'Whole region', wholeHint:'Every story of this region on one map. Pick a country above to open a single story.', aroundTip:'neighbour, from its own story', loadFail:'This story could not be loaded.', trad:'Version', tradAll:'Compare', differs:n=>n+' differs', play:'▶ Play', pause:'⏸ Pause', routes:'Routes', rBattle:'This scene (keeps earlier scenes of the same battle)',rTrail:'Trail up to now', rNow:'Current only', rAll:'Show all',
   regions:'Who holds what', follow:'Map follows story', loading:'Loading…',
   tab:{story:'Timeline',place:'Places',people:'People',power:'Balance of power',notes:'Sources & caveats'},
   step:(a,b)=>`${a} / ${b}`, noev:'No events match the current filters.', clear:'Clear filter', filterWho:'Showing events with', filterPlace:'Place',
@@ -382,7 +386,7 @@ const UI={
   uncList:'Everything this atlas flags as uncertain', geoNote:'Coastlines, rivers and lakes are modern (Natural Earth, public domain). Historical coastlines, river courses and lake sizes differed.',
   routeNote:'Routes are schematic: they show direction and sequence, not the exact road taken.', regionNote:'Tinted circles are a simplified stand-in for regions; they are not historical borders.',
   aboutFmt:'About this template', hist:'History', changes:'Map changes at this step', moves:'Who moved', guess:'(conjectured)', scene:(g,n,of)=>`${g?g+' · ':''}scene ${n} of ${of}`, sceneShort:(n,of)=>`${n}/${of}`, jump:'Go to event', none:'—', date:'Date'},
- zh:{story:'故事', unrev:'內容尚未經人工審閱', otherRegion:'其他', regionEmpty:'這一區目前還沒有故事。', loadFail:'這個故事無法載入。', trad:'版本', tradAll:'對照', differs:n=>n+'不同', play:'▶ 播放', pause:'⏸ 暫停', routes:'路線顯示', rBattle:'只看這一幕（戰役進行中保留前幾幕）',rTrail:'累積到目前', rNow:'只看目前', rAll:'全部',
+ zh:{story:'故事', unrev:'內容尚未經人工審閱', otherRegion:'其他', regionEmpty:'這一區目前還沒有故事。', whole:'整區一起看', wholeHint:'這一區的故事都在同一張地圖上。要看單一故事，請在上面選國家或地區。', aroundTip:'鄰國，取自該國的故事', loadFail:'這個故事無法載入。', trad:'版本', tradAll:'對照', differs:n=>n+'不同', play:'▶ 播放', pause:'⏸ 暫停', routes:'路線顯示', rBattle:'只看這一幕（戰役進行中保留前幾幕）',rTrail:'累積到目前', rNow:'只看目前', rAll:'全部',
   regions:'勢力範圍', follow:'地圖自動跟隨', loading:'載入中…',
   tab:{story:'時間軸',place:'地點',people:'人物',power:'勢力消長',notes:'來源與說明'},
   step:(a,b)=>`${a} / ${b}`, noev:'目前篩選條件下沒有事件。', clear:'清除篩選', filterWho:'只看與此人有關的事件：', filterPlace:'地點',
@@ -434,20 +438,21 @@ function renderNav(){
   $('#subs').hidden=!subs;
   if(subs){
     const cs=inRegion.some(a=>countryOf(a)==='other')?[...subs,{id:'other'}]:subs;
-    if(!cs.some(c=>c.id===navCountry)) navCountry=cs[0].id;
-    $('#subs').innerHTML=cs.map(c=>`<button data-nav="c-${c.id}" data-c="${c.id}" aria-pressed="${c.id===navCountry}">${esc(c.label?tx(c.label):L().otherRegion)} <small>${inRegion.filter(a=>countryOf(a)===c.id).length}</small></button>`).join('');
+    const whole=worldOpen()&&WorldView.scope()===navRegion&&navCountry==='*';
+    if(!whole&&!cs.some(c=>c.id===navCountry)) navCountry=cs[0].id;
+    $('#subs').innerHTML=`<button data-nav="c-*" data-c="*" aria-pressed="${whole}">${L().whole}</button>`+cs.map(c=>`<button data-nav="c-${c.id}" data-c="${c.id}" aria-pressed="${c.id===navCountry}">${esc(c.label?tx(c.label):L().otherRegion)} <small>${inRegion.filter(a=>countryOf(a)===c.id).length}</small></button>`).join('');
   }
   const l=subs?inRegion.filter(a=>countryOf(a)===navCountry):inRegion, cur=worldOpen()?null:navStory;
-  $('#stories').innerHTML=l.map(a=>`<button data-nav="s-${esc(a.id)}" data-s="${esc(a.id)}" aria-current="${a.id===cur}">${esc(a.label?tx(a.label):a.id)}</button>`).join('')||`<p>${L().regionEmpty}</p>`;
+  $('#stories').innerHTML=l.map(a=>`<button data-nav="s-${esc(a.id)}" data-s="${esc(a.id)}" aria-current="${a.id===cur}">${esc(a.label?tx(a.label):a.id)}</button>`).join('')||`<p>${subs&&navCountry==='*'?L().wholeHint:L().regionEmpty}</p>`;
   const now=ATLASES.find(a=>a.id===navStory);
   $('#unrev').textContent=L().unrev; $('#unrev').hidden=worldOpen()||!now||!!now.reviewed;
-  $('#worldBtn').textContent=L().world; $('#worldBtn').setAttribute('aria-pressed',worldOpen());
+  $('#worldBtn').textContent=L().world; $('#worldBtn').setAttribute('aria-pressed',worldOpen()&&!WorldView.scope());
   if(f){ const b=$('#nav').querySelector(`[data-nav="${CSS.escape(f)}"]`); if(b) b.focus({preventScroll:true}); }
   const box=$('#stories'), c=box.querySelector('[aria-current="true"]');
   box.scrollLeft=c?c.offsetLeft-(box.clientWidth-c.offsetWidth)/2:0;
 }
 function markStory(id){ navStory=id; const a=ATLASES.find(x=>x.id===id); if(a){ navRegion=regionOf(a); navCountry=countryOf(a)||navCountry; } renderNav(); }
-$('#subs').onclick=e=>{ const b=e.target.closest('[data-c]'); if(b){ navCountry=b.dataset.c; renderNav(); } };
+$('#subs').onclick=e=>{ const b=e.target.closest('[data-c]'); if(b){ navCountry=b.dataset.c; if(navCountry==='*') openWorld(null,navRegion); else renderNav(); } };
 $('#regs').onclick=e=>{ const b=e.target.closest('[data-r]'); if(b){ navRegion=b.dataset.r; renderNav(); } };
 $('#stories').onclick=e=>{ const b=e.target.closest('[data-s]'); if(b){ stop(); openStory(b.dataset.s); } };
 $('#worldBtn').onclick=()=>openWorld();
@@ -455,11 +460,13 @@ $('#worldBtn').onclick=()=>openWorld();
 /* ---------- world chronicle (js/world.js): every story on one map, compared by date.y ---------- */
 window.AtlasCore={lang:()=>lang, tx, esc, load:loadOnce, dateLabel:ev=>dateLabel(ev), open:(id,evId)=>openStory(id,evId)};
 const worldOpen=()=>!!window.WorldView&&WorldView.isOpen();
-async function openWorld(year){
-  stop(); loadSeq++; await loadOnce('js/world.js');
+async function openWorld(year,region){
+  /* a region's page opens at the year the reader is looking at */
+  if(region&&!year&&!worldOpen()&&A&&LIST.length&&(ATLASES.find(a=>a.id===navStory)||{}).region===region) year=(curEv().date||{}).y;
+  stop(); loadSeq++; await loadOnce('js/ground.js'); await loadOnce('js/world.js');
   $('.app>main').hidden=true;
-  try{history.replaceState(null,'','#world');}catch(e){}
-  const shown=WorldView.show(year); renderNav(); await shown;
+  try{history.replaceState(null,'',region?'#world/'+region:'#world');}catch(e){}
+  const shown=WorldView.show(year,region); if(region){ navRegion=region; if(countriesOf(region)) navCountry='*'; } renderNav(); await shown;
 }
 function openStory(id,evId){
   if(window.WorldView) WorldView.hide(); $('.app>main').hidden=false;
@@ -608,9 +615,33 @@ function routeBy(r){ if(!r.by) return ''; const one=b=>A.people&&A.people[b]?tx(
   if(Array.isArray(r.by)&&r.by.length===2&&!(A.people||{})[r.by[0]]&&/[^\x00-\x7f]/.test(r.by[1]||'')) return tx(r.by);
   return (Array.isArray(r.by)?r.by:[r.by]).map(one).join(lang==='zh'?'、':', '); }
 function facBadge(f){ const F=A.factions[f]; if(!F) return ''; const em=emblem(f,16); return `<span class="badge c" style="--c:${F.c}">${em||'<i></i>'}${esc(tx(F.n))}</span>`; }
+/* The neighbours on the maps of a country with around:true (ATLAS_REGIONS): js/ground.js reads them from their own stories. */
+let AR={key:null,l:[]};
+function needAround(){
+  const reg=ATLASES.find(a=>a.id===navStory), c=reg&&(countriesOf(reg.region)||[]).find(x=>x.id===reg.country), y=(curEv().date||{}).y;
+  if(!c||!c.around||!y||window.ATLAS_DATA[reg.id]!==A){ AR={key:null,l:[]}; return; }
+  const key=reg.id+'|'+y; if(AR.key===key) return;
+  AR={key,l:AR.key&&AR.key.startsWith(reg.id+'|')?AR.l:[]}; // keep the last picture until the new one is ready
+  loadOnce('js/ground.js').then(()=>Ground.around(reg,y,loadOnce)).then(l=>{ if(AR.key!==key) return; AR.l=l; drawRegions(); drawOverlay(); }).catch(()=>{ if(AR.key===key) AR.l=[]; });
+}
+function drawAround(g,ctl){
+  if(!AR.l.length) return;
+  const bb=[...document.querySelectorAll('#landg .land')].map(p=>p.getBBox()), x0=Math.min(...bb.map(q=>q.x)),y0=Math.min(...bb.map(q=>q.y)),x1=Math.max(...bb.map(q=>q.x+q.width)),y1=Math.max(...bb.map(q=>q.y+q.height)); // only as far as this map has land
+  const [la0,la1,lo0,lo1]=A.map.bbox, cp=el('clipPath',{id:'arclip'},g); el('rect',{x:x0,y:y0,width:x1-x0,height:y1-y0},cp);
+  const own=new Set(); if(RG) Object.keys(ctl).forEach(k=>{ if(ctl[k]&&RG[k]&&A.places[k]) (OWN[k]||(OWN[k]=Ground.cellsOf(RG[k].map(Ground.wrap)))).forEach(q=>own.add(q)); });
+  const box=el('g',{'clip-path':'url(#arclip)'},g); AR.seen=[];
+  AR.l.forEach(n=>{
+    if(Ground.count(n.cells,own)>=n.cells.size*.75) return;
+    const p=el('path',{d:n.polys.map(r=>polyPath(r)+'Z').join(''),'fill-rule':'evenodd',class:'around'},box); p.style.fill=p.style.stroke=n.c;
+    el('title',null,p).textContent=tx(n.p.n)+' · '+tx(n.f.n)+' ('+L().aroundTip+')'; AR.seen.push({n,open:[...n.cells].filter(q=>!own.has(q)).map(q=>q.split(',').map(Number)).filter(q=>q[1]>la0&&q[1]<la1&&q[0]>lo0&&q[0]<lo1)});
+  });
+}
+let OWN={};
 function drawRegions(){
   const g=$('#regions'); g.textContent='';
-  if(!st.regions||!LIST.length) return;
+  if(!LIST.length) return; needAround(); AR.seen=null;
+  if(!st.regions) return;
+  drawAround(g,controlAt(curEv()));
   const ev=curEv(), ctl=controlAt(ev), chg=new Set(changesAt(ev).map(c=>c.k));
   const inv=new Set([ev.at].concat(routesOf(ev).flatMap(r=>r.p.filter(p=>typeof p==='string'))));
   Object.entries(A.places).forEach(([k,P])=>{
@@ -618,6 +649,7 @@ function drawRegions(){
     const f=ctl[k], c=f?facColor(f):'var(--muted)';
     let node;
     if(RG&&RG[k]){
+      if(AR.seen&&f) el('path',{d:RG[k].map(r=>polyPath(r)+'Z').join(''),'fill-rule':'evenodd',class:'land',style:'stroke:none'},g); // this story's own colour, not mixed with the neighbour's
       node=el('path',{d:RG[k].map(r=>polyPath(r)+'Z').join(''),'fill-rule':'evenodd'},g);
     } else {
       const [x,y]=B(P.ll[0],P.ll[1]); node=el('circle',{cx:x,cy:y,r:(P.r||1.5)*B.S},g);
@@ -712,6 +744,11 @@ function drawOverlay(){
         const gg=el('g',{transform:`translate(${x+8-w/2-18} ${y-9})`},ov); gg.innerHTML=emblem(f,15);
       }
     });
+  }
+  if(st.regions&&AR.seen){ // one name per neighbour, in the middle of what is on screen
+    const by=new Map(); AR.seen.forEach(({n,open})=>{const h=by.get(n.key)||by.set(n.key,{f:n.f,q:[]}).get(n.key); open.forEach(q=>{const [x,y]=sc(q[1],q[0]); if(x>20&&y>50&&x<W-20&&y<H-20) h.q.push([x,y]);});});
+    [...by.values()].filter(h=>h.q.length).sort((a,b)=>b.q.length-a.q.length).forEach(h=>{ const mx=h.q.reduce((s,q)=>s+q[0],0)/h.q.length,my=h.q.reduce((s,q)=>s+q[1],0)/h.q.length;
+      h.q.sort((a,b)=>Math.hypot(a[0]-mx,a[1]-my)-Math.hypot(b[0]-mx,b[1]-my)).slice(0,12).some(q=>label('region-name',q[0],q[1]+4,tx(h.f.short||h.f.n),'middle',h.f.c)); });
   }
   (A.map.labels||[]).forEach(s=>{ const [x,y]=sc(s.ll[0],s.ll[1]); label((s.k||'land')+'-name',x,y,tx(s.n),'middle'); });
   // chevrons
@@ -959,6 +996,7 @@ function init(){
   if(A.meta.accent) document.documentElement.style.setProperty('--accent',A.meta.accent);
   Object.assign(st,{cur:0,active:new Set(A.phases.map(p=>p.id)),trad:'all',who:null,place:null,tab:'story',follow:true});
   $('#follow').checked=true;
+  OWN={}; AR={key:null,l:[]};
   setupProjection(); measure(); drawBase();
   LIST=list(); setLang(lang,true); renderAll(true);
 }
@@ -967,7 +1005,7 @@ window.ATLAS_DATA=window.ATLAS_DATA||{}; window.GEO=window.GEO||{};
 setLang(lang,true);
 const want=(location.hash||'').slice(1);
 window.atlasDebug={go:id=>go(LIST.findIndex(e=>e.id===id)),list:()=>LIST.map(e=>e.id)};
-(want==='world'?openWorld():openStory([want,'three-kingdoms'].find(id=>ATLASES.some(a=>a.id===id))||ATLASES[0].id)).catch(err=>{$('#card').innerHTML='<p>'+esc(err.message)+'</p>';});
+(want==='world'?openWorld():/^world\//.test(want)?openWorld(null,ATLAS_REGIONS.some(r=>r.id===want.slice(6))?want.slice(6):null):openStory([want,'three-kingdoms'].find(id=>ATLASES.some(a=>a.id===id))||ATLASES[0].id)).catch(err=>{$('#card').innerHTML='<p>'+esc(err.message)+'</p>';});
 })();
 </script>
 </body>
