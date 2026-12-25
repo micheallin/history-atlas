@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>歷史地緣互動地圖範本</title>
-<meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia, Southeast Asia, South Asia and the Americas. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
+<meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia, Southeast Asia, South Asia, Africa and the Americas. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
@@ -254,6 +254,14 @@ window.ATLAS_REGIONS=[
     {id:'early', label:{en:'Early kingdoms',zh:'早期王國'}}
   ]},
   {id:'southasia', label:{en:'South Asia',zh:'南亞'}},
+  {id:'africa', label:{en:'Africa',zh:'非洲'}, countries:[
+    {id:'north', label:{en:'North Africa',zh:'北非'}},
+    {id:'nile', label:{en:'Northeast Africa',zh:'東北非'}},
+    {id:'west', label:{en:'West Africa',zh:'西非'}},
+    {id:'central', label:{en:'Central & East Africa',zh:'中非與東非'}},
+    {id:'south', label:{en:'Southern Africa',zh:'南部非洲'}},
+    {id:'whole', label:{en:'All Africa',zh:'全非洲'}}
+  ]},
   {id:'americas', label:{en:'Americas',zh:'美洲'}, countries:[
     {id:'north', label:{en:'North America',zh:'北美'}},
     {id:'central', label:{en:'Mexico & Central America',zh:'墨西哥與中美洲'}},
@@ -265,6 +273,17 @@ window.ATLAS_REGIONS=[
    reviewed:true  once the site's owner has read the story. Without it the page says the content has not been reviewed by a person.
    from: first year of the story, negative for BCE; the menu sorts each region by it. */
 window.ATLASES=[
+  {id:'egypt', region:'africa', country:'north', from:-3100, label:{en:'Ancient Egypt',zh:'古埃及'}, data:'data/egypt.js', geo:'geo/africa.js', regions:'geo/regions-egypt.js'},
+  {id:'maghreb', region:'africa', country:'north', from:1830, label:{en:'Modern North Africa',zh:'北非近現代'}, data:'data/maghreb.js', geo:'geo/africa.js', regions:'geo/regions-maghreb.js'},
+  {id:'sudan', region:'africa', country:'nile', from:-1750, label:{en:'Nubia & Sudan',zh:'努比亞與蘇丹'}, data:'data/sudan.js', geo:'geo/africa.js', regions:'geo/regions-sudan.js'},
+  {id:'horn', region:'africa', country:'nile', from:100, label:{en:'Ethiopia & the Horn',zh:'衣索比亞與非洲之角'}, data:'data/horn.js', geo:'geo/africa.js', regions:'geo/regions-horn.js'},
+  {id:'sahel', region:'africa', country:'west', from:830, label:{en:'West African Empires',zh:'西非古帝國'}, data:'data/sahel.js', geo:'geo/africa.js', regions:'geo/regions-sahel.js'},
+  {id:'westaf', region:'africa', country:'west', from:1904, label:{en:'West Africa: Coups & Civil Wars',zh:'西非獨立與內戰'}, data:'data/westaf.js', geo:'geo/africa.js', regions:'geo/regions-westaf.js'},
+  {id:'swahili', region:'africa', country:'central', from:900, label:{en:'East African Coast to Modern',zh:'東非海岸與內陸'}, data:'data/swahili.js', geo:'geo/africa.js', regions:'geo/regions-swahili.js'},
+  {id:'congo', region:'africa', country:'central', from:1483, label:{en:'Congo & Rwanda',zh:'剛果與盧安達'}, data:'data/congo.js', geo:'geo/africa.js', regions:'geo/regions-congo.js'},
+  {id:'safrica', region:'africa', country:'south', from:1220, label:{en:'South Africa',zh:'南非'}, data:'data/safrica.js', geo:'geo/africa.js', regions:'geo/regions-safrica.js'},
+  {id:'swars', region:'africa', country:'south', from:1400, label:{en:'Southern Africa’s Liberation Wars',zh:'南部非洲解放戰爭'}, data:'data/swars.js', geo:'geo/africa.js', regions:'geo/regions-swars.js'},
+  {id:'scramble', region:'africa', country:'whole', from:1869, label:{en:'Scramble & Independence',zh:'瓜分非洲與獨立浪潮'}, data:'data/scramble.js', geo:'geo/africa.js', regions:'geo/regions-scramble.js'},
   {id:'maya', region:'americas', country:'central', from:-1000, label:{en:'The Maya',zh:'馬雅文明'}, data:'data/maya.js', geo:'geo/mesoam.js', regions:'geo/regions-maya.js'},
   {id:'aztec', region:'americas', country:'central', from:1325, label:{en:'Aztecs & the Spanish Conquest',zh:'阿茲特克與西班牙征服'}, data:'data/aztec.js', geo:'geo/mesoam.js', regions:'geo/regions-aztec.js'},
   {id:'inca', region:'americas', country:'south', from:1200, label:{en:'Inca & the Spanish Conquest',zh:'印加與西班牙征服'}, data:'data/inca.js', geo:'geo/andes.js', regions:'geo/regions-inca.js'},
