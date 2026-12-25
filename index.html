@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>歷史地緣互動地圖範本</title>
-<meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia and the Americas. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
+<meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia, Southeast Asia, South Asia and the Americas. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
@@ -253,6 +253,7 @@ window.ATLAS_REGIONS=[
     {id:'islands', label:{en:'Islands & Malaya',zh:'馬來亞與海島'}},
     {id:'early', label:{en:'Early kingdoms',zh:'早期王國'}}
   ]},
+  {id:'southasia', label:{en:'South Asia',zh:'南亞'}},
   {id:'americas', label:{en:'Americas',zh:'美洲'}, countries:[
     {id:'north', label:{en:'North America',zh:'北美'}},
     {id:'central', label:{en:'Mexico & Central America',zh:'墨西哥與中美洲'}},
@@ -300,6 +301,9 @@ window.ATLASES=[
   {id:'qingtw', region:'asia', country:'taiwan', from:1684, label:{en:'Taiwan under the Qing',zh:'清治臺灣'}, data:'data/qingtw.js', geo:'geo/taiwan.js', regions:'geo/regions-qingtw.js'},
   {id:'twmodern', region:'asia', country:'taiwan', from:1895, label:{en:'Modern Taiwan',zh:'近現代臺灣'}, data:'data/twmodern.js', geo:'geo/taiwan.js', regions:'geo/regions-twmodern.js'},
   {id:'burmathai', region:'seasia', country:'mainland', from:1752, label:{en:'Burma & Thailand',zh:'緬甸與泰國'}, data:'data/burmathai.js', geo:'geo/burma.js', regions:'geo/regions-burmathai.js'},
+  {id:'indiaold', region:'southasia', from:-2600, label:{en:'Ancient India',zh:'古印度'}, data:'data/indiaold.js', geo:'geo/southasia.js', regions:'geo/regions-indiaold.js'},
+  {id:'mughal', region:'southasia', from:1192, label:{en:'Delhi Sultanate & Mughals',zh:'德里蘇丹國與蒙兀兒帝國'}, data:'data/mughal.js', geo:'geo/southasia.js', regions:'geo/regions-mughal.js'},
+  {id:'raj', region:'southasia', from:1746, label:{en:'British India & Partition',zh:'英屬印度與印巴分治'}, data:'data/raj.js', geo:'geo/southasia.js', regions:'geo/regions-raj.js'},
   {id:'seaancient', region:'seasia', country:'early', from:40, label:{en:'Ancient kingdoms',zh:'古代王國'}, data:'data/seaancient.js', geo:'geo/seasia.js', regions:'geo/regions-seaancient.js'},
   {id:'philippines', region:'seasia', country:'islands', from:900, label:{en:'Philippines',zh:'菲律賓'}, data:'data/philippines.js', geo:'geo/phil.js', regions:'geo/regions-philippines.js'},
   {id:'indonesia', region:'seasia', country:'islands', from:1512, label:{en:'Indonesia',zh:'印尼'}, data:'data/indonesia.js', geo:'geo/seasia.js', regions:'geo/regions-indonesia.js'},
