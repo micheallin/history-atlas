@@ -27,7 +27,7 @@
 
 1. 在 `data/` 加一個故事檔，可以拿現有的檔案當範本。
 2. 需要新的地圖範圍時，在 `geo/` 加海岸線檔與區域檔。
-3. 在 `index.html` 的 `ATLASES` 加一行；亞洲、東南亞、美洲的故事還要填 `country`（可用的值見 `ATLAS_REGIONS`）。
+3. 在 `index.html` 的 `ATLASES` 加一行；亞洲、東南亞、非洲、美洲的故事還要填 `country`（可用的值見 `ATLAS_REGIONS`）。
 
 ## 關於 build/
 
