@@ -274,6 +274,8 @@ window.ATLAS_REGIONS=[
    from: first year of the story, negative for BCE; the menu sorts each region by it. */
 window.ATLASES=[
   {id:'egypt', region:'africa', country:'north', from:-3100, label:{en:'Ancient Egypt',zh:'古埃及'}, data:'data/egypt.js', geo:'geo/africa.js', regions:'geo/regions-egypt.js'},
+  {id:'egypt2', region:'africa', country:'north', from:-525, label:{en:'Egypt since 525 BC',zh:'埃及：波斯征服到今天'}, data:'data/egypt2.js', geo:'geo/africa.js', regions:'geo/regions-egypt2.js'},
+  {id:'carthage', region:'africa', country:'north', from:-814, label:{en:'Carthage to the Corsairs',zh:'迦太基到巴巴里海盜'}, data:'data/carthage.js', geo:'geo/africa.js', regions:'geo/regions-carthage.js'},
   {id:'maghreb', region:'africa', country:'north', from:1830, label:{en:'Modern North Africa',zh:'北非近現代'}, data:'data/maghreb.js', geo:'geo/africa.js', regions:'geo/regions-maghreb.js'},
   {id:'sudan', region:'africa', country:'nile', from:-1750, label:{en:'Nubia & Sudan',zh:'努比亞與蘇丹'}, data:'data/sudan.js', geo:'geo/africa.js', regions:'geo/regions-sudan.js'},
   {id:'horn', region:'africa', country:'nile', from:100, label:{en:'Ethiopia & the Horn',zh:'衣索比亞與非洲之角'}, data:'data/horn.js', geo:'geo/africa.js', regions:'geo/regions-horn.js'},
@@ -294,6 +296,8 @@ window.ATLASES=[
   {id:'bolivar', region:'americas', country:'south', from:1780, label:{en:'South American Independence',zh:'南美獨立'}, data:'data/bolivar.js', geo:'geo/samerica.js', regions:'geo/regions-bolivar.js'},
   {id:'samerica', region:'americas', country:'south', from:1830, label:{en:'South America 1830–1945',zh:'南美各國'}, data:'data/samerica.js', geo:'geo/samerica.js', regions:'geo/regions-samerica.js'},
   {id:'caribbean', region:'americas', country:'central', from:1492, label:{en:'Cuba and the Caribbean',zh:'古巴與加勒比海'}, data:'data/caribbean.js', geo:'geo/midam.js', regions:'geo/regions-caribbean.js'},
+  {id:'centralam', region:'americas', country:'central', from:1513, label:{en:'Central America',zh:'中美洲各國'}, data:'data/centralam.js', geo:'geo/midam.js', regions:'geo/regions-centralam.js'},
+  {id:'mexico', region:'americas', country:'central', from:1531, label:{en:'Mexico',zh:'墨西哥'}, data:'data/mexico.js', geo:'geo/midam.js', regions:'geo/regions-mexico.js'},
   {id:'uscivil', region:'americas', country:'north', from:1850, label:{en:'American Civil War',zh:'美國南北戰爭'}, data:'data/uscivil.js', geo:'geo/usa.js', regions:'geo/regions-uscivil.js'},
   {id:'three-kingdoms', region:'asia', country:'china', from:184, label:{en:'Three Kingdoms',zh:'三國'}, data:'data/three-kingdoms.js', geo:'geo/china.js', regions:'geo/regions-three-kingdoms.js'},
   {id:'shangzhou', region:'asia', country:'china', from:-1750, label:{en:'Shang and Zhou',zh:'商周'}, data:'data/shangzhou.js', geo:'geo/china.js', regions:'geo/regions-shangzhou.js'},
@@ -542,9 +546,12 @@ function goView(t,instant){
 function stopFollow(){ st.follow=false; $('#follow').checked=false; }
 function setPreset(id,instant){ stopFollow(); goView(fit(...VIEWS[id].bbox,20),instant); }
 const routesOf=ev=>(ev.r||[]).map(r=>Array.isArray(r)?{p:r}:r);
+/* Region name; a place may carry as:{factionId:[en,zh]} for what it was called while that faction held it. */
+const rname=(k,f)=>{const P=A.places[k];return tx((P.as&&P.as[f])||P.n);};
+/* map.frame: optional [[lat,lon],…] kept in view in every scene. */
 function focusEvent(ev,instant){
   let la=[],lo=[]; const add=p=>{const q=pt(p);la.push(q[0]);lo.push(q[1]);};
-  add(ev.at); if(ev.zoom){ (ev.units||[]).forEach(u=>add(u.ll)); } else routesOf(ev).forEach(r=>r.p.forEach(add));
+  add(ev.at); (A.map.frame||[]).forEach(add); if(ev.zoom){ (ev.units||[]).forEach(u=>add(u.ll)); } else routesOf(ev).forEach(r=>r.p.forEach(add));
   let a0=Math.min(...la),a1=Math.max(...la),o0=Math.min(...lo),o1=Math.max(...lo);
   const [minLat,minLon]=ev.zoom||A.map.focusSpan||[4,5.5];
   const ca=(a0+a1)/2,co=(o0+o1)/2;
@@ -620,7 +627,7 @@ function drawRegions(){
     node.style.stroke=chg.has(k)?'var(--ink)':c; node.style.strokeOpacity=f?.75:.3;
     node.setAttribute('stroke-width',chg.has(k)?2.4:1.2);
     if(!f) node.setAttribute('stroke-dasharray','3 4');
-    const t=document.createElementNS(NS,'title'); t.textContent=tx(P.n)+(f?' · '+tx(A.factions[f].n):''); node.appendChild(t);
+    const t=document.createElementNS(NS,'title'); t.textContent=rname(k,f)+(f?' · '+tx(A.factions[f].n):''); node.appendChild(t);
     node.addEventListener('click',()=>openPlace(k));
   });
 }
@@ -700,8 +707,8 @@ function drawOverlay(){
   if(st.regions){
     Object.entries(A.places).forEach(([k,P])=>{
       if(P.k!=='region') return; const [x,y]=sc(P.ll[0],P.ll[1]); const f=ctl[k];
-      if(label('region-name',x+(f&&A.factions[f].em?8:0),y+4,tx(P.n),'middle',f?facColor(f):'var(--muted)')&&f&&A.factions[f].em){
-        const w=[...tx(P.n)].reduce((s,ch)=>s+(ch.charCodeAt(0)>255?12:6.4),0);
+      if(label('region-name',x+(f&&A.factions[f].em?8:0),y+4,rname(k,f),'middle',f?facColor(f):'var(--muted)')&&f&&A.factions[f].em){
+        const w=[...rname(k,f)].reduce((s,ch)=>s+(ch.charCodeAt(0)>255?12:6.4),0);
         const gg=el('g',{transform:`translate(${x+8-w/2-18} ${y-9})`},ov); gg.innerHTML=emblem(f,15);
       }
     });
@@ -767,7 +774,7 @@ function renderCard(){
   else badges=tradBadge(t, Object.keys(A.traditions).length>1?L().onlyIn:'');
   const sides=(ev.side||[]).map(facBadge).join('');
   const chg=changesAt(ev);
-  const chgHtml=chg.length?`<div class="chgbox"><strong>${L().changes}</strong>${chg.map(c=>`<div class="row">${esc(tx(A.places[c.k].n))}：${c.from?facBadge(c.from):L().none} → ${c.to?facBadge(c.to):L().none}</div>`).join('')}</div>`:'';
+  const chgHtml=chg.length?`<div class="chgbox"><strong>${L().changes}</strong>${chg.map(c=>`<div class="row">${A.places[c.k].as?(n=>esc(n[0]===n[1]?n[0]:n.join(' → ')))([rname(c.k,c.from),rname(c.k,c.to)]):esc(tx(A.places[c.k].n))}：${c.from?facBadge(c.from):L().none} → ${c.to?facBadge(c.to):L().none}</div>`).join('')}</div>`:'';
   const mv=routesOf(ev).filter(r=>r.by);
   const mvHtml=mv.length?`<div class="moves"><strong>${L().moves}</strong>${mv.map(r=>{const pts=r.p.filter(q=>typeof q==='string'&&A.places[q]).map(q=>tx(A.places[q].n));
     return `<div class="row"><span class="badge c" style="--c:${r.f?facColor(r.f):evColor(ev)}">${r.f&&A.factions[r.f]&&A.factions[r.f].em?emblem(r.f,14):'<i></i>'}${esc(routeBy(r))}</span><span class="muted">${esc(pts.length>1?pts[0]+' → '+pts[pts.length-1]:(pts[0]||''))}${r.g?' '+L().guess:''}</span></div>`;}).join('')}</div>`:'';
@@ -865,7 +872,7 @@ function panelPower(p){
   p.innerHTML=`<h3 style="margin-top:0">${L().powerNow}</h3><p class="muted small">${esc(dateLabel(ev))} · ${esc(tx(ev.t))}</p>`;
   const t=document.createElement('table');
   Object.entries(cnt).sort((a,b)=>b[1].length-a[1].length).forEach(([f,ks])=>{
-    t.insertAdjacentHTML('beforeend',`<tr><td style="width:34%">${facBadge(f)}</td><td><span class="pbar" style="--c:${facColor(f)};width:${Math.max(6,ks.length/total*100)}%"></span> ${ks.length}<br><span class="muted small">${ks.map(k=>esc(tx(A.places[k].n))).join('、')}</span></td></tr>`);
+    t.insertAdjacentHTML('beforeend',`<tr><td style="width:34%">${facBadge(f)}</td><td><span class="pbar" style="--c:${facColor(f)};width:${Math.max(6,ks.length/total*100)}%"></span> ${ks.length}<br><span class="muted small">${ks.map(k=>esc(rname(k,f))).join('、')}</span></td></tr>`);
   });
   p.appendChild(t);
   p.insertAdjacentHTML('beforeend',`<p class="muted small">${L().powerHint}</p>`);
