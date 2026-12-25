@@ -10,7 +10,7 @@ intro:["In 1156 warriors were the servants of the court. By 1185 one of them rul
 caveats:[["Provinces are grouped into 40 areas. Power was shared among court, temples, stewards and constables, so one colour simplifies a lot.","各國合併為四十區。當時朝廷、寺社、地頭與守護的權力重疊，單一顏色是很大的簡化。"],["During the two courts the map shows the stronger side in each area. Both sides had followers almost everywhere.","南北朝時期只畫各地較占優勢的一方，實際上兩方支持者幾乎到處都有。"],["Rai San'yō's Unofficial History (1827) is a literary work with invented detail. It is quoted for its famous phrases, not as evidence.","賴山陽《日本外史》（1827 年）是文學性很強的史書，細節多有虛構。這裡引用的是名句，不當作史料證據。"]],
 power:{"title":["Who holds the provinces","各國由誰掌握"],"body":["Watch the west turn from Taira to Minamoto in 1183–85, and the whole map flip twice in 1333–36.","可以看到西國在 1183–1185 年由平氏轉為源氏，全圖又在 1333–1336 年兩度翻轉。"]},
 factions:{
-  "court":{"n":["Imperial court and the provinces under it","朝廷（京都）與所屬諸國"],"short":["Court","朝廷"],"c":"#c0392b","em":{"txt":"朝"}},
+  "court":{"n":["Imperial court and the provinces under it","朝廷（京都）與所屬諸國"],"short":["Court","朝廷"],"c":"#c0392b","em":{"txt":"朝廷"}},
   "taira":{"n":["Taira clan (Heike)","平氏（平家）"],"short":["Taira","平氏"],"c":"#a5432f","em":{"txt":"平"}},
   "minamoto":{"n":["Minamoto no Yoritomo, then the Kamakura shogunate (Hōjō regents)","源賴朝與鎌倉幕府（後由北條氏執權）"],"short":["Kamakura","鎌倉"],"c":"#3f5f8a","em":{"txt":"源"}},
   "kiso":{"n":["Minamoto no Yoshinaka (Kiso)","源義仲（木曾義仲）"],"short":["Yoshinaka","義仲"],"c":"#6e9fd0","em":{"txt":"義"}},
@@ -20,7 +20,7 @@ factions:{
   "kubo":{"n":["Kamakura branch of the Ashikaga (later at Koga)","鎌倉公方足利氏（後稱古河公方）"],"short":["Kamakura deputy","鎌倉公方"],"c":"#8a6d3b","em":{"txt":"公"}},
   "local":{"n":["Local warriors, monks and peasant leagues","地方武士、僧兵與土一揆"],"short":["Locals","地方勢力"],"c":"#a59f94"},
   "mongol":{"n":["Yuan (Mongol) and Goryeo forces","元與高麗聯軍"],"short":["Yuan","元軍"],"c":"#2f8f7a","em":{"txt":"元"}},
-  "joseon":{"n":["Goryeo, then Joseon Korea","高麗，後為朝鮮"],"short":["Korea","朝鮮"],"c":"#3a8fa0","em":{"txt":"朝"}},
+  "joseon":{"n":["Goryeo, then Joseon Korea","高麗，後為朝鮮"],"short":["Korea","朝鮮"],"c":"#3a8fa0","em":{"txt":"朝鮮"}},
   "ming":{"n":["Ming China","明朝"],"short":["Ming","明朝"],"c":"#b04a4a","em":{"txt":"明"}},
   "ryukyu":{"n":["Lords of Okinawa, then the Kingdom of Ryukyu","沖繩各按司，後為琉球王國"],"short":["Ryukyu","琉球"],"c":"#2f9a8f","em":{"txt":"琉"}},
   "ainu":{"n":["Ainu and northern peoples","愛努等北方民族"],"short":["Ainu","愛努"],"c":"#8a6a4a","em":{"txt":"愛"}}
