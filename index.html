@@ -293,6 +293,7 @@ window.ATLASES=[
   {id:'usworld', region:'americas', country:'north', from:1865, label:{en:'United States to 1945',zh:'美國：重建到二戰'}, data:'data/usworld.js', geo:'geo/usworld.js', regions:'geo/regions-usworld.js'},
   {id:'bolivar', region:'americas', country:'south', from:1780, label:{en:'South American Independence',zh:'南美獨立'}, data:'data/bolivar.js', geo:'geo/samerica.js', regions:'geo/regions-bolivar.js'},
   {id:'samerica', region:'americas', country:'south', from:1830, label:{en:'South America 1830–1945',zh:'南美各國'}, data:'data/samerica.js', geo:'geo/samerica.js', regions:'geo/regions-samerica.js'},
+  {id:'caribbean', region:'americas', country:'central', from:1492, label:{en:'Cuba and the Caribbean',zh:'古巴與加勒比海'}, data:'data/caribbean.js', geo:'geo/midam.js', regions:'geo/regions-caribbean.js'},
   {id:'uscivil', region:'americas', country:'north', from:1850, label:{en:'American Civil War',zh:'美國南北戰爭'}, data:'data/uscivil.js', geo:'geo/usa.js', regions:'geo/regions-uscivil.js'},
   {id:'three-kingdoms', region:'asia', country:'china', from:184, label:{en:'Three Kingdoms',zh:'三國'}, data:'data/three-kingdoms.js', geo:'geo/china.js', regions:'geo/regions-three-kingdoms.js'},
   {id:'shangzhou', region:'asia', country:'china', from:-1750, label:{en:'Shang and Zhou',zh:'商周'}, data:'data/shangzhou.js', geo:'geo/china.js', regions:'geo/regions-shangzhou.js'},
@@ -371,7 +372,7 @@ const UI={
   step:(a,b)=>`${a} / ${b}`, noev:'No events match the current filters.', clear:'Clear filter', filterWho:'Showing events with', filterPlace:'Place',
   placeHint:'Click a marker or a region on the map, or the place line in an event card, to see everything that happened there.',
   eventsHere:'Events here', heldBy:'Held by (at this point in the timeline)', modern:'Modern location', approx:'approximate location',
-  legend:'Solid line = recorded movement · dashed = uncertain or schematic', alsoIn:'In', onlyIn:'Only in', unc:'Uncertain', sources:'Sources',
+  legend:'Solid line = recorded movement · dashed = uncertain or schematic', legendMore:'Click any other area to see who holds it', alsoIn:'In', onlyIn:'Only in', unc:'Uncertain', sources:'Sources',
   people:'People in this event', allPeople:'Click a name to follow that person through the timeline.', life:'Life', faction:'Side', works:'What the famous works say', world:'World chronicle', sameTime:'Elsewhere at this time', readSrc:'Source',
   powerNow:'Regions held at this point', powerHint:'Counts the large regions drawn as tinted circles on the map. Region borders are simplified; see the caveats tab.',
   uncList:'Everything this atlas flags as uncertain', geoNote:'Coastlines, rivers and lakes are modern (Natural Earth, public domain). Historical coastlines, river courses and lake sizes differed.',
@@ -383,7 +384,7 @@ const UI={
   step:(a,b)=>`${a} / ${b}`, noev:'目前篩選條件下沒有事件。', clear:'清除篩選', filterWho:'只看與此人有關的事件：', filterPlace:'地點',
   placeHint:'點地圖上的標記或勢力圈，或事件卡上的地點，就能看到這個地方發生過的所有事。',
   eventsHere:'在此發生的事件', heldBy:'控制者（時間軸目前這一刻）', modern:'今日位置', approx:'大略位置',
-  legend:'實線＝史料記載的行動　虛線＝不確定或示意', alsoIn:'見於', onlyIn:'僅見於', unc:'待查證', sources:'來源',
+  legend:'實線＝史料記載的行動　虛線＝不確定或示意', legendMore:'其他色塊點一下可看是誰的', alsoIn:'見於', onlyIn:'僅見於', unc:'待查證', sources:'來源',
   people:'相關人物', allPeople:'點人名可以只看與此人有關的事件。', life:'生卒', faction:'陣營', works:'名著怎麼說', world:'世界編年史對照', sameTime:'同一時間的世界', readSrc:'出處',
   powerNow:'此刻各方控制的區域', powerHint:'統計的是地圖上以色圈表示的大區域。區域範圍經過簡化，詳見「來源與說明」。',
   uncList:'本圖標記為「待查證」的所有地方', geoNote:'海岸線、河流與湖泊是今日的樣子（Natural Earth，公有領域）。古代的海岸、河道與湖泊大小都不一樣。',
@@ -552,8 +553,8 @@ function focusEvent(ev,instant){
   goView(fit(a0,a1,o0,o1,48,0.04,ev.zoom?400:30),instant);
 }
 let drag=null;
-svg.addEventListener('pointerdown',e=>{ if(e.target.closest('.mk'))return; drag={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y,moved:false}; svg.setPointerCapture(e.pointerId); svg.classList.add('drag'); });
-svg.addEventListener('pointermove',e=>{ if(!drag)return; const dx=e.clientX-drag.x,dy=e.clientY-drag.y; if(Math.abs(dx)+Math.abs(dy)>3)drag.moved=true; view.x=drag.vx+dx;view.y=drag.vy+dy;applyVP(); });
+svg.addEventListener('pointerdown',e=>{ if(e.target.closest('.mk'))return; drag={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y,moved:false}; });
+svg.addEventListener('pointermove',e=>{ if(!drag)return; const dx=e.clientX-drag.x,dy=e.clientY-drag.y; if(!e.buttons){endDrag();return;} if(!drag.moved){ if(Math.abs(dx)+Math.abs(dy)<=3)return; drag.moved=true; svg.setPointerCapture(e.pointerId); svg.classList.add('drag'); } /* capture only once it is a drag, or areas never get their click */ view.x=drag.vx+dx;view.y=drag.vy+dy;applyVP(); });
 const endDrag=()=>{ if(drag&&drag.moved) stopFollow(); drag=null; svg.classList.remove('drag'); };
 svg.addEventListener('pointerup',endDrag); svg.addEventListener('pointercancel',endDrag);
 function zoomAt(f,cx,cy){ stopFollow(); const nk=Math.max(0.04,Math.min(60,view.k*f)),r=nk/view.k; view.x=cx-(cx-view.x)*r; view.y=cy-(cy-view.y)*r; view.k=nk; applyVP(); }
@@ -895,8 +896,13 @@ function renderAll(instant){
   if(LIST.length&&st.follow) focusEvent(curEv(),instant); else drawOverlay();
 }
 function renderLegend(){
-  const ctl=LIST.length?controlAt(curEv()):{}; const fs=[...new Set(Object.values(ctl))];
-  $('#legend').innerHTML=`<div>${L().legend}</div>${st.regions&&fs.length?`<div class="row" style="margin-top:3px">${fs.map(f=>`<span>${emblem(f,14)||`<i style="--c:${facColor(f)}"></i>`} ${esc(tx(A.factions[f].short||A.factions[f].n))}</span>`).join('')}</div>`:''}`;
+  const ctl=LIST.length?controlAt(curEv()):{}; let fs=[...new Set(Object.values(ctl))], more=false;
+  /* map.legend:'side' (stories with dozens of powers): only the sides of this scene, and whoever holds what just changed hands */
+  if(A.map.legend==='side'&&LIST.length){
+    const ev=curEv(), keep=new Set([...(ev.side||[]),...changesAt(ev).map(x=>x.to)]), n=fs.length;
+    fs=fs.filter(f=>keep.has(f)); more=fs.length<n;
+  }
+  $('#legend').innerHTML=`<div>${L().legend}</div>${st.regions&&fs.length?`<div class="row" style="margin-top:3px">${fs.map(f=>`<span>${emblem(f,14)||`<i style="--c:${facColor(f)}"></i>`} ${esc(tx(A.factions[f].short||A.factions[f].n))}</span>`).join('')}</div>`:''}${st.regions&&more?`<div>${L().legendMore}</div>`:''}`;
 }
 function openPlace(key){ st.place=key; st.tab='place'; renderTabs(); renderPanel(); drawOverlay(); if(window.innerWidth<=1000) $('#tabs').scrollIntoView({behavior:'smooth',block:'start'}); }
 function stop(){ st.playing=false; clearInterval(st.timer); $('#play').textContent=L().play; }
