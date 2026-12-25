@@ -19,6 +19,7 @@
 window.ANNALS_FILES=[
   {src:'data/annals-europe.js', group:'europe', y:477, y2:1945},
   {src:'data/annals-europe-2.js', group:'europe', y:-264, y2:476},
+  {src:'data/annals-europe-3.js', group:'europe', y:1946, y2:2026},
   {src:'data/annals-mideast.js', group:'mideast', y:603, y2:1945},
   {src:'data/annals-mideast-2.js', group:'mideast', y:-2112, y2:602},
   {src:'data/annals-mideast-3.js', group:'mideast', y:1946, y2:2026},
