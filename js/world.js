@@ -8,6 +8,7 @@ const C=window.AtlasCore, Gr=window.Ground, NS='http://www.w3.org/2000/svg';
 const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
 const T={
  en:{title:'World chronicle',sub:'One map, one year: what was happening in different places at the same time',prev:'Previous year with an event',next:'Next year with an event',year:'Year',range:'Include events within',yrs:n=>n?`± ${n} years`:'this year only',
+  sizeH:'Map height: drag, or use the arrow keys. Double-click to reset.',sizeW:'Map width: drag, or use the arrow keys. Double-click to reset.',openAll:'Open all',shutAll:'Close all',nStories:n=>`${n} stories`,
   terr:'Who holds what',all:'World',loading:'Opening the map…',more:(a,b)=>`Loading more stories: ${a} of ${b}`,
   open:'Open in story',openStory:'Open this story',legend:'Shading = territory that year, simplified. Dot = event.',
   over:'Stories that share the same years',world:'World events',
@@ -19,6 +20,7 @@ const T={
   unrev:'Not yet reviewed by a person: ',noneH:'Looked for, no datable record',missH:'Not collected yet for this year',missP:'This atlas has nothing for these places in this year. It does not mean nothing happened.',
   src:'Source',annLoad:'Loading the year-by-year entries…',annals:'Year-by-year entries',minus:'One year earlier',plus:'One year later',sep:', '},
  zh:{title:'世界編年史對照',sub:'同一張地圖、同一個年份，看各地同時發生什麼事',prev:'上一個有事件的年份',next:'下一個有事件的年份',year:'年份',range:'納入前後',yrs:n=>n?`${n} 年內的事件`:'只看當年',
+  sizeH:'上下拖拉調整地圖高度（也可用方向鍵），點兩下還原',sizeW:'左右拖拉調整地圖寬度（也可用方向鍵），點兩下還原',openAll:'全部展開',shutAll:'全部收合',nStories:n=>`${n} 個故事`,
   terr:'勢力範圍',all:'全世界',loading:'地圖開啟中…',more:(a,b)=>`其他故事載入中：${a}／${b}`,
   open:'在故事中查看',openStory:'開啟這個故事',legend:'色塊＝當年勢力範圍（已簡化）　圓點＝事件',
   over:'年代重疊的故事',world:'世界大事',
@@ -33,12 +35,28 @@ const T={
 const t=()=>T[C.lang()], tx=C.tx, esc=C.esc;
 const css=`
 #world{grid-template-columns:minmax(0,1.7fr) minmax(330px,1fr)}
+#world.setw{grid-template-columns:minmax(0,1fr) var(--rw)}
+#world .right{position:relative}
+#world .mapwrap{min-height:180px}
+#world.seth .mapwrap{flex:0 1 var(--mh);height:auto}
+#world.seth .lanes{flex:1 1 90px;max-height:none;min-height:90px}
+#world .grip{touch-action:none;display:flex;align-items:center;justify-content:center;background:none}
+#world .grip::before{content:'';border-radius:3px;background:var(--muted);opacity:.55}
+#world .grip:hover::before,#world .grip:focus-visible::before,#world .grip.on::before{background:var(--accent);opacity:1}
+#world .gripy{flex:none;height:14px;margin:-7px 0 -6px;cursor:row-resize}
+#world .gripy::before{width:56px;height:5px}
+#world .gripx{position:absolute;left:0;top:0;bottom:0;width:12px;cursor:col-resize;z-index:3}
+#world .gripx::before{width:5px;height:56px}
 #world .lanes{max-height:34vh;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:4px 0;flex:none}
 #world .lane{display:grid;grid-template-columns:128px minmax(0,1fr);align-items:center;height:24px}
 #world .lane>button{border:0;background:none;text-align:left;padding:0 8px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #world .lgrp{display:grid;grid-template-columns:128px minmax(0,1fr);align-items:center;height:26px;font-size:12.5px;font-weight:700;border-top:1px solid var(--line);position:sticky;top:-4px;z-index:1;background:var(--panel)}
-#world .lgrp span{padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#world .lgrp .trk{cursor:default}
+#world .lgrp>button,#world .all{border:0;background:none;text-align:left;padding:0 6px 0 8px;font-size:12.5px;font-weight:700;height:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#world .lgrp>button::before{content:'▸';display:inline-block;width:14px;color:var(--muted)}
+#world .lgrp>button[aria-expanded="true"]::before{content:'▾'}
+#world .lgrp>button:hover,#world .all:hover{color:var(--accent)}
+#world .all{font-weight:500;color:var(--accent)}
+#world .lgrp .trk i{top:6px;height:13px}
 #world .trk b{position:absolute;top:10px;height:6px;background:var(--muted);opacity:.7}
 #world .an{padding:4px 8px 8px;border-radius:8px}
 #world .an.hit{background:color-mix(in srgb,var(--accent) 14%,transparent)}
@@ -63,7 +81,7 @@ const css=`
 #world .wev p{margin:2px 0 4px;font-size:14px}
 #world .ovl{display:flex;flex-wrap:wrap;gap:6px}
 #world .yr{width:92px;font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
-@media (max-width:1000px){#world .lanes{max-height:none}#world .lane,#world .lgrp{grid-template-columns:104px minmax(0,1fr)}#world .yb{width:40px;height:40px}}`;
+@media (max-width:1000px){#world .lanes{max-height:none}#world.seth .mapwrap{flex:none;height:var(--mh)}#world.seth .lanes{flex:none;min-height:0}#world .gripx{display:none}#world .gripy{height:28px;margin:-8px 0}#world .lgrp{height:40px}#world .lgrp .trk i{top:13px}#world .lgrp .trk b{top:17px}#world .lane,#world .lgrp{grid-template-columns:128px minmax(0,1fr)}#world .yb{width:40px;height:40px}}`;
 let root,S=[],Y=null,win=5,terr=true,hit=null,ready=null,moved=false,failed=[],YEARS=[],scope=null,vkey='old',R0=-600,R1=1900;
 const v={k:1,x:0,y:0};let W=800,H=500;
 const K=Math.cos(35*Math.PI/180)*10, P=(la,lo)=>[(lo+180)*K,(85-la)*10];
@@ -80,10 +98,11 @@ function build(){
   root=document.createElement('main'); root.id='world'; root.hidden=true;
   root.innerHTML=`<section class="left"><div class="mapwrap"><svg id="wmap" role="img"><g id="wvp"><g id="wland"></g><g id="wterr"></g></g><g id="wov"></g></svg>
    <div class="datebig" id="wbig"></div><div class="mapctl"><select id="wviews"></select><div class="zoom"><button id="wzin" aria-label="Zoom in">+</button><button id="wzout" aria-label="Zoom out">−</button></div></div><div class="maplegend" id="wleg"></div></div>
+   <div class="grip gripy" id="wgh" role="separator" aria-orientation="horizontal" tabindex="0"></div>
    <div class="transport"><button class="tbtn" id="wprev">◀</button><button class="tbtn" id="wnext">▶</button><input type="range" id="wslider" style="flex:1;min-width:80px;accent-color:var(--accent);height:28px"></div>
    <div class="bar"><span><label for="wyear" id="wly"></label> <button class="yb" id="wm1">−</button> <input class="yr" id="wyear" type="number" step="1"> <button class="yb" id="wp1">+</button></span><label><span id="wlr"></span> <select id="wwin"></select></label><label><input type="checkbox" id="wt" checked> <span id="wlt"></span></label></div>
-   <div class="lanes" id="wlanes"></div></section><section class="right"><div class="panel" id="wpanel" aria-live="polite"></div></section>`;
-  document.querySelector('.app').appendChild(root);
+   <div class="lanes" id="wlanes"></div></section><section class="right"><div class="grip gripx" id="wgw" role="separator" aria-orientation="vertical" tabindex="0"></div><div class="panel" id="wpanel" aria-live="polite"></div></section>`;
+  document.querySelector('.app').appendChild(root); grips();
   const svg=$('#wmap');let d=null;
   svg.addEventListener('pointerdown',e=>{if(e.target.closest('.mk'))return;d=[e.clientX-v.x,e.clientY-v.y];svg.setPointerCapture(e.pointerId);});
   svg.addEventListener('pointermove',e=>{if(!d)return;moved=true;v.x=e.clientX-d[0];v.y=e.clientY-d[1];apply();});
@@ -102,6 +121,26 @@ function build(){
   $('#wt').onchange=e=>{terr=e.target.checked;render();};
   
   new ResizeObserver(()=>{if(root.hidden)return;const r=svg.getBoundingClientRect();if(!r.width)return;W=r.width;H=r.height;if(moved)apply();else fit(...VIEW[vkey]);}).observe($('.mapwrap'));
+}
+/* ---------- map size: two grips, remembered in localStorage 'atlas-world-size' as {h: map height, w: width of the text column} ---------- */
+function grips(){
+  let z={};try{z=JSON.parse(localStorage.getItem('atlas-world-size'))||{};}catch(e){}
+  const box=$('.left'),wide=()=>window.innerWidth>1000;
+  const put=()=>{
+    if(z.h)z.h=Math.round(Math.max(180,Math.min(wide()&&box.clientHeight?box.clientHeight-215:window.innerHeight*.9,z.h)));
+    if(z.w&&root.clientWidth)z.w=Math.round(Math.max(280,Math.min(root.clientWidth-420,z.w)));
+    root.classList.toggle('seth',!!z.h);root.classList.toggle('setw',!!z.w&&wide());
+    root.style.setProperty('--mh',(z.h||0)+'px');root.style.setProperty('--rw',(z.w||0)+'px');};
+  const keep=()=>{try{localStorage.setItem('atlas-world-size',JSON.stringify(z));}catch(e){}};
+  const wire=(id,key,size,sign,axis,less,more)=>{const g=$(id);let d=null;
+    g.onpointerdown=e=>{d={at:e[axis],n:size()};g.setPointerCapture(e.pointerId);g.classList.add('on');e.preventDefault();g.focus({preventScroll:true});};
+    g.onpointermove=e=>{if(!d||e[axis]===d.at&&!z[key])return;z[key]=d.n+sign*(e[axis]-d.at);put();};
+    g.onpointerup=g.onpointercancel=()=>{if(!d)return;d=null;g.classList.remove('on');keep();};
+    g.ondblclick=()=>{delete z[key];put();keep();};
+    g.onkeydown=e=>{const n=e.key===less?-24:e.key===more?24:0;if(!n)return;e.preventDefault();e.stopPropagation();z[key]=size()+sign*n;put();keep();};};
+  wire('#wgh','h',()=>$('.mapwrap').offsetHeight,1,'clientY','ArrowUp','ArrowDown');
+  wire('#wgw','w',()=>$('.right').offsetWidth,-1,'clientX','ArrowLeft','ArrowRight');
+  put();
 }
 const VIEW={all:[-56,78,-170,180],old:[2,60,-12,150]};(window.ATLAS_REGIONS||[]).forEach(q=>{if(q.view)VIEW[q.id]=q.view;});
 function fit(a,b,c,e){const p=P(b,c),q=P(a,e),k=Math.min((W-20)/(q[0]-p[0]),(H-20)/(q[1]-p[1]));v.k=k;v.x=W/2-k*(p[0]+q[0])/2;v.y=H/2-k*(p[1]+q[1])/2;apply();}
@@ -260,24 +299,37 @@ function drawMarks(){
     if(Math.sqrt(h.size)*10*v.k<w*.6||bx<0||bx+w>W||y<12||y>H-6||boxes.some(b=>bx<b[0]+b[2]&&bx+w>b[0]&&y-9<b[1]+18&&y+9>b[1]))return;
     boxes.push([bx,y-9,w]);el('text',{x,y:y+4,class:'lbl region-name','text-anchor':'middle',fill:h.c},g).textContent=txt;});
 }
+/* Countries (groups) whose stories are listed one by one; the others are folded into a single line. Remembered in localStorage 'atlas-world-open'. */
+const unfolded=new Set((()=>{try{return JSON.parse(localStorage.getItem('atlas-world-open'))||[];}catch(e){return [];}})());
+function refold(){try{localStorage.setItem('atlas-world-open',JSON.stringify([...unfolded]));}catch(e){} lanesFor='';lanes();}
 function lanes(){
   const b=$('#wlanes'),want=C.lang();
   if(lanesFor===want){cursor();return;}
   const keep=b.scrollTop;lanesFor=want;b.textContent='';
   const span=ax(R1)-ax(R0),step=[25,50,100,200,250,500,1000].find(n=>span/n<=7)||1000;let tk='';
   for(let a=Math.ceil(ax(R0)/step)*step;a<=ax(R1);a+=step){const y=a===0?1:(a<0?a-1:a),p=pct(y);if(p<3||p>97)continue;const n=a<0?-a:y;tk+=`<span style="left:${p}%">${a<0?(C.lang()==='zh'?'前 '+n:n+' BC'):n}</span>`;}
+  const jump=r=>{r.querySelector('.trk').onclick=e=>{const q=e.currentTarget.getBoundingClientRect();set(un(Math.round(ax(R0)+(e.clientX-q.left)/q.width*span)));};};
   const row=(h,cls)=>{const r=document.createElement('div');r.className='lane '+(cls||'');r.innerHTML=h;b.appendChild(r);
-    r.querySelector('.trk').onclick=e=>{const q=e.currentTarget.getBoundingClientRect();set(un(Math.round(ax(R0)+(e.clientX-q.left)/q.width*span)));};return r;};
-  row(`<span></span><div class="trk">${tk}</div>`);
+    jump(r);return r;};
+  const L=mine(),keys=[...new Set(L.filter(s=>s.id).map(s=>s.group))],every=keys.every(k=>unfolded.has(k));
+  const top=row(`<button class="all">${every?t().shutAll:t().openAll}</button><div class="trk">${tk}</div>`);
+  top.firstChild.onclick=()=>{keys.forEach(k=>every?unfolded.delete(k):unfolded.add(k));refold();};
   let gk;
-  mine().forEach(s=>{if(s.id&&s.group!==gk){gk=s.group;const h=document.createElement('div');h.className='lgrp';h.innerHTML=`<span>${esc(groupName(gk))}</span><div class="trk ann" title="${t().annals}">${annalBars(gk)}</div>`;b.appendChild(h);}
+  L.forEach(s=>{if(s.id&&s.group!==gk){gk=s.group;const h=document.createElement('div');h.className='lgrp';
+      /* closed: all its stories on one line; open: one line each, and this line shows the year-by-year entries */
+      const l=L.filter(x=>x.group===gk&&x.y!=null),key=gk,open=unfolded.has(key);
+      h.innerHTML=`<button aria-expanded="${open}" title="${esc(groupName(key))} · ${t().nStories(l.length)}">${esc(groupName(key))}</button><div class="trk ann" title="${open?t().annals:''}">${open?annalBars(key):l.map(x=>`<i class="${x.leg?'leg':''}" style="--c:${esc(x.c)};left:${pct(x.y)}%;width:${pct(x.y2)-pct(x.y)}%" title="${esc(tx(x.n))}"></i>`).join('')}<u></u></div>`;
+      h.firstChild.onclick=()=>{open?unfolded.delete(key):unfolded.add(key);refold();const n=[...b.querySelectorAll('.lgrp>button')][keys.indexOf(key)];if(n){n.focus({preventScroll:true});if(!open)b.scrollTop+=n.getBoundingClientRect().top-b.getBoundingClientRect().top-4;}};
+      jump(h);b.appendChild(h);}
+    if(s.id&&!unfolded.has(s.group))return;
     const has=s.y!=null;
     const r=row(`<button title="${esc(tx(s.n))}">${esc(tx(s.n))}</button><div class="trk" style="--c:${esc(s.c)}">${has?`<i class="${s.leg?'leg':''}" style="left:${pct(s.y)}%;width:${pct(s.y2)-pct(s.y)}%"></i>`:`<em>${t().empty}</em>`}<u></u></div>`);r.dataset.a=has?ax(s.y):'';r.dataset.b=has?ax(s.y2):'';
     r.querySelector('button').onclick=()=>{if(has)set(s.y);};});
   cursor();b.scrollTop=keep;
 }
 function cursor(){const y=ax(Y),x=pct(Y)+'%';
-  $('#wlanes').querySelectorAll('.lane[data-a]').forEach(r=>{r.classList.toggle('on',r.dataset.a!==''&&y>=+r.dataset.a&&y<=+r.dataset.b);r.querySelector('u').style.left=x;});}
+  $('#wlanes').querySelectorAll('.lane[data-a]').forEach(r=>{r.classList.toggle('on',r.dataset.a!==''&&y>=+r.dataset.a&&y<=+r.dataset.b);r.querySelector('u').style.left=x;});
+  $('#wlanes').querySelectorAll('.lgrp u').forEach(u=>u.style.left=x);}
 /* Periods in which the largest set of stories runs side by side. */
 let OV=null;
 function overlaps(){return OV||(OV=findOverlaps());}
@@ -330,6 +382,7 @@ function render(){
   $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();$('#wleg').textContent=[t().legend,BASE?t().stLeg:'',OLD.length?t().carryLeg:'',Y!=null&&!allIn()?t().more(done,ATLASES.length):''].filter(Boolean).join('　');
   ['prev','next'].forEach(k=>{const b=$('#w'+k);b.title=t()[k];b.setAttribute('aria-label',t()[k]);});
   [['#wm1','minus'],['#wp1','plus']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});
+  [['#wgh','sizeH'],['#wgw','sizeW']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});
   $('#wslider').setAttribute('aria-label',t().year);
   $('#wwin').innerHTML=[0,5,10,25,50].map(n=>`<option value="${n}">${t().yrs(n)}</option>`).join('');$('#wwin').value=win;
   {const vw=$('#wviews');vw.setAttribute('aria-label',t().zone);vw.innerHTML=[['old',{en:'Eurasia',zh:'歐亞'}],['all',{en:T.en.all,zh:T.zh.all}],...ATLAS_REGIONS.filter(q=>q.view).map(q=>[q.id,q.label])].map(([k,n])=>`<option value="${k}">${esc(tx(n))}</option>`).join('');vw.value=vkey;vw.onchange=()=>{vkey=vw.value;moved=false;fit(...VIEW[vkey]);};}
