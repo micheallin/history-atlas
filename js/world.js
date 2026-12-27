@@ -264,10 +264,13 @@ function drawTerr(){
     if(add.length){OLD.push(s);add.forEach(q=>q.forEach(z=>seen.add(z)));}});
   /* 3. the stories that cover this year. Where two overlap the upper one replaces the lower instead of mixing colours:
         later-starting stories lie above earlier ones, a country's own ground above that, tiny places on top. */
-  const jobs=[];L.slice().sort((a,b)=>a.y-b.y).forEach((s,i)=>s.reg.forEach(([k,p,d,cells,home])=>{const f=s.A.factions[s.ctl[k]];if(!f)return;
+  /* map.over:[story ids] = this story tells the same ground in more detail; those outlines are left out where it covers half of them */
+  const above=id=>L.filter(s=>((s.A.map||{}).over||[]).includes(id)).map(s=>{const u=new Set();s.reg.forEach(([k,,,cells])=>{if(s.A.factions[s.ctl[k]])cells.forEach(q=>u.add(q));});return u;});
+  const jobs=[];L.slice().sort((a,b)=>a.y-b.y).forEach((s,i)=>{const up=above(s.id);s.reg.forEach(([k,p,d,cells,home])=>{const f=s.A.factions[s.ctl[k]];if(!f)return;
+    if(cells.size&&up.some(u=>Gr.count(cells,u)>=cells.size/2))return;
     if(home&&home!==s.group&&told.has(home)&&toldBy(home,cells))return; // that country's own story draws it
     if(home&&home!==s.group&&cells.size&&Gr.count(cells,base)>=cells.size/2)return; // nor does a neighbour's sketch cover the country's present-day outline
-    jobs.push({p,d,cells,f,z:(cells.size?home===s.group?1e3:0:2e3)+i});}));
+    jobs.push({p,d,cells,f,z:(cells.size?home===s.group?1e3:0:2e3)+i});});});
   jobs.sort((a,b)=>a.z-b.z).forEach(({p,d,cells,f})=>{
     if(cells.size?[...cells].some(q=>top.has(q)):BASE)el('path',{d,'fill-rule':'evenodd',class:'land',style:'stroke:none'},g);
     paint(d,f.c,tx(p.n)+' · '+tx(f.n));hold(tx(f.short||f.n),f.short||f.n,f.c,cells);});
