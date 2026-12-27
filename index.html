@@ -111,6 +111,12 @@ main{flex:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(370px,1fr
 .lgbtn::before{content:"▾";display:inline-block;width:14px}
 .lgbtn[aria-expanded="false"]::before{content:"▸"}
 .lgbtn[aria-expanded="false"]+div{display:none}
+.maplegend .who{max-height:min(22vh,132px);overflow:auto;overscroll-behavior:contain}
+.maplegend .who b{display:block;margin-top:3px;color:var(--ink);font-weight:700}
+.maplegend .lead span{color:var(--ink);font-weight:700}
+@media (max-width:640px){.maplegend .who{max-height:96px}}
+.capstar{stroke:var(--sea);stroke-width:1.1;paint-order:stroke}
+.cap-name{font-size:11.5px}
 .maplegend .row{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
 .maplegend i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:4px;vertical-align:-1px}
 .datebig{position:absolute;left:10px;top:8px;padding:0 8px;border-radius:6px;background:color-mix(in srgb,var(--sea) 70%,transparent);font-family:var(--display);font-size:30px;font-weight:700;color:var(--ink);opacity:.75;pointer-events:none;font-variant-numeric:tabular-nums}
@@ -401,7 +407,7 @@ const UI={
   placeHint:'Click a marker or a region on the map, or the place line in an event card, to see everything that happened there.',
   eventsHere:'Events here', heldBy:'Held by (at this point in the timeline)', modern:'Modern location', approx:'approximate location',
   navReg:'Region', navSub:'Area', pick:n=>`Choose a story (${n})`, lgName:'Legend', lgHide:'Fold the legend', lgShow:'Show the legend',
-  legend:'Solid line = recorded movement · dashed = uncertain or schematic', legendMore:'Click any other area to see who holds it', alsoIn:'In', onlyIn:'Only in', unc:'Uncertain', sources:'Sources',
+  legend:'Solid line = recorded movement · dashed = uncertain or schematic', legendLead:'In this scene', legendRest:n=>`Also on the map (${n})`, legendCap:'★ = capital or seat of power', from:n=>`from ${n}`, capital:'capital or seat of power', alsoIn:'In', onlyIn:'Only in', unc:'Uncertain', sources:'Sources',
   people:'People in this event', allPeople:'Click a name to follow that person through the timeline.', life:'Life', faction:'Side', works:'What the famous works say', world:'World chronicle', sameTime:'Elsewhere at this time', readSrc:'Source',
   powerNow:'Regions held at this point', powerHint:'Counts the large regions drawn as tinted circles on the map. Region borders are simplified; see the caveats tab.',
   uncList:'Everything this atlas flags as uncertain', geoNote:'Coastlines, rivers and lakes are modern (Natural Earth, public domain). Historical coastlines, river courses and lake sizes differed.',
@@ -414,7 +420,7 @@ const UI={
   placeHint:'點地圖上的標記或勢力圈，或事件卡上的地點，就能看到這個地方發生過的所有事。',
   eventsHere:'在此發生的事件', heldBy:'控制者（時間軸目前這一刻）', modern:'今日位置', approx:'大略位置',
   navReg:'分區', navSub:'國家／地區', pick:n=>`選一個故事（${n} 個）`, lgName:'圖例', lgHide:'收合圖例', lgShow:'展開圖例',
-  legend:'實線＝史料記載的行動　虛線＝不確定或示意', legendMore:'其他色塊點一下可看是誰的', alsoIn:'見於', onlyIn:'僅見於', unc:'待查證', sources:'來源',
+  legend:'實線＝史料記載的行動　虛線＝不確定或示意', legendLead:'這一幕的主角', legendRest:n=>`畫面上其他勢力（${n}）`, legendCap:'★＝首都或統治中心', from:n=>`${n}出發`, capital:'首都或統治中心', alsoIn:'見於', onlyIn:'僅見於', unc:'待查證', sources:'來源',
   people:'相關人物', allPeople:'點人名可以只看與此人有關的事件。', life:'生卒', faction:'陣營', works:'名著怎麼說', world:'世界編年史對照', sameTime:'同一時間的世界', readSrc:'出處',
   powerNow:'此刻各方控制的區域', powerHint:'統計的是地圖上以色圈表示的大區域。區域範圍經過簡化，詳見「來源與說明」。',
   uncList:'本圖標記為「待查證」的所有地方', geoNote:'海岸線、河流與湖泊是今日的樣子（Natural Earth，公有領域）。古代的海岸、河道與湖泊大小都不一樣。',
@@ -432,6 +438,9 @@ const view={k:1,x:0,y:0}; let W=800,H=600;
 function loadScript(src){return new Promise((ok,bad)=>{const s=document.createElement('script');s.src=src;const t=setTimeout(()=>bad(new Error('timeout '+src)),30000);s.onload=()=>{clearTimeout(t);ok();};s.onerror=()=>bad(new Error('load '+src));document.head.appendChild(s);});}
 const loaded={};
 const loadOnce=src=>loaded[src]||(loaded[src]=loadScript(src).catch(e=>{delete loaded[src];throw e;}));
+/* ---------- capitals (data/capitals.js): shown while the power holds the ground the city stands on ---------- */
+function star(el,g,x,y,c){ const m=el('path',{class:'capstar',d:'M0-6.4L1.7-2.2 6.1-2 2.7.9 3.8 5.2 0 2.8-3.8 5.2-2.7.9-6.1-2-1.7-2.2Z',transform:`translate(${x} ${y})`},g); m.style.fill=c; return m; }
+function capitalsOf(id,y,ctl){ return ((window.CAPITALS||{})[id]||[]).filter(([f,,a,b,k])=>y>=a&&y<=b&&k.split(' ').some(r=>ctl[r]===f)).map(([f,c])=>({f,c,ll:CITIES[c],n:[CITIES[c][2],CITIES[c][3]]})); }
 let loadSeq=0;
 async function loadAtlas(id,evId){
   const seq=++loadSeq;
@@ -440,6 +449,7 @@ async function loadAtlas(id,evId){
   if(seq!==loadSeq) return; // another story was picked while this one loaded
   A=window.ATLAS_DATA[reg.id]; G=window.GEO[A.map.geo]; RG=(window.REGIONS||{})[reg.id]||null;
   try{history.replaceState(null,'','#'+reg.id);}catch(e){}
+  loadOnce('data/capitals.js').then(()=>{ if(seq===loadSeq&&LIST.length) drawOverlay(); }).catch(()=>{});
   init();
   if(evId){ const i=LIST.findIndex(e=>e.id===evId); if(i>=0) go(i); }
 }
@@ -481,7 +491,7 @@ $('#stories').onchange=e=>{ const v=e.target.value; if(v==='*') openWorld(null,n
 $('#worldBtn').onclick=()=>openWorld();
 
 /* ---------- world chronicle (js/world.js): every story on one map, compared by date.y ---------- */
-window.AtlasCore={legendButtons:()=>legendButtons(), lang:()=>lang, pageTitle:n=>pageTitle(n), tx, esc, load:loadOnce, dateLabel:ev=>dateLabel(ev), open:(id,evId)=>openStory(id,evId)};
+window.AtlasCore={legendButtons:()=>legendButtons(), lang:()=>lang, pageTitle:n=>pageTitle(n), tx, esc, load:loadOnce, dateLabel:ev=>dateLabel(ev), star, capitals:capitalsOf, open:(id,evId)=>openStory(id,evId)};
 const worldOpen=()=>!!window.WorldView&&WorldView.isOpen();
 async function openWorld(year,region){
   /* a region's page opens at the year the reader is looking at */
@@ -555,7 +565,19 @@ function drawBase(){
 }
 const svg=$('#map');
 function measure(){const r=$('#mapwrap').getBoundingClientRect();W=Math.max(r.width,200);H=Math.max(r.height,200);}
-function applyVP(){ $('#vp').setAttribute('transform',`translate(${view.x} ${view.y}) scale(${view.k})`); drawOverlay(); }
+/* Where a route begins: the place it names, else the nearest town of this story (within about 40 km), else the area it starts in. */
+function startOf(r){
+  const p=r.p[0]; if(r.p.length<2) return null;
+  if(typeof p==='string'){ const P=A.places[p]; return P?{key:p,ll:P.ll,n:P.n,area:P.k==='region'}:null; }
+  let best=null, d=.4; const cos=Math.cos(p[0]*Math.PI/180);
+  Object.entries(A.places).forEach(([k,P])=>{ if(P.k==='region') return; const e=Math.hypot(P.ll[0]-p[0],(P.ll[1]-p[1])*cos); if(e<d){d=e;best={key:k,ll:P.ll,n:P.n};} });
+  if(best) return best;
+  if(!RG) return null;
+  const k=Object.keys(RG).find(k=>A.places[k]&&RG[k].reduce((c,s)=>{ const q=s.split(' ').map(z=>z.split(',').map(Number)); for(let i=0,j=q.length-1;i<q.length;j=i++) if((q[i][1]>p[0])!==(q[j][1]>p[0])&&p[1]<(q[j][0]-q[i][0])*(p[0]-q[i][1])/(q[j][1]-q[i][1])+q[i][0]) c=!c; return c; },false));
+  return k?{ll:p,n:A.places[k].n,region:true}:null;
+}
+let legendDue=null;
+function applyVP(){ clearTimeout(legendDue); legendDue=setTimeout(()=>{ if(A&&LIST.length) renderLegend(); },220);  $('#vp').setAttribute('transform',`translate(${view.x} ${view.y}) scale(${view.k})`); drawOverlay(); }
 function fit(lat0,lat1,lon0,lon1,pad=40,minK=0.04,maxK=60){
   const a=B(lat1,lon0),b=B(lat0,lon1);
   const bw=Math.max(b[0]-a[0],1),bh=Math.max(b[1]-a[1],1);
@@ -744,6 +766,11 @@ function drawOverlay(){
   for(let i=evs.length-1;i>=0;i--){ const a=evs[i].at; if(!seen.has(a)){seen.add(a);prio.push(a);} }
   if(st.place&&!seen.has(st.place)) prio.push(st.place);
   const ctl=st.regions&&cur?controlAt(cur):{};
+  /* where the armies of this scene set out, and the named places on their way */
+  const departs=new Set(), way=[];
+  if(cur) routesOf(cur).forEach(r=>{ const col=r.f?facColor(r.f):evColor(cur), o=startOf(r); if(o){ if(o.key) departs.add(o.key); way.unshift({...o,col,go:true}); }
+    r.p.slice(1).forEach(p=>{ const Q=typeof p==='string'&&A.places[p]; if(Q&&Q.k!=='region') way.push({key:p,ll:Q.ll,n:Q.n,col}); }); });
+  const caps=st.regions&&cur?capitalsOf(navStory,(cur.date||{}).y||0,ctl).map(c=>{ const P=Object.values(A.places).find(P=>P.k!=='region'&&P.n[1]===c.n[1]); return P?{...c,ll:P.ll}:c; }):[], capAt=ll=>caps.find(c=>Math.abs(c.ll[0]-ll[0])<.12&&Math.abs(c.ll[1]-ll[1])<.15);
   prio.forEach(key=>{
     const P=A.places[key]; if(!P) return; const [x,y]=sc(P.ll[0],P.ll[1]);
     if(x<-20||y<-20||x>W+20||y>H+20) return;
@@ -756,15 +783,30 @@ function drawOverlay(){
     else el('circle',{r:isCur?6:4.5,fill:col,stroke:'var(--sea)','stroke-width':1.5},g);
     g.addEventListener('click',()=>openPlace(key));
     g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPlace(key);}});
-    const name=tx(P.n);
+    const name=(capAt(P.ll)?'★ ':'')+(departs.has(key)&&!isCur?L().from(tx(P.n)):tx(P.n));
     if(!label('',x+10,y+4,name,'start')) label('',x-10,y+4,name,'end');
+  });
+  const done=new Set(prio.map(k=>A.places[k]).filter(Boolean).map(P=>P.ll.join()));
+  way.sort((a,b)=>!!b.go-!!a.go).forEach(o=>{
+    if(done.has(o.ll.join())) return; done.add(o.ll.join());
+    const [x,y]=sc(o.ll[0],o.ll[1]); if(x<-20||y<-20||x>W+20||y>H+20) return;
+    if(!o.area) el('circle',{cx:x,cy:y,r:o.go?4.5:3.2,fill:o.go?'var(--sea)':o.col,stroke:o.go?o.col:'var(--sea)','stroke-width':o.go?2.6:1.2},ov);
+    const name=(capAt(o.ll)?'★ ':'')+(o.go?L().from(tx(o.n)):tx(o.n));
+    label('',x+9,y+4,name,'start')||label('',x-9,y+4,name,'end')||(o.go&&(label('',x,y-9,name,'middle')||label('',x,y+18,name,'middle')));
+  });
+  caps.forEach(c=>{
+    if([...done].some(q=>{const [a,b]=q.split(',');return Math.abs(a-c.ll[0])<.12&&Math.abs(b-c.ll[1])<.15;})) return;
+    const lo=A.map.bbox&&c.ll[1]>A.map.bbox[3]+20?c.ll[1]-360:c.ll[1], [x,y]=sc(c.ll[0],lo); if(x<0||y<0||x>W||y>H) return;
+    const m=star(el,ov,x,y,facColor(c.f)); el('title',{},m).textContent=`${tx(c.n)} · ${tx(A.factions[c.f].short||A.factions[c.f].n)} · ${L().capital}`;
+    label('cap-name',x+8,y+4,tx(c.n),'start')||label('cap-name',x-8,y+4,tx(c.n),'end');
   });
   if(st.regions){
     Object.entries(A.places).forEach(([k,P])=>{
       if(P.k!=='region') return; const [x,y]=sc(P.ll[0],P.ll[1]); const f=ctl[k];
-      if(label('region-name',x+(f&&A.factions[f].em?8:0),y+4,rname(k,f),'middle',f?facColor(f):'var(--muted)')&&f&&A.factions[f].em){
+      let dy=0; const put=d=>{ dy=d; return label('region-name',x+(f&&A.factions[f].em?8:0),y+4+d,rname(k,f),'middle',f?facColor(f):'var(--muted)'); };
+      if((put(0)||put(-15)||put(15))&&f&&A.factions[f].em){
         const w=[...rname(k,f)].reduce((s,ch)=>s+(ch.charCodeAt(0)>255?12:6.4),0);
-        const gg=el('g',{transform:`translate(${x+8-w/2-18} ${y-9})`},ov); gg.innerHTML=emblem(f,15);
+        const gg=el('g',{transform:`translate(${x+8-w/2-18} ${y-9+dy})`},ov); gg.innerHTML=emblem(f,15);
       }
     });
   }
@@ -962,18 +1004,37 @@ function renderAll(instant){
   renderCard(); renderPanel(); drawRegions(); drawRoutes(); renderLegend();
   if(LIST.length&&st.follow) focusEvent(curEv(),instant); else drawOverlay();
 }
-let legendOpen=true; try{ legendOpen=localStorage.getItem('atlas-legend')!=='0'; }catch(e){}
+let legendOpen=window.innerWidth>640; try{ const s=localStorage.getItem('atlas-legend'); if(s) legendOpen=s!=='0'; }catch(e){}
 function legendButtons(){ document.querySelectorAll('.lgbtn').forEach(b=>{ b.textContent=L().lgName; b.setAttribute('aria-expanded',legendOpen); b.title=legendOpen?L().lgHide:L().lgShow; }); }
 document.addEventListener('click',e=>{ if(!e.target.closest('.lgbtn')) return; legendOpen=!legendOpen; try{ localStorage.setItem('atlas-legend',legendOpen?'1':'0'); }catch(e){} legendButtons(); });
 function renderLegend(){
   legendButtons();
-  const ctl=LIST.length?controlAt(curEv()):{}; let fs=[...new Set(Object.values(ctl))], more=false;
-  /* map.legend:'side' (stories with dozens of powers): only the sides of this scene, and whoever holds what just changed hands */
-  if(A.map.legend==='side'&&LIST.length){
-    const ev=curEv(), keep=new Set([...(ev.side||[]),...changesAt(ev).map(x=>x.to)]), n=fs.length;
-    fs=fs.filter(f=>keep.has(f)); more=fs.length<n;
+  /* everyone on screen: first the sides of this scene, then the other holders of ground in view, then the neighbours drawn from their own stories */
+  const box=$('#legend'), keep=box.querySelector('.who'), at=keep&&box.dataset.ev===String(st.cur)?keep.scrollTop:0; box.dataset.ev=st.cur;
+  let h='';
+  if(LIST.length&&st.regions){
+    const ev=curEv(), ctl=controlAt(ev), n=new Map();
+    Object.entries(ctl).forEach(([k,f])=>{ if(A.factions[f]&&A.places[k]&&inView(k)) n.set(f,(n.get(f)||0)+1); });
+    const lead=[...new Set([...(ev.side||[]),...routesOf(ev).map(r=>r.f),...changesAt(ev).flatMap(x=>[x.to,x.from])])].filter(f=>A.factions[f]), rest=[...n].filter(([f])=>!lead.includes(f)).sort((a,b)=>b[1]-a[1]).map(([f])=>f);
+    const row=(c,name,em)=>`<span>${em||`<i style="--c:${c}"></i>`} ${esc(name)}</span>`, one=f=>row(facColor(f),tx(A.factions[f].short||A.factions[f].n),emblem(f,14));
+    const near=new Map(); (AR.seen||[]).forEach(({n,open})=>{ if(open.some(q=>onScreen(q[1],q[0]))) near.set(tx(n.f.short||n.f.n),n.c); });
+    [...lead,...rest].forEach(f=>near.delete(tx(A.factions[f].short||A.factions[f].n)));
+    const all=rest.length+near.size;
+    if(lead.length) h+=`<b>${L().legendLead}</b><div class="row lead">${lead.map(one).join('')}</div>`;
+    if(all) h+=`<b>${L().legendRest(all)}</b><div class="row">${rest.map(one).join('')}${[...near].map(([k,c])=>row(c,k)).join('')}</div>`;
   }
-  $('#legend').innerHTML=`<div>${L().legend}</div>${st.regions&&fs.length?`<div class="row" style="margin-top:3px">${fs.map(f=>`<span>${emblem(f,14)||`<i style="--c:${facColor(f)}"></i>`} ${esc(tx(A.factions[f].short||A.factions[f].n))}</span>`).join('')}</div>`:''}${st.regions&&more?`<div>${L().legendMore}</div>`:''}`;
+  box.innerHTML=(h?`<div class="who">${h}</div>`:'')+`<div>${L().legend}${st.regions?'　'+L().legendCap:''}</div>`;
+  if(at) box.querySelector('.who').scrollTop=at;
+}
+const onScreen=(la,lo)=>{ const b=B(la,lo), x=b[0]*view.k+view.x, y=b[1]*view.k+view.y; return x>0&&y>0&&x<W&&y<H; };
+/* Is any part of the area on screen? Corners first; an area larger than the screen is caught by the middle of the screen. */
+const VERT={};
+function inView(k){
+  const P=A.places[k]; if(onScreen(P.ll[0],P.ll[1])) return true; if(!RG||!RG[k]) return false;
+  const q=VERT[navStory+k]||(VERT[navStory+k]=RG[k].map(s=>s.split(' ').map(z=>z.split(',').map(Number))));
+  if(q.some(r=>r.some(([lo,la])=>onScreen(la,lo)))) return true;
+  let c=false; q.forEach(r=>{ const s=r.map(([lo,la])=>{ const b=B(la,lo); return [b[0]*view.k+view.x-W/2,b[1]*view.k+view.y-H/2]; }); for(let i=0,j=s.length-1;i<s.length;j=i++) if((s[i][1]>0)!==(s[j][1]>0)&&0<(s[j][0]-s[i][0])*(0-s[i][1])/(s[j][1]-s[i][1])+s[i][0]) c=!c; });
+  return c;
 }
 function openPlace(key){ st.place=key; st.tab='place'; renderTabs(); renderPanel(); drawOverlay(); if(window.innerWidth<=1000) $('#tabs').scrollIntoView({behavior:'smooth',block:'start'}); }
 function stop(){ st.playing=false; clearInterval(st.timer); $('#play').textContent=L().play; }

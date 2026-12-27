@@ -14,6 +14,7 @@ const T={
   over:'Stories that share the same years',world:'World events',
   empty:'Reserved: no entries yet',failed:'Could not load',undated:n=>`${n} events in this story have no calendar year and are not shown.`,other:'Other',bc:y=>y<0?`${-y} BC`:`AD ${y}`,
   regT:r=>`${r}: the whole region`,regS:r=>`Every story of the region on one map, year by year. Shading of neighbouring areas is shown too.`,zone:'Area shown',
+  cap:'capital or seat of power',capLeg:'★ = capital or seat of power',realLeg:'Countries follow today’s real borders (Natural Earth); disputed ground is coloured by who holds it in the stories',who:n=>`On the map (${n})`,
   stLeg:'Whole country = no story for this year, today’s border',stTip:'today’s border, no story for this year',
   carryH:'Carried over, not recorded for this year',carry:'No data for these places in this year. The map keeps the last territory of an earlier story (pale, dashed); later changes are not recorded here yet: ',
   carryLeg:'Pale, dashed = last territory of an earlier story',carryTip:y=>`carried over from ${y}`,
@@ -26,6 +27,7 @@ const T={
   over:'年代重疊的故事',world:'世界大事',
   empty:'預留，尚未填入',failed:'無法載入',undated:n=>`這個故事有 ${n} 個事件沒有可對照的年份，未列出。`,other:'其他',bc:y=>y<0?`西元前 ${-y} 年`:`西元 ${y} 年`,
   regT:r=>`${r}整區`,regS:r=>`把這一區所有故事放在同一張地圖，逐年一起看；鄰近區域的版圖也會畫出來`,zone:'顯示範圍',
+  cap:'首都或統治中心',capLeg:'★＝首都或統治中心',realLeg:'國家輪廓＝今日實際國界（Natural Earth）；爭議地區依故事裡的實際控制者上色',who:n=>`畫面上的勢力（${n}）`,
   stLeg:'整塊國家＝當年沒有故事，畫今日國界',stTip:'以今日國界示意，當年還沒有故事',
   carryH:'沿用前一段的版圖，不是當年的紀錄',carry:'這些故事已經結束，之後的資料還沒有收錄。地圖先畫它們最後的版圖（淡色虛線），其間的變化沒有反映：',
   carryLeg:'淡色虛線＝沿用前段故事的版圖',carryTip:y=>`沿用${y}的版圖`,
@@ -149,7 +151,7 @@ function fit(a,b,c,e){const p=P(b,c),q=P(a,e),k=Math.min((W-20)/(q[0]-p[0]),(H-2
    The page opens at once and fills in: first this region's stories, those nearest the year on screen before others,
    then the rest in the background. Outlines are fetched and measured only for the years looked at, in short steps, so the page never freezes. */
 async function base(){
-  await Promise.all([C.load('geo/countries.js').catch(()=>{}),C.load('data/states.js').catch(()=>{}),C.load('geo/world.js'),C.load('data/world.js'),C.load('data/annals.js').catch(()=>{})]);
+  await Promise.all([C.load('geo/countries.js').catch(()=>{}),C.load('data/states.js').catch(()=>{}),C.load('geo/world.js'),C.load('data/world.js'),C.load('data/annals.js').catch(()=>{}),C.load('data/capitals.js').catch(()=>{})]);
   AF=(window.ANNALS_FILES||[]).map(f=>Object.assign({},f));
   const we=(WORLD.events||[]).filter(e=>e.date&&e.date.y);
   if(we.length)S.push({id:null,n:[T.en.world,T.zh.world],c:'#5d6b73',evs:we,reg:[],undated:0,A:null,y:Math.min(...we.map(e=>e.date.y)),y2:Math.max(...we.map(e=>e.date.y2||e.date.y))});
@@ -179,7 +181,7 @@ let line=Promise.resolve();
 function needGround(){
   S.filter(s=>s.src&&!s.asked&&s.evs.length&&Y>=s.y&&ax(Y)-ax(s.y2)<=CARRY_MAX).forEach(s=>{s.asked=true;
     C.load(s.src).then(()=>{line=line.then(async()=>{const out=[];let t0=performance.now();
-      for(const o of Gr.outlinesOf(s.id)){const q=Gr.measure(o);out.push([q.k,q.p,q.polys.map(path).join(''),q.cells,q.home]);
+      for(const o of Gr.outlinesOf(s.id)){const q=Gr.measure(o);if(s.y2>=1946&&window.STATE_EXACT)Gr.fitOf(q);out.push([q.k,q.p,q.polys.map(path).join(''),q.cells,q.home,q.fit]);
         if(performance.now()-t0>12){await new Promise(k=>setTimeout(k));t0=performance.now();}}
       s.reg=out;s.ok=true;later();}).catch(()=>{s.ok=true;});},()=>{s.ok=true;});});
 }
@@ -207,6 +209,7 @@ const groupName=k=>{const g=GROUPS.find(x=>x.key===k);return !g?t().other:g.regi
    From the modern age on, data/states.js names the country instead (js/ground.js statesAt). */
 const CARRY_MAX=165;
 const active=s=>s.evs.length>0&&Y>=s.y&&Y<=s.y2;
+let REAL=false; // real borders in use for the year on screen (drawTerr, step 4)
 let OLD=[],BASE=false,HOLD=new Map(); // filled by drawTerr: ended stories still on the map, whether present-day outlines are used, and holder names
 /* ---------- year-by-year annals (data/annals.js lists the files; format is described there) ---------- */
 let AF=[],AIDX=new Map(),lanesFor='';   // AIDX: group -> {by: Map(year -> entries), none: [ranges]}
@@ -251,13 +254,14 @@ function drawTerr(){
       if(!s.A.factions[c[k]])return;cells.forEach(q=>painted.add(q));if(!home||home===s.group)cells.forEach(q=>m.add(q));});});
   const toldBy=(k,cells)=>cells.size>0&&Gr.count(cells,told.get(k))>=cells.size/2; // outlines too small to measure (Hong Kong, Dalian) stay, drawn on top
   /* 1. countries that exist this year but have no story on (part of) their ground */
-  Gr.statesAt(Y).forEach(s=>{let all=0,open=0;s.parts.forEach(p=>{all+=p.cells.size;open+=p.cells.size-Gr.count(p.cells,painted);});
+  const now2=Gr.statesAt(Y),EX=now2.filter(s=>s.exact),exCells=new Set();EX.forEach(s=>s.parts.forEach(p=>p.cells.forEach(q=>exCells.add(q))));REAL=EX.length>0;
+  now2.filter(s=>!s.exact).forEach(s=>{let all=0,open=0;s.parts.forEach(p=>{all+=p.cells.size;open+=p.cells.size-Gr.count(p.cells,painted);});
     const need=p=>{const n=p.cells.size,o=n-Gr.count(p.cells,painted);return n?o>=n*.3||o>=40:open>=all*.5;};
     const l=s.parts.filter(need);if(!l.length)return;BASE=true;
     paint(l.flatMap(p=>p.rings.map(path)).join(''),s.c,tx(s.n)+' · '+t().stTip);
     l.forEach(p=>{p.cells.forEach(q=>base.add(q));hold(tx(s.n),s.n,s.c,p.cells);});});
   /* 2. the last territory of ended stories, newest first, where nothing else is known */
-  const seen=new Set([...now,...base]);
+  const seen=new Set([...now,...base,...exCells]);
   S.filter(s=>s.A&&s.evs.length&&Y>s.y2&&ax(Y)-ax(s.y2)<=CARRY_MAX).sort((a,b)=>b.y2-a.y2).forEach(s=>{const c=control(s,s.y2),add=[];
     s.reg.forEach(([k,p,d,cells])=>{const f=s.A.factions[c[k]];if(!f||!cells.size||Gr.count(cells,seen)>cells.size*.5)return;
       paint(d,f.c,tx(p.n)+' · '+tx(f.n)+' · '+t().carryTip(t().bc(s.y2)),{'stroke-width':1.2,'stroke-opacity':.8,'fill-opacity':.16,'stroke-dasharray':'5 4',class:'carried'});add.push(cells);hold(tx(f.short||f.n),f.short||f.n,f.c,cells);});
@@ -266,16 +270,36 @@ function drawTerr(){
         later-starting stories lie above earlier ones, a country's own ground above that, tiny places on top. */
   /* map.over:[story ids] = this story tells the same ground in more detail; those outlines are left out where it covers half of them */
   const above=id=>L.filter(s=>((s.A.map||{}).over||[]).includes(id)).map(s=>{const u=new Set();s.reg.forEach(([k,,,cells])=>{if(s.A.factions[s.ctl[k]])cells.forEach(q=>u.add(q));});return u;});
-  const jobs=[];L.slice().sort((a,b)=>a.y-b.y).forEach((s,i)=>{const up=above(s.id);s.reg.forEach(([k,p,d,cells,home])=>{const f=s.A.factions[s.ctl[k]];if(!f)return;
+  const jobs=[];L.slice().sort((a,b)=>a.y-b.y).forEach((s,i)=>{const up=above(s.id);s.reg.forEach(([k,p,d,cells,home,fit])=>{const f=s.A.factions[s.ctl[k]];if(!f)return;
     if(cells.size&&up.some(u=>Gr.count(cells,u)>=cells.size/2))return;
     if(home&&home!==s.group&&told.has(home)&&toldBy(home,cells))return; // that country's own story draws it
     if(home&&home!==s.group&&cells.size&&Gr.count(cells,base)>=cells.size/2)return; // nor does a neighbour's sketch cover the country's present-day outline
-    jobs.push({p,d,cells,f,z:(cells.size?home===s.group?1e3:0:2e3)+i});});});
-  jobs.sort((a,b)=>a.z-b.z).forEach(({p,d,cells,f})=>{
+    jobs.push({p,d,cells,f,sid:s.id,fit:fit||{},z:(cells.size?home===s.group?1e3:0:2e3)+i});});});
+  jobs.sort((a,b)=>a.z-b.z).forEach(({p,d,cells,f,fit})=>{
+    if(EX.length&&EX.reduce((n,s)=>n+(fit[s.id]?fit[s.id].share:0),0)>=.6)return; // it lies in countries whose real border is known: step 4
     if(cells.size?[...cells].some(q=>top.has(q)):BASE)el('path',{d,'fill-rule':'evenodd',class:'land',style:'stroke:none'},g);
     paint(d,f.c,tx(p.n)+' · '+tx(f.n));hold(tx(f.short||f.n),f.short||f.n,f.c,cells);});
-  top.forEach(({id,n,c},q)=>{(HOLD.get(id)||HOLD.set(id,{n,c,cells:[]}).get(id)).cells.push(q);});
-  HOLD.forEach(h=>{let x=0,y=0;const q=h.cells.map(z=>z.split(',').map(Number));q.forEach(z=>{x+=z[0];y+=z[1];});x/=q.length;y/=q.length;
+  /* 4. countries with their real border. The story area that covers most of one gives it its colour; whoever else holds ground inside it is drawn on top, cut at the border. */
+  const lead=new Map(),dom=EX.map(s=>{const pts=Gr.exactShape(s.id).pts,on=new Array(pts.length).fill(null),l=jobs.filter(j=>j.fit[s.id]&&j.fit[s.id].share>=.25),n=new Map();
+    l.forEach(j=>j.fit[s.id].pts.forEach(i=>on[i]=j.f));on.forEach(f=>f&&n.set(f.n[1],{f,n:(n.get(f.n[1])||{n:0}).n+1}));
+    const b=[...n.values()].sort((x,y)=>y.n-x.n)[0],f=b&&b.n>=pts.length*.35?b.f:null;if(f)lead.set(f.n[1],(lead.get(f.n[1])||0)+1);return {s,l,f};});
+  exCells.forEach(q=>top.delete(q));const names=EX.map(s=>s.n[1].replace(/（.*/,'')).filter(n=>n.length>1);
+  const defs=EX.length?el('defs',{},g):null,own=(f,s)=>lead.get(f.n[1])<2||tx(f.short||f.n)===tx(s.n)||f.n.concat(f.short||[]).some(x=>x===s.n[0]||x===s.n[1]);
+  dom.sort((a,b)=>Gr.exactShape(b.s.id).area-Gr.exactShape(a.s.id).area).forEach(({s,l,f})=>{
+    const h=f&&own(f,s)?f:null,d=s.parts.flatMap(p=>p.rings.map(path)).join(''),nm=tx(s.n),hn=f?tx(f.n):'';
+    el('path',{d,'fill-rule':'evenodd',class:'land',style:'stroke:none'},g);
+    paint(d,h?h.c:s.c,nm+(hn&&!hn.includes(nm)?' · '+hn:hn?' · '+hn:''),{class:'real','stroke-width':1,'stroke-opacity':.85});
+    const sh=Gr.exactShape(s.id),mx=sh.pts.reduce((n,p)=>n+p[0],0)/sh.pts.length,my=sh.pts.reduce((n,p)=>n+p[1],0)/sh.pts.length,at=sh.pts.reduce((a,b)=>(b[0]-mx)**2+(b[1]-my)**2<(a[0]-mx)**2+(a[1]-my)**2?b:a),was=HOLD.get(nm);
+    if(!was||was.size<sh.area)HOLD.set(nm,{n:s.n,c:h?h.c:s.c,cells:s.parts.flatMap(p=>[...p.cells]),size:sh.area,at,real:true});
+    /* within each story: whoever is not that story's main holder of this country. Another country's area must lie inside almost entirely, or it is only a rough edge. */
+    const rest=[];new Set(l.map(j=>j.sid)).forEach(id=>{const m=l.filter(j=>j.sid===id),n=new Map();m.forEach(j=>n.set(j.f,(n.get(j.f)||0)+j.fit[s.id].pts.length));const b=[...n].sort((x,y)=>y[1]-x[1])[0],main=b[1]>=sh.pts.length*.35?b[0]:null;
+      m.forEach(j=>{const f=j.f,z=f.n[1]+(f.short||['',''])[1];if(/其他|獨立國家|鄰國|各地|諸國|地方勢力|盟友/.test(z)||f===main&&h||h&&f.n[1]===h.n[1]||z.includes(s.n[1])||j.fit[s.id].share<(names.some(q=>z.includes(q))?.85:.55))return;rest.push(j);});});
+    if(!rest.length)return;
+    const cp=el('clipPath',{id:'wx-'+s.id},defs);el('path',{d,'clip-rule':'evenodd'},cp);const box=el('g',{'clip-path':`url(#wx-${s.id})`},g);
+    rest.forEach(j=>{el('path',{d:j.d,'fill-rule':'evenodd',class:'land',style:'stroke:none'},box);const e=el('path',{d:j.d,'fill-rule':'evenodd','vector-effect':'non-scaling-stroke','stroke-width':1,'stroke-opacity':.8,'fill-opacity':.45},box);e.style.fill=e.style.stroke=j.f.c;
+      el('title',{},e).textContent=tx(j.p.n)+' · '+tx(j.f.n);const k=tx(j.f.short||j.f.n),q=[...j.cells],o=HOLD.get(k);if(!o)HOLD.set(k,{n:j.f.short||j.f.n,c:j.f.c,cells:q,size:Math.max(q.length,.3),at:j.p.ll?[lon(j.p.ll[1]),j.p.ll[0]]:at,real:true});});});
+  top.forEach(({id,n,c},q)=>{if((HOLD.get(id)||{}).real)return;(HOLD.get(id)||HOLD.set(id,{n,c,cells:[]}).get(id)).cells.push(q);});
+  HOLD.forEach(h=>{if(h.real)return;let x=0,y=0;const q=h.cells.map(z=>z.split(',').map(Number));q.forEach(z=>{x+=z[0];y+=z[1];});x/=q.length;y/=q.length;
     h.size=q.length;h.at=q.reduce((a,b)=>(b[0]-x)**2+(b[1]-y)**2<(a[0]-x)**2+(a[1]-y)**2?b:a);});
 }
 const where=(s,e)=>s.A?s.A.places[e.at]:(e.ll?{ll:e.ll,n:e.n||['','']}:null);
@@ -284,6 +308,7 @@ function apply(){$('#wvp').setAttribute('transform',`translate(${v.x} ${v.y}) sc
 let busy=false; // names and markers are placed once per frame while the map moves
 function drawMarks(){
   const g=$('#wov');g.textContent='';if(Y==null)return;const boxes=[],pts=new Map();
+  drawnHolders();
   const ann=shownGroups().map(g=>({s:{id:'annals/'+g.key,c:'#5d6b73',A:null},l:annalsAt(g.key).filter(e=>e.ll)}));
   [...found(),...ann].forEach(({s,l})=>l.forEach((e,i)=>{const p=where(s,e);if(!p)return;const k=s.id+'|'+(e.at||e.id||i),o=pts.get(k),dist=Math.abs(ax(e.date.y)-ax(Y));if(!o||dist<o.dist)pts.set(k,{s,e,p,dist});}));
   const L=[...pts.values()].sort((a,b)=>a.dist-b.dist).map(o=>{const q=P(o.p.ll[0],lon(o.p.ll[1]));o.x=q[0]*v.k+v.x;o.y=q[1]*v.k+v.y;return o;}).filter(o=>o.x>0&&o.y>0&&o.x<W&&o.y<H);
@@ -301,7 +326,29 @@ function drawMarks(){
     const w=[...txt].reduce((n,ch)=>n+(ch.charCodeAt(0)>255?13:6.8),0)+6,bx=x-w/2;
     if(Math.sqrt(h.size)*10*v.k<w*.6||bx<0||bx+w>W||y<12||y>H-6||boxes.some(b=>bx<b[0]+b[2]&&bx+w>b[0]&&y-9<b[1]+18&&y+9>b[1]))return;
     boxes.push([bx,y-9,w]);el('text',{x,y:y+4,class:'lbl region-name','text-anchor':'middle',fill:h.c},g).textContent=txt;});
+  if(!terr)return;
+  /* capitals: a star, and the name where there is room */
+  caps().forEach(c=>{const q=P(c.ll[0],lon(c.ll[1])),x=q[0]*v.k+v.x,y=q[1]*v.k+v.y;if(x<4||y<4||x>W-4||y>H-4)return;
+    if(c.size&&Math.sqrt(c.size)*10*v.k<16)return; // too small a country at this zoom
+    const m=C.star(el,g,x,y,c.c);el('title',{},m).textContent=`${tx(c.n)} · ${tx(c.of)} · ${t().cap}`;
+    const txt=tx(c.n),w=[...txt].reduce((n,ch)=>n+(ch.charCodeAt(0)>255?11.5:6),0)+4;
+    for(const bx of [x+7,x-7-w]){if(bx<0||bx+w>W||boxes.some(b=>bx<b[0]+b[2]&&bx+w>b[0]&&y-8<b[1]+18&&y+8>b[1]))continue;boxes.push([bx,y-9,w]);el('text',{x:bx,y:y+4,class:'lbl cap-name'},g).textContent=txt;break;}});
 }
+/* Capitals of the year on screen: data/states.js for countries with their real border, data/capitals.js for the powers of the stories. */
+function caps(){
+  if(CAPS.y===Y&&CAPS.h===HOLD)return CAPS.l;const l=[],put=c=>{if(!l.some(o=>Math.abs(o.ll[0]-c.ll[0])<.3&&Math.abs(lon(o.ll[1])-lon(c.ll[1]))<.4))l.push(c);},real=new Set();
+  if(REAL)Gr.statesAt(Y).filter(s=>s.exact).forEach(s=>{s.parts.forEach(p=>p.cells.forEach(q=>real.add(q)));const c=((window.STATE_CAPITALS||{})[s.id]||[]).filter(x=>x[0]<=Y).pop();
+    if(c)put({ll:[c[1],c[2]],n:[c[3],c[4]],of:s.n,c:'var(--ink)',size:Gr.exactShape(s.id).area});});
+  S.filter(s=>s.A&&s.ctl&&active(s)).sort((a,b)=>b.y-a.y).forEach(s=>C.capitals(s.id,Y,s.ctl).forEach(c=>{const f=s.A.factions[c.f];if(!f||real.has((Math.floor(lon(c.ll[1]))+.5)+','+(Math.floor(c.ll[0])+.5)))return;put({ll:c.ll,n:c.n,of:f.short||f.n,c:'var(--ink)'});}));
+  CAPS={y:Y,h:HOLD,l};return l;
+}
+let CAPS={};
+/* The powers on screen, largest first, in the legend; follows the map as it moves. */
+let hs=null;
+function drawnHolders(){clearTimeout(hs);hs=setTimeout(()=>{const box=$('#wwho');if(!box||!terr)return;
+  const on=(lo,la)=>{const q=P(la,lon(lo)),x=q[0]*v.k+v.x,y=q[1]*v.k+v.y;return x>0&&y>0&&x<W&&y<H;};
+  const l=[...HOLD.values()].filter(h=>h.at&&(on(h.at[0],h.at[1])||h.cells.some(z=>{const a=z.split(',');return on(+a[0],+a[1]);}))).sort((a,b)=>b.size-a.size);
+  box.innerHTML=l.length?`<b>${t().who(l.length)}</b><div class="row">${l.map(h=>`<span><i style="--c:${esc(h.c)}"></i>${esc(tx(h.n))}</span>`).join('')}</div>`:'';},160);}
 /* Countries (groups) whose stories are listed one by one; the others are folded into a single line. Remembered in localStorage 'atlas-world-open'. */
 const unfolded=new Set((()=>{try{return JSON.parse(localStorage.getItem('atlas-world-open'))||[];}catch(e){return [];}})());
 function refold(){try{localStorage.setItem('atlas-world-open',JSON.stringify([...unfolded]));}catch(e){} lanesFor='';lanes();}
@@ -382,7 +429,7 @@ function render(){
   const rg=scope&&ATLAS_REGIONS.find(q=>q.id===scope),ttl=rg?t().regT(tx(rg.label)):t().title;
   document.querySelector('#h1').textContent=ttl;document.querySelector('#sub').textContent=rg?t().regS(tx(rg.label)):t().sub;document.title=C.pageTitle(ttl);
   $('#wmap').setAttribute('aria-label',t().title);
-  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();AtlasCore.legendButtons();$('#wleg').textContent=[t().legend,BASE?t().stLeg:'',OLD.length?t().carryLeg:'',Y!=null&&!allIn()?t().more(done,ATLASES.length):''].filter(Boolean).join('　');
+  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();AtlasCore.legendButtons();$('#wleg').innerHTML='<div class="who"><div id="wwho"></div><div></div></div>';$('#wleg').firstChild.lastChild.textContent=[t().legend,terr?t().capLeg:'',REAL?t().realLeg:'',BASE?t().stLeg:'',OLD.length?t().carryLeg:'',Y!=null&&!allIn()?t().more(done,ATLASES.length):''].filter(Boolean).join('　');
   ['prev','next'].forEach(k=>{const b=$('#w'+k);b.title=t()[k];b.setAttribute('aria-label',t()[k]);});
   [['#wm1','minus'],['#wp1','plus']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});
   [['#wgh','sizeH'],['#wgw','sizeW']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});

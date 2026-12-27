@@ -31,8 +31,34 @@ const regionsOf=id=>outlinesOf(id).map(measure);
 let ST=null;
 function statesAt(y){
   if(!window.STATES||!window.COUNTRIES)return [];
-  ST=ST||Object.entries(STATES).map(([id,when])=>({id,when,parts:COUNTRIES[id].map(rings=>({rings,cells:cellsOf(rings)}))}));
-  return ST.map(s=>{const w=s.when.filter(x=>x[0]<=y).pop(),h=w&&STATE_HOLDERS[w[1]];return h?{id:s.id,h:w[1],n:[h[0],h[1]],c:h[2],parts:s.parts}:null;}).filter(Boolean);
+  ST=ST||Object.entries(STATES).map(([id,when])=>({id,when,exact:(window.STATE_EXACT||{})[id]}));
+  return ST.map(s=>{const w=s.when.filter(x=>x[0]<=y).pop(),h=w&&STATE_HOLDERS[w[1]];if(!h)return null;
+    s.parts=s.parts||COUNTRIES[s.id].map(rings=>({rings,cells:cellsOf(rings)}));
+    return {id:s.id,h:w[1],n:[h[0],h[1]],c:h[2],parts:s.parts,exact:s.exact<=y};}).filter(Boolean);
+}
+/* ---------- real borders ----------
+   From STATE_EXACT[id] on, a country is drawn with its real outline, and the rough areas of the stories only say who holds it.
+   shapeOf: bounding box, area and sample points of an outline (rings may be several polygons, even-odd).
+   fitOf: how a story's area lies on those countries: {country: {share: part of the area inside it, pts: which of the country's sample points it covers}}. */
+const nums=str=>str.split(' ').map(a=>a.split(',').map(Number));
+const inside=(x,y,g)=>{let c=false;if(x<g.b[0]||x>g.b[2]||y<g.b[1]||y>g.b[3])return c;
+  for(const r of g.r)for(let i=0,j=r.length-1;i<r.length;j=i++)if((r[i][1]>y)!==(r[j][1]>y)&&x<(r[j][0]-r[i][0])*(y-r[i][1])/(r[j][1]-r[i][1])+r[i][0])c=!c;return c;};
+function shapeOf(rings,want){
+  const r=rings.map(nums),b=[1e9,1e9,-1e9,-1e9];r.forEach(q=>q.forEach(([x,y])=>{b[0]=Math.min(b[0],x);b[1]=Math.min(b[1],y);b[2]=Math.max(b[2],x);b[3]=Math.max(b[3],y);}));
+  let area=0;r.forEach(q=>{let a=0;q.forEach((p,i)=>{const n=q[(i+1)%q.length];a+=p[0]*n[1]-n[0]*p[1];});area+=Math.abs(a/2);});
+  const g={r,b,area,pts:[]},d=Math.sqrt(area/want)||.01;
+  for(let y=b[1]+d/2;y<b[3];y+=d)for(let x=b[0]+d/2;x<b[2];x+=d)if(inside(x,y,g))g.pts.push([x,y]);
+  if(!g.pts.length){const q=r.slice().sort((m,n)=>n.length-m.length)[0];g.pts.push([q.reduce((n,p)=>n+p[0],0)/q.length,q.reduce((n,p)=>n+p[1],0)/q.length]);}
+  return g;
+}
+const SH={};
+const exactShape=id=>SH[id]||(SH[id]=shapeOf(COUNTRIES[id].flat(),90));
+function fitOf(q){
+  if(q.fit)return q.fit;const g=shapeOf(q.polys,50),out={};
+  Object.keys(window.STATE_EXACT||{}).forEach(id=>{const s=exactShape(id);if(s.b[0]>g.b[2]||s.b[2]<g.b[0]||s.b[1]>g.b[3]||s.b[3]<g.b[1])return;
+    const share=g.pts.filter(p=>inside(p[0],p[1],s)).length/g.pts.length,pts=[];s.pts.forEach((p,i)=>{if(inside(p[0],p[1],g))pts.push(i);});
+    if(share||pts.length)out[id]={share,pts};});
+  return q.fit=out;
 }
 /* What the neighbouring countries' own stories show in year y, for a story whose country has around:true.
    Resolves to [{polys, cells, c, f (faction), key}]. If no story covers the year, the latest one before it stands in. */
@@ -55,5 +81,5 @@ async function around(own,y,load){
       r.cells.forEach(q=>taken.add(q));out.push({polys:r.polys,cells:r.cells,f,c:f.c,p:r.p,key:o.a.id+':'+c[r.k]});});}
   return out;
 }
-window.Ground={wrap,cellsOf,count,control,GROUPS,groupOf,homeOf,outlinesOf,measure,regionsOf,statesAt,around};
+window.Ground={wrap,cellsOf,count,control,GROUPS,groupOf,homeOf,outlinesOf,measure,regionsOf,statesAt,exactShape,fitOf,around};
 })();
