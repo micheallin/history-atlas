@@ -18,7 +18,7 @@ factions:{
   "khalkha":{"n":["Khalkha Mongols","喀爾喀蒙古"],"short":["Khalkha","喀爾喀"],"c":"#5f9a8a"},
   "tibet":{"n":["Tibet","西藏"],"c":"#9c6b8f"},
   "khoja":{"n":["Khoja lords of Altishahr","南疆和卓"],"c":"#8a6a3a"},
-  "russia":{"n":["Romanov house (Russia)","羅曼諾夫王朝（俄國）"],"short":["Russia","俄國"],"c":"#4a7a5a","em":{"txt":"俄"}},
+  "russia":{"n":["Romanov house (Russia)","羅曼諾夫王朝（俄國）"],"short":["Russia","俄羅斯"],"c":"#4a7a5a","em":{"txt":"俄"}},
   "britain":{"n":["Britain","英國"],"c":"#b0402f","em":{"txt":"英"}},
   "france":{"n":["France","法國"],"c":"#4f6fc0","em":{"txt":"法"}},
   "whitelotus":{"n":["White Lotus rebels","白蓮教軍"],"c":"#8f8f8f"},

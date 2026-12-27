@@ -89,7 +89,7 @@ const v={k:1,x:0,y:0};let W=800,H=500;
 const K=Math.cos(35*Math.PI/180)*10, P=(la,lo)=>[(lo+180)*K,(85-la)*10];
 const $=s=>root.querySelector(s);
 const path=s=>'M'+s.split(' ').map(q=>{const [lo,la]=q.split(',').map(Number),p=P(la,lo);return p[0].toFixed(1)+' '+p[1].toFixed(1);}).join('L')+'Z';
-const lon=x=>x<-180?x+360:x;
+const lon=x=>x<-180?x+360:x>180?x-360:x;
 /* Years on a continuous axis: 1 BC (-1) and AD 1 are neighbours. */
 const ax=y=>y<0?y+1:y, un=a=>a<=0?a-1:a;
 const pct=y=>(ax(y)-ax(R0))/(ax(R1)-ax(R0))*100;
@@ -272,7 +272,7 @@ function drawTerr(){
   const above=id=>L.filter(s=>((s.A.map||{}).over||[]).includes(id)).map(s=>{const u=new Set();s.reg.forEach(([k,,,cells])=>{if(s.A.factions[s.ctl[k]])cells.forEach(q=>u.add(q));});return u;});
   const jobs=[];L.slice().sort((a,b)=>a.y-b.y).forEach((s,i)=>{const up=above(s.id);s.reg.forEach(([k,p,d,cells,home,fit])=>{const f=s.A.factions[s.ctl[k]];if(!f)return;
     if(cells.size&&up.some(u=>Gr.count(cells,u)>=cells.size/2))return;
-    if(home&&home!==s.group&&told.has(home)&&toldBy(home,cells))return; // that country's own story draws it
+    if(home&&home!==s.group&&told.has(home)&&toldBy(home,cells)&&!L.some(q=>q.group===home&&((s.A.map||{}).over||[]).includes(q.id)))return; // that country's own story draws it, unless this one was written to replace that outline
     if(home&&home!==s.group&&cells.size&&Gr.count(cells,base)>=cells.size/2)return; // nor does a neighbour's sketch cover the country's present-day outline
     jobs.push({p,d,cells,f,sid:s.id,fit:fit||{},z:(cells.size?home===s.group?1e3:0:2e3)+i});});});
   jobs.sort((a,b)=>a.z-b.z).forEach(({p,d,cells,f,fit})=>{

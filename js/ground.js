@@ -2,10 +2,10 @@
    Works on ATLAS_DATA / REGIONS once a story's files are loaded. */
 (function(){
 'use strict';
-/* A story map may run past the date line and count longitudes below -180 (Tokyo = -220.3). Bring them back to this map.
+/* A story map may run past the date line and count longitudes below -180 (Tokyo = -220.3) or above 180 (Sitka = 224.7). Bring them back to this map.
    An outline moves as a whole, judged by its middle, so one that crosses the date line keeps its shape. */
 const wrap=str=>{const q=str.split(' ').map(a=>a.split(',').map(Number));
-  return q.reduce((n,a)=>n+a[0],0)/q.length<-180?q.map(([x,y])=>+(x+360).toFixed(4)+','+y).join(' '):str;};
+  const m=q.reduce((n,a)=>n+a[0],0)/q.length,d=m<-180?360:m>180?-360:0;return d?q.map(([x,y])=>+(x+d).toFixed(4)+','+y).join(' '):str;};
 /* 1-degree cells covered by outlines: enough to tell whether two of them share the same ground. */
 function cellsOf(polys){const out=new Set();polys.forEach(str=>{const q=str.split(' ').map(x=>x.split(',').map(Number)),la=q.map(p=>p[1]);
   for(let y=Math.ceil(Math.min(...la)-.5)+.5;y<Math.max(...la);y++){const xs=[];
