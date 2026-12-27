@@ -97,7 +97,7 @@ function build(){
   document.head.insertAdjacentHTML('beforeend',`<style>${css}</style>`);
   root=document.createElement('main'); root.id='world'; root.hidden=true;
   root.innerHTML=`<section class="left"><div class="mapwrap"><svg id="wmap" role="img"><g id="wvp"><g id="wland"></g><g id="wterr"></g></g><g id="wov"></g></svg>
-   <div class="datebig" id="wbig"></div><div class="mapctl"><select id="wviews"></select><div class="zoom"><button id="wzin" aria-label="Zoom in">+</button><button id="wzout" aria-label="Zoom out">−</button></div></div><div class="maplegend" id="wleg"></div></div>
+   <div class="datebig" id="wbig"></div><div class="mapctl"><select id="wviews"></select><div class="zoom"><button id="wzin" aria-label="Zoom in">+</button><button id="wzout" aria-label="Zoom out">−</button></div></div><div class="maplegend"><button class="lgbtn" aria-expanded="true"></button><div id="wleg"></div></div></div>
    <div class="grip gripy" id="wgh" role="separator" aria-orientation="horizontal" tabindex="0"></div>
    <div class="transport"><button class="tbtn" id="wprev">◀</button><button class="tbtn" id="wnext">▶</button><input type="range" id="wslider" style="flex:1;min-width:80px;accent-color:var(--accent);height:28px"></div>
    <div class="bar"><span><label for="wyear" id="wly"></label> <button class="yb" id="wm1">−</button> <input class="yr" id="wyear" type="number" step="1"> <button class="yb" id="wp1">+</button></span><label><span id="wlr"></span> <select id="wwin"></select></label><label><input type="checkbox" id="wt" checked> <span id="wlt"></span></label></div>
@@ -379,7 +379,7 @@ function render(){
   const rg=scope&&ATLAS_REGIONS.find(q=>q.id===scope),ttl=rg?t().regT(tx(rg.label)):t().title;
   document.querySelector('#h1').textContent=ttl;document.querySelector('#sub').textContent=rg?t().regS(tx(rg.label)):t().sub;document.title=C.pageTitle(ttl);
   $('#wmap').setAttribute('aria-label',t().title);
-  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();$('#wleg').textContent=[t().legend,BASE?t().stLeg:'',OLD.length?t().carryLeg:'',Y!=null&&!allIn()?t().more(done,ATLASES.length):''].filter(Boolean).join('　');
+  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();AtlasCore.legendButtons();$('#wleg').textContent=[t().legend,BASE?t().stLeg:'',OLD.length?t().carryLeg:'',Y!=null&&!allIn()?t().more(done,ATLASES.length):''].filter(Boolean).join('　');
   ['prev','next'].forEach(k=>{const b=$('#w'+k);b.title=t()[k];b.setAttribute('aria-label',t()[k]);});
   [['#wm1','minus'],['#wp1','plus']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});
   [['#wgh','sizeH'],['#wgw','sizeW']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});
