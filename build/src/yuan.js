@@ -18,7 +18,7 @@ khw #4f8a5a 花 | Khwarazmian Empire | 花剌子模
 rus #5c6f8a 羅斯 | Rus' principalities | 羅斯諸公國 | Rus' | 羅斯
 europe #9a8f80 | Poland and Hungary | 波蘭與匈牙利
 cuman #b08d57 欽察 | Cumans (Kipchaks) | 欽察人 | Cumans | 欽察
-abbasid #3a3a3a 阿 | Abbasid Caliphate | 阿拔斯王朝 | Abbasids | 阿拔斯
+abbasid #c0306a 阿 | Abbasid Caliphate | 阿拔斯王朝 | Abbasids | 阿拔斯
 seljuk #a0523a | Caucasus and Anatolia | 高加索與安那托利亞
 mamluk #a8322a 埃及 | Ayyubids, then Mamluks of Egypt | 埃宥比王朝，後為埃及馬木路克 | Mamluks | 馬木路克
 delhi #9aa83a | Delhi and northern India | 德里蘇丹國
