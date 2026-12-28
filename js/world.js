@@ -17,6 +17,7 @@ const T={
   cap:'capital or seat of power',capLeg:'★ = capital or seat of power',realLeg:'Countries follow today’s real borders (Natural Earth); disputed ground is coloured by who holds it in the stories',who:n=>`On the map (${n})`,
   stLeg:'Whole country = no story for this year, today’s border',stTip:'today’s border, no story for this year',
   carryH:'Carried over, not recorded for this year',carry:'No data for these places in this year. The map keeps the last territory of an earlier story (pale, dashed); later changes are not recorded here yet: ',
+  earlyTip:'approximate, before the story begins',earlyLeg:'In the Americas, ground outside the stories changes colour when its first lasting town was founded or its treaty signed; the country around it often stayed independent longer',
   carryLeg:'Pale, dashed = last territory of an earlier story',carryTip:y=>`carried over from ${y}`,
   unrev:'Not yet reviewed by a person: ',noneH:'Looked for, no datable record',missH:'Not collected yet for this year',missP:'This atlas has nothing for these places in this year. It does not mean nothing happened.',
   src:'Source',annLoad:'Loading the year-by-year entries…',annals:'Year-by-year entries',minus:'One year earlier',plus:'One year later',sep:', '},
@@ -30,6 +31,7 @@ const T={
   cap:'首都或統治中心',capLeg:'★＝首都或統治中心',realLeg:'國家輪廓＝今日實際國界（Natural Earth）；爭議地區依故事裡的實際控制者上色',who:n=>`畫面上的勢力（${n}）`,
   stLeg:'整塊國家＝當年沒有故事，畫今日國界',stTip:'以今日國界示意，當年還沒有故事',
   carryH:'沿用前一段的版圖，不是當年的紀錄',carry:'這些故事已經結束，之後的資料還沒有收錄。地圖先畫它們最後的版圖（淡色虛線），其間的變化沒有反映：',
+  earlyTip:'故事開始之前的概略範圍',earlyLeg:'美洲還沒有故事的地方，換色年份取當地第一座長久城鎮建立或條約簽訂的那年；城鎮以外往往更晚才被控制',
   carryLeg:'淡色虛線＝沿用前段故事的版圖',carryTip:y=>`沿用${y}的版圖`,
   unrev:'內容尚未經人工審閱：',noneH:'查過，無可考紀錄',missH:'這一年尚未收錄',missP:'本圖還沒有這些地區當年的資料，不代表當時沒有事情發生。',
   src:'出處',annLoad:'逐年條目載入中…',annals:'逐年條目',minus:'前一年',plus:'後一年',sep:'、'}
@@ -153,7 +155,7 @@ function fit(a,b,c,e){const p=P(b,c),q=P(a,e),k=Math.min((W-20)/(q[0]-p[0]),(H-2
    The page opens at once and fills in: first this region's stories, those nearest the year on screen before others,
    then the rest in the background. Outlines are fetched and measured only for the years looked at, in short steps, so the page never freezes. */
 async function base(){
-  await Promise.all([C.load('geo/countries.js').catch(()=>{}),C.load('data/states.js').catch(()=>{}),C.load('geo/world.js'),C.load('data/world.js'),C.load('data/annals.js').catch(()=>{}),C.load('data/capitals.js').catch(()=>{})]);
+  await Promise.all([C.load('geo/countries.js').catch(()=>{}),C.load('data/states.js').catch(()=>{}),C.load('geo/world.js'),C.load('data/world.js'),C.load('data/annals.js').catch(()=>{}),C.load('data/before.js').catch(()=>{}),C.load('data/capitals.js').catch(()=>{})]);
   AF=(window.ANNALS_FILES||[]).map(f=>Object.assign({},f));
   const we=(WORLD.events||[]).filter(e=>e.date&&e.date.y);
   if(we.length)S.push({id:null,n:[T.en.world,T.zh.world],c:'#5d6b73',evs:we,reg:[],undated:0,A:null,y:Math.min(...we.map(e=>e.date.y)),y2:Math.max(...we.map(e=>e.date.y2||e.date.y))});
@@ -163,7 +165,7 @@ const got=new Set(); // ids asked for
 let done=0;
 const allIn=()=>done>=ATLASES.length;
 async function fill(){
-  const far=a=>{const d=ax(Y)-ax(a.from??1);return (scope&&a.region!==scope?1e6:0)+(d>=0?d:5e4-d);};
+  const far=a=>{const d=before(a.id)?0:ax(Y)-ax(a.from??1);return (scope&&a.region!==scope?1e6:0)+(d>=0?d:5e4-d);};
   for(;;){
     const a=ATLASES.filter(x=>!got.has(x.id)).sort((x,y)=>far(x)-far(y))[0];if(!a)return;
     got.add(a.id);
@@ -178,10 +180,13 @@ function addStory(a){
   else if(sp){s.y=sp.y;s.y2=sp.y2;}else return;
   S.push(s);S.sort((x,y)=>!x.id-!y.id||rank(x.group)-rank(y.group)||x.y-y.y||x.ix-y.ix);span();
 }
+/* data/before.js: who held a story's ground in the years before its first event. Returns {region: power} for the year on screen, or null. */
+const before=id=>{const b=(window.GROUND_BEFORE||{})[id],a=b&&ATLASES.find(x=>x.id===id);return b&&ax(Y)>=ax(b.from)&&ax(Y)<ax(a.from)?b:null;};
+function heldBefore(b){const c={};b.set.forEach(([y,h])=>{if(y<=Y)for(const f in h)h[f].forEach(k=>{if(!b.only||b.only.includes(k))c[k]=f;});});return c;}
 /* Outlines of the stories whose ground can show in the year on screen. */
 let line=Promise.resolve();
 function needGround(){
-  S.filter(s=>s.src&&!s.asked&&s.evs.length&&Y>=s.y&&ax(Y)-ax(s.y2)<=CARRY_MAX).forEach(s=>{s.asked=true;
+  S.filter(s=>s.src&&!s.asked&&s.evs.length&&(before(s.id)||Y>=s.y&&ax(Y)-ax(s.y2)<=CARRY_MAX)).forEach(s=>{s.asked=true;
     C.load(s.src).then(()=>{line=line.then(async()=>{const out=[];let t0=performance.now();
       for(const o of Gr.outlinesOf(s.id)){const q=Gr.measure(o);if(s.y2>=1946&&window.STATE_EXACT)Gr.fitOf(q);out.push([q.k,q.p,q.polys.map(path).join(''),q.cells,q.home,q.fit]);
         if(performance.now()-t0>12){await new Promise(k=>setTimeout(k));t0=performance.now();}}
@@ -212,7 +217,7 @@ const groupName=k=>{const g=GROUPS.find(x=>x.key===k);return !g?t().other:g.regi
 const CARRY_MAX=165;
 const active=s=>s.evs.length>0&&Y>=s.y&&Y<=s.y2;
 let REAL=false; // real borders in use for the year on screen (drawTerr, step 4)
-let OLD=[],BASE=false,HOLD=new Map(); // filled by drawTerr: ended stories still on the map, whether present-day outlines are used, and holder names
+let OLD=[],BASE=false,EARLY=false,HOLD=new Map(); // filled by drawTerr: ended stories still on the map, whether present-day outlines are used, and holder names
 /* ---------- year-by-year annals (data/annals.js lists the files; format is described there) ---------- */
 let AF=[],AIDX=new Map(),lanesFor='';   // AIDX: group -> {by: Map(year -> entries), none: [ranges]}
 const inFile=(f,y)=>f.y==null||(ax(y)>=ax(f.y)&&ax(y)<=ax(f.y2));
@@ -244,7 +249,7 @@ function annalBars(k){
 }
 const control=(s,y)=>Gr.control(s.A,y);
 function drawTerr(){
-  const g=$('#wterr');g.textContent='';OLD=[];BASE=false;HOLD=new Map();if(!terr||Y==null)return;
+  const g=$('#wterr');g.textContent='';OLD=[];BASE=EARLY=false;HOLD=new Map();if(!terr||Y==null)return;
   const L=S.filter(s=>s.A&&active(s)),now=new Set(),painted=new Set(),base=new Set();
   const paint=(d,c,title,o)=>{const e=el('path',{d,'fill-rule':'evenodd','vector-effect':'non-scaling-stroke','stroke-width':.8,'stroke-opacity':.7,'fill-opacity':.38,...o},g);
     e.style.fill=e.style.stroke=c;el('title',{},e).textContent=title;};
@@ -262,6 +267,10 @@ function drawTerr(){
     const l=s.parts.filter(need);if(!l.length)return;BASE=true;
     paint(l.flatMap(p=>p.rings.map(path)).join(''),s.c,tx(s.n)+' · '+t().stTip);
     l.forEach(p=>{p.cells.forEach(q=>base.add(q));hold(tx(s.n),s.n,s.c,p.cells);});});
+  /* 1b. stories that have not begun yet: who held their ground until then (data/before.js). It lies under everything else, and not on ground step 1 has drawn. */
+  S.forEach(s=>{const b=s.A&&before(s.id);if(!b)return;const c=heldBefore(b);EARLY=true;
+    s.reg.forEach(([k,p,d,cells])=>{const f=s.A.factions[c[k]]||(b.powers||{})[c[k]];if(!f||cells.size&&Gr.count(cells,base)>=cells.size/2)return;
+      paint(d,f.c,tx(p.n)+' · '+tx(f.short||f.n)+' · '+t().earlyTip);hold(tx(f.short||f.n),f.short||f.n,f.c,cells);cells.forEach(q=>now.add(q));});});
   /* 2. the last territory of ended stories, newest first, where nothing else is known */
   const seen=new Set([...now,...base,...exCells]);
   S.filter(s=>s.A&&s.evs.length&&Y>s.y2&&ax(Y)-ax(s.y2)<=CARRY_MAX).sort((a,b)=>b.y2-a.y2).forEach(s=>{const c=control(s,s.y2),add=[];
@@ -279,7 +288,7 @@ function drawTerr(){
     jobs.push({p,d,cells,f,sid:s.id,fit:fit||{},z:(cells.size?home===s.group?1e3:0:2e3)+i});});});
   jobs.sort((a,b)=>a.z-b.z).forEach(({p,d,cells,f,fit})=>{
     if(EX.length&&EX.reduce((n,s)=>n+(fit[s.id]?fit[s.id].share:0),0)>=.6)return; // it lies in countries whose real border is known: step 4
-    if(cells.size?[...cells].some(q=>top.has(q)):BASE)el('path',{d,'fill-rule':'evenodd',class:'land',style:'stroke:none'},g);
+    if(cells.size?[...cells].some(q=>top.has(q)):BASE||EARLY)el('path',{d,'fill-rule':'evenodd',class:'land',style:'stroke:none'},g);
     paint(d,f.c,tx(p.n)+' · '+tx(f.n));hold(tx(f.short||f.n),f.short||f.n,f.c,cells);});
   /* 4. countries with their real border. The story area that covers most of one gives it its colour; whoever else holds ground inside it is drawn on top, cut at the border. */
   const lead=new Map(),dom=EX.map(s=>{const pts=Gr.exactShape(s.id).pts,on=new Array(pts.length).fill(null),l=jobs.filter(j=>j.fit[s.id]&&j.fit[s.id].share>=.25),n=new Map();
@@ -433,7 +442,7 @@ function render(){
   const rg=scope&&ATLAS_REGIONS.find(q=>q.id===scope),ttl=rg?t().regT(tx(rg.label)):t().title;
   document.querySelector('#h1').textContent=ttl;document.querySelector('#sub').textContent=rg?t().regS(tx(rg.label)):t().sub;document.title=C.pageTitle(ttl);
   $('#wmap').setAttribute('aria-label',t().title);
-  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();AtlasCore.legendButtons();$('#wleg').innerHTML='<div class="who"><div id="wwho"></div><div></div></div>';$('#wleg').firstChild.lastChild.textContent=[t().legend,terr?t().capLeg:'',REAL?t().realLeg:'',BASE?t().stLeg:'',OLD.length?t().carryLeg:'',Y!=null&&!allIn()?t().more(done,ATLASES.length):''].filter(Boolean).join('　');
+  $('#wly').textContent=t().year;$('#wlr').textContent=t().range;$('#wlt').textContent=t().terr;drawTerr();AtlasCore.legendButtons();$('#wleg').innerHTML='<div class="who"><div id="wwho"></div><div></div></div>';$('#wleg').firstChild.lastChild.textContent=[t().legend,terr?t().capLeg:'',REAL?t().realLeg:'',BASE?t().stLeg:'',EARLY?t().earlyLeg:'',OLD.length?t().carryLeg:'',Y!=null&&!allIn()?t().more(done,ATLASES.length):''].filter(Boolean).join('　');
   ['prev','next'].forEach(k=>{const b=$('#w'+k);b.title=t()[k];b.setAttribute('aria-label',t()[k]);});
   [['#wm1','minus'],['#wp1','plus']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});
   [['#wgh','sizeH'],['#wgw','sizeW']].forEach(([q,k])=>{$(q).title=t()[k];$(q).setAttribute('aria-label',t()[k]);});

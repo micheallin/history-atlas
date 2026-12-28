@@ -23,7 +23,7 @@ factions:{
   "rus":{"n":["Rus' principalities","羅斯諸公國"],"short":["Rus'","羅斯"],"c":"#5c6f8a","em":{"txt":"羅斯"}},
   "europe":{"n":["Poland and Hungary","波蘭與匈牙利"],"c":"#9a8f80"},
   "cuman":{"n":["Cumans (Kipchaks)","欽察人"],"short":["Cumans","欽察"],"c":"#b08d57","em":{"txt":"欽察"}},
-  "abbasid":{"n":["Abbasid Caliphate","阿拔斯王朝"],"short":["Abbasids","阿拔斯"],"c":"#3a3a3a","em":{"txt":"阿"}},
+  "abbasid":{"n":["Abbasid Caliphate","阿拔斯王朝"],"short":["Abbasids","阿拔斯"],"c":"#c0306a","em":{"txt":"阿"}},
   "seljuk":{"n":["Caucasus and Anatolia","高加索與安那托利亞"],"c":"#a0523a"},
   "mamluk":{"n":["Ayyubids, then Mamluks of Egypt","埃宥比王朝，後為埃及馬木路克"],"short":["Mamluks","馬木路克"],"c":"#a8322a","em":{"txt":"埃及"}},
   "delhi":{"n":["Delhi and northern India","德里蘇丹國"],"c":"#9aa83a"},

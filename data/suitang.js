@@ -38,7 +38,7 @@ factions:{
   "silla":{"n":["Silla","新羅"],"c":"#d1a622","em":{"txt":"新羅"}},
   "wa":{"n":["Yamato Japan","倭國（日本）"],"c":"#b0506a","em":{"txt":"倭"}},
   "nanzhao":{"n":["Nanzhao","南詔"],"c":"#6d8f3a","em":{"txt":"南詔"}},
-  "abbasid":{"n":["Abbasid Caliphate","阿拔斯王朝（黑衣大食）"],"short":["Abbasids","大食"],"c":"#333","em":{"txt":"黑衣大食"}},
+  "abbasid":{"n":["Abbasid Caliphate","阿拔斯王朝（黑衣大食）"],"short":["Abbasids","大食"],"c":"#c0306a","em":{"txt":"黑衣大食"}},
   "yan":{"n":["An Lushan and Shi Siming (Yan)","安祿山、史思明（燕）"],"short":["Yan rebels","安史叛軍"],"c":"#7a2e1f","em":{"txt":"燕"}},
   "warlord":{"n":["Autonomous military governors","割據藩鎮"],"short":["Governors","藩鎮"],"c":"#9a8f80","em":{"txt":"藩"}},
   "huangchao":{"n":["Huang Chao","黃巢"],"c":"#d1a01f","em":{"txt":"黃"}},

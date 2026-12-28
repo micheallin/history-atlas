@@ -23,13 +23,14 @@
 :root{
   --bg:#f0eee8; --panel:#fcfbf8; --ink:#1d1b18; --muted:#605a52; --line:#d6d0c4;
   --sea:#d5e1e4; --land:#f4efe2; --coast:#9aa29b; --grid:#bccbcd; --river:#7fa8bd; --accent:var(--story,#9a3b22); --accent-ink:#fff;
+  --lmin:0; /* the darkest a colour from the data may be drawn, see brighten() */
   --display:'Cormorant Garamond','Noto Serif TC','Songti TC',serif;
   --body:'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif;
   color-scheme:light;
 }
 :root[data-scheme="dark"]{
   --bg:#0f1214; --panel:#171b1e; --ink:#ebe8e2; --muted:#a49d92; --line:#2c3236;
-  --sea:#13222b; --land:#25292a; --coast:#56605d; --grid:#1d2f38; --river:#3f6c82; --accent-ink:#14100d; color-scheme:dark;
+  --sea:#13222b; --land:#25292a; --coast:#56605d; --grid:#1d2f38; --river:#3f6c82; --accent-ink:#14100d; --lmin:.6; color-scheme:dark;
   --accent:color-mix(in srgb,var(--story,#e0673f) 55%,#fff); /* a story's own colour is chosen for light paper; lift it for dark */
 }
 *{box-sizing:border-box}
@@ -450,7 +451,14 @@ const view={k:1,x:0,y:0}; let W=800,H=600;
 /* A file that never answers counts as failed after 30 s, so nothing waits on it for ever. */
 function loadScript(src){return new Promise((ok,bad)=>{const s=document.createElement('script');s.src=src;const t=setTimeout(()=>bad(new Error('timeout '+src)),30000);s.onload=()=>{clearTimeout(t);ok();};s.onerror=()=>bad(new Error('load '+src));document.head.appendChild(s);});}
 const loaded={};
-const loadOnce=src=>loaded[src]||(loaded[src]=loadScript(src).catch(e=>{delete loaded[src];throw e;}));
+/* Colours in the data are chosen for light paper; black and dark grey would vanish on the dark map. Each power's colour gets a lowest lightness, --lmin, which only the dark scheme sets. */
+const LIFT=!!(window.CSS&&CSS.supports&&CSS.supports('color','oklch(from #333 max(l,.6) c h)'));
+function brighten(src){ if(!LIFT||!/^data\//.test(src)) return;
+  const up=c=>/^#[0-9a-f]{3,8}$/i.test(c||'')?`oklch(from ${c} max(l,var(--lmin)) c h)`:c, each=o=>Object.values(o||{}).forEach(f=>{ f.c=up(f.c); });
+  Object.values(window.ATLAS_DATA||{}).forEach(d=>{ if(d.lifted) return; d.lifted=true; each(d.factions); each(d.phases); });
+  if(/states\.js/.test(src)) Object.values(window.STATE_HOLDERS||{}).forEach(h=>{ h[2]=up(h[2]); });
+  if(/before\.js/.test(src)) Object.values(window.GROUND_BEFORE||{}).forEach(b=>each(b.powers)); }
+const loadOnce=src=>loaded[src]||(loaded[src]=loadScript(src).then(()=>brighten(src)).catch(e=>{delete loaded[src];throw e;}));
 /* ---------- capitals (data/capitals.js): shown while the power holds the ground the city stands on ---------- */
 function star(el,g,x,y,c){ const m=el('path',{class:'capstar',d:'M0-6.4L1.7-2.2 6.1-2 2.7.9 3.8 5.2 0 2.8-3.8 5.2-2.7.9-6.1-2-1.7-2.2Z',transform:`translate(${x} ${y})`},g); m.style.fill=c; return m; }
 function capitalsOf(id,y,ctl){ return ((window.CAPITALS||{})[id]||[]).filter(([f,,a,b,k])=>y>=a&&y<=b&&k.split(' ').some(r=>ctl[r]===f)).map(([f,c])=>({f,c,ll:CITIES[c],n:[CITIES[c][2],CITIES[c][3]]})); }
