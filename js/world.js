@@ -90,6 +90,8 @@ const K=Math.cos(35*Math.PI/180)*10, P=(la,lo)=>[(lo+180)*K,(85-la)*10];
 const $=s=>root.querySelector(s);
 const path=s=>'M'+s.split(' ').map(q=>{const [lo,la]=q.split(',').map(Number),p=P(la,lo);return p[0].toFixed(1)+' '+p[1].toFixed(1);}).join('L')+'Z';
 const lon=x=>x<-180?x+360:x>180?x-360:x;
+/* The map runs on past the date line: everything is drawn once more one turn to the east (PW), so the Pacific can be seen whole. scr: place -> screen. */
+const PW=360*K, scr=(la,lo)=>{const q=P(la,lon(lo));let x=q[0]*v.k+v.x;const e=x+PW*v.k;if(x<0&&e<W)x=e;return [x,q[1]*v.k+v.y];};
 /* Years on a continuous axis: 1 BC (-1) and AD 1 are neighbours. */
 const ax=y=>y<0?y+1:y, un=a=>a<=0?a-1:a;
 const pct=y=>(ax(y)-ax(R0))/(ax(R1)-ax(R0))*100;
@@ -98,7 +100,7 @@ const near=(a,b,w)=>ax(b)>=ax(Y)-w&&ax(a)<=ax(Y)+w;
 function build(){
   document.head.insertAdjacentHTML('beforeend',`<style>${css}</style>`);
   root=document.createElement('main'); root.id='world'; root.hidden=true;
-  root.innerHTML=`<section class="left"><div class="mapwrap"><svg id="wmap" role="img"><g id="wvp"><g id="wland"></g><g id="wterr"></g></g><g id="wov"></g></svg>
+  root.innerHTML=`<section class="left"><div class="mapwrap"><svg id="wmap" role="img"><g id="wvp"><g id="wland"></g><g id="wterr"></g><g id="wwrap" display="none"><use href="#wland"/><use href="#wterr"/></g></g><g id="wov"></g></svg>
    <div class="datebig" id="wbig"></div><div class="mapctl"><select id="wviews"></select><div class="zoom"><button id="wzin" aria-label="Zoom in">+</button><button id="wzout" aria-label="Zoom out">−</button></div></div><div class="maplegend"><button class="lgbtn" aria-expanded="true"></button><div id="wleg"></div></div></div>
    <div class="grip gripy" id="wgh" role="separator" aria-orientation="horizontal" tabindex="0"></div>
    <div class="transport"><button class="tbtn" id="wprev">◀</button><button class="tbtn" id="wnext">▶</button><input type="range" id="wslider" style="flex:1;min-width:80px;accent-color:var(--accent);height:28px"></div>
@@ -304,14 +306,16 @@ function drawTerr(){
 }
 const where=(s,e)=>s.A?s.A.places[e.at]:(e.ll?{ll:e.ll,n:e.n||['','']}:null);
 const found=()=>mine().map(s=>({s,l:s.evs.filter(e=>near(e.date.y,e.date.y2||e.date.y,win))})).filter(x=>x.l.length);
-function apply(){$('#wvp').setAttribute('transform',`translate(${v.x} ${v.y}) scale(${v.k})`);if(!busy){busy=true;requestAnimationFrame(()=>{busy=false;drawMarks();});}}
+function apply(){$('#wvp').setAttribute('transform',`translate(${v.x} ${v.y}) scale(${v.k})`);
+  const w=$('#wwrap');w.setAttribute('transform',`translate(${PW} 0)`);w.setAttribute('display',(W-v.x)/v.k>PW?'inline':'none');
+  if(!busy){busy=true;requestAnimationFrame(()=>{busy=false;drawMarks();});}}
 let busy=false; // names and markers are placed once per frame while the map moves
 function drawMarks(){
   const g=$('#wov');g.textContent='';if(Y==null)return;const boxes=[],pts=new Map();
   drawnHolders();
   const ann=shownGroups().map(g=>({s:{id:'annals/'+g.key,c:'#5d6b73',A:null},l:annalsAt(g.key).filter(e=>e.ll)}));
   [...found(),...ann].forEach(({s,l})=>l.forEach((e,i)=>{const p=where(s,e);if(!p)return;const k=s.id+'|'+(e.at||e.id||i),o=pts.get(k),dist=Math.abs(ax(e.date.y)-ax(Y));if(!o||dist<o.dist)pts.set(k,{s,e,p,dist});}));
-  const L=[...pts.values()].sort((a,b)=>a.dist-b.dist).map(o=>{const q=P(o.p.ll[0],lon(o.p.ll[1]));o.x=q[0]*v.k+v.x;o.y=q[1]*v.k+v.y;return o;}).filter(o=>o.x>0&&o.y>0&&o.x<W&&o.y<H);
+  const L=[...pts.values()].sort((a,b)=>a.dist-b.dist).map(o=>{[o.x,o.y]=scr(o.p.ll[0],o.p.ll[1]);return o;}).filter(o=>o.x>0&&o.y>0&&o.x<W&&o.y<H);
   L.forEach(o=>boxes.push([o.x-6,o.y-9,12]));
   L.forEach(({s,e,x,y})=>{
     const m=el('g',{class:'mk',transform:`translate(${x} ${y})`,tabindex:0,role:'button','aria-label':tx(e.t)},g);
@@ -322,13 +326,13 @@ function drawMarks(){
     for(const bx of [x+9,x-9-w]){if(bx<0||bx+w>W||boxes.some(b=>bx<b[0]+b[2]&&bx+w>b[0]&&y-9<b[1]+18&&y+9>b[1]))continue;boxes.push([bx,y-9,w]);el('text',{x:bx,y:y+4,class:'lbl'},g).textContent=txt;break;}
   });
   /* names of the holders, biggest first, where there is room */
-  [...HOLD.values()].sort((a,b)=>b.size-a.size).forEach(h=>{const q=P(h.at[1],lon(h.at[0])),x=q[0]*v.k+v.x,y=q[1]*v.k+v.y,txt=tx(h.n);
+  [...HOLD.values()].sort((a,b)=>b.size-a.size).forEach(h=>{const [x,y]=scr(h.at[1],h.at[0]),txt=tx(h.n);
     const w=[...txt].reduce((n,ch)=>n+(ch.charCodeAt(0)>255?13:6.8),0)+6,bx=x-w/2;
     if(Math.sqrt(h.size)*10*v.k<w*.6||bx<0||bx+w>W||y<12||y>H-6||boxes.some(b=>bx<b[0]+b[2]&&bx+w>b[0]&&y-9<b[1]+18&&y+9>b[1]))return;
     boxes.push([bx,y-9,w]);el('text',{x,y:y+4,class:'lbl region-name','text-anchor':'middle',fill:h.c},g).textContent=txt;});
   if(!terr)return;
   /* capitals: a star, and the name where there is room */
-  caps().forEach(c=>{const q=P(c.ll[0],lon(c.ll[1])),x=q[0]*v.k+v.x,y=q[1]*v.k+v.y;if(x<4||y<4||x>W-4||y>H-4)return;
+  caps().forEach(c=>{const [x,y]=scr(c.ll[0],c.ll[1]);if(x<4||y<4||x>W-4||y>H-4)return;
     if(c.size&&Math.sqrt(c.size)*10*v.k<16)return; // too small a country at this zoom
     const m=C.star(el,g,x,y,c.c);el('title',{},m).textContent=`${tx(c.n)} · ${tx(c.of)} · ${t().cap}`;
     const txt=tx(c.n),w=[...txt].reduce((n,ch)=>n+(ch.charCodeAt(0)>255?11.5:6),0)+4;
@@ -346,7 +350,7 @@ let CAPS={};
 /* The powers on screen, largest first, in the legend; follows the map as it moves. */
 let hs=null;
 function drawnHolders(){clearTimeout(hs);hs=setTimeout(()=>{const box=$('#wwho');if(!box||!terr)return;
-  const on=(lo,la)=>{const q=P(la,lon(lo)),x=q[0]*v.k+v.x,y=q[1]*v.k+v.y;return x>0&&y>0&&x<W&&y<H;};
+  const on=(lo,la)=>{const [x,y]=scr(la,lo);return x>0&&y>0&&x<W&&y<H;};
   const l=[...HOLD.values()].filter(h=>h.at&&(on(h.at[0],h.at[1])||h.cells.some(z=>{const a=z.split(',');return on(+a[0],+a[1]);}))).sort((a,b)=>b.size-a.size);
   box.innerHTML=l.length?`<b>${t().who(l.length)}</b><div class="row">${l.map(h=>`<span><i style="--c:${esc(h.c)}"></i>${esc(tx(h.n))}</span>`).join('')}</div>`:'';},160);}
 /* Countries (groups) whose stories are listed one by one; the others are folded into a single line. Remembered in localStorage 'atlas-world-open'. */

@@ -14,7 +14,7 @@
   S.apply(); q.addEventListener('change',S.apply); new MutationObserver(S.apply).observe(d,{attributes:true,attributeFilter:['data-theme']});
 })();
 </script>
-<meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia, Southeast Asia, South Asia, Africa and the Americas. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
+<meta name="claude:search" content="Interactive historical atlas in Traditional Chinese and English. Stories are grouped into Europe, the Middle East and Mesopotamia, Asia, Southeast Asia, South Asia, Africa, the Americas and Oceania. Pick one, such as the Three Kingdoms, Sengoku Japan or the Trojan War, and step through its events on a map with territories, campaign routes, people, sources and what famous works say, or open the world chronicle to compare all stories in the same year on one world map. A history map, timeline and war atlas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
@@ -294,6 +294,11 @@ window.ATLAS_REGIONS=[
     {id:'north', label:{en:'North America',zh:'北美'}},
     {id:'central', label:{en:'Mexico & Central America',zh:'墨西哥與中美洲'}},
     {id:'south', label:{en:'South America',zh:'南美'}}
+  ]},
+  {id:'oceania', view:[-48,24,110,232], label:{en:'Oceania',zh:'大洋洲'}, countries:[
+    {id:'aus', label:{en:'Australia',zh:'澳洲'}},
+    {id:'nz', label:{en:'New Zealand',zh:'紐西蘭'}},
+    {id:'islands', label:{en:'Pacific Islands',zh:'太平洋島國'}}
   ]}
 ];
 /* Registry of stories. Add a line here plus a data file to publish a new atlas.
@@ -363,6 +368,11 @@ window.ATLASES=[
   {id:'indonesia', region:'seasia', country:'islands', from:1512, label:{en:'Indonesia',zh:'印尼'}, data:'data/indonesia.js', geo:'geo/seasia.js', regions:'geo/regions-indonesia.js'},
   {id:'malaya', region:'seasia', country:'islands', from:1786, label:{en:'Malaya & Singapore',zh:'馬來亞與新加坡'}, data:'data/malaya.js', geo:'geo/malaya.js', regions:'geo/regions-malaya.js'},
   {id:'vietnam', region:'seasia', country:'mainland', from:1802, label:{en:'Vietnam & Indochina',zh:'越南與印度支那（法國殖民到越戰）'}, data:'data/vietnam.js', geo:'geo/indochina.js', regions:'geo/regions-vietnam.js'},
+  {id:'ausold', region:'oceania', country:'aus', from:-4600, label:{en:'Australia to 1901',zh:'澳洲：原住民到聯邦'}, data:'data/ausold.js', geo:'geo/australia.js', regions:'geo/regions-ausold.js'},
+  {id:'ausmod', region:'oceania', country:'aus', from:1901, label:{en:'Australia since 1901',zh:'澳洲：1901 到今天'}, data:'data/ausmod.js', geo:'geo/australia.js', regions:'geo/regions-ausmod.js'},
+  {id:'nzstory', region:'oceania', country:'nz', from:1300, label:{en:'New Zealand',zh:'紐西蘭'}, data:'data/nzstory.js', geo:'geo/newzealand.js', regions:'geo/regions-nzstory.js'},
+  {id:'voyagers', region:'oceania', country:'islands', from:-4900, label:{en:'Pacific Voyagers',zh:'太平洋航海者'}, data:'data/voyagers.js', geo:'geo/oceania.js', regions:'geo/regions-voyagers.js'},
+  {id:'pacific', region:'oceania', country:'islands', from:1842, label:{en:'Pacific Islands',zh:'太平洋島國'}, data:'data/pacific.js', geo:'geo/oceania.js', regions:'geo/regions-pacific.js'},
   {id:'odyssey', region:'europe', from:-1194, label:{en:'Trojan War & Odyssey',zh:'特洛伊戰爭與奧德賽'}, data:'data/odyssey.js', geo:'geo/med.js', regions:'geo/regions-odyssey.js'},
   {id:'rome', region:'europe', from:-264, label:{en:'Rome: Punic Wars to 476',zh:'羅馬：布匿戰爭到帝國'}, data:'data/rome.js', geo:'geo/europe.js', regions:'geo/regions-rome.js'},
   {id:'vikings', region:'europe', from:793, label:{en:'The Vikings',zh:'維京時代'}, data:'data/vikings.js', geo:'geo/norse.js', regions:'geo/regions-vikings.js'},
