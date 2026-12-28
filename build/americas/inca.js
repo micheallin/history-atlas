@@ -10,7 +10,7 @@ F('canar','Cañari and northern chiefdoms','卡尼亞里與北方諸部','Northe
 F('mapu','Mapuche peoples','馬普切諸部','Mapuche','馬普切','#4a6a3a','馬');
 F('piz','Pizarro brothers (Spain)','皮薩羅兄弟（西班牙）','Pizarro','皮薩羅','#b5322b','皮');
 F('alm','Diego de Almagro and son (Spain)','阿爾馬格羅父子（西班牙）','Almagro','阿爾馬格羅','#d08a5a','格');
-F('crown','Viceroys of the Spanish Crown (Peru)','歷任總督（西班牙王室）','Spanish Crown','西班牙王室','#6e1f2a','王');
+F('crown','Viceroys of the Spanish Crown (Peru)','歷任總督（西班牙王室）','Spanish Crown','西班牙王室','#d08a2a','王');
 F('tupac','Túpac Amaru II','圖帕克‧阿馬魯二世','Túpac Amaru II','圖帕克二世','#1f8a8a','圖');
 F('rep','San Martín, Bolívar and the new republics','聖馬丁、玻利瓦爾與獨立各國','Republics','獨立各國','#3f7fb5','共');
 F('local','Independent local peoples','地方獨立族群','Local peoples','地方族群','#a59f94','地');

@@ -34,7 +34,7 @@ baekje #4f9a6a 百濟 | Baekje | 百濟
 silla #d1a622 新羅 | Silla | 新羅
 wa #b0506a 倭 | Yamato Japan | 倭國（日本）
 nanzhao #6d8f3a 南詔 | Nanzhao | 南詔
-abbasid #333 黑衣大食 | Abbasid Caliphate | 阿拔斯王朝（黑衣大食） | Abbasids | 大食
+abbasid #c0306a 黑衣大食 | Abbasid Caliphate | 阿拔斯王朝（黑衣大食） | Abbasids | 大食
 yan #7a2e1f 燕 | An Lushan and Shi Siming (Yan) | 安祿山、史思明（燕） | Yan rebels | 安史叛軍
 warlord #9a8f80 藩 | Autonomous military governors | 割據藩鎮 | Governors | 藩鎮
 huangchao #d1a01f 黃 | Huang Chao | 黃巢

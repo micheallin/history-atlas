@@ -17,7 +17,7 @@ const T={
   cap:'capital or seat of power',capLeg:'★ = capital or seat of power',realLeg:'Countries follow today’s real borders (Natural Earth); disputed ground is coloured by who holds it in the stories',who:n=>`On the map (${n})`,
   stLeg:'Whole country = no story for this year, today’s border',stTip:'today’s border, no story for this year',
   carryH:'Carried over, not recorded for this year',carry:'No data for these places in this year. The map keeps the last territory of an earlier story (pale, dashed); later changes are not recorded here yet: ',
-  earlyTip:'approximate, before the story begins',earlyLeg:'In the Americas, ground outside the stories changes colour when its first lasting town was founded or its treaty signed; the country around it often stayed independent longer',
+  earlyTip:'approximate, before the story begins',earlyLeg:'Before a story begins its ground is shown roughly: it changes colour in the year a town was founded, a treaty signed or a state began or ended, and distant parts often followed later or never',
   carryLeg:'Pale, dashed = last territory of an earlier story',carryTip:y=>`carried over from ${y}`,
   unrev:'Not yet reviewed by a person: ',noneH:'Looked for, no datable record',missH:'Not collected yet for this year',missP:'This atlas has nothing for these places in this year. It does not mean nothing happened.',
   src:'Source',annLoad:'Loading the year-by-year entries…',annals:'Year-by-year entries',minus:'One year earlier',plus:'One year later',sep:', '},
@@ -31,7 +31,7 @@ const T={
   cap:'首都或統治中心',capLeg:'★＝首都或統治中心',realLeg:'國家輪廓＝今日實際國界（Natural Earth）；爭議地區依故事裡的實際控制者上色',who:n=>`畫面上的勢力（${n}）`,
   stLeg:'整塊國家＝當年沒有故事，畫今日國界',stTip:'以今日國界示意，當年還沒有故事',
   carryH:'沿用前一段的版圖，不是當年的紀錄',carry:'這些故事已經結束，之後的資料還沒有收錄。地圖先畫它們最後的版圖（淡色虛線），其間的變化沒有反映：',
-  earlyTip:'故事開始之前的概略範圍',earlyLeg:'美洲還沒有故事的地方，換色年份取當地第一座長久城鎮建立或條約簽訂的那年；城鎮以外往往更晚才被控制',
+  earlyTip:'故事開始之前的概略範圍',earlyLeg:'故事開始以前的地方只畫概略範圍，換色年份取城鎮建立、條約簽訂或政權起訖的那年；偏遠地方往往更晚才被控制，或始終自主',
   carryLeg:'淡色虛線＝沿用前段故事的版圖',carryTip:y=>`沿用${y}的版圖`,
   unrev:'內容尚未經人工審閱：',noneH:'查過，無可考紀錄',missH:'這一年尚未收錄',missP:'本圖還沒有這些地區當年的資料，不代表當時沒有事情發生。',
   src:'出處',annLoad:'逐年條目載入中…',annals:'逐年條目',minus:'前一年',plus:'後一年',sep:'、'}
