@@ -139,6 +139,7 @@ window.CITIES={
 "philadelphia":[39.95,-75.17,"Philadelphia","費城"],
 "washington":[38.9,-77.04,"Washington, D.C.","華盛頓"],
 "austin":[30.27,-97.74,"Austin","奧斯汀"],
+"stjohnsnf":[47.56,-52.71,"St. John’s","聖約翰斯"],
 "ottawa":[45.42,-75.7,"Ottawa","渥太華"],
 "london":[51.51,-0.13,"London","倫敦"],
 "paris":[48.86,2.35,"Paris","巴黎"],
@@ -625,6 +626,7 @@ window.CITIES={
 "persepolis":[29.93,52.89,"Persepolis","波斯波利斯"]
 };
 window.CAPITALS={
+"canada":[["fr","quebec",1608,1760,"qc_s"],["nf","stjohnsnf",1855,1949,"nfl"],["ca","ottawa",1867,2026,"on_s"]],
 "egypt":[["egy","memphis",-3100,-2181,"mem"],["egy","thebeseg",-2055,-1650,"upp"],["egy","thebeseg",-1550,-1347,"upp"],["egy","amarna",-1346,-1333,"mid"],["egy","memphis",-1332,-1280,"mem"],["egy","piram",-1279,-1077,"delta"],["egy","memphis",-664,-525,"mem"],["the","thebeseg",-2130,-1069,"upp"],["hyk","avaris",-1650,-1550,"delta"],["nub","kerma",-2500,-1500,"unub"],["nub","napata",-750,-591,"unub"]],
 "egypt2":[["pto","alex",-305,-30,"delta"],["sel","antioch",-240,-64,"syr"],["cal","fustat",641,868,"mem"],["fat","cairo",973,1171,"mem"],["ayy","cairo",1171,1517,"mem"],["mam","cairo",1171,1517,"mem"],["ali","cairo",1805,1952,"mem"],["egy","cairo",1922,2026,"mem"],["isr","jerusalemd",1950,2026,"pal"],["pso","gaza",2007,2026,"gaz"]],
 "carthage":[["ber","cirta",-203,-46,"constr"],["car","carthage",-800,-146,"tunr"],["gre","syracuse",-733,-212,"sice"],["van","carthage",439,534,"tunr"],["vis","toledo",567,711,"spr"],["idr","fes",808,974,"mor"],["agh","kairouan",800,909,"tunr"],["alm","marrakesh",1070,1147,"mors"],["amd","marrakesh",1147,1269,"mors"],["mrn","fes",1248,1465,"mor"],["zay","tlemcen",1235,1554,"algw"],["haf","tunis",1229,1574,"tunr"],["saa","marrakesh",1554,1659,"mors"],["ala","meknes",1672,1727,"mor"],["ala","fes",1728,1911,"mor"],["dey","algiers",1516,1830,"algw"],["tun","tunis",1705,2026,"tunr"],["kar","tripoli",1711,2026,"tripr"]],
