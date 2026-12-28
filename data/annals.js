@@ -39,6 +39,9 @@ window.ANNALS_FILES=[
   {src:'data/annals-asia-korea-4.js', group:'asia/korea', y:1946, y2:2026},
   {src:'data/annals-asia-taiwan.js', group:'asia/taiwan'},
   {src:'data/annals-asia-taiwan-2.js', group:'asia/taiwan', y:1946, y2:2026},
+  {src:'data/annals-southasia-2.js', group:'southasia', y:-599, y2:1000},
+  {src:'data/annals-southasia.js', group:'southasia', y:1001, y2:1745},
+  {src:'data/annals-southasia-3.js', group:'southasia', y:1746, y2:2026},
   {src:'data/annals-americas-north.js', group:'americas/north'},
   {src:'data/annals-americas-central.js', group:'americas/central'},
   {src:'data/annals-americas-south.js', group:'americas/south'}
