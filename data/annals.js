@@ -47,5 +47,10 @@ window.ANNALS_FILES=[
   {src:'data/annals-americas-central.js', group:'americas/central'},
   {src:'data/annals-americas-central-2.js', group:'americas/central', y:1946, y2:2026},
   {src:'data/annals-americas-south.js', group:'americas/south'},
-  {src:'data/annals-americas-south-2.js', group:'americas/south', y:1946, y2:2026}
+  {src:'data/annals-americas-south-2.js', group:'americas/south', y:1946, y2:2026},
+  {src:'data/annals-africa-north.js', group:'africa/north', y:610, y2:2026},
+  {src:'data/annals-africa-nile.js', group:'africa/nile', y:615, y2:2026},
+  {src:'data/annals-africa-west.js', group:'africa/west', y:1441, y2:2026},
+  {src:'data/annals-africa-central.js', group:'africa/central', y:1491, y2:2026},
+  {src:'data/annals-africa-south.js', group:'africa/south', y:1497, y2:2026}
 ];

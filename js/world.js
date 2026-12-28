@@ -404,7 +404,7 @@ function panel(){
     return `<div class="an${hit===e?' hit':''}"><b>${esc(tx(e.t))}</b>${more?` <span class="muted small">${esc(more)}</span>`:''}<p>${esc(tx(e.d))}</p><span class="small">${e.links.map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n?tx(x.n):t().src)}</a>`).join(' · ')}</span></div>`;};
   const none=[],miss=[],pending=AF.some(x=>x.state==='loading');
   shownGroups().forEach(g=>{const own=f.filter(x=>x.s.id&&x.s.group===g.key),an=annalsAt(g.key);
-    if(!an.length&&!own.some(x=>x.l.some(exact))){const n=noneAt(g.key);if(n)none.push([g,n]);else if(!AF.some(x=>x.group===g.key&&x.state==='loading'))miss.push(g);}
+    if(!an.length&&!own.some(x=>x.l.some(exact))){const n=noneAt(g.key);if(n)none.push([g,n]);else if(!/\/whole$/.test(g.key)&&!AF.some(x=>x.group===g.key&&x.state==='loading'))miss.push(g);}
     if(!an.length&&!own.length)return;
     h+=`<h3 class="gh">${esc(groupName(g.key))}</h3>`+an.map(entry).join('');own.forEach(evs);});
   if(!scope)f.filter(x=>!GROUPS.some(g=>x.s.group===g.key)).forEach(evs);
