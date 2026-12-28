@@ -43,6 +43,9 @@ window.ANNALS_FILES=[
   {src:'data/annals-southasia.js', group:'southasia', y:1001, y2:1745},
   {src:'data/annals-southasia-3.js', group:'southasia', y:1746, y2:2026},
   {src:'data/annals-americas-north.js', group:'americas/north'},
+  {src:'data/annals-americas-north-2.js', group:'americas/north', y:1946, y2:2026},
   {src:'data/annals-americas-central.js', group:'americas/central'},
-  {src:'data/annals-americas-south.js', group:'americas/south'}
+  {src:'data/annals-americas-central-2.js', group:'americas/central', y:1946, y2:2026},
+  {src:'data/annals-americas-south.js', group:'americas/south'},
+  {src:'data/annals-americas-south-2.js', group:'americas/south', y:1946, y2:2026}
 ];
