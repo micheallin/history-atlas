@@ -1,0 +1,241 @@
+1623|A coup puts King Injo on the throne. Officials ask to extend the uniform land tax (daedong).|仁祖即位。朝臣請設宣惠廳推行大同法。|卽位于慶運宮&行大同法|Q:KB
+1624|Yi Gwal rebels.|李适叛亂。|平安兵使李适|Q:KB
+1625|Officials discuss which law codes to apply.|承旨徐景雨談論照律用法。|大明律|Q:KB
+1626|The mountain fortress of Namhansanseong is built.|修築南漢山城。|城。南漢|Q:KB
+1627|The Later Jin invade Joseon. Soldier farms are opened in the northwest.|後金入侵朝鮮。朝廷在麟山等地廣開屯田。|廣開屯田&&x|Q:KB&&en:Timeline of Korean history
+1628|Yu Hyorip is executed for plotting revolt.|柳孝立等謀逆伏誅。|柳孝立|Q:KB
+1629|A cup is spilled at a royal ancestral rite; the king spares the official.|仁祖親祭時執事失手翻杯，司憲府擬律。|親禴|Q:KB
+1630|Descendants of the wartime minister Yi Hangbok are given posts.|錄用壬辰功臣李恒福的後代。|李恒福|Q:KB
+1631|Jeong Duwon brings a Western cannon, telescope and clock from China.|鄭斗源自北京帶回西洋火砲、千里鏡、自鳴鐘。|西洋火砲|Q:KB
+1632|The queen dowager Inmok dies and is buried.|葬仁穆王后。|葬仁穆|Q:KB
+1633|The king urges governors to spare the people.|仁祖諭諸道觀察使安民。|安民之策|Q:KB
+1634|A land survey is made.|秋八月進行量田。|量田|Q:KB
+1635|King Seongjong is given a permanent shrine.|成宗升為永世不遷的世室。|成宗大王于世室|Q:KB
+1636|The spring land levy in Gyeonggi is cut. The Qing invade and make Joseon a tributary.|免除京畿春季大同米。清軍入侵，朝鮮戰敗稱臣。|大同米&&x|Q:KB&&en:Timeline of Korean history
+1637|The king returns from the siege at Namhansanseong.|仁祖從南漢山城回到京城。|上至自南漢山城|Q:KB
+1638|General Im Gyeongeop is received by the king before returning to Uiju.|仁祖召見義州府尹林慶業。|林慶業|Q:KB
+1639|A famine-relief handbook is distributed.|頒布《救荒撮要》。|頒救荒撮要|Q:KB
+1640|A royal descendant wrongly enrolled for low service is freed.|懷安大君後裔被誤派賤役，朝廷糾正。|懷安大君|Q:KB
+1641|The deposed king Gwanghaegun dies on Jeju.|廢主光海君在濟州去世。|光海|Q:KB
+1642|Japan builds a shrine beside the Tokugawa tomb at Nikko and asks Joseon for royal calligraphy.|日本在日光山家康廟旁新建社堂，向朝鮮求御筆。|日光山|Q:KB
+1643|An embassy returns from Japan.|通信使尹順之等自日本返國。|通信使尹順之|Q:KB
+1644|Sim Giwon's plot is crushed.|沈器遠謀反事敗。|沈器遠|Q:KB
+1645|Prince Bongnim becomes crown prince after his brother Sohyeon dies.|昭顯世子去世後，冊立鳳林大君為世子。|冊鳳林大君|Q:KB
+1646|Rebels under Yu Tak are executed in Chungcheong.|湖西柳濯等謀反伏誅。|柳濯|Q:KB
+1647|Great floods in Gyeonggi and Gangwon.|京畿、江原道大水。|大水|Q:KB
+1648|Official salaries are cut after a bad harvest.|因歉收減少百官祿米。|百官夏等祿|Q:KB
+1649|King Injo dies; Hyojong succeeds.|仁祖去世，孝宗即位。|上昇遐|Q:KB
+1650|Famine in the north. Water-wheels are to be made and spread.|北道饑荒。推廣水車。|北道饑&莫如水車|Q:KB
+1651|The daedong tax starts in Chungcheong. Kim Jajeom is executed for treason.|忠清道實行大同法。金自點伏誅。|始行湖西大同法&金自點|Q:KB
+1652|Settlers are recruited to farm Deokmul island.|在德勿島募民設屯。|德勿島|Q:KB
+1653|Joseon adopts the calendar of Adam Schall. The shipwrecked Dutchman Hamel is held on Jeju.|採用湯若望的西洋曆法。荷蘭人哈梅爾漂流到濟州被扣留。|始行西洋曆法&&x|Q:KB&&en:Timeline of Korean history
+1654|Five garrison commanders are posted to the south.|在三南設置五營將。|置五營將|Q:KB
+1655|Coins named Sangpyeong tongbo are cast.|鑄造「常平通寶」錢。|常平通寶|Q:KB
+1656|The northern district of Samsu is given walls.|修築咸鏡道三水郡城。|三水|Q:KB
+1657|The king has an armillary sphere made.|孝宗命造璿璣玉衡（天文儀器）。|造璿璣玉衡|Q:KB
+1658|Rules for the daedong tax in Jeolla are drawn up.|議定湖南大同法節目。|湖南大同|Q:KB
+1659|King Hyojong dies. Mourning rules are debated.|孝宗去世，朝臣為喪服問題議論。|上昇遐|Q:KB
+1660|The daedong tax starts in Jeolla's upland districts.|全南道山郡實行大同法。|行大同法於全南|Q:KB
+1661|The palace stops picking maids from good families in the capital.|廢除選良家女為宮中侍女的舊例。|侍女選都中良家子|Q:KB
+1662|Drought: the king reviews prisoners and cuts his table.|顯宗因旱審理冤獄、減膳。|審理寃獄|Q:KB
+1663|The daedong tax is extended across southern Jeolla.|全南道實行大同法。|行大同法於全南道|Q:KB
+1664|A comet appears. Cotton is to be tried in the far north.|彗星出現。咸鏡道試種木棉。|彗星見&請得木綿種|Q:KB
+1665|The king visits the Onyang hot springs.|顯宗到溫陽溫泉。|溫陽之溫泉|Q:KB
+1666|Hamel and some of his crew escape to Japan. Taxes on beans and rice are cut.|哈梅爾等人逃往日本。朝廷減收豆米稅。|稅豆减半&&x|Q:KB&&en:Timeline of Korean history
+1667|Grain is moved to feed the hungry in the east.|移京倉豆米賑濟關東饑民。|賑關東饑|Q:KB
+1668|New bronze type is cast for government printing.|以銅鐵鑄造校書館活字。|校書館活字|Q:KB
+1669|A clock-driven armillary sphere by Song Iyeong is noted.|顯宗命修渾天儀，並觀看宋以穎所造自鳴鐘。|自鳴鐘|Q:KB
+1670|The king gives his own cloth for famine relief.|顯宗撥內需司布匹補賑災之用。|補賑資|Q:KB
+1671|Famine on Jeju; horse tribute is delayed.|濟州饑荒嚴重，暫緩貢馬。|濟州貢馬|Q:KB
+1672|The spring tax is cut in three provinces.|減免京畿、忠清、全羅三道春稅。|三道春收|Q:KB
+1673|King Hyojong's tomb is moved.|遷葬孝宗寧陵。|寧陵|Q:KB
+1674|The queen dowager Inseon dies.|仁宣大妃去世。|仁宣大妃昇遐|Q:KB
+1675|Long drought: the king appeals to his ministers.|久旱，肅宗下教表達憂心。|時久旱|Q:KB
+1676|A lecturer asks to suspend the paper identity tags.|睦昌明請暫停紙牌制度。|紙牌之弊|Q:KB
+1677|The king links disasters to misrule by local officials.|肅宗認為天災源於守令失職。|天之示警|Q:KB
+1678|Officials are sent out because of drought.|因旱災派遣重臣分赴各地。|旱灾分遣重臣|Q:KB
+1679|The king discusses Han history and royal thrift with his lecturers.|肅宗與講官論蕭何治未央宮。|未央宮|Q:KB
+1680|Defences are planned for Hwanghae passes and Nyeongbyeon.|訂定黃海道嶺隘防守與寧邊城儲糧辦法。|嶺隘防守|Q:KB
+1681|Yi I and Seong Hon are enshrined in the Confucian temple.|李珥、成渾從祀文廟。|從祀|Q:KB
+1682|Two forts merge and move to Geukseong.|兩鎮合併，移置棘城。|移置棘城|Q:KB
+1683|Nam Guman proposes to reopen the four abandoned districts of the north.|南九萬請在廢四郡設鎮。|廢四郡|Q:KB
+1684|Musan is made a district.|新設茂山府。|新設茂山府|Q:KB
+1685|Drought: twenty-five palace women are released.|因旱災放出宮女二十五人。|放出宮女二十五人|Q:KB
+1686|Plans are made for palace banquets.|禮曹稟定兩宮進宴。|兩宮進宴|Q:KB
+1687|Beans from Ganghwa go to Jeolla for famine relief.|撥江都大豆九千石到湖南賑災。|湖南補賑|Q:KB
+1688|The king hears a proposal to honour troops who died in 1636.|金壽興建議祭祀丙子之亂戰死的勤王兵。|丙子之亂|Q:KB
+1689|Newly farmed land is to be taxed only when tilled.|申明續田耕作才課稅的辦法。|隨起隨稅|Q:KB
+1690|Defence duties around Gwangju and Namhansanseong are rearranged.|備邊司調整廣州府（南漢山城）軍務。|廣州府|Q:KB
+1691|The king honours the graves of the Six Martyred Ministers.|肅宗經露梁津，見成三問等六臣墓。|成三問等六臣|Q:KB
+1692|The king issues a spring edict to all officials.|肅宗立春下教勉勵百官。|陰盡北陸|Q:KB
+1693|Scholars of Yangju ask for lasting tax relief.|楊州儒生請永減田稅。|李齊華|Q:KB
+1694|Queen Inhyeon is restored.|仁顯王后復位。|中壼復位|Q:KB
+1695|The king, moved by famine, writes on thrift and rule.|肅宗談讀史心得，並憂心連年賑災。|連年設賑|Q:KB
+1696|Relief kitchens feed the starving.|設粥所救濟饑民。|設粥所|Q:KB
+1697|The new governor of Gangwon is told to feed the people first.|江原監司兪得一赴任，肅宗囑以賑政。|兪得一|Q:KB
+1698|King Danjong's royal title is restored.|恢復端宗的王號。|端宗大王|Q:KB
+1699|Famine and epidemics continue.|饑饉與疫病持續。|飢饉癘疫|Q:KB
+1700|Rules for granting degrees by favour are tightened.|肅宗限制儒生賜第。|儒生賜第|Q:KB
+1701|Queen Inhyeon dies.|仁顯王后去世。|中宮殿昇遐|Q:KB
+1702|Yi Junmyeong brings back a map of Ulleungdo.|李浚明自鬱陵島返回，獻地圖。|欝陵島|Q:KB
+1703|The king calls the military cloth tax the people's worst burden.|肅宗指出良役是百姓最大的負擔。|無如良役|Q:KB
+1704|Bribe-taking by army clerks is banned.|嚴禁軍門與京司書吏受賄。|受賂之弊|Q:KB
+1705|Years of famine: the king orders relief.|連年饑荒，肅宗下令安撫百姓。|比歲荐饑|Q:KB
+1706|The king sends a New Year message to governors.|肅宗歲初諭監司留守。|臘盡春生|Q:KB
+1707|The king falls ill.|肅宗患病。|猝然寒戰|Q:KB
+1708|Severe drought: rites are held for the war dead.|大旱，祭祀各地戰亡人。|亢旱愈酷|Q:KB
+1709|Yun Jeung declines office again and again.|尹拯一再辭右議政。|尹拯|Q:KB
+1710|The king promotes farming in his New Year edict.|肅宗歲初勸農。|農爲天下之大本|Q:KB
+1711|The king, though ill, calls farming the root of the state.|肅宗病中仍強調農為大本。|農者。天下之大本|Q:KB
+1712|The king complains that magistrates treat farm edicts as empty form.|肅宗批評守令把勸農教視為具文。|視之文具|Q:KB
+1713|A title of honour is discussed for the king.|大臣會議為肅宗上尊號。|議定尊號|Q:KB
+1714|The sick king prays for rain at night.|肅宗病中親自焚香祈雨。|躬自焚香|Q:KB
+1715|The king orders help with seed for stricken areas.|肅宗下令優先協助受災地區勸農。|被灾|Q:KB
+1716|Relief is ordered for the worst-hit districts.|命災荒嚴重地區設賑。|灾荒尤甚處|Q:KB
+1717|The king goes to hot springs. The crown prince starts to act as regent.|肅宗赴溫泉療養。命世子聽政。|今玆溫泉&使世子聽政|Q:KB
+1718|The crown prince urges farming in his father's name.|世子下令重申重農之意。|憂民重農|Q:KB
+1719|The king holds a feast for elder statesmen.|肅宗在景賢堂宴請耆老大臣。|耆老諸臣宴|Q:KB
+1720|King Sukjong dies.|肅宗去世。|上昇遐|Q:KB
+1721|Prince Yeoning (later King Yeongjo) is named heir.|冊封延礽君（後來的英祖）為王世弟。|冊延礽君|Q:KB
+1722|Regional camp commands are reorganised.|整編地方營將與防營。|陸軍防營|Q:KB
+1723|A Western alarm clock and pump are copied.|仿製西洋問辰鐘與水銃。|問辰鐘|Q:KB
+1724|King Gyeongjong dies; Yeongjo succeeds.|景宗去世，英祖即位。|上昇遐|Q:KB
+1725|Knee-crushing torture is abolished.|廢除壓膝刑。|壓膝刑|Q:KB
+1726|King Yeongjo recalls a picture of famine victims and warns officials.|英祖談飢民圖，告誡官吏。|飢民圖|Q:KB
+1727|Seditious posters appear in Jeonju.|全州出現謀逆掛書。|掛書於全州|Q:KB
+1728|Yi Injwa's rebellion is crushed.|李麟佐叛亂被平定。|李麟佐|Q:KB
+1729|The king spares relatives of rebels who took no part.|英祖命未參與起兵的叛逆家屬不連坐。|妻妾兄弟|Q:KB
+1730|Epidemic: rites are held and exiles freed.|疫病盛行，行厲祭並釋放流配者。|疹疫熾盛|Q:KB
+1731|A law gives freedom to children of free mothers.|恢復奴婢從母為良的辦法。|從良|Q:KB
+1732|Great famine in five provinces.|五道大饑。|五道大饑|Q:KB
+1733|The king attends lectures at the national academy.|英祖到明倫堂聽講《周禮》《近思錄》。|視學御明倫堂|Q:KB
+1734|Commissioners are named to reform the military cloth tax.|設諸道勾管堂上，處理良役改革。|勾管堂上|Q:KB
+1735|Inspectors are sent to every province.|分遣御史廉訪諸道。|分遣御史|Q:KB
+1736|Anui and Geochang, abolished after the 1728 revolt, become districts again.|恢復因戊申亂被廢的安陰、居昌。|安陰居昌|Q:KB
+1737|The king studies until dawn in the summer heat.|英祖暑天仍講學到四更。|講學不輟|Q:KB
+1738|White clothing is banned again.|重申禁穿白衣。|白衣之禁|Q:KB
+1739|King Yeongjo ploughs the royal field for the first time.|英祖首次親耕籍田。|始親耕耤田|Q:KB
+1740|The year's land tax is cut. Water-wheels are made.|減免當年田稅。命作水車。|减今年田稅&命作水車|Q:KB
+1741|Famine in the east.|關東饑荒，派御史洪象漢賑濟。|關東饑|Q:KB
+1742|King Sejo's illustrated tactics are printed.|刊印世祖所撰《兵將圖說》。|兵將圖說|Q:KB
+1743|The outer wall of Ganghwa is rebuilt in brick. The royal archery rite is held.|以磚修築江都外城。舉行大射禮。|甓築江都外城&大射禮|Q:KB
+1744|The Sok daejeon (Continued Code) is completed.|《續大典》完成。|續大典成|Q:KB
+1745|Judges are sent to all provinces to clear prisons.|分遣審理使到八道清理獄囚。|審理使|Q:KB
+1746|Patterned silk is banned.|禁用紋緞。|禁紋緞|Q:KB
+1747|The classic of government Zhengjing is printed.|刊印《政經》。|刊政經|Q:KB
+1748|The king urges farming in every province.|英祖下綸音勸農。|飭勸農|Q:KB
+1749|A Ming book of moral pictures is reprinted.|刊行明代焦竑《養正圖解》。|養正圖解|Q:KB
+1750|The Equal Service Law halves the military cloth tax.|實行均役法。|行均役法|Q:KB
+1751|Famine in the north; 20,000 seok of grain are sent.|北路饑荒，撥嶺南米豆二萬石賑濟。|北路饑|Q:KB
+1752|New honorific titles are given to the royal family.|為大妃、英祖與王妃加上尊號。|加上大王大妃尊號|Q:KB
+1753|The Equal Service office joins the tax bureau.|均役廳併入宣惠廳。|均役廳屬之宣惠廳|Q:KB
+1754|Taxes are cut in Hamheung and Yeongheung, home of the dynasty.|減免王朝發祥地永興、咸興的田租。|感於豐沛|Q:KB
+1755|A wall poster in the south leads to a treason trial.|羅州客舍出現掛書，引發逆獄。|掛書于客舘|Q:KB
+1756|Song Siyeol and Song Jungil are enshrined in the Confucian temple.|宋時烈、宋浚吉從祀文廟。|文正公宋時烈|Q:KB
+1757|Queen Seo dies.|王妃徐氏去世。|王妃徐氏昇遐|Q:KB
+1758|Imported blue cloth is replaced by home-dyed cotton in the royal shrine.|太廟帳幔改用本國染青綿布。|綿布染靑|Q:KB
+1759|A new queen, Lady Kim, is installed.|冊立金氏為王妃。|冊金氏爲王妃|Q:KB
+1760|Seoul's main stream is dredged and an office set up for it.|疏濬都城開川，設濬川司。|設濬川司|Q:KB
+1761|The king tests his grandson (later Jeongjo) on the Analects.|英祖考問世孫讀《論語》。|世孫讀|Q:KB
+1762|Crown Prince Sado is put to death by his father's order. A famine handbook is reprinted.|思悼世子奉父命而死。印頒《救荒撮要》。|救荒撮要&&x|Q:KB&&en:Timeline of Korean history
+1763|Officials submit advice on open debate and relief.|副提學鄭存謙等上箚，請開言路、議賑濟。|開言路|Q:KB
+1764|A dead magistrate who lost his post for a blunt essay is restored.|追還因對策直言獲罪的李顯弼職牒。|李顯弼|Q:KB
+1765|The king and his grandson attend the rite for good harvests.|英祖率世孫迎祈穀祭香。|祈穀祭|Q:KB
+1766|The king recovers from illness and grants a pardon.|英祖病癒，頒赦。|平復告廟|Q:KB
+1767|Paektu Mountain is made a state sacrifice site.|將白頭山列入國家祀典。|白頭山|Q:KB
+1768|Ginseng tribute from the northwest is cut.|減江界蔘貢。|蔘貢之數|Q:KB
+1769|Debts owed to army funds in Pyeongan are cancelled.|免除關西監兵營債錢十餘萬兩。|監兵營子母錢|Q:KB
+1770|The encyclopedia Munheon bigo is finished. Rain gauges are sent out.|《文獻備考》完成。頒發測雨器。|文獻備考成&頒測雨器|Q:KB
+1771|The petition drum is restored.|重設申聞鼓。|命設申聞|Q:KB
+1772|The king meets students of the national academy.|英祖召見太學儒生。|大學儒生|Q:KB
+1773|The banks of Seoul's stream are lined with stone.|以石修築開川兩岸。|石築開川|Q:KB
+1774|Tribute from female public slaves is ended.|廢除婢貢。|革罷婢貢|Q:KB
+1775|The king's grandson takes over state business.|英祖命王世孫聽政。|聽政|Q:KB
+1776|King Yeongjo dies; Jeongjo succeeds and founds the Gyujanggak library.|英祖去世，正祖即位，設奎章閣。|上昇遐&奎章閣|Q:KB
+1777|The king scolds tutors who arrive late.|正祖責備經筵官遲到。|職在經幄|Q:KB
+1778|Rules fix the size of instruments of punishment.|頒布刑具規格，慎用刑罰。|治盜棍|Q:KB
+1779|King Yeongjo's writings are edited by the Gyujanggak.|奎章閣編校英祖御製。|編校英宗大王御製|Q:KB
+1780|Jeju sailors return after drifting abroad.|濟州子弟漂流外洋後生還。|漂泊異洋|Q:KB
+1781|Great rains. The king's portrait is hung in the Gyujanggak.|大雨成災。正祖御真奉安於奎章閣宙合樓。|大雨&宙合樓|Q:KB
+1782|The king dines with students at the national academy.|正祖到文廟行禮，與儒生同在食堂。|設食堂|Q:KB
+1783|A law protects abandoned children.|頒布《字恤典則》，收養棄兒。|字恤|Q:KB
+1784|Relief granaries for the east coast are put in order.|整頓德源等地交濟倉。|交濟倉|Q:KB
+1785|The Daejeon tongpyeon code is completed.|《大典通編》完成。|大典通編|Q:KB
+1786|The crown prince dies in an epidemic year.|王世子（文孝世子）去世，當年疫病盛行。|王世子。薨|Q:KB
+1787|Chestnut trees planted by a former queen are given a shrine.|順安縣為仁元王后手植栗木築壇。|手種栗木|Q:KB
+1788|Large wigs for women are banned.|禁止婦女加髢（大型假髮）。|加髢|Q:KB
+1789|The Taedong River floods Pyongyang.|大同江漲水，淹沒民房。|大同江水|Q:KB
+1790|The martial arts manual Muye dobo tongji is completed. The future King Sunjo is born.|《武藝圖譜通志》完成。元子（後來的純祖）誕生。|武藝圖譜&元子誕生|Q:KB
+1791|A minister attacks “perverse learning” as persecution of Catholics begins.|蔡濟恭上箚斥邪學，天主教徒開始遭迫害。|邪學&&x|Q:KB&&en:Timeline of Korean history
+1792|Minister Bak Jongak submits seven points.|右議政朴宗岳上疏陳七條。|朴宗岳|Q:KB
+1793|The king plans his new city of Hwaseong at Suwon.|正祖經營華城（水原）。|華城|Q:KB
+1794|The king inspects the site of Hwaseong's walls.|正祖察看華城城址。|華城城址|Q:KB
+1795|The king takes his mother to Hwaseong for a banquet.|正祖陪母親惠慶宮到華城進饌。|次華城行宮|Q:KB
+1796|New type is cast; the king reviews the history of Korean printing.|鑄造活字，正祖追述本國活字印書的歷史。|我東活字印書|Q:KB
+1797|The village wine rite is promoted.|推行鄉飲酒禮。|鄕飮|Q:KB
+1798|The king asks the country for farming books.|正祖下綸音勸農，徵求農書。|求農書|Q:KB
+1799|Army offices buy land as a burial ground for the poor.|禁衛、御營兩營購地供貧民安葬。|窮民。入葬|Q:KB
+1800|King Jeongjo dies; Sunjo succeeds.|正祖去世，純祖即位。|上昇遐|Q:KB
+1801|The registers of palace slaves are burned and the slaves freed.|廢除內寺奴婢，焚毀奴婢案。|奴婢案燒火|Q:KB
+1802|The Jangyongyeong royal guard is disbanded.|撤銷壯勇營。|罷壯勇營|Q:KB
+1803|A great fire in Pyongyang.|平壤民家失火。|平壤府民家失火|Q:KB
+1804|A New Year edict urges farming.|歲初頒勸農綸音。|勸農綸音|Q:KB
+1805|The dowager queen Jeongsun dies.|大王大妃金氏（貞純王后）去世。|大王大妃金氏昇遐|Q:KB
+1806|Lectures on the classics resume daily.|命每日舉行常參、經筵。|常參經筵|Q:KB
+1807|A comet is taken as a warning.|彗星出現，朝廷引為警戒。|彗星|Q:KB
+1808|The ban on buying books in Beijing is eased.|放寬燕京購書的禁令。|燕中購書|Q:KB
+1809|A crop failure leads to years of famine. Kim Byeongyeon submits eight points.|歉收引發連年饑荒。兵曹正郎金秉淵陳八條。|䟽陳八條&&x|Q:KB&&en:Timeline of Korean history
+1810|A strong earthquake hits the far northeast. The king orders fair famine lists.|咸鏡北部發生強震。純祖要求確實登記饑民。|外邑抄飢&&x|Q:KB&&en:Timeline of Korean history
+1811|Hong Gyeongnae rebels in Pyeongan. An embassy goes to Tsushima.|洪景來在平安道起兵。通信使赴對馬島。|洪景來&通信使金履喬|Q:KB
+1812|Government troops retake Jeongju and kill Hong Gyeongnae.|官軍攻破城池，洪景來中彈而死。|搜捕。洪景來|Q:KB
+1813|Rites are held for soldiers killed in the revolt.|祭祀前一年平亂戰死者。|死於王事|Q:KB
+1814|Drought: prisoners' cases are reviewed.|旱災，命審理京外獄囚。|審理京外獄囚|Q:KB
+1815|Refugees in the capital are fed and sent home.|都城流民發給乾糧，送回原籍。|流丐|Q:KB
+1816|Court mourning rites are debated.|禮曹討論國喪期間太廟祭禮用樂。|殯宮|Q:KB
+1817|The crown prince enters the national academy.|王世子行入學禮。|行入學禮|Q:KB
+1818|The tombs of Goryeo kings are to be protected.|命保護開城的高麗王陵。|麗王諸陵|Q:KB
+1819|The crown prince comes of age.|王世子行冠禮。|王世子冠禮|Q:KB
+1820|O Huisang advises on the crown prince's education.|吳煕常上疏論輔導世子。|吳煕常|Q:KB
+1821|Great floods.|大水成災。|大水|Q:KB
+1822|An epidemic spreads again in the capital.|都城疫病再度流行。|輪沴|Q:KB
+1823|Scholars petition to lift limits on sons of concubines.|六道儒生上疏，請放寬庶流任官限制。|庶流|Q:KB
+1824|Rules on posting army officers are adjusted.|調整虞候等武官的任用。|虞候|Q:KB
+1825|A brawl among guards is investigated.|武監與禁隸相鬥，下令查辦。|武監禁隷|Q:KB
+1826|An official is enshrined beside a Goryeo loyalist.|命曹漢英配享孤山書院。|曺漢英|Q:KB
+1827|Crown Prince Hyomyeong becomes regent.|孝明世子代理聽政。|王世子聽政|Q:KB
+1828|A banquet marks the queen's fortieth year.|王妃四旬，行進爵禮。|進爵禮|Q:KB
+1829|The crown prince offers a grand banquet to the king.|世子率百官進饌，行九爵之禮。|九爵之禮|Q:KB
+1830|Crown Prince Hyomyeong dies.|孝明世子去世。|王世子薨|Q:KB
+1831|Exam graduates over seventy get honorary posts.|新榜七十歲以上者授五衛將。|年過七十人|Q:KB
+1832|The powerful Kim Josun dies.|權臣金祖淳去世，追贈上相。|金祖淳|Q:KB
+1833|An altar honours those who died at Jinju in the Japanese war.|為壬辰戰爭晉州殉義者設壇。|晉州殉義人|Q:KB
+1834|King Sunjo dies; his grandson Heonjong succeeds.|純祖去世，孫憲宗即位。|昇遐于|Q:KB
+1835|Epidemic. Abuses by private academies are banned.|癘疫流行。禁止藉書院勒索百姓。|癘疫熾行&藉托書院|Q:KB
+1836|The writings of the last king are printed and stored.|刊印純祖御製，藏於奉謨堂等處。|文獻閣|Q:KB
+1837|Famine and epidemic in Gyeongsang.|嶺南饑荒與疫病。|嶺南饑癘|Q:KB
+1838|The Ministry of War reports on army cloth quotas.|兵曹啟陳軍制與收布定額。|權敦仁|Q:KB
+1839|A great persecution of Catholics; Western priests are executed.|大舉取締天主教，西洋人范世亨等被捕處死。|西洋人范世|Q:KB
+1840|Abuses in coastal taxes are to be checked.|整頓浦稅弊端。|浦稅|Q:KB
+1841|Waste land in the northeast is tax-free for three years.|永興、高原荒田免稅三年。|高原陳田|Q:KB
+1842|The king meets students for the spring roll examination.|憲宗在仁政殿行春到記。|春到記|Q:KB
+1843|Queen Kim dies.|王妃金氏（孝顯王后）去世。|中宮殿昇遐|Q:KB
+1844|Old grain debts at Mokcheon are spread over years.|木川縣積欠還穀分年繳納。|還逋六|Q:KB
+1845|A land survey is ordered for the three southern provinces.|飭令三南量田。|三南量田|Q:KB
+1846|Rules on mourning shoes and market tolls are revised.|改定喪服靴制，重申禁市場濫徵。|亂廛收稅|Q:KB
+1847|The queen dowager's fortieth year is celebrated.|慶賀王大妃四旬。|王大妃寶齡|Q:KB
+1848|The grand queen dowager's sixtieth year is celebrated.|慶賀大王大妃六旬。|大王大妃寶齡六旬|Q:KB
+1849|King Heonjong dies; Cheoljong, raised on Ganghwa, succeeds.|憲宗去世，哲宗即位。|昇遐于|Q:KB
+1850|A third of Yangju's grain debts is cancelled.|免除楊州積欠還穀三分之一。|還逋錢三分|Q:KB
+1851|A nun who slipped into the palace is punished.|尼姑夤緣出入宮禁，受懲處。|尼媼|Q:KB
+1852|Fire destroys over 600 houses in Hamheung.|咸興府失火，燒毀六百餘戶。|咸興府民家失火|Q:KB
+1853|New garrisons are set up in the northwest.|在寧邊、宣川設鎮。|寧邊府西城|Q:KB
+1854|The king worries about distress in Gyeongsang.|哲宗憂念嶺南民生。|嶺南民事|Q:KB
+1855|Altars of soil and grain are repaired nationwide.|命修築諸道社稷壇。|社稷壇|Q:KB
+1856|The king demands honest examinations.|哲宗嚴飭科舉選才。|選擧|Q:KB
+1857|The grand queen dowager Kim (Sunwon) dies.|大王大妃金氏（純元王后）去世。|大王大妃金氏昇遐|Q:KB
+1858|The government type foundry burns.|鑄字所失火。|鑄字所火|Q:KB
+1859|Unauthorised private academies are banned again.|重申禁止私設書院。|書院私設|Q:KB
+1860|The king warns the new governor of Hamgyeong about local officials.|哲宗囑咸鏡監司趙得林考核守令。|趙得林|Q:KB
+1861|A further title of honour is given to King Sunjo.|追上純祖尊號。|純祖大王尊號|Q:KB
+1862|Peasant risings break out at Jinju, Iksan and elsewhere.|晉州、益山等地爆發民亂。|晉州民&益山郡|Q:KB
+1863|King Gojong takes the throne, with his father the Daewongun as regent.|高宗即位，父親大院君攝政。|x|en:Timeline of Korean history

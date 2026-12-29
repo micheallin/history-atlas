@@ -13,7 +13,7 @@ dzungar #6d8f3a 準 | Galdan's house (Dzungar Khanate) | 噶爾丹家族（準�
 khalkha #5f9a8a | Khalkha Mongols | 喀爾喀蒙古 | Khalkha | 喀爾喀
 tibet #9c6b8f | Tibet | 西藏
 khoja #8a6a3a | Khoja lords of Altishahr | 南疆和卓
-russia #4a7a5a 俄 | Romanov house (Russia) | 羅曼諾夫王朝（俄國） | Russia | 俄國
+russia #4a7a5a 俄 | Romanov house (Russia) | 羅曼諾夫王朝（俄國） | Russia | 俄羅斯
 britain #b0402f 英 | Britain | 英國
 france #4f6fc0 法 | France | 法國
 whitelotus #8f8f8f | White Lotus rebels | 白蓮教軍

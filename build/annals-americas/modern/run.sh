@@ -1,0 +1,1 @@
+cd /tmp/w; for f in north central south; do echo "== $f"; python3 ann/src/chkann.py ann/new/$f.txt; python3 ann/new/num.py ann/new/$f.txt; cut -c1-4 ann/new/$f.txt|sort -u>/tmp/y; echo missing: $(seq 1946 2026|grep -vxFf /tmp/y); done

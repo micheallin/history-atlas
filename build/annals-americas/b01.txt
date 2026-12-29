@@ -1,0 +1,45 @@
+328|17.39,-89.63|Uaxactun, Guatemala|瓜地馬拉瓦哈克通|An early date at Uaxactun|瓦哈克通早期紀年|A stela carries a date in this year, thought to be the oldest Maya date when it was found.|石碑載有此年日期，發現時曾被視為最早的馬雅紀年。|Uaxactun
+359-07-23|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Yaxchilan’s first known king|亞斯奇蘭首位見載國王|The city’s recorded history opens with the crowning of Yopaat Bʼalam I, most likely on this day.|該城有紀錄的歷史始於約帕特‧巴拉姆一世登基，最可能就在此日。|Yaxchilan
+376|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|A skull with a date|刻有年代的頭骨|A carved peccary skull from Copán names a man performing a rite with a stela in this year.|科潘出土的西貒頭骨刻文，記載一人於此年以石碑行禮。|Copán
+396|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|A calendar period at Tikal|蒂卡爾曆法週期|King Yax Nuun Ayiin I sets up two stelae for the end of a 20-year period.|國王雅克斯‧努恩‧阿因一世立兩座石碑，慶祝二十年週期結束。|Tikal
+406|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Kʼukʼ Moʼ named at Tikal|蒂卡爾碑文提到庫克‧莫|A text at Tikal names Kʼukʼ Moʼ, 20 years before a man of that name founds the dynasty of Copán.|蒂卡爾碑文提到「庫克‧莫」；二十年後，同名者在科潘開創王朝。|Tikal
+431|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|First known king of Palenque|帕倫克首位見載國王|Kʼukʼ Bʼalam begins a reign of four years.|庫克‧巴拉姆即位，在位四年。|Palenque
+435|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Calakmul Stela 114|卡拉克穆爾 114 號石碑|One of the city’s early stelae is dated to this year.|該城早期石碑之一，年代為此年。|Calakmul
+437|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Copán’s two first kings|科潘最初兩位國王|A stone found deep under the Acropolis bears this date and names the founder and his heir.|衛城深處出土的石刻載有此年，並記下開國君主與繼承人之名。|Copán
+457-03-20|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Death of Siyaj Chan Kʼawiil II|西亞赫‧查恩‧卡維爾二世去世|The date painted on his tomb wall probably marks the king’s death or burial.|墓室牆上所繪日期，可能是國王去世或下葬之日。|Tikal
+468|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Tikal Stela 40|蒂卡爾 40 號石碑|The stela shows King Kan Chitam.|碑上刻有國王坎‧奇坦的肖像。|Tikal
+~478|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Bird Jaguar II takes a captive|鳥豹二世俘虜敵臣|The king of Yaxchilan captures a vassal of Piedras Negras about this time.|亞斯奇蘭國王約於此時俘虜彼德拉斯內格拉斯的屬臣。|Yaxchilan
+484|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Yajaw Teʼ Kʼinich I|雅豪‧特‧基尼奇一世|A new king takes the throne of Caracol.|卡拉科爾新王即位。|Caracol
+504|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Bʼalam Nehn of Copán|科潘王巴拉姆‧內恩|By one reading of Stela 15 he was ruling Copán by this year. Another study puts his accession in 524.|依 15 號石碑的一種解讀，他此年已在位；另一項研究把即位定在 524 年。|Copán https://www.famsi.org/research/copan/monuments/CopanMonumentManualPart1.pdf
+526-02-11|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Skull II of Yaxchilan|亞斯奇蘭王「顱二世」|Kʼinich Tatbʼu Skull II is enthroned.|基尼奇‧塔特布‧「顱二世」登基。|Yaxchilan
+554|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Caracol Stela 14|卡拉科爾 14 號石碑|Yajaw Teʼ Kʼinich II marks the end of a 20-year period with his first monument.|雅豪‧特‧基尼奇二世立下首座石碑，慶祝二十年週期結束。|Caracol
+559-07|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|A road paved at Naranjo|納蘭霍鋪路|Altar 2 records that King Ah Wosaaj had a road paved.|2 號祭壇記載國王阿‧沃薩赫鋪設道路。|Naranjo
+561|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Sky Witness makes a king|「天空見證者」扶立國王|The Snake king installs a ruler at Los Alacranes.|蛇王在洛斯阿拉克拉內斯扶立君主。|Calakmul
+571|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|A dated step at Copán|科潘的紀年石階|A worn stone step of the Rosalila temple carries this date.|羅薩利拉神廟一塊磨損的石階上辨讀出此年日期。|Copán
+578|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|New king of Copán|科潘新王加冕|The new king is crowned 24 days after the death of Moon Jaguar.|「月豹」去世二十四天後，新王加冕。|Copán
+579|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Uneh Chan, Snake king|蛇王烏內‧查恩|Uneh Chan takes the Snake throne and later attacks Palenque.|烏內‧查恩登上蛇王之位，日後攻打帕倫克。|Calakmul
+593|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Uneh Chan’s calendar rite|烏內‧查恩慶典|Stela 8 records the king’s celebration in this year. Caracol marks the same calendar period.|8 號石碑記載國王於此年慶祝；卡拉科爾也紀念同一曆法週期。|Calakmul
+~595|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Kʼinich Hix Chapat|基尼奇‧希什‧查帕特|He probably becomes king of Toniná in this year.|他可能於此年成為托尼納國王。|Toniná
+625-10-15|16.45,-90.27|Dos Pilas, Guatemala|瓜地馬拉多斯皮拉斯|Birth of Bʼalaj Chan Kʼawiil|巴拉赫‧查恩‧卡維爾出生|The prince who will found the kingdom of Dos Pilas and fight Tikal is born.|日後統治多斯皮拉斯並與蒂卡爾交戰的王子出生。|Dos_Pilas
+639|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Itzam Kʼan Ahk I|伊察姆‧坎‧阿克一世|The second of the great kings of Piedras Negras takes the throne.|彼德拉斯內格拉斯新王即位。|Piedras_Negras_(Maya_site)
+640|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Death of Lady Sak Kʼukʼ|薩克‧庫克夫人去世|The mother of Pakal dies, having slowly given up power to her son.|巴加爾之母去世，生前已逐步將權力交給兒子。|Kʼinich_Janaabʼ_Pakal
+~647|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|A lord of Hix Witz taken|希什維茨領主被俘|Bird Jaguar III captures the lord in 646 or 647.|鳥豹三世於 646 或 647 年俘虜該領主。|Yaxchilan
+659|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Six prisoners of Palenque|帕倫克俘虜六人|Pakal captures six prisoners, one of them from Pipaʼ.|巴加爾俘虜六人，其中一人來自皮帕。|Kʼinich_Janaabʼ_Pakal
+689|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|A captive at Yaxchilan|亞斯奇蘭俘虜敵人|Itzamnaaj Bʼalam II captures Aj Sak Ichiy Pat early in his reign.|伊察姆納‧巴拉姆二世在位初期俘虜阿赫‧薩克‧伊奇‧帕特。|Yaxchilan
+713|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Lord of Bʼuktunn captured|布克圖恩領主被俘|Itzamnaaj Bʼalam II captures the lord of a place not yet identified.|伊察姆納‧巴拉姆二世俘虜一處至今地點不明的領主。|Yaxchilan
+717|16.45,-90.27|Dos Pilas, Guatemala|瓜地馬拉多斯皮拉斯|Minor wars of Dos Pilas|多斯皮拉斯的小規模戰事|The city records a victory over an unnamed enemy, and another in 721.|該城記載戰勝一個不明敵人，721 年再記一勝。|Dos_Pilas
+718|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Copán burns Xkuy|科潘焚燒什庫伊|Copán attacks a site called Xkuy, whose location is unknown.|科潘攻擊並焚燒什庫伊，其地點至今不明。|Copán
+728|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|A dated base at Toniná|托尼納紀年碑座|King Kʼinich Ichʼaak Chapat dedicates a carved stela base.|國王基尼奇‧伊恰克‧查帕特落成一座刻文碑座。|Toniná
+729|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Itzam Kʼan Ahk II|伊察姆‧坎‧阿克二世|A new king takes the throne of Piedras Negras and will reign until 757.|彼德拉斯內格拉斯新王即位，在位至 757 年。|Piedras_Negras_(Maya_site)
+741|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Five stelae at Calakmul|卡拉克穆爾立五碑|Five large stelae go up, but the king’s name can no longer be read.|城中立起五座大型石碑，但國王之名已無法辨讀。|Calakmul
+746|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Quiriguá Stela S|基里瓜 S 號石碑|The oldest surviving monument of Kʼahkʼ Tiliw is set up.|卡克‧蒂利烏現存最早的石碑立於此年。|Quiriguá
+~764|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Toniná defeats Palenque|托尼納擊敗帕倫克|About this time Toniná beats its old rival once more.|約於此時，托尼納再度擊敗宿敵。|Toniná
+766|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Temple of the Inscriptions|銘文神廟|Tikal dedicates Temple VI, which carries a long text on its roof comb.|蒂卡爾落成六號神廟，又稱銘文神廟。|Tikal
+767|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Haʼ Kʼin Xook|哈‧金‧修克即位|A new king takes the throne of Piedras Negras and will give it up in 780.|彼德拉斯內格拉斯新王即位，780 年退位。|Piedras_Negras_(Maya_site)
+773|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Temple 11 finished|科潘 11 號神廟完工|Yax Pasaj completes the building above the tomb of the king before him.|雅克斯‧帕薩在前任國王陵墓上方完成這座建築。|Copán
+775-12-29|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Stelae A and C|A 號與 C 號石碑|Quiriguá dedicates two stelae as a pair on the same day.|基里瓜在同一天落成一對石碑。|Quiriguá
+776|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Altar Q|Q 號祭壇|Yax Pasaj dedicates an altar that shows all 16 kings of Copán in a row.|雅克斯‧帕薩落成祭壇，四周刻有科潘十六位國王。|Copán
+781|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Last known king of Piedras Negras|彼德拉斯內格拉斯末代國王|Kʼinich Yat Ahk II takes the throne. He is later captured by Yaxchilan.|基尼奇‧亞特‧阿克二世即位，後來被亞斯奇蘭俘虜。|Piedras_Negras_(Maya_site)
+795|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Zoomorph P|P 號獸形石雕|Quiriguá’s king “Sky Xul” dedicates a huge carved boulder, nicknamed the Great Turtle.|基里瓜國王「天空舒爾」落成巨型石雕，俗稱「大龜」。|Quiriguá
+799|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Kʼinich Joy Kʼawiil|基尼奇‧霍伊‧卡維爾|The king who revives Caracol takes the throne.|復興卡拉科爾的國王即位。|Caracol
+802|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Yax Pasaj’s second calendar rite|雅克斯‧帕薩第二次週期慶典|The king of Copán marks the end of a 20-year period with a monument.|科潘國王立碑慶祝二十年週期結束。|Copán

@@ -1,0 +1,1 @@
+global.window={};eval(require('fs').readFileSync(process.argv[2],'utf8'));const A=Object.values(window.ATLAS_DATA)[0];console.log(Object.values(A.sources).map(s=>s.url).filter(u=>u.includes('en.wikipedia')).map(u=>decodeURIComponent(u.split('/wiki/')[1]).replace(/_/g,' ')).join('\n'))

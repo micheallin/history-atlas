@@ -21,7 +21,15 @@
 | `data/annals*.js` | 世界編年史頁的逐年條目，格式寫在 `data/annals.js` 檔頭 |
 | `geo/*.js` | 海岸線、河流、湖泊 |
 | `geo/regions-*.js` | 各故事的區域多邊形 |
-| `build/` | 產生與檢查 `data/`、`geo/` 的腳本，開網站時用不到 |
+| `build/` | 原稿，以及產生與檢查 `data/`、`geo/` 的腳本，開網站時用不到 |
+| `doc/` | 專案文件 |
+
+## 文件
+
+- [更新紀錄與開發紀錄](doc/changelog.md)
+- [採坑紀錄](doc/pitfalls.md)
+- [歷史清單（按年份對照）](doc/history-list.md)
+- [系統架構](doc/architecture.md)
 
 ## 新增故事
 
@@ -31,4 +39,4 @@
 
 ## 關於 build/
 
-這些腳本是製作過程留下的，路徑寫的是當時的工作環境（例如 `/tmp/w`、`/root/w`），要重跑得先改路徑，並自行下載 Natural Earth 的 10m GeoJSON 地圖資料。
+各資料夾的用途與重跑前的注意事項見 [build/README.md](build/README.md)。

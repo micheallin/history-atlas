@@ -1,0 +1,191 @@
+697|Jito passes the throne to her grandson Monmu.|持統天皇讓位給孫子文武天皇。|受禪即位|Q:RK
+698|Envoys of Silla go home. Mines on Tsushima are worked for gold.|新羅使歸國。命對馬冶煉金礦。|金弼徳等還蕃&冶金鑛|Q:RK
+699|A mint office is set up.|始置鑄錢司。|始置鑄錢司|Q:RK
+700|Princes and officials study the new laws while the code is drafted.|命諸王臣學習令文，並編撰律條。|撰成律條|Q:RK
+701|The Taiho Code is completed. Awata no Mahito is named envoy to Tang.|《大寶律令》完成。任粟田真人為遣唐使。|撰定律令&遣唐執節使|Q:RK
+702|The new codes are sent to the provinces. Envoys sail for Tang.|頒律令於諸國。遣唐使出發。|頒下律令&遣唐使等|Q:RK
+703|Silla's envoy reports the death of its king.|新羅使者前來報國王之喪。|新羅國使薩|Q:RK
+704|Provincial seals are cast. Epidemic and famine.|鑄造諸國國印。各地疫病饑荒。|鑄諸國印&飢。賑恤|Q:RK
+705|Twenty provinces suffer famine and epidemic.|二十國饑疫。|諸國廿飢疫|Q:RK
+706|Epidemics continue; the emperor orders prayers.|天下疫病，命祈禱神祇。|天下疫病|Q:RK
+707|Moving the capital is debated. Empress Genmei takes the throne.|議論遷都。元明天皇即位。|議遷都事&天皇即位於大極殿|Q:RK
+708|Copper from Musashi leads to the Wado coins.|武藏國獻銅，改元和銅，發行銀錢與銅錢。|始行銅錢|Q:RK
+709|Troops go against the Emishi of Mutsu and Echigo.|征討陸奧、越後的蝦夷。|野心難馴|Q:RK
+710|The capital moves to Heijo (Nara).|遷都平城京（奈良）。|始遷都于平城|Q:RK
+711|Post stations are set up on the roads to the new capital.|始置都亭驛。|始置都亭驛|Q:RK
+712|Dewa becomes a province.|設置出羽國。|始置出羽國|Q:RK
+713|Provinces are ordered to report local products, names and old tales.|命諸國撰報物產、地名與古老傳說，即《風土記》。|具録色目|Q:RK
+714|The compiling of a national history is ordered. The crown prince comes of age.|命撰國史。皇太子行元服禮。|令撰國史&皇太子加元服|Q:RK
+715|Empress Gensho takes the throne.|元正天皇即位。|受禪|Q:RK
+716|1,799 people of Goguryeo descent are settled in Musashi.|遷高句麗人一千七百九十九人到武藏國，設高麗郡。|始置高麗郡|Q:RK
+717|Envoys to Tang pray at Mount Mikasa before they sail.|遣唐使出發前，在蓋山（三笠山）之南祭祀神祇。|遣唐使祠神祇|Q:RK
+718|Noto province is set up.|設置能登國。|始置能登國|Q:RK
+719|An envoy goes to Silla.|遣使到新羅。|遣新羅使|Q:RK
+720|The Nihon shoki is presented. The Hayato and Emishi rebel.|《日本紀》（日本書紀）撰成。隼人、蝦夷叛亂。|日本紀&隼人反&蝦夷反乱|Q:RK
+721|Retired Empress Genmei dies after ordering a simple funeral.|元明太上天皇去世，遺命薄葬。|朕崩之後|Q:RK
+722|A plan calls for opening a million cho of new rice land.|太政官計畫開墾良田一百萬町。|良田一百万町|Q:RK
+723|New fields may be held for three generations.|頒三世一身法，鼓勵開墾。|傳三世|Q:RK
+724|Emperor Shomu takes the throne. Troops go against the coastal Emishi.|聖武天皇即位。征討海道蝦夷。|受禪即位於大極殿&征海道蝦夷|Q:RK
+725|Prayers for the state are ordered in all provinces.|命諸國清淨神社並讀經。|國家平安|Q:RK
+726|Silla sends envoys and gifts.|新羅遣使朝貢。|新羅使貢調物|Q:RK
+727|The first envoys from Balhae land in Dewa.|渤海國使者首次來日，漂抵出羽國。|渤海郡王使|Q:RK
+728|Balhae's envoys are received at court.|接見渤海使者。|渤海使|Q:RK
+729|Prince Nagaya is accused of treason and dies. Fujiwara no Komyo becomes empress.|長屋王被告謀反而自盡。立藤原光明子為皇后。|長屋王私學左道&立正三位藤原夫人爲皇后|Q:RK
+730|The empress founds a pharmacy for the poor.|光明皇后設施藥院。|始置皇后宮職施藥院|Q:RK
+731|The poet Otomo no Tabito dies.|歌人大伴旅人去世。|大伴宿祢旅人薨|Q:RK
+732|Envoys to Tang are appointed.|任命多治比廣成為遣唐大使。|遣唐大使|Q:RK
+733|Drought and famine.|旱災饑荒。|百姓飢饉|Q:RK
+734|A great earthquake.|大地震，房屋倒塌，死傷眾多。|地大震|Q:RK
+735|Kibi no Makibi returns from Tang with books and instruments.|吉備真備自唐帶回典籍、樂器等。|測影鐵尺|Q:RK
+736|Bodhisena of India and other foreigners arrive.|唐人、波斯人等隨使入朝。|波斯人一人|Q:RK
+737|Smallpox kills a large share of the people, including the four Fujiwara brothers.|天花大流行，藤原四兄弟相繼去世。|疫旱並行|Q:RK
+738|Princess Abe is made crown princess.|立阿倍內親王為皇太子。|立阿倍内親王爲皇太子|Q:RK
+739|A Balhae mission brings home Heguri no Hironari, shipwrecked in Southeast Asia.|平群廣成漂流崑崙國後，隨渤海使歸國。|漂着崑崙國|Q:RK
+740|Fujiwara no Hirotsugu rebels in Kyushu. The court leaves Nara for Kuni.|藤原廣嗣在九州叛亂。朝廷移往恭仁京。|廣嗣遂起兵反&恭仁郷|Q:RK
+741|Every province is to build a kokubunji monastery and a nunnery.|詔諸國建國分寺、國分尼寺。|國分寺|Q:RK
+742|The emperor visits Shigaraki in Omi, site of a new palace.|聖武天皇行幸近江紫香樂村，營造離宮。|紫香樂村|Q:RK
+743|Reclaimed land may be held for ever. Shomu vows to cast the Great Buddha.|頒墾田永年私財法。聖武天皇發願造大佛。|任爲私財&盧舍那佛金|Q:RK
+744|The court wavers between Kuni and Naniwa.|朝廷問百官，恭仁、難波何處宜為都城。|恭仁難波二|Q:RK
+745|The capital returns to Nara.|還都平城。|平城|Q:RK
+746|The Kuni palace hall is given to a provincial temple.|恭仁宮大極殿施入國分寺。|恭仁宮大極殿施入國分寺|Q:RK
+747|Nuns and novices are to be ordained in their own provinces.|規定七道諸國沙彌尼在當國寺受戒。|於當國寺受戒|Q:RK
+748|Retired Empress Gensho dies.|元正太上天皇去世。|太上天皇崩|Q:RK
+749|Gold is found in Mutsu for the Great Buddha. Koken takes the throne.|陸奧產金，用於大佛。孝謙天皇即位。|黄金&皇太子受禪即位|Q:RK
+750|Gold is found on the coast of Suruga.|駿河國海濱獲黃金獻上。|獲黄金|Q:RK
+751|Prayers are said for a mission to Tang.|為遣唐使祈求平安。|遣唐使等平安|Q:RK
+752|The Great Buddha of Todaiji is dedicated. A Silla prince visits.|東大寺大佛開眼。新羅王子來朝。|始開眼&新羅王子|Q:RK
+753|Balhae sends envoys.|渤海遣使來朝。|渤海使輔國大將軍|Q:RK
+754|The Chinese monk Jianzhen (Ganjin) reaches Japan.|唐僧鑑真抵日。|唐僧鑒眞|Q:RK
+755|The word for “year” is changed in imitation of Tang.|仿唐制，改「年」為「歲」。|改天平勝寳七年|Q:RK
+756|Retired Emperor Shomu dies.|聖武太上天皇去世。|太上天皇崩|Q:RK
+757|Tachibana no Naramaro's plot is crushed. The Yoro Code takes effect.|橘奈良麻呂謀反事敗。施行《養老律令》。|潜圖反逆&養老|Q:RK
+758|Emperor Junnin takes the throne. News comes of An Lushan's revolt.|淳仁天皇即位。傳來唐朝安祿山叛亂的消息。|安祿山反|Q:RK
+759|Plans are made to attack Silla.|計畫征討新羅。|將伐新羅|Q:RK
+760|New coins are issued.|發行新錢「萬年通寶」等。|以一當舊錢之十|Q:RK
+761|The court moves for a time to Hora in Omi.|朝廷暫移近江保良宮。|保良宮|Q:RK
+762|Drought in nine provinces.|讚岐等九國旱災。|九國旱|Q:RK
+763|Jianzhen dies. The Tang Dayan calendar is adopted.|鑑真去世。改用大衍曆。|大和上鑒眞物化&大衍暦|Q:RK
+764|Fujiwara no Nakamaro rebels and is killed. Shotoku retakes the throne.|藤原仲麻呂（惠美押勝）叛亂被殺。孝謙重祚為稱德天皇。|逆謀頗泄|Q:RK
+765|The monk Dokyo becomes grand minister.|道鏡任太政大臣禪師。|太政大臣禪師|Q:RK
+766|The Kyushu coast guard system is discussed.|大宰府奏請恢復東國防人。|防賊戍邊|Q:RK
+767|Work starts on a temple for the Usa Hachiman shrine.|始造宇佐八幡比賣神宮寺。|八幡比賣神宮寺|Q:RK
+768|Famine and drought in parts of the country.|各地旱災饑荒。|壹伎嶋飢|Q:RK
+769|An oracle says Dokyo should be emperor; Wake no Kiyomaro denies it.|有神託稱道鏡應即帝位，和氣清麻呂回報否定。|令道鏡即皇位|Q:RK
+770|Empress Shotoku dies, Dokyo is exiled, and Konin becomes emperor.|稱德天皇去世，道鏡被貶，光仁天皇即位。|天皇崩于西宮|Q:RK
+771|Prince Osabe is made crown prince. A Balhae mission arrives.|立他戶親王為皇太子。渤海使來朝。|立他戸親王爲皇太子&壹萬福|Q:RK
+772|Empress Inoe and the crown prince are deposed.|皇后井上內親王與皇太子他戶親王先後被廢。|他戸|Q:RK
+773|Prince Yamabe, the future Kanmu, becomes crown prince.|立山部親王（後來的桓武天皇）為皇太子。|爲皇太子|Q:RK
+774|A long war with the Emishi of Mutsu begins.|陸奧蝦夷起事，開始長期征戰。|令征蝦賊|Q:RK
+775|Kibi no Makibi dies. Storms wreck temples and houses.|吉備真備去世。暴風雨毀壞寺塔民房。|眞備薨&壞國分并諸寺塔|Q:RK
+776|Troops attack the Emishi. Balhae sends envoys.|出兵征討山海二道蝦夷。渤海遣使。|伐山海二道賊&史都蒙|Q:RK
+777|Balhae envoys are received. Government troops lose to the Emishi in Dewa.|渤海使史都蒙入朝。出羽官軍敗於蝦夷。|史都蒙等入京&官軍不利|Q:RK
+778|Thirty drowned members of a Balhae mission are given burial in Echizen.|在越前安葬溺死漂著的渤海使團三十人。|漂着越前國|Q:RK
+779|The Tang envoy Sun Xingjin is received at court.|唐使孫興進入朝。|唐使孫興進|Q:RK
+780|Emishi leader Korehari no Azamaro burns Taga Castle.|伊治呰麻呂叛亂，焚毀多賀城。|伊治公呰麻|Q:RK
+781|Emperor Kanmu takes the throne.|桓武天皇即位。|立皇弟早良親王爲皇太子|Q:RK
+782|Hikami no Kawatsugu's plot is exposed.|冰上川繼謀反事洩。|眞人川繼謀|Q:RK
+783|Fujiwara no Otomuro becomes empress.|立藤原乙牟漏為皇后。|立正三位藤原夫人爲皇后|Q:RK
+784|The capital moves to Nagaoka.|遷都長岡京。|移幸長岡宮|Q:RK
+785|Fujiwara no Tanetsugu is assassinated; Prince Sawara is disgraced and dies.|藤原種繼遇刺，早良親王受牽連而死。|種繼被賊射薨|Q:RK
+786|Bonshakuji temple is built in Omi.|在近江滋賀郡造梵釋寺。|始造梵釋寺|Q:RK
+787|Balhae's envoys, attacked by the Emishi, are sent home.|渤海使李元泰遭蝦夷襲擊後，獲助歸國。|李元泰|Q:RK
+788|Supplies and troops gather in Mutsu.|糧食兵馬集結陸奧多賀城。|運收多賀城|Q:RK
+789|Aterui's Emishi defeat the imperial army.|蝦夷首領阿弖流為擊敗官軍。|阿弖流爲|Q:RK
+790|Armour is ordered for a new campaign against the Emishi. Smallpox spreads.|造革甲二千領備戰蝦夷。各地流行天花。|造革甲二千領&豌豆瘡|Q:RK
+791|Work starts on a second campaign against the Emishi.|任命征夷將領，籌備再征蝦夷。|爲征蝦夷|Q:RK
+792|Emishi leaders come to court and are rewarded for submitting.|蝦夷首領爾散南公阿波蘇等入朝歸順。|蝦夷爾散南公|Q:RK
+793|A site is chosen for a new capital in Yamashiro.|相度山背國葛野郡新京，開始造宮。|始造山背新宮|Q:RK
+794|The capital moves to Heian (Kyoto).|遷都平安京（京都）。|号曰平安京|Q:RK
+795|Otomo no Otomaro returns from the Emishi war.|征夷大將軍大伴弟麻呂凱旋。|大伴弟麻呂朝見|Q:RK
+796|New coins, Ryuhei eiho, are issued.|發行新錢「隆平永寶」。|隆平永|Q:RK
+797|The Shoku nihongi is completed. Sakanoue no Tamuramaro becomes supreme commander.|《續日本紀》撰成。坂上田村麻呂任征夷大將軍。|撰日本紀所&征夷大将軍|Q:RK
+798|An envoy goes to Balhae.|遣使到渤海。|遣渤海使|Q:RK
+799|Provinces are told to weed out unfit monks at state temples.|命諸國講師整頓國分寺僧。|沙汰国分寺僧|Q:RK
+800|Mount Fuji erupts for over a month.|富士山噴發，自三月到四月。|富士山|Q:RK
+801|Tamuramaro sets out and defeats the Emishi.|坂上田村麻呂出征，平定蝦夷。|田村麻呂、賜節刀|Q:RK
+802|Aterui surrenders and is executed.|阿弖流為投降後被處斬。|斬二虜時|Q:RK
+803|Shiwa Castle is built in the north.|修築志波城。|志波城|Q:RK
+804|Saicho and Kukai sail with the mission to Tang.|遣唐使出發，最澄、空海同行。|遣唐|Q:RK
+805|Saicho returns from Tang. Kanmu halts war and palace building.|最澄自唐返國。桓武天皇停止征夷與造宮。|僧最澄&軍事|Q:RK
+806|Emperor Kanmu dies; Heizei succeeds. The Tendai school gets official ordinands.|桓武天皇去世，平城天皇即位。天台宗獲准年分度者。|天台業二人|Q:RK
+807|Prince Iyo is accused of treason and dies.|伊予親王被指謀反而死。|首謀反逆是親王也|Q:RK
+808|Epidemic: bodies are to be buried and the sick given rice.|疫病流行，命掩埋屍骸、賑給病者。|疫癘稍多|Q:RK
+809|Heizei abdicates; Emperor Saga takes the throne.|平城天皇讓位，嵯峨天皇即位。|皇太弟受禅|Q:RK
+810|Retired Emperor Heizei's bid to return power to Nara fails; Kusuko kills herself.|藥子之變：平城上皇謀遷都平城失敗，藤原藥子自盡。|擬遷都於平城|Q:RK
+811|Fun'ya no Watamaro ends the Emishi wars.|文室綿麻呂征夷，戰事告終。|寇賊無遺|Q:RK
+812|Drought and epidemic.|旱疫並行。|疫旱並行|Q:RK
+813|Officials are told to hear the captive Emishi's suits, as delay had led to revolt.|朝廷命官員受理俘囚申訴，以免積怨生變。|遂致反逆|Q:RK
+814|Shinsen shojiroku, a register of noble families, is drawn up.|奉敕撰姓氏錄（《新撰姓氏錄》）。|奉勅撰姓氏|Q:RK
+815|Tachibana no Kachiko becomes empress. A Balhae envoy dies in Japan.|立橘嘉智子為皇后。渤海大使王孝廉病逝。|立夫人從三位橘朝臣&王孝廉薨|Q:RK
+816|A storm fells the Rajomon gate.|大風吹倒羅城門，各地受災。|倒羅城門|Q:RK
+817|Forty-three people from Silla settle in Japan.|新羅人金男昌等四十三人歸化。|金男昌|Q:RK
+818|Palace gates and halls get Chinese-style names. The Saiin office is set up.|改殿閣諸門之號並題額。始置齋院司。|改殿閣及諸門之号|Q:RK
+819|Famine in Yamashiro, Mino and other provinces.|山城、美濃等國饑荒。|出雲等国飢|Q:RK
+820|Seven hundred Silla settlers revolt in Totomi and Suruga.|遠江、駿河的新羅人七百人叛亂。|新羅人七百人反叛|Q:RK
+821|Kukai is sent to rebuild the Manno reservoir.|派空海主持修築萬農池。|僧空海此土人|Q:RK
+822|Saicho dies; Mount Hiei may ordain its own monks.|最澄去世，准比叡山設戒壇授戒。|於比叡山|Q:RK
+823|Saga abdicates to Junna. A great epidemic.|嵯峨天皇讓位給淳和天皇。天下大疫。|天下大疫|Q:RK
+824|Retired Emperor Heizei dies.|平城上皇去世。|平城天皇崩|Q:RK
+825|A meeting of poets and musicians closes the court banquet.|宮中宴會賦詩奏樂。|琴歌并奏|Q:RK
+826|Limits are set on visits by Balhae missions.|限定渤海國每十二年來聘一次。|定以一紀|Q:RK
+827|Repeated earthquakes. Kukai prays for rain.|京都地震頻仍。空海祈雨。|地動不止&僧都空海|Q:RK
+828|Over a hundred people from Balhae arrive in Tajima.|渤海人百餘人抵達但馬。|渤海人百余|Q:RK
+829|A strong earthquake.|發生大地震。|地大震|Q:RK
+830|A great earthquake wrecks Akita Castle.|出羽大地震，秋田城倒塌。|城廓官舎|Q:RK
+831|Epidemic prayers are said across the country.|為防疫癘，諸國奉讀般若經。|防疫癘|Q:RK
+832|Drought, epidemic and fires.|疫旱相仍，多有火災。|疫旱相仍|Q:RK
+833|Emperor Ninmyo takes the throne. The Ryo no gige law commentary is finished.|仁明天皇即位。《令義解》完成。|讓位于皇太子|Q:RK
+834|The Ryo no gige takes legal effect. A mission to Tang is named.|施行《令義解》。任命遣唐使。|新撰令義解&任遣唐使|Q:RK
+835|Kukai dies on Mount Koya. New coins are cast.|空海在高野山去世。鑄造新錢。|空海&令鑄新錢|Q:RK
+836|The mission to Tang is driven back by storms.|遣唐使船遭風折返。|遣唐使舶|Q:RK
+837|The mission to Tang is driven back a second time.|遣唐三船再度遇逆風折返。|遣唐三ケ舶|Q:RK
+838|The last completed mission to Tang sails; Ono no Takamura refuses to go.|最後一次成行的遣唐使出發，小野篁拒絕登船而獲罪。|小野朝臣篁|Q:RK
+839|Envoys return from Tang. A comet appears.|遣唐使歸國。彗星屢現。|彗星頻見|Q:RK
+840|Retired Emperor Junna dies.|淳和太上天皇去世。|後太上天皇崩|Q:RK
+841|A Balhae mission of 105 people lands in Nagato.|渤海使賀福延等一百零五人抵達長門。|渤海客徒賀福延|Q:RK
+842|Retired Emperor Saga dies. Tomo no Kowamine and Tachibana no Hayanari are banished.|嵯峨太上天皇去世。承和之變：伴健岑、橘逸勢被流放。|太上天皇崩&健岑等謀反|Q:RK
+843|Fun'ya no Miyatamaro is exiled for treason.|文室宮田麻呂以謀反罪流放伊豆。|文室宮田麻呂|Q:RK
+844|The Japanese monk Ennin's stay in China is supported with gold.|朝廷賜金給在唐的僧圓仁等。|請益僧圓仁|Q:RK
+845|The aged dancer Owari no Hamanushi performs at court.|尾張濱主在宮中舞長壽樂。|尾張連濱主|Q:RK
+846|Fire burns the lecture hall of Saidaiji. Famine in Dewa.|西大寺講堂失火。出羽國饑荒。|火燒西大寺|Q:RK
+847|Ennin returns from China.|圓仁自唐歸國。|圓仁及弟子|Q:RK
+848|New coins are cast. Captive Emishi in Kazusa revolt.|鑄造新錢。上總國俘囚反叛被平定。|令鑄新錢&反叛俘囚|Q:RK
+849|Fifty-three Chinese merchants arrive.|唐商五十三人抵達大宰府。|大唐商人|Q:RK
+850|Emperor Ninmyo dies; Montoku succeeds. A severe earthquake in Dewa.|仁明天皇去世，文德天皇即位。|仁明皇帝崩|Q:RK
+851|Repeated earthquakes. The mint is cut back.|屢有地震。縮編鑄錢司。|省鑄錢司|Q:RK
+852|Prayers are said against epidemics. The scholar Ono no Takamura dies.|為防疫神讀經。學者小野篁去世。|以資疫神|Q:RK
+853|A smallpox epidemic.|天花流行。|皰瘡之疫|Q:RK
+854|Rites are held to ward off epidemic. Famine in Tango.|修法攘除災疫。丹後國饑荒。|攘灾疫|Q:RK
+855|The head of the Todaiji Great Buddha falls off.|東大寺大佛頭部墜落。|大佛頭自墮|Q:RK
+856|A calendar scholar asks to change the calendar.|曆博士大春日真野麻呂奏請改曆。|真野麻呂上請|Q:RK
+857|Fujiwara no Yoshifusa becomes grand minister. Barriers are set up in Omi.|藤原良房任太政大臣。始置近江相坂等三關。|關剗|Q:RK
+858|Emperor Montoku dies; nine-year-old Seiwa succeeds.|文德天皇去世，九歲的清和天皇即位。|崩於冷然院|Q:RK
+859|Seiwa's reign begins; Balhae sends envoys.|貞觀元年，渤海遣使。|渤海|Q:RK
+860|Floods cut off the capital.|都城東西兩河洪水，人馬不通。|人馬不通|Q:RK
+861|The repaired Great Buddha is dedicated. The Xuanming calendar is adopted.|修復的東大寺大佛開眼。頒行長慶宣明曆。|開眼&長慶宣明暦|Q:RK
+862|Drought, floods and epidemics year after year in Hitachi.|常陸國多郡連年水旱疾疫。|水旱疾疫|Q:RK
+863|A deadly cough epidemic leads to the first state goryo-e rite.|咳逆病流行，在神泉苑舉行御靈會。|神泉苑修御靈會|Q:RK
+864|Mount Fuji erupts and lava flows into Lake Motosu.|富士山大噴發，熔岩流入本栖湖。|淺間大神大山火&本栖水海|Q:RK
+865|Private goryo-e gatherings are banned.|禁止京畿七道諸人私自舉行御靈會。|禁京畿七道諸人寄事御靈會|Q:RK
+866|The Otenmon gate burns; Tomo no Yoshio is banished.|應天門失火，伴善男被流放。|應天門火&燒應天門|Q:RK
+867|Mount Tsurumi in Bungo erupts.|豐後國鶴見山噴發。|鶴見山|Q:RK
+868|An earthquake hits Harima. The Otenmon is rebuilt.|播磨國大地震。重建應天門。|始造應天門&播磨國|Q:RK
+869|The Jogan earthquake and tsunami strike Mutsu. Silla pirates raid Hakata.|貞觀大地震與海嘯襲擊陸奧。新羅海賊劫掠貢物。|陸奧國地大&新羅海賊|Q:RK
+870|A crossbow master is posted in Izumo amid alarm over Silla.|因防備新羅，在出雲等地增置弩師。|置弩師一員&新羅國所執|Q:RK
+871|The Jogan shiki rules are completed. Mount Chokai erupts.|《貞觀式》撰成。鳥海山（大物忌神）噴發。|撰貞觀式&大物忌神|Q:RK
+872|Balhae envoys come. An illness is blamed on foreigners. Yoshifusa dies.|渤海客入朝，京中咳逆病流行。藤原良房去世。|渤海客|Q:RK
+873|A strong earthquake.|大地震動。|地大震動|Q:RK
+874|Mount Kaimon in Satsuma erupts.|薩摩國開聞岳噴發。|開聞神山|Q:RK
+875|The Reizei-in library burns. Captives revolt in Shimosa.|冷然院失火，圖書焚毀。下總俘囚叛亂。|冷然院&俘囚叛乱|Q:RK
+876|The Great Audience Hall burns. Seiwa abdicates to Yozei.|大極殿失火。清和天皇讓位給陽成天皇。|大極殿|Q:RK
+877|Emperor Yozei takes the throne; the era becomes Gangyo.|陽成天皇即位，改元元慶。|元慶元年|Q:RK
+878|Emishi burn Akita Castle in the Gangyo revolt. An earthquake hits Sagami and Musashi.|元慶之亂：夷俘焚燒秋田城。相模、武藏大地震。|焼損秋田城&相模武蔵特|Q:RK
+879|Kongomyoji, the state temple of Kii, burns down.|紀伊國金光明寺（國分寺）焚毀。|金光明寺火|Q:RK
+880|A great earthquake hits Izumo. Retired Emperor Seiwa dies.|出雲大地震。清和上皇去世。|今月十四日、地大震&太上天皇崩|Q:RK
+881|Prince Takaoka (the monk Shinnyo), who set out for India, is reported dead on the way.|在唐僧報告真如法親王赴天竺途中去世。|名曰真如|Q:RK
+882|Yozei comes of age. Balhae envoys land in Kaga.|陽成天皇元服。渤海使抵加賀國。|渤海客|Q:RK
+883|Balhae's envoys are feasted. Captive Emishi revolt in Kazusa.|宴請渤海使。上總國俘囚叛亂。|宴渤海客&市原郡俘囚|Q:RK
+884|Yozei is made to abdicate; Koko succeeds with Fujiwara no Mototsune in charge.|陽成天皇退位，光孝天皇即位，藤原基經輔政。|即位|Q:RK
+885|Ash from Mount Kaimon falls on Satsuma.|薩摩開聞岳噴發，降灰。|開聞明神|Q:RK
+886|Lightning burns the new pagoda of Toji.|東寺新造塔遭雷火焚毀。|東寺新造塔火|Q:RK
+887|The great Ninna earthquake. Emperor Koko dies; Uda succeeds.|仁和大地震。光孝天皇去世，宇多天皇即位。|申時、地大震動|Q:RK

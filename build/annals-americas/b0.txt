@@ -1,0 +1,142 @@
+~-2600|-10.89,-77.52|Caral, Peru|秘魯卡拉爾|Caral is built|卡拉爾建城|One of the oldest cities of the Americas rises in the Supe valley. The date is an archaeological estimate.|美洲最古老的城市之一在蘇佩河谷興起；年代為考古推估。|Caral
+~-900|-9.59,-77.18|Chavín de Huántar, Peru|秘魯查文德萬塔爾|Chavín temple|查文神廟|Building starts on the Old Temple of Chavín about this time, by archaeological estimate.|依考古推估，查文「舊神廟」約在此時動工。|Chavín_culture
+-36-12|16.7,-93|Chiapa de Corzo, Mexico|墨西哥恰帕德科爾索|Oldest Long Count date|最古老的長曆日期|An inscribed panel at Chiapa de Corzo carries the oldest Long Count date yet found.|恰帕德科爾索的石刻載有目前發現最早的長曆日期。|Chiapa_de_Corzo_(Mesoamerican_site)
+-32-09|18.47,-95.44|Tres Zapotes, Mexico|墨西哥特雷斯薩波特斯|Stela C at Tres Zapotes|特雷斯薩波特斯 C 號石碑|Stela C is dated in the Long Count, though its missing first digit was long debated.|C 號石碑以長曆紀年，缺損的首位數字曾長期引發爭論。|Tres_Zapotes
+156|18.6,-95.3|La Mojarra, Mexico|墨西哥拉莫哈拉|La Mojarra Stela 1|拉莫哈拉 1 號石碑|A stela in a script still not securely read bears dates in 143 and 156.|這塊石碑的文字至今未能確實解讀，碑上日期相當於 143 年與 156 年。|La_Mojarra_Stela_1
+292|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Tikal Stela 29|蒂卡爾 29 號石碑|The earliest surviving Long Count date from the Maya lowlands is carved at Tikal.|蒂卡爾刻下馬雅低地現存最早的長曆日期。|Tikal
+297|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|First known king of Piedras Negras|彼德拉斯內格拉斯最早見載的國王|Altar 1 gives this date for an early king known as Ruler A.|1 號祭壇把早期國王「統治者 A」定於此年。|Piedras_Negras_(Maya_site)
+317|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|A queen at Tikal|蒂卡爾女王|Lady Unen Bahlam leads a calendar ceremony, apparently as ruler of the city.|烏嫩‧巴拉姆夫人主持曆法儀式，似乎是當時的統治者。|Tikal
+331|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Caracol’s dynasty founded|卡拉科爾王朝建立|Inscriptions name Teʼ Kʼab Chaak as the founder of the dynasty.|碑銘記載特‧卡布‧查克為王朝開創者。|Caracol
+411|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|A king at Calakmul|卡拉克穆爾國王登基|An early stela records what is probably the enthronement of a king.|早期石碑記載的內容，可能是一位國王登基。|Calakmul
+455|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Quiriguá’s second king|基里瓜第二任國王|Tutuum Yohl Kʼinich is recorded as setting up a stela, which has not been found.|文獻記載圖圖姆‧約爾‧基尼奇立碑，該碑至今未發現。|Quiriguá
+460|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Yaxchilan defeats Piedras Negras|亞斯奇蘭擊敗彼德拉斯內格拉斯|King Moon Skull is credited with capturing the enemy ruler.|碑銘稱國王「月顱」俘虜敵方君主。|Yaxchilan
+480|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Copán supervises Quiriguá|科潘監督基里瓜|A monument records a rite overseen by the lord of Copán, a sign that Quiriguá was its vassal.|石碑記載由科潘君主監督的儀式，顯示基里瓜為其屬國。|Quiriguá
+493|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Two more kings of Quiriguá|基里瓜的兩位國王|A damaged text of this year names two further kings, though their names are hard to read.|一份殘缺碑文提到另外兩位國王，但名字難以辨讀。|Quiriguá
+495|18.64,-88.76|Dzibanche, Mexico|墨西哥齊班切|First Snake emblem|蛇王國徽記首見|A stairway at Dzibanche shows the earliest known emblem of the Kaan (Snake) dynasty.|齊班切的階梯刻有目前所知最早的蛇王國徽記。|Dzibanche
+514|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|A king of Yaxchilan captured|亞斯奇蘭國王被俘|Ruler C of Piedras Negras takes Knot-eye Jaguar I captive, as carved on Lintel 12. Calakmul’s Stela 43 carries the same year.|彼德拉斯內格拉斯「統治者 C」俘虜「結眼美洲豹一世」，刻於 12 號門楣；卡拉克穆爾 43 號石碑也是同一年。|Yaxchilan Calakmul
+524|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|King Ahkal Moʼ Nahb I dies|阿卡爾‧莫‧納布一世去世|Palenque then has no king for four years.|帕倫克其後四年沒有國王。|Palenque
+529|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Palenque has a king again|帕倫克新王登基|The next king is crowned after the gap.|王位空懸後，新王加冕。|Palenque
+531|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Kʼan I of Caracol|卡拉科爾王坎一世|Kʼan I becomes king.|坎一世即位。|Caracol
+534|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Piedras Negras Stela 30|彼德拉斯內格拉斯 30 號石碑|The stela probably marks the end of a 20-year calendar period.|此碑可能為慶祝二十年曆法週期結束而立。|Piedras_Negras_(Maya_site)
+539|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Piedras Negras Stela 29|彼德拉斯內格拉斯 29 號石碑|Ruler C marks the end of a five-year period.|「統治者 C」慶祝五年週期結束。|Piedras_Negras_(Maya_site)
+553|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Yajaw Teʼ Kʼinich II|雅豪‧特‧基尼奇二世|The king of Caracol takes the throne under the sponsorship of Tikal.|卡拉科爾國王在蒂卡爾扶持下即位。|Caracol
+556|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Tikal attacks Caracol|蒂卡爾攻打卡拉科爾|Tikal strikes its former client, which turns to the Snake kings.|蒂卡爾出兵攻擊昔日屬國，卡拉科爾隨後轉投蛇王國。|Caracol
+564|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Yaxchilan captures a lord|亞斯奇蘭俘虜敵方領主|Knot-eye Jaguar II captures the lord of Lacanha.|「結眼美洲豹二世」俘虜拉坎哈領主。|Yaxchilan
+568-01-16|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|A king at Toniná|托尼納國王登基|The ruler known as Jaguar Bird Peccary takes the throne.|人稱「美洲豹鳥西貒」的君主即位。|Toniná
+572|18.11,-89.81|Snake kingdom|蛇王國|Last record of Sky Witness|「天空見證者」最後紀錄|Caracol’s inscriptions mention the Snake king for the last time.|卡拉科爾碑銘最後一次提到這位蛇王。|Calakmul
+573|18.64,-88.76|Dzibanche, Mexico|墨西哥齊班切|New Snake king|蛇王國新王|First Axewielder celebrates a period ending at Dzibanche.|「首位持斧者」在齊班切慶祝曆法週期結束。|Calakmul
+583|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Queen Yohl Ikʼnal|女王約爾‧伊克納爾|A woman takes the throne of Palenque, one of few to rule a Maya city in her own right.|約爾‧伊克納爾登上帕倫克王位，是少數親自統治馬雅城邦的女性。|Palenque
+612|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Lady Sak Kʼukʼ|薩克‧庫克夫人|After the king dies, Lady Sak Kʼukʼ rules until her son Pakal is old enough.|國王去世後，薩克‧庫克夫人執政，直到兒子巴加爾成年。|Palenque
+613|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Rites left undone|祭典停擺|Palenque’s texts say yearly ceremonies were not held and lament the loss of its gods.|帕倫克碑文記載年度祭典未能舉行，並哀嘆神明失落。|Palenque
+618|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Kʼan II of Caracol|卡拉科爾王坎二世|Kʼan II begins a reign of 40 years, the city’s most successful.|坎二世即位，在位四十年，是該城最鼎盛的時期。|Caracol
+619|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|The Snake king at Caracol|蛇王監臨卡拉科爾|King Yuknoom Chan supervises an event in the city.|蛇王尤克努姆‧查恩監督城中一項儀式。|Calakmul
+622|18.11,-89.81|Snake kingdom|蛇王國|New Snake king|蛇王國新王登基|A Caracol stela records the accession of Tajoom Ukʼab Kʼakʼ.|卡拉科爾石碑記載塔胡姆‧烏卡布‧卡克即位。|Calakmul
+623|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Two stelae at Calakmul|卡拉克穆爾立雙碑|A royal couple sets up two stelae, now too worn to give their names.|一對王室夫婦立下兩座石碑，如今已磨損到無法辨識姓名。|Calakmul
+624|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Pakal marries|巴加爾成婚|Pakal the Great marries Lady Tzʼakbu Ajaw.|巴加爾大王迎娶察克布‧阿豪夫人。|Palenque
+627|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|Caracol attacks Naranjo|卡拉科爾攻打納蘭霍|Kʼan II of Caracol wages war on the rebellious city, and again in 628.|卡拉科爾王坎二世攻打背離的納蘭霍，628 年再度出兵。|Caracol
+628|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Piedras Negras defeats Palenque|彼德拉斯內格拉斯擊敗帕倫克|King Kʼinich Yoʼnal Ahk I captures a lord of Palenque.|國王基尼奇‧約納爾‧阿克一世俘虜一名帕倫克領主。|Piedras_Negras_(Maya_site)
+630|18.11,-89.81|Snake kingdom|蛇王國|Tajoom Ukʼab Kʼakʼ dies|塔胡姆‧烏卡布‧卡克去世|The Snake king dies before he can win back Naranjo.|蛇王去世，未及收復納蘭霍。|Calakmul
+633|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Toniná installs lords|托尼納冊封領主|King Kʼinich Hix Chapat installs two subordinate lords.|國王基尼奇‧希什‧查帕特冊立兩名下屬領主。|Toniná
+634|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|A royal woman’s tomb|王室女性墓葬|A painted tomb at Caana holds a royal woman and bears this date.|卡納建築群的彩繪墓葬安葬一位王室女性，墓中載有此年代。|Caracol
+636|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Yuknoom the Great|大尤克努姆即位|Yuknoom Chʼeen II begins a reign of fifty years, the height of Snake power.|尤克努姆‧齊恩二世即位，在位五十年，蛇王國國力達到頂峰。|Yuknoom_Chʼeen_II
+637|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|Hieroglyphic Stairway|象形文字階梯|Kʼan II dedicates a stairway that records his victories over Naranjo.|坎二世落成階梯，銘記他對納蘭霍的勝利。|Caracol
+652|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Copán’s stelae|科潘立碑|King Smoke Imix marks this year with monuments around the Copán valley.|國王「煙霧伊米許」在科潘河谷各地立碑紀念此年。|Copán
+653|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Quiriguá writes again|基里瓜恢復立碑|King Kʼawiil Yopaat sets up the first monument in a century and a half.|國王卡維爾‧約帕特立下一個半世紀以來的首座石碑。|Quiriguá
+654|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Palace enlarged|帕倫克王宮擴建|Pakal extends the palace, and again in 661 and 668. Palenque is also at war with Yaxchilan.|巴加爾擴建王宮，661 與 668 年再度增修；同年帕倫克也與亞斯奇蘭交戰。|Palenque Yaxchilan
+656|16.01,-90.03|Cancuén, Guatemala|瓜地馬拉坎昆恩|The Snake king names a ruler|蛇王扶立坎昆恩國王|Yuknoom the Great oversees the enthronement of a king at Cancuén, far to the south.|大尤克努姆監督遠在南方的坎昆恩國王登基。|Calakmul
+658|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|New king at Caracol|卡拉科爾新王即位|Kʼan II lives to see his successor installed and dies about a month later.|坎二世親見繼承人即位，約一個月後去世。|Caracol
+662|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|War on Santa Elena|攻打聖埃倫娜|Ruler 2 of Piedras Negras defeats Santa Elena, as Stela 35 records.|「統治者二世」擊敗聖埃倫娜，記於 35 號石碑。|Piedras_Negras_(Maya_site)
+663|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Pakal’s captives|巴加爾的俘虜|Pakal kills a lord of Pipaʼ and captures six people from Santa Elena.|巴加爾殺死皮帕領主，並俘虜六名聖埃倫娜人。|Kʼinich_Janaabʼ_Pakal
+665|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Last record of a king|國王最後紀錄|What seems to be a memorial stone names Kʼinich Hix Chapat for the last time.|一塊可能是紀念碑的石刻，最後一次提到基尼奇‧希什‧查帕特。|Toniná
+668|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Ruler 2 of Toniná|托尼納統治者二世|A new king takes the throne of Toniná.|托尼納新王即位。|Toniná
+677|16.45,-90.27|Dos Pilas, Guatemala|瓜地馬拉多斯皮拉斯|Tikal driven back|蒂卡爾敗退|The Snake king defeats Tikal, which had driven his ally out of Dos Pilas five years before.|蒂卡爾五年前把蛇王的盟友逐出多斯皮拉斯，如今敗於蛇王之手。|Yuknoom_Chʼeen_II
+680|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|Naranjo and Caracol|納蘭霍與卡拉科爾之戰|Naranjo defeats Caracol, but its own royal line soon disappears.|納蘭霍擊敗卡拉科爾，但自己的王室不久也告斷絕。|Calakmul
+681|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Itzamnaaj Bʼalam|伊察姆納‧巴拉姆即位|A king who will reign about 60 years takes power and makes Yaxchilan great.|這位國王在位約六十年，使亞斯奇蘭走向強盛。|Yaxchilan
+685|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|A Snake envoy|蛇王國使節|An envoy of Yuknoom the Great supervises a rite at Piedras Negras.|大尤克努姆的使節在彼德拉斯內格拉斯監督儀式。|Yuknoom_Chʼeen_II
+686|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Yuknoom the Great succeeded|大尤克努姆的繼位者|Yuknoom Yichʼaak Kʼahkʼ becomes king, with the lord of Dos Pilas among the guests.|尤克努姆‧伊恰克‧卡克即位，多斯皮拉斯君主到場觀禮。|Dos_Pilas
+687-04-02|17.52,-90.38|La Corona, Guatemala|瓜地馬拉拉科羅納|A ball game in stone|石刻球賽|A carved stairway shows a king at a ball game and bears this date.|階梯石刻描繪國王參加球賽，並載有此日期。|La_Corona
+688|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Kʼinich Bʼaaknal Chaak|基尼奇‧巴克納爾‧查克|Toniná’s warrior king takes the throne and will humble Palenque.|托尼納的善戰之王即位，日後重挫帕倫克。|Toniná
+692|18.11,-89.81|Calakmul, Mexico|墨西哥卡拉克穆爾|Calakmul Stela 105|卡拉克穆爾 105 號石碑|Yuknoom Yichʼaak Kʼahkʼ sets up a stela.|尤克努姆‧伊恰克‧卡克立碑。|Yuknoom_Yichʼaak_Kʼahkʼ
+693|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|A five-year-old king|五歲的國王|Kʼahkʼ Tiliw Chan Chaak takes the throne while his mother, Lady Six Sky, leads the kingdom.|卡克‧蒂利烏‧查恩‧查克即位，由母親六重天夫人主政。|Naranjo
+696|17.52,-90.38|La Corona, Guatemala|瓜地馬拉拉科羅納|The Snake king travels|蛇王出訪|A relief shows that the king of Calakmul was still visiting allies a year after his defeat.|浮雕顯示卡拉克穆爾國王戰敗隔年仍在走訪盟邦。|La_Corona
+698|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|Naranjo defeats Ucanal|納蘭霍擊敗烏卡納爾|The latest of at least eight attacks since 693.|這是 693 年以來至少八次出兵的最後一次。|Naranjo
+699|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|A ballcourt for victory|紀念勝利的球場|Toniná dedicates a ballcourt to three victories over Palenque.|托尼納落成球場，紀念三度戰勝帕倫克。|Toniná
+702|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Kʼan Joy Chitam II|坎‧霍伊‧奇坦二世|Pakal’s younger son becomes king of Palenque.|巴加爾次子繼任帕倫克國王。|Palenque
+705|16.45,-90.27|Dos Pilas, Guatemala|瓜地馬拉多斯皮拉斯|Dos Pilas defeats Tikal|多斯皮拉斯擊敗蒂卡爾|King Itzamnaaj Kʼawiil celebrates a victory over Tikal with new buildings.|國王伊察姆納‧卡維爾戰勝蒂卡爾，並興建建築慶祝。|Dos_Pilas
+706|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|Naranjo goes to war again|納蘭霍再度出兵|The young king begins a new series of attacks.|年輕的國王展開新一輪攻勢。|Naranjo
+708-11|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|A child king at Toniná|托尼納幼主即位|Ruler 4 comes to power at a very young age.|「統治者四世」年幼即位。|Toniná
+710|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|Naranjo defeats Yaxha|納蘭霍擊敗亞什哈|The neighbouring city of Yaxha falls to Naranjo.|鄰近的亞什哈敗於納蘭霍。|Naranjo
+715|16.7,-91.06|Bonampak, Mexico|墨西哥博南帕克|Toniná controls Bonampak|托尼納控制博南帕克|The region of Lacanha and Bonampak is under Toniná’s control.|拉坎哈與博南帕克一帶由托尼納控制。|Yaxchilan
+716|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Period ending|曆法週期慶典|Ruler 4 celebrates the end of a calendar period, and again in 721.|「統治者四世」慶祝曆法週期結束，721 年再度舉行。|Toniná
+721|16.32,-88.82|Nim Li Punit, Belize|貝里斯尼姆利普尼特|First dates at Nim Li Punit|尼姆利普尼特首見紀年|The dated stelae of this small city begin, and run to 790.|這座小城的紀年石碑由此開始，持續到 790 年。|Nim_Li_Punit
+722|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Ahkal Moʼ Nahb III|阿卡爾‧莫‧納布三世|A new king is crowned after Palenque’s defeats by Toniná.|帕倫克屢敗於托尼納之後，新王加冕。|Palenque
+723|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Kʼinich Ichʼaak Chapat|基尼奇‧伊恰克‧查帕特|A new king takes the throne of Toniná.|托尼納新王即位。|Toniná
+724|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Kʼahkʼ Tiliw installed|卡克‧蒂利烏獲立為王|The king of Copán installs a vassal at Quiriguá, who will turn on him in 738.|科潘國王在基里瓜立屬臣為王，此人 738 年反戈相向。|Quiriguá
+725|17.48,-92.05|Palenque, Mexico|墨西哥帕倫克|Palenque strikes back|帕倫克反擊|Palenque captures a lord of Piedras Negras.|帕倫克俘虜一名彼德拉斯內格拉斯領主。|Piedras_Negras_(Maya_site)
+726|16.45,-90.27|Dos Pilas, Guatemala|瓜地馬拉多斯皮拉斯|King of Dos Pilas buried|多斯皮拉斯國王下葬|Itzamnaaj Kʼawiil dies and is buried four days later, as Stela 8 records.|伊察姆納‧卡維爾去世，四天後下葬，記於 8 號石碑。|Dos_Pilas
+727|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|Victory over Yaxchilan|戰勝亞斯奇蘭|Piedras Negras captures a lord of Yaxchilan.|彼德拉斯內格拉斯俘虜一名亞斯奇蘭領主。|Piedras_Negras_(Maya_site)
+730|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|A royal tomb honoured|重祭王陵|The king rededicates the tomb of Kʼinich Bʼaaknal Chaak.|國王為基尼奇‧巴克納爾‧查克的陵墓重新舉行祭典。|Toniná
+731|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Copán’s Stela A|科潘 A 號石碑|King Eighteen Rabbit sets up one of the finest Maya stelae.|十八兔王立下最精美的馬雅石碑之一。|Copán
+732|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|A lord of Hix Witz captured|俘虜希什維茨領主|King Itzamnaaj Bʼalam records the capture.|國王伊察姆納‧巴拉姆記下此次俘獲。|Yaxchilan
+734|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Death of Jasaw Chan Kʼawiil|哈薩烏‧查恩‧卡維爾去世|The king who revived Tikal is buried under Temple I.|復興蒂卡爾的國王去世，葬於一號神廟之下。|Tikal
+736|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Period ending|曆法週期慶典|Ruler 6, Kʼinich Tuun Chapat, celebrates a calendar period.|「統治者六世」基尼奇‧圖恩‧查帕特慶祝曆法週期。|Toniná
+742|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Itzamnaaj Bʼalam dies|伊察姆納‧巴拉姆去世|The old king dies in his nineties. Ten years pass before the next great king is crowned.|老國王以九十多歲高齡去世，十年後才有下一位強主加冕。|Yaxchilan
+744|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|Tikal defeats Naranjo|蒂卡爾擊敗納蘭霍|Naranjo’s king is captured and probably sacrificed at Tikal.|納蘭霍國王被俘，可能在蒂卡爾遭獻祭。|Naranjo
+745|16.51,-90.06|Seibal, Guatemala|瓜地馬拉塞巴爾|Dos Pilas rules Seibal|多斯皮拉斯統治塞巴爾|The king of Dos Pilas presides over rites at the subject city, and again in 747.|多斯皮拉斯國王在屬城主持儀式，747 年再度前往。|Seibal
+752-05-03|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Bird Jaguar IV|鳥豹四世即位|Bird Jaguar IV is crowned after ten years without a recorded king.|王位空懸十年後，鳥豹四世加冕。|Yaxun_Bʼalam_IV
+755|17.13,-89.26|Naranjo, Guatemala|瓜地馬拉納蘭霍|A new king at Naranjo|納蘭霍新王即位|Stela 8 shows the inauguration of Kʼahkʼ Ukalaw Chan Chaahk.|8 號石碑描繪卡克‧烏卡勞‧查恩‧查克的登基。|Naranjo
+757|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Ball game stairway|球賽階梯|A carved step with a ballgame scene is dated to this year.|一塊描繪球賽的階梯石刻可定年於此年。|Yaxchilan
+759|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Yaxchilan’s revenge|亞斯奇蘭復仇|Yaxchilan wins a victory over Piedras Negras.|亞斯奇蘭戰勝彼德拉斯內格拉斯。|Yaxchilan
+762|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Quiriguá makes a king|基里瓜扶立國王|Quiriguá’s king oversees an accession at Xkuy, once under Copán.|基里瓜國王監督原屬科潘的什庫伊新王即位。|Quiriguá
+763|14.84,-89.14|Copán, Honduras|宏都拉斯科潘|Yax Pasaj|雅克斯‧帕薩|Copán’s last great king is crowned and starts rebuilding the city.|科潘最後一位有為的國王加冕，著手重建城市。|Yax_Pasaj_Chan_Yopaat
+768|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|Death of Bird Jaguar IV|鳥豹四世去世|His son follows him in 769.|其子於 769 年繼位。|Yaxun_Bʼalam_IV
+769|16.9,-90.97|Yaxchilan, Mexico|墨西哥亞斯奇蘭|New king at Yaxchilan|亞斯奇蘭新王即位|Itzamnaaj Bʼalam, son of Bird Jaguar IV, becomes king.|鳥豹四世之子伊察姆納‧巴拉姆即位。|Yaxun_Bʼalam_IV
+770|20.89,-88.14|Ekʼ Balam, Yucatán|猶加敦埃克巴蘭|Ekʼ Balam rises|埃克巴蘭興起|King Ukit Kan Leʼk Tokʼ begins the city’s great age.|國王烏基特‧坎‧萊克‧托克開啟該城盛世。|Ek'_Balam
+771|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Twin pyramids at Tikal|蒂卡爾雙金字塔|King Yax Nuun Ayiin II builds a complex for a calendar period. Seibal also has its own king again.|國王雅克斯‧努恩‧阿因二世為曆法週期興建建築群；塞巴爾同年也恢復自己的王位。|Tikal Seibal
+774|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Death of Lady Kʼawiil|卡維爾夫人去世|An altar records the death of this little-known ruler.|祭壇銘文記載這位鮮為人知的統治者去世。|Toniná
+780|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|A king steps down|國王退位|A ruler of Piedras Negras gives up the throne, according to Throne 1.|據 1 號王座記載，彼德拉斯內格拉斯國王退位。|Piedras_Negras_(Maya_site)
+785|15.27,-89.04|Quiriguá, Guatemala|瓜地馬拉基里瓜|Death of Kʼahkʼ Tiliw|卡克‧蒂利烏去世|The king who had beheaded Copán’s ruler dies after 60 years on the throne.|曾將科潘國王斬首的君主去世，在位約六十年。|Kʼakʼ_Tiliw_Chan_Yopaat
+787|17.17,-91.26|Piedras Negras, Guatemala|瓜地馬拉彼德拉斯內格拉斯|War on Santa Elena|再攻聖埃倫娜|Ruler 7 defeats Santa Elena.|「統治者七世」擊敗聖埃倫娜。|Piedras_Negras_(Maya_site)
+789|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Toniná defeats Pomoy|托尼納擊敗波莫伊|Toniná defeats Pomoy and captures its ruler, a vassal of Calakmul.|托尼納擊敗波莫伊，俘虜臣屬卡拉克穆爾的君主。|Toniná
+798|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Caracol writes again|卡拉科爾恢復刻文|A ballcourt marker ends a silence of nearly a century.|球場標石結束近百年沒有碑文的空白。|Caracol
+800|16.76,-89.12|Caracol, Belize|貝里斯卡拉科爾|Caracol’s last wars|卡拉科爾的晚期戰事|A stela records the capture of eight prisoners.|石碑記載俘虜八人。|Caracol
+830|16.51,-90.06|Seibal, Guatemala|瓜地馬拉塞巴爾|Seibal refounded|塞巴爾重建|Watʼul Chatel arrives from Ucanal and revives the city, while Tikal leaves the great calendar date unmarked.|瓦圖爾‧查特爾自烏卡納爾到來，復興該城；同年蒂卡爾未慶祝重大曆法週期。|Seibal Tikal
+837|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Late record at Toniná|托尼納晚期紀錄|The only dated event of a late king of Toniná.|托尼納一位晚期國王僅存的紀年事件。|Toniná
+841|20.89,-88.14|Ekʼ Balam, Yucatán|猶加敦埃克巴蘭|Ballcourt at Ekʼ Balam|埃克巴蘭球場落成|The city finishes its ballcourt as the southern kingdoms fail.|南方諸國衰亡之際，該城球場落成。|Ek'_Balam
+849|16.51,-90.06|Seibal, Guatemala|瓜地馬拉塞巴爾|Kings gather at Seibal|諸王會集塞巴爾|Seibal’s king sets up stelae in the presence of the rulers of Tikal and Calakmul.|塞巴爾國王立碑，蒂卡爾與卡拉克穆爾君主到場。|Seibal
+869|17.22,-89.62|Tikal, Guatemala|瓜地馬拉蒂卡爾|Tikal’s last stela|蒂卡爾最後的石碑|Jasaw Chan Kʼawiil II sets up a stela in the Great Plaza.|哈薩烏‧查恩‧卡維爾二世在大廣場立碑。|Tikal
+889|16.51,-90.06|Seibal, Guatemala|瓜地馬拉塞巴爾|Last monuments at three cities|三城最後的石碑|Seibal, Uaxactun and Jimbal carve their last dated stones.|塞巴爾、瓦哈克通與希姆巴爾刻下最後的紀年石碑。|Seibal Uaxactun Tikal
+901|20.36,-89.77|Uxmal, Yucatán|猶加敦烏斯馬爾|Uxmal’s ballcourt|烏斯馬爾球場|An inscription says that King Chan Chak dedicated the ballcourt in this year.|銘文記載國王查恩‧查克於此年落成球場。|Uxmal
+906..907|20.36,-89.77|Uxmal, Yucatán|猶加敦烏斯馬爾|Nunnery dates|修女院紀年|Painted vault stones in the Nunnery Quadrangle carry partial dates of these years.|「修女院」方院的彩繪拱頂石載有這兩年的部分曆法日期。|Uxmal
+909|16.9,-92.01|Toniná, Mexico|墨西哥托尼納|Last Long Count date|最後的長曆日期|Toniná carves the last known Long Count date on any Maya monument.|托尼納刻下馬雅石碑上已知最後一個長曆日期。|Toniná
+1021|51.6,-55.53|L’Anse aux Meadows, Newfoundland|紐芬蘭蘭塞奧茲牧草地|The Norse in Newfoundland|維京人到紐芬蘭|Tree rings show that Norse settlers cut wood here in this year, the first exact date for Europeans in the Americas.|年輪分析證明北歐人這年在此伐木，是歐洲人身在美洲最早的確切年份。|L'Anse_aux_Meadows
+~1050|38.66,-90.06|Cahokia, Illinois|伊利諾卡霍基亞|Rise of Cahokia|卡霍基亞興起|About this time Cahokia grows quickly into the largest city north of Mexico, by archaeological estimate.|依考古推估，卡霍基亞約在此時迅速發展為墨西哥以北最大城市。|Cahokia
+1126|60.99,-45.42|Garðar, Greenland|格陵蘭加達|A bishopric in Greenland|格陵蘭主教區|The Norse Greenlanders ask for a bishop, whose seat is set at Garðar.|格陵蘭的北歐居民請求設立主教，駐地在加達。|Norse_colonization_of_North_America
+1130|36.06,-107.96|Chaco Canyon, New Mexico|新墨西哥查科峽谷|Drought at Chaco|查科大旱|A 50-year drought begins, and the great houses of Chaco are gradually left.|長達五十年的乾旱開始，查科的大型聚落逐漸遭棄置。|Chaco_Culture_National_Historical_Park
+1261|60.99,-45.42|Greenland|格陵蘭|Greenland under Norway|格陵蘭歸屬挪威|The Norse Greenlanders accept the rule of the Norwegian king.|格陵蘭的北歐居民接受挪威國王統治。|Norse_colonization_of_North_America
+1276..1299|37.23,-108.46|Mesa Verde, Colorado|科羅拉多梅薩維德|The Great Drought|大乾旱|A severely dry period ends seven centuries of settlement at Mesa Verde, and its people move south.|嚴重乾旱終結了梅薩維德七百年的聚居，居民南遷。|Mesa_Verde_National_Park
+1281|37.23,-108.46|Mesa Verde, Colorado|科羅拉多梅薩維德|Last building timber|最後一根建材|Tree rings date the last tree felled for building on the mesa.|年輪顯示，台地上最後一棵用於建築的樹在這年砍下。|Mesa_Verde_National_Park
+1337|19.45,-99.14|Tlatelolco, Mexico|墨西哥特拉特洛爾科|Tlatelolco founded|特拉特洛爾科建城|By tradition, a group of Mexica found a second city beside Tenochtitlan.|相傳一群墨西加人在特諾奇蒂特蘭旁另建城市。|Tlatelolco_(altepetl)
+1347|65,-22|Iceland|冰島|A ship from Greenland|來自格陵蘭的船|Icelandic annals record a ship driven off course on its way to fetch wood in Markland, on the American coast.|冰島年鑑記載一艘船前往美洲沿岸「馬克蘭」運木材時偏離航道，漂抵冰島。|Norse_colonization_of_North_America
+1363|19.02,-98.62|Popocatépetl, Mexico|墨西哥波波卡特佩特火山|Popocatépetl erupts|波波卡特佩特火山噴發|An eruption is recorded in this year.|史料記載這年火山噴發。|Popocatépetl
+1376|19.43,-99.13|Tenochtitlan, Mexico|墨西哥特諾奇蒂特蘭|First king of Tenochtitlan|特諾奇蒂特蘭首位國王|Acamapichtli becomes king, according to the Codex Aubin. Other codices give 1367 or 1350.|據《奧賓抄本》，阿卡馬皮奇特利即位；其他抄本作 1367 或 1350 年。|Acamapichtli
+1377|60.99,-45.42|Garðar, Greenland|格陵蘭加達|Last bishop at Garðar|加達末任主教去世|The last resident bishop of the Norse Greenlanders dies.|格陵蘭北歐居民的最後一任駐地主教去世。|Norse_colonization_of_North_America
+1385|19.36,-99.11|Culhuacan, Mexico|墨西哥庫爾瓦坎|Tepanecs take Culhuacan|特帕內克攻占庫爾瓦坎|Tezozomoc of Azcapotzalco, with Mexica help, conquers the old city.|阿斯卡波察爾科的特索索莫克在墨西加人協助下征服這座古城。|Azcapotzalco_(altepetl)
+1396|19.43,-99.13|Tenochtitlan, Mexico|墨西哥特諾奇蒂特蘭|Huitzilihuitl becomes king|威齊利維特爾即位|The second king of Tenochtitlan takes the throne, according to the Codex Aubin. Other codices give 1390 or 1403.|據《奧賓抄本》，特諾奇蒂特蘭第二任國王即位；其他抄本作 1390 或 1403 年。|Huitzilihuitl
+1402-04-28|19.51,-98.88|Texcoco, Mexico|墨西哥特斯科科|Birth of Nezahualcoyotl|內薩瓦爾科約特爾出生|The future poet-king of Texcoco is born, by the date in later chronicles.|日後的特斯科科詩人國王出生；日期依後世編年史。|Nezahualcoyotl_(tlatoani)
+1408|60.83,-45.78|Hvalsey, Greenland|格陵蘭赫瓦爾塞|Last word from the Greenland Norse|格陵蘭北歐人最後紀錄|A wedding is the last written record of the Norse settlers in Greenland.|一場婚禮，是格陵蘭北歐移民最後的文字紀錄。|Norse_colonization_of_North_America
+1417|19.43,-99.13|Tenochtitlan, Mexico|墨西哥特諾奇蒂特蘭|Chimalpopoca becomes king|奇馬爾波波卡即位|The third king of Tenochtitlan is crowned. Some sources give 1416 or 1418.|特諾奇蒂特蘭第三任國王加冕；亦有 1416 或 1418 年之說。|Chimalpopoca
+1427|19.43,-99.13|Tenochtitlan, Mexico|墨西哥特諾奇蒂特蘭|Itzcoatl becomes king|伊茲科阿特爾即位|Chimalpopoca dies, probably murdered, and Itzcoatl turns against the Tepanecs.|奇馬爾波波卡去世，可能遭謀殺；繼位的伊茲科阿特爾起而對抗特帕內克。|Nezahualcoyotl_(tlatoani)
+1431|19.51,-98.88|Texcoco, Mexico|墨西哥特斯科科|Nezahualcoyotl crowned|內薩瓦爾科約特爾加冕|After years in exile he takes the throne of Texcoco.|歷經多年流亡，他正式登上特斯科科王位。|Nezahualcoyotl_(tlatoani)
+1440|19.43,-99.13|Tenochtitlan, Mexico|墨西哥特諾奇蒂特蘭|Moctezuma I|蒙特蘇馬一世即位|Moctezuma I follows Itzcoatl and will push the empire to the Gulf coast.|蒙特蘇馬一世繼位，日後把帝國擴張到墨西哥灣沿岸。|Moctezuma_I
+1469|19.43,-99.13|Tenochtitlan, Mexico|墨西哥特諾奇蒂特蘭|Axayacatl becomes king|阿哈雅卡特爾即位|Moctezuma I dies and is followed by the young Axayacatl.|蒙特蘇馬一世去世，年輕的阿哈雅卡特爾繼位。|Moctezuma_I
+1472|19.51,-98.88|Texcoco, Mexico|墨西哥特斯科科|Death of Nezahualcoyotl|內薩瓦爾科約特爾去世|The king remembered as poet, builder and lawgiver dies.|以詩人、建築者與立法者聞名的國王去世。|Nezahualcoyotl_(tlatoani)
+1481|19.43,-99.13|Tenochtitlan, Mexico|墨西哥特諾奇蒂特蘭|Tizoc becomes king|蒂索克即位|Tizoc follows his brother and starts rebuilding the Great Temple.|蒂索克繼承兄長之位，著手重建大神廟。|Tizoc
+37|14.36,-91.02|El Baúl, Guatemala|瓜地馬拉埃爾包爾|Stela 1 at El Baúl|埃爾包爾 1 號石碑|This early Long Count monument from the Pacific side of Guatemala is dated to about this year.|這座瓜地馬拉太平洋沿岸的早期長曆石碑，年代約在此年。|El_Baúl
+126|14.65,-91.74|Takalik Abaj, Guatemala|瓜地馬拉塔卡利克阿巴赫|Stela 5 at Takalik Abaj|塔卡利克阿巴赫 5 號石碑|The later of its two Long Count dates falls in this year. It probably shows power passing from one king to the next.|碑上兩個長曆日期中較晚的一個即為此年，圖像可能表現王位傳承。|Takalik_Abaj
+828|36.06,-107.96|Chaco Canyon, New Mexico|新墨西哥查科峽谷|Pueblo Bonito begun|波尼托村始建|Ancestral Puebloans first occupy what becomes the largest great house at Chaco.|古普韋布洛人開始居住於此，日後成為查科最大的聚落建築。|Pueblo_Bonito
+1063-10-05|17.15,-97.08|Tilantongo, Oaxaca|瓦哈卡蒂蘭通戈|Birth of Eight Deer|八鹿出生|The Mixtec conqueror Eight Deer Jaguar Claw is born, by the dates painted in the Mixtec codices.|米斯特克征服者「八鹿‧美洲豹爪」出生，日期據米斯特克圖畫抄本推算。|Eight_Deer_Jaguar_Claw
+1097-06-18|17.15,-97.08|Tilantongo, Oaxaca|瓦哈卡蒂蘭通戈|Eight Deer rules Tilantongo|八鹿成為蒂蘭通戈之王|Already lord of Tututepec on the coast, he becomes king of the leading Mixtec city as well.|他原已統治沿海的圖圖特佩克，此時又成為米斯特克重鎮蒂蘭通戈之王。|Eight_Deer_Jaguar_Claw
+1101|17.15,-97.08|Mixtec highlands, Oaxaca|瓦哈卡米斯特克高地|Death of Queen Six Monkey|六猴女王之死|The Mixtec warrior queen Six Monkey, known from the painted codices, dies.|見於米斯特克圖畫抄本的女戰士女王「六猴」去世。|Lady_Six_Monkey
+1115-11-10|17.15,-97.08|Oaxaca, Mexico|墨西哥瓦哈卡|Death of Eight Deer|八鹿之死|Eight Deer is sacrificed after 18 years as king of Tilantongo. One account names his nephew Four Wind as his captor.|八鹿在位蒂蘭通戈十八年後遭獻祭；一說俘虜並處死他的是姪子四風。|Eight_Deer_Jaguar_Claw
+~1441|20.63,-89.46|Mayapan, Yucatán|猶加敦馬雅潘|Fall of Mayapan|馬雅潘陷落|The Xiu family rises against the ruling Cocom, and the last great Maya capital of Yucatán is destroyed.|修家族起事反抗掌權的科科姆家族，猶加敦最後的馬雅大城就此毀滅。|Mayapan

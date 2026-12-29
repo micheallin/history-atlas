@@ -1,0 +1,64 @@
+1023|Song starts issuing official paper money, the jiaozi, in Sichuan.|宋設益州交子務，由官府發行紙幣交子。|交子
+1024|Song sets the Heavenly Holiness examinations and prints new books. Emperor Shengzong of Liao hunts and tours.|宋仁宗舉行科舉，宋郊、葉清臣、鄭戩等登第。|清臣
+1025|Wang Qinruo, once the emperor's guide to omens, dies.|宰相王欽若去世。|王欽若
+1026|Floods strike the Song capital. The dike at Taizhou is rebuilt under Fan Zhongyan.|宋京師發生大水。范仲淹參與修築泰州捍海堰。|范仲淹
+1027|The breach in the Yellow River at Huazhou is closed after nine years.|滑州黃河決口堵塞完成。|滑州
+1028|Song drops the yearly tribute of woven Buddha images from Sichuan.|宋罷兩川每年織佛進貢。|歲貢織佛
+1029|Da Yanlin of old Balhae descent rebels against Liao. A fire destroys Zhenzong's vast Yuqing palace.|渤海後裔大延琳在遼東京起兵反遼。宋玉清昭應宮焚毀。|大延琳
+1030|Liao puts down Da Yanlin.|遼軍平定大延琳。|延琳
+1031|Emperor Shengzong of Liao dies, and Xingzong succeeds.|遼聖宗去世，興宗繼位，生母蕭耨斤攝政。|太平
+1032|Li Yuanhao succeeds his father as Tangut leader. Renzong's birth mother dies unrecognised.|李德明去世，李元昊繼位。仁宗生母李宸妃去世。|元昊
+1033|Dowager Liu dies, and Renzong learns who his mother was and begins his own rule.|劉太后去世，宋仁宗親政，並廢郭皇后。|郭皇后
+1034|Emperor Xingzong of Liao seizes power from his mother. Yuanhao raids Song.|遼興宗奪回政權，把母后遷往慶州。李元昊侵宋。|元昊
+1035|Yuanhao wars with the Tibetan chief Gusiluo.|李元昊攻打吐蕃唃廝囉。|元昊
+1036|Fan Zhongyan attacks the chief minister's favourites and is banished. Yuanhao creates the Tangut script.|范仲淹批評宰相呂夷簡用人而被貶。李元昊創制西夏文。|范仲淹
+1037|An earthquake kills more than twenty thousand in Shanxi.|忻州、代州、并州大地震，死者二萬餘人。|地震
+1039|Song strips Yuanhao of his titles and closes the border markets.|宋削去李元昊官爵，關閉互市。|元昊
+1041|Yuanhao destroys a Song army at Haoshuichuan.|李元昊在好水川大敗宋軍，任福戰死。|任福
+1042|Liao presses Song for land and gains more silver and silk. Yuanhao wins at Dingchuan.|遼向宋索地，富弼交涉後增加歲幣。西夏在定川寨大敗宋軍。|富弼
+1043|Fan Zhongyan and Han Qi launch the Qingli reforms.|范仲淹提出十項改革主張，慶曆新政展開。|范仲淹
+1044|Song and Western Xia make peace. Liao attacks Xia and is beaten.|宋夏議和，元昊稱臣受歲賜。遼興宗攻西夏大敗。|元昊
+1045|The Qingli reforms end, and Fan Zhongyan, Han Qi and Ouyang Xiu leave the court.|慶曆新政失敗，范仲淹、富弼、韓琦相繼去職。|范仲淹
+1046|Song debates its costs and troops after the war.|宋朝核計戰後兵員與財政，令各地裁減冗兵。|兵
+1047|Wang Ze, a soldier of the Maitreya sect, seizes Beizhou.|貝州士兵王則以彌勒教起兵。|王則
+1048|Yuanhao of Western Xia is killed by his own son. Wen Yanbo crushes Wang Ze. The Yellow River shifts north.|西夏元昊遭太子刺殺。文彥博平定王則。黃河在商胡決口改道。|王則
+1049|Nong Zhigao takes arms in the southern borderlands. Liao attacks Xia again.|遼興宗再攻西夏。儂智高侵擾邕州。|智高
+1050|Liao fights Western Xia near Hetao.|遼夏在邊境交戰，隨後議和。|夏
+1051|Bao Zheng attacks an in-law of the emperor over high office.|包拯等諫官反對外戚張堯佐獲授要職。|張堯佐
+1052|Nong Zhigao takes Yongzhou and besieges Guangzhou. Fan Zhongyan dies.|儂智高攻陷邕州，圍攻廣州。范仲淹去世。|智高
+1053|Di Qing defeats Nong Zhigao at Kunlun Pass.|狄青夜襲崑崙關，大破儂智高。|狄青
+1054|Renzong's favourite Lady Zhang dies and is posthumously made empress. A guest star is seen.|張貴妃去世，追封溫成皇后。天空出現客星。|溫成
+1055|Emperor Xingzong of Liao dies, and Daozong succeeds.|遼興宗去世，道宗繼位。|遼主殂
+1056|Renzong falls ill, and ministers urge him to name an heir. Di Qing is dismissed out of suspicion.|宋仁宗患病，群臣請立太子。狄青遭猜忌罷樞密使。|狄青
+1057|Ouyang Xiu runs the examinations and rewards plain prose. Su Shi and Su Zhe pass.|歐陽脩主持科舉，排斥險怪文風。蘇軾、蘇轍登第。|歐陽
+1058|Bao Zheng asks Renzong to name an heir. Wang Anshi sends in his ten-thousand-word memorial.|王安石回京任度支判官，上萬言書主張變法。包拯請立太子。|王安石爲度支判官
+1059|Song ends the state monopoly on tea.|宋廢除茶葉專賣，改行通商。|下詔弛茶禁
+1060|The New Book of Tang is completed.|歐陽脩、宋祁等編成《新唐書》。|唐書
+1061|Su Shi and Su Zhe pass a special examination. Sima Guang becomes a remonstrance official.|蘇軾、蘇轍應制科考試。司馬光任諫官。|司馬光
+1062|Bao Zheng dies. Zhao Zongshi is named Renzong's heir.|包拯去世。宋仁宗立趙宗實為皇子，改名趙曙。|包拯
+1063|Renzong dies after forty years on the throne. Yingzong succeeds. Yelü Chongyuan's coup fails in Liao.|宋仁宗去世，英宗繼位。遼耶律重元叛亂失敗。|重元
+1064|Dowager Cao gives up power to Yingzong.|曹太后撤簾，宋英宗親政。|皇太后
+1065|Yingzong and his ministers quarrel over what to call his birth father.|宋英宗與朝臣爭論生父濮王的稱號，是為「濮議」。|濮王
+1066|Sima Guang starts his great chronicle at the emperor's order.|司馬光奉命設局編修《資治通鑑》。|司馬光
+1067|Yingzong dies, and Shenzong succeeds. Chong E takes Suizhou from Xia.|宋英宗去世，神宗繼位。种諤取綏州。|綏州
+1068|Wang Anshi tells Shenzong how to renew the state.|王安石入對，勸宋神宗效法堯舜。|王安石
+1070|Wang Anshi becomes chief minister and extends the New Policies.|王安石任宰相，推行保甲法等新政。|保甲
+1071|Wang Anshi reshapes the examinations and schools. Su Shi leaves the capital.|宋改革科舉，罷詩賦，以經義取士。|經義
+1072|Wang Shao opens the Hezhou frontier. Song sets up a state trade bureau.|宋行市易法。王韶經略熙河。|市易
+1073|Wang Shao takes Hezhou and neighbouring lands. Zhang Dun subdues the Meishan people.|王韶收復熙、河等州。|王韶
+1074|Drought and Zheng Xia's painting of refugees bring down Wang Anshi for a time.|大旱，鄭俠進《流民圖》，王安石罷相。|鄭俠
+1075|Wang Anshi returns. Song and Liao settle their border. Annam attacks Song.|王安石復相。宋遼重劃河東邊界。交趾攻宋欽、廉州。|交趾
+1076|Song invades Annam under Guo Kui. Wang Anshi retires for good.|郭逵攻交趾。王安石再度罷相。|郭逵
+1077|Yelü Yixin murders the Liao crown prince. The Yellow River bursts at Caocun.|遼權臣耶律乙辛害死太子。黃河在曹村大決口。|曹村
+1078|Song rebuilds the Caocun dike and reviews officials.|曹村決口堵塞，河復故道。|曹村
+1079|Su Shi is jailed for his verses in the Crow Terrace case.|烏臺詩案，蘇軾因詩入獄，貶往黃州。|軾
+1080|Shenzong starts to reform the titles of government.|宋神宗詳定官制。|官制
+1082|Xia destroys the Song fortress of Yongle.|西夏攻陷永樂城，宋軍損失慘重。|永樂
+1083|Xia attacks Lanzhou and is driven off. Fu Bi dies.|西夏攻蘭州失敗。富弼去世。|蘭州
+1084|Sima Guang completes the Zizhi Tongjian after nineteen years.|司馬光完成《資治通鑑》，歷時十九年。|資治通鑑
+1085|Shenzong dies. Dowager Gao calls back Sima Guang.|宋神宗去世，哲宗繼位，高太后聽政，召回司馬光。|司馬光
+1086|Sima Guang abolishes the New Policies. He and Wang Anshi both die.|司馬光盡廢新法。王安石、司馬光同年去世。|司馬光
+1087|Factions form around Su Shi and Cheng Yi.|蘇軾與程頤不合，洛、蜀黨爭起。|程頤
+1088|Lü Gongzhu is honoured as an elder. Song and Xia skirmish.|呂公著加司空，同平章軍國事。|呂公著
+1089|Cai Que is banished over his poems.|蔡確因詩獲罪，貶往新州。|蔡確
+1090|Song returns four forts to Xia for prisoners.|宋把米脂等四寨歸還西夏，換回俘虜。|米脂

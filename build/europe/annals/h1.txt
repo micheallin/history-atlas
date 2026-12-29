@@ -1,0 +1,124 @@
+1|||Gaius Caesar||Gaius Caesar, grandson and adopted son of Augustus, serves as consul while on a mission in the East.|奧古斯都的孫子兼養子蓋烏斯‧凱撒在出使東方期間擔任執政官。|Gaius Caesar consul|蓋烏斯‧凱撒任執政官
+2|8|20|Lucius Caesar||Lucius Caesar, one of the heirs of Augustus, dies at Marseille.|奧古斯都的繼承人之一盧基烏斯‧凱撒在馬賽去世。|Lucius Caesar dies|盧基烏斯‧凱撒去世
+3|||Gaius Caesar||Gaius Caesar is wounded at the siege of Artagira in Armenia.|蓋烏斯‧凱撒在亞美尼亞圍攻阿塔吉拉時受傷。|Gaius Caesar wounded|蓋烏斯‧凱撒受傷
+4|6|26|Tiberius||Augustus adopts Tiberius, who becomes his heir.|奧古斯都收養提貝里烏斯，立為繼承人。|Tiberius, heir of Augustus|提貝里烏斯成為繼承人
+5|||Early imperial campaigns in Germania||Tiberius leads a Roman army as far as the river Elbe.|提貝里烏斯率羅馬軍推進到易北河。|Romans on the Elbe|羅馬軍抵易北河
+6|||Bellum Batonianum||Illyrian peoples under two leaders named Bato rise against Rome.|伊利里亞各族在兩位同名巴托的首領率領下反抗羅馬。|Great Illyrian revolt|伊利里亞大起義
+7|||Agrippa Postumus||Augustus banishes his grandson Agrippa Postumus from Rome about this time.|奧古斯都約於此時將外孫阿格里帕‧波斯圖穆斯逐出羅馬。|Agrippa Postumus banished|阿格里帕‧波斯圖穆斯遭放逐
+8|||Ovid||Augustus banishes the poet Ovid to Tomis on the Black Sea.|奧古斯都將詩人奧維德放逐到黑海邊的托米斯。|Ovid in exile|奧維德遭放逐
+10|1|16|Temple of Concord||Tiberius dedicates the rebuilt Temple of Concord in the Roman Forum.|提貝里烏斯為重建後的羅馬廣場協和神廟舉行奉獻禮。|Temple of Concord|協和神廟
+11|||Germanicus||Tiberius and Germanicus lead troops across the Rhine after the disaster of Varus.|瓦盧斯慘敗後，提貝里烏斯與日耳曼尼庫斯率軍渡過萊茵河。|Romans cross the Rhine again|羅馬軍再渡萊茵河
+12|||Tiberius||Tiberius holds his triumph in Rome for his victories in Illyricum.|提貝里烏斯因伊利里亞戰功在羅馬舉行凱旋式。|Triumph of Tiberius|提貝里烏斯凱旋
+13|||Tiberius||Tiberius receives powers equal to those of Augustus.|提貝里烏斯獲得與奧古斯都相等的權力。|Equal powers for Tiberius|提貝里烏斯權力與元首相等
+14|8|19|Augustus||Augustus dies at Nola, and Tiberius follows him as emperor.|奧古斯都在諾拉去世，提貝里烏斯繼位。|Augustus dies|奧古斯都去世
+15|||Germanicus||Germanicus visits the site of the battle of the Teutoburg Forest and buries the Roman dead.|日耳曼尼庫斯來到條頓堡森林戰場，安葬羅馬陣亡者。|The dead of the Teutoburg Forest|安葬條頓堡陣亡者
+16|||Battle of Idistaviso||Germanicus beats Arminius at Idistaviso on the river Weser.|日耳曼尼庫斯在威悉河畔的伊迪斯塔維索擊敗阿米尼烏斯。|Battle of Idistaviso|伊迪斯塔維索之戰
+17|5|26|Germanicus||Germanicus holds a triumph in Rome for his campaigns in Germany.|日耳曼尼庫斯因日耳曼戰功在羅馬舉行凱旋式。|Triumph of Germanicus|日耳曼尼庫斯凱旋
+18|||Maroboduus||Maroboduus, king of the Marcomanni, loses his power and takes refuge with the Romans about this time.|馬科曼尼王馬羅博杜斯約於此時失勢，投奔羅馬。|Maroboduus falls|馬羅博杜斯失勢
+19|10|10|Germanicus||Germanicus dies in Syria; many suspect poison.|日耳曼尼庫斯在敘利亞去世，許多人懷疑是中毒。|Germanicus dies|日耳曼尼庫斯去世
+20|||Gnaeus Calpurnius Piso (consul 7 BC)||Piso, accused over the death of Germanicus, is tried in the Senate and is found dead before the end.|皮索因日耳曼尼庫斯之死在元老院受審，未及宣判即身亡。|Trial of Piso|皮索受審
+21|||Arminius||Arminius, who destroyed three Roman legions, is killed by members of his own family.|曾殲滅三個羅馬軍團的阿米尼烏斯遭自己的親族殺死。|Arminius killed|阿米尼烏斯被殺
+22|||Drusus Julius Caesar||Drusus, son of Tiberius, receives the powers of a tribune, which marks him as the next emperor.|提貝里烏斯之子德魯蘇斯獲授保民官權力，等於確認他是繼承人。|Drusus marked as heir|德魯蘇斯立為繼承人
+23|9|14|Drusus Julius Caesar||Drusus, son of Tiberius, dies; Sejanus was later said to have poisoned him.|提貝里烏斯之子德魯蘇斯去世，後來傳說是遭塞揚努斯毒害。|Drusus dies|德魯蘇斯去世
+24|||Tacfarinas||The Romans kill Tacfarinas, who had led a long war against them in Africa.|羅馬軍擊殺在阿非利加長期抗羅馬的塔克法里納斯。|Tacfarinas killed|塔克法里納斯被殺
+25|||Aulus Cremutius Cordus||The historian Cremutius Cordus is tried for his books, starves himself to death, and his works are burned.|史家克雷穆提烏斯‧科爾杜斯因著作受審，絕食而死，著作遭焚。|A historian on trial|史家受審
+26|||Tiberius||Tiberius leaves Rome and will never return to the city.|提貝里烏斯離開羅馬，此後未再返城。|Tiberius leaves Rome|提貝里烏斯離開羅馬
+27|||Fidenae||A wooden amphitheatre at Fidenae near Rome falls down, killing thousands.|羅馬附近費德奈的木造圓形劇場倒塌，數千人死亡。|Collapse at Fidenae|費德奈劇場倒塌
+28|||Battle of Baduhenna Wood||The Frisians, burdened by Roman taxes, beat a Roman army at Baduhenna Wood.|不堪羅馬稅賦的弗里西人在巴杜亨納森林擊敗羅馬軍。|Frisians beat the Romans|弗里西人擊敗羅馬軍
+29|||Livia||Livia, widow of Augustus and mother of Tiberius, dies.|奧古斯都遺孀、提貝里烏斯之母莉薇婭去世。|Livia dies|莉薇婭去世
+31|10|18|Sejanus||Sejanus, the powerful head of the guard, is arrested in the Senate and put to death.|權勢極大的禁衛軍長官塞揚努斯在元老院被捕處死。|Fall of Sejanus|塞揚努斯垮台
+33|||Agrippina the Elder||Agrippina, widow of Germanicus, dies in exile.|日耳曼尼庫斯遺孀大阿格里皮娜死於流放中。|Agrippina the Elder dies|大阿格里皮娜去世
+34|||Persius||The Roman satirist Persius is born at Volterra.|羅馬諷刺詩人佩爾西烏斯生於沃爾泰拉。|Persius born|佩爾西烏斯出生
+35|||Quintilian||Quintilian, later the best-known teacher of public speaking in Rome, is born in Spain about this time.|日後羅馬最著名的修辭學教師昆體良約於此時生於西班牙。|Quintilian born|昆體良出生
+36|||Circus Maximus||Fire damages the Aventine side of the Circus Maximus in Rome.|羅馬大競技場阿文提諾山一側遭火災。|Fire at the Circus Maximus|大競技場火災
+37|3|16|Caligula||Tiberius dies, and Caligula becomes emperor.|提貝里烏斯去世，卡利古拉即位。|Caligula becomes emperor|卡利古拉即位
+38|6|10|Julia Drusilla||Drusilla, sister of Caligula, dies, and he has her declared a goddess.|卡利古拉之妹德魯西拉去世，他將她封為女神。|Drusilla made a goddess|德魯西拉封神
+39|||Caligula||Caligula rides across a temporary bridge of ships near Baiae.|卡利古拉在巴亞附近騎馬走過以船隻搭成的臨時橋。|A bridge of ships|船橋
+40|||Caligula||Caligula leads an army to the shore of the English Channel but does not cross to Britain.|卡利古拉率軍來到英吉利海峽岸邊，卻未渡海到不列顛。|Caligula at the Channel|卡利古拉到海峽
+41|1|24|Caligula||Officers of the guard murder Caligula, and his uncle Claudius becomes emperor.|禁衛軍官殺害卡利古拉，其叔父克勞狄繼位。|Caligula murdered|卡利古拉遇刺
+42|||Lucius Arruntius Camillus Scribonianus||The governor of Dalmatia rebels against Claudius, but his troops leave him within days.|達爾馬提亞總督反叛克勞狄，部隊數日內即離棄他。|A failed revolt in Dalmatia|達爾馬提亞叛變失敗
+44|||Claudius||Claudius holds a triumph in Rome for the invasion of Britain.|克勞狄因入侵不列顛在羅馬舉行凱旋式。|Triumph over Britain|不列顛凱旋式
+46|||Odrysian kingdom||Rome turns the kingdom of Thrace into a province.|羅馬將色雷斯王國改為行省。|Thrace becomes a province|色雷斯成為行省
+47|||Secular Games||Claudius holds the Secular Games to mark 800 years of Rome.|克勞狄舉行世紀大祭，紀念羅馬建城八百年。|800 years of Rome|羅馬八百年
+48|||Messalina||Messalina, wife of Claudius, is put to death after going through a marriage with a senator.|克勞狄之妻梅薩利娜與一名元老舉行婚禮後遭處死。|Messalina put to death|梅薩利娜被處死
+49|1|1|Agrippina the Younger||Claudius marries his niece Agrippina, mother of Nero.|克勞狄娶姪女阿格里皮娜，即尼祿之母。|Claudius marries Agrippina|克勞狄娶阿格里皮娜
+50|2|25|Nero||Claudius adopts Nero.|克勞狄收養尼祿。|Nero adopted|尼祿被收養
+51|||Caratacus||The British leader Caratacus is handed over to the Romans; Claudius lets him live in Rome.|不列顛首領卡拉塔庫斯被交給羅馬人，克勞狄允許他在羅馬生活。|Caratacus captured|卡拉塔庫斯被俘
+52|||Aqua Claudia||Claudius dedicates the Aqua Claudia, one of the great aqueducts of Rome.|克勞狄為羅馬大型水道克勞狄水道舉行啟用禮。|Aqua Claudia|克勞狄水道
+53|6|9|Claudia Octavia||Nero marries Octavia, daughter of Claudius.|尼祿娶克勞狄之女奧克塔維婭。|Nero marries Octavia|尼祿娶奧克塔維婭
+54|10|13|Claudius||Claudius dies, by most accounts poisoned, and Nero becomes emperor.|克勞狄去世，多數說法稱是遭毒害，尼祿即位。|Nero becomes emperor|尼祿即位
+55|2|11|Britannicus||Britannicus, son of Claudius, dies at dinner; Nero was suspected.|克勞狄之子不列塔尼庫斯在晚宴中死去，尼祿受到懷疑。|Britannicus dies|不列塔尼庫斯去世
+56|||Tacitus||The historian Tacitus is born about this time.|史家塔西佗約於此時出生。|Tacitus born|塔西佗出生
+57|||Pomponia Graecina||The noblewoman Pomponia Graecina is accused of a “foreign superstition”; some have taken it to mean Christianity.|貴婦龐波妮婭‧格雷奇娜被控信奉「外來迷信」，有人認為指的是基督教。|A foreign superstition|外來迷信案
+58|||Publius Suillius Rufus||The orator Suillius, an enemy of Seneca, is condemned and banished.|塞內卡的對手、演說家蘇伊利烏斯被判罪放逐。|Suillius banished|蘇伊利烏斯遭放逐
+59|3|23|Agrippina the Younger||Nero has his mother Agrippina killed.|尼祿下令殺死母親阿格里皮娜。|Nero kills his mother|尼祿弒母
+61|||Lucius Pedanius Secundus||The prefect of Rome is murdered by one of his slaves, and all 400 slaves of his house are put to death.|羅馬市長遭家中奴隸殺害，全家四百名奴隸被處死。|400 slaves put to death|四百奴隸遭處死
+62|2|5|62 Pompeii earthquake||An earthquake badly damages Pompeii.|地震重創龐貝。|Earthquake at Pompeii|龐貝地震
+63|1||Claudia Augusta||Nero’s only daughter, Claudia Augusta, is born; she lives four months.|尼祿唯一的女兒克勞狄婭‧奧古斯塔出生，只活了四個月。|Nero’s daughter|尼祿之女
+65|||Pisonian conspiracy||A plot against Nero is found out; the philosopher Seneca and the poet Lucan have to kill themselves.|反尼祿的密謀敗露，哲學家塞內卡與詩人盧坎被迫自盡。|Plot against Nero|反尼祿密謀
+66|||Petronius||Petronius, thought to be the author of the Satyricon, kills himself after losing Nero’s favour.|一般認為是《愛情神話》作者的佩特羅尼烏斯失寵後自盡。|Petronius dies|佩特羅尼烏斯去世
+67|||Gnaeus Domitius Corbulo||Nero, touring Greece, orders the general Corbulo to kill himself.|巡遊希臘的尼祿命將領科爾布羅自盡。|Corbulo dies|科爾布羅之死
+68|6|9|Nero||Declared an enemy by the Senate, Nero kills himself; Galba is emperor.|尼祿遭元老院宣布為公敵後自盡，加爾巴為帝。|Nero dies|尼祿之死
+69|12|20|Year of the Four Emperors||In a year of civil war and four emperors, the troops of Vespasian take Rome.|內戰之年四帝相繼，維斯帕先的軍隊攻占羅馬。|Year of the Four Emperors|四帝之年
+71|||Eboracum||The Romans build a fortress at Eboracum, today York.|羅馬人在今約克建立埃博拉庫姆要塞。|York founded|約克建城
+72|||Colosseum||Vespasian starts to build the Colosseum about this time.|維斯帕先約於此時開始興建羅馬競技場。|The Colosseum is begun|羅馬競技場動工
+74|||Latin rights||Vespasian grants Latin rights, a step below Roman citizenship, to all of Spain.|維斯帕先授予全西班牙拉丁權，地位僅次於羅馬公民權。|Latin rights for Spain|西班牙獲拉丁權
+75|||Titus||The Jewish princess Berenice comes to Rome and lives openly with Titus; the Romans mistrust her.|猶太公主貝勒尼基來到羅馬，公開與提圖斯同居，羅馬人對她心存戒備。|Berenice in Rome|貝勒尼基在羅馬
+76|1|24|Hadrian||Hadrian, the later emperor, is born.|日後的皇帝哈德良出生。|Hadrian born|哈德良出生
+77|||Gnaeus Julius Agricola||Agricola becomes governor of Britain about this time.|阿格里科拉約於此時出任不列顛總督。|Agricola in Britain|阿格里科拉治不列顛
+78|||Gnaeus Julius Agricola||Agricola completes the conquest of north Wales and Anglesey about this time.|阿格里科拉約於此時完成對威爾斯北部與安格爾西島的征服。|Agricola in Wales|阿格里科拉征威爾斯
+80|||Titus||Titus opens the Colosseum with long games, after a fire has damaged much of Rome.|提圖斯在羅馬大火之後以盛大賽會啟用競技場。|The Colosseum opens|競技場啟用
+81|9|13|Titus||Titus dies, and his brother Domitian becomes emperor.|提圖斯去世，弟弟圖密善繼位。|Domitian becomes emperor|圖密善即位
+82|||Temple of Jupiter Optimus Maximus||Domitian, now emperor, begins to rebuild the temple of Jupiter on the Capitol, burnt in the fire of 80.|新皇帝圖密善著手重建毀於 80 年大火的卡比托利歐山朱庇特神廟。|Jupiter’s temple rebuilt|重建朱庇特神廟
+84|||Domitian||Agricola’s conquest of northern Britain, begun about 77, comes to an end.|阿格里科拉約於 77 年展開的不列顛北部征服至此告終。|Agricola’s last campaign|阿格里科拉最後征戰
+85|||Domitian's Dacian War||The Dacians cross the Danube and kill the Roman governor of Moesia, about this year.|達契亞人約於此年渡過多瑙河，殺死羅馬默西亞總督。|Dacians attack Moesia|達契亞人攻默西亞
+86|||Capitoline Games||Domitian starts the Capitoline Games, with contests in sport, music and poetry.|圖密善創辦卡比托利歐賽會，比試體育、音樂與詩歌。|Capitoline Games|卡比托利歐賽會
+87|||First Battle of Tapae||The Dacians beat a Roman army under Cornelius Fuscus about this time.|達契亞人約於此時擊敗科爾內利烏斯‧富斯庫斯率領的羅馬軍。|Dacians beat Fuscus|達契亞擊敗富斯庫斯
+88|||Second Battle of Tapae||The Romans beat the Dacians at Tapae.|羅馬軍在塔佩擊敗達契亞人。|Romans win at Tapae|塔佩之戰
+89|||Lucius Antonius Saturninus||The governor of Upper Germany rebels against Domitian and is beaten within weeks.|上日耳曼總督反叛圖密善，數週內兵敗。|Revolt of Saturninus|薩圖爾尼努斯之亂
+90|||Nerva||Nerva, who will follow Domitian as emperor, is consul for the second time.|日後繼圖密善為帝的涅爾瓦第二度任執政官。|Nerva consul again|涅爾瓦再任執政官
+92|||Flavian Palace||The palace of Domitian on the Palatine hill is finished.|圖密善在帕拉丁山的宮殿完工。|Domitian’s palace|圖密善宮
+93|8|23|Gnaeus Julius Agricola||Agricola dies; his son-in-law Tacitus will write his life.|阿格里科拉去世，女婿塔西佗日後為他立傳。|Agricola dies|阿格里科拉去世
+95|||Titus Flavius Clemens (consul)||Domitian has his cousin Flavius Clemens put to death.|圖密善處死堂親弗拉維烏斯‧克萊門斯。|Domitian kills a cousin|圖密善殺堂親
+96|9|18|Domitian||Domitian is murdered in his palace, and the Senate makes Nerva emperor.|圖密善在宮中遇刺，元老院擁立涅爾瓦為帝。|Domitian murdered|圖密善遇刺
+97|||Nerva||The guard forces Nerva to give up the killers of Domitian; Nerva adopts Trajan.|禁衛軍迫使涅爾瓦交出刺殺圖密善者，涅爾瓦收養圖拉真。|Nerva adopts Trajan|涅爾瓦收養圖拉真
+98|1||Trajan||Nerva dies, and Trajan becomes emperor.|涅爾瓦去世，圖拉真即位。|Trajan becomes emperor|圖拉真即位
+99|||Trajan||Trajan returns to Rome from the Danube.|圖拉真從多瑙河返回羅馬。|Trajan enters Rome|圖拉真入羅馬
+100|||Pliny the Younger||Pliny the Younger, consul this year, gives his speech in praise of Trajan.|本年執政官小普林尼發表頌揚圖拉真的演說。|Pliny praises Trajan|小普林尼頌圖拉真
+102|||Trajan's Dacian Wars||Decebalus, king of the Dacians, accepts peace on Roman terms, ending the first war.|達契亞王德凱巴魯斯接受羅馬條件，第一次戰爭結束。|First Dacian War ends|第一次達契亞戰爭結束
+104|||Domus Aurea||Fire destroys what is left of Nero’s Golden House in Rome.|大火燒毀羅馬尼祿金宮的遺存。|Nero’s Golden House burns|尼祿金宮焚毀
+105|||Trajan's Bridge||Trajan’s bridge over the Danube, built by Apollodorus of Damascus, is finished.|大馬士革的阿波羅多羅斯所建的多瑙河圖拉真橋完工。|Trajan’s bridge|圖拉真橋
+106|||Battle of Sarmizegetusa||The Romans take the Dacian capital, and King Decebalus kills himself; Dacia becomes a province.|羅馬軍攻下達契亞首都，國王德凱巴魯斯自盡，達契亞成為行省。|Dacia conquered|征服達契亞
+107|||Lucius Licinius Sura||Licinius Sura, friend of Trajan, is consul for the third time.|圖拉真之友李錫尼烏斯‧蘇拉第三度任執政官。|Licinius Sura|李錫尼烏斯‧蘇拉
+109|||Tropaeum Traiani||A monument to Trajan’s victories is set up at Adamclisi, in what is now Romania.|今羅馬尼亞的亞當克利西建立圖拉真戰勝紀念碑。|Trajan’s trophy|圖拉真戰勝碑
+110|||Pliny the Younger||Pliny the Younger goes to govern Bithynia about this time; his letters to Trajan from there survive.|小普林尼約於此時出任比提尼亞總督，他由當地寫給圖拉真的信留存至今。|Pliny goes to Bithynia|小普林尼赴比提尼亞
+111|||Antinous||Antinous, later the favourite of Hadrian, is born about this time.|日後哈德良的寵伴安提諾烏斯約於此時出生。|Antinous born|安提諾烏斯出生
+112|||Trajan's Forum||Trajan opens his great forum in Rome.|圖拉真在羅馬啟用大型廣場。|Trajan’s Forum|圖拉真廣場
+113|5||Trajan's Column||Trajan’s Column, with scenes from the Dacian wars, is finished in Rome.|刻有達契亞戰爭場景的圖拉真柱在羅馬完工。|Trajan’s Column|圖拉真柱
+118|||Hadrian||Four leading senators are put to death at the start of Hadrian’s reign.|哈德良即位之初，四名重要元老遭處死。|Four senators killed|四元老遭處死
+119|||Salonia Matidia||Matidia, mother-in-law of Hadrian, dies and is declared a goddess.|哈德良岳母瑪提迪婭去世並被封神。|Matidia dies|瑪提迪婭去世
+121|4|26|Marcus Aurelius||Marcus Aurelius, later emperor and philosopher, is born in Rome.|日後的哲學家皇帝馬可‧奧里略生於羅馬。|Marcus Aurelius born|馬可‧奧里略出生
+122|||Hadrian's Wall||Building of Hadrian’s Wall across northern Britain begins.|橫貫不列顛北部的哈德良長城動工。|Hadrian’s Wall|哈德良長城
+124|||Hadrian||Hadrian visits Athens and takes part in the Eleusinian Mysteries.|哈德良造訪雅典，參加厄琉息斯祕儀。|Hadrian in Athens|哈德良在雅典
+125|3||Hadrian||Hadrian presides over the festival of Dionysus in Athens, wearing Athenian dress.|哈德良身著雅典服飾，主持雅典的酒神節。|Hadrian at the Dionysia|哈德良主持酒神節
+126|8|1|Pertinax||Pertinax, the later emperor, is born, the son of a freed slave.|日後的皇帝佩蒂納克斯出生，父親是獲釋奴隸。|Pertinax born|佩蒂納克斯出生
+128|||Hadrian||Hadrian visits the army in Africa and inspects its exercises at Lambaesis.|哈德良視察阿非利加軍隊，在蘭貝西斯檢閱操練。|Hadrian inspects the army|哈德良閱兵
+129|||Galen||The physician Galen is born at Pergamon.|醫師蓋倫生於帕加馬。|Galen born|蓋倫出生
+130|10||Antinous||Antinous drowns in the Nile, and Hadrian has him worshipped as a god.|安提諾烏斯溺死於尼羅河，哈德良將他奉為神祇。|Antinous drowns|安提諾烏斯溺死
+131|||Panhellenion||Hadrian founds the Panhellenion, a league of Greek cities centred on Athens, about this time.|哈德良約於此時創立以雅典為中心的泛希臘同盟。|The Panhellenion|泛希臘同盟
+132|||Temple of Olympian Zeus, Athens||The temple of Olympian Zeus in Athens, begun more than 600 years before, is dedicated by Hadrian about this time.|動工六百多年的雅典奧林匹亞宙斯神廟，約於此時由哈德良奉獻。|Temple of Olympian Zeus|奧林匹亞宙斯神廟
+134|||Ponte Sant'Angelo||Hadrian’s bridge over the Tiber, today Ponte Sant’Angelo, is finished.|哈德良在台伯河上的橋完工，即今聖天使橋。|Hadrian’s bridge|哈德良橋
+135|||Temple of Venus and Roma||Hadrian’s Temple of Venus and Roma is inaugurated in Rome.|哈德良的維納斯與羅馬神廟在羅馬啟用。|Temple of Venus and Roma|維納斯與羅馬神廟
+136|||Lucius Aelius Caesar||Hadrian adopts Lucius Aelius as his heir.|哈德良收養盧基烏斯‧埃利烏斯為繼承人。|Lucius Aelius adopted|收養盧基烏斯‧埃利烏斯
+137|||Vibia Sabina||Sabina, wife of Hadrian, dies about this time.|哈德良之妻薩比娜約於此時去世。|Sabina dies|薩比娜去世
+138|7|10|Hadrian||Hadrian dies, and Antoninus Pius becomes emperor.|哈德良去世，安敦寧‧畢尤即位。|Antoninus Pius becomes emperor|安敦寧‧畢尤即位
+139|||Mausoleum of Hadrian||Antoninus finishes the tomb of Hadrian in Rome, today Castel Sant’Angelo.|安敦寧完成哈德良陵墓，即今羅馬聖天使堡。|Tomb of Hadrian|哈德良陵墓
+140|||Faustina the Elder||The empress Faustina dies late in this year; Antoninus founds a charity for girls in her name.|皇后大福斯蒂娜於年底去世，安敦寧以她之名設立女童救濟。|Faustina the Elder dies|大福斯蒂娜去世
+141|||Temple of Antoninus and Faustina||The temple of Faustina is begun in the Roman Forum.|羅馬廣場上的福斯蒂娜神廟動工。|Temple of Faustina|福斯蒂娜神廟
+142|||Antonine Wall||The Romans start to build the Antonine Wall across Scotland.|羅馬人開始在蘇格蘭修築安敦寧長城。|Antonine Wall|安敦寧長城
+143|||Herodes Atticus||The rich Athenian Herodes Atticus is consul in Rome; Fronto holds the office later in the year.|雅典富豪希羅德‧阿提庫斯在羅馬任執政官，同年稍後弗朗托也任此職。|Herodes Atticus consul|希羅德‧阿提庫斯任執政官
+144|||Marcion of Sinope||The church of Rome expels Marcion, who founds a church of his own.|羅馬教會驅逐馬吉安，他自立教會。|Marcion expelled|馬吉安被逐
+145|||Faustina the Younger||Marcus Aurelius marries Faustina, daughter of Antoninus Pius.|馬可‧奧里略娶安敦寧‧畢尤之女小福斯蒂娜。|Marcus Aurelius marries|馬可‧奧里略成婚
+147|||Marcus Aurelius||Marcus Aurelius receives the powers of a tribune, a sign that he will be the next emperor.|馬可‧奧里略獲授保民官權力，顯示將繼任皇帝。|Powers for Marcus Aurelius|馬可‧奧里略獲權
+148|||Antoninus Pius||Antoninus Pius holds games for the 900 years of Rome.|安敦寧‧畢尤舉辦賽會，慶祝羅馬九百年。|900 years of Rome|羅馬九百年
+149|||Faustina the Younger||Faustina, wife of Marcus Aurelius, has twin sons, who both die within the year.|馬可‧奧里略之妻小福斯蒂娜生下雙胞胎兒子，兩人當年都夭折。|Imperial twins|皇室雙胞胎

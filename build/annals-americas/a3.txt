@@ -1,0 +1,62 @@
+1701-08-04|45.5,-73.55|Montreal|蒙特婁|New France and 39 Indigenous nations sign the Great Peace.|新法蘭西與 39 個原住民族簽訂大和約。|Great_Peace_of_Montreal
+1702-11|29.89,-81.31|St. Augustine, Florida|佛羅里達聖奧古斯丁|Carolina’s governor James Moore burns the town but cannot take the stone fort.|卡羅來納總督摩爾焚毀城鎮，卻攻不下石堡。|Siege_of_St._Augustine_(1702)
+1703|37.92,-89.92|Kaskaskia, Illinois|伊利諾卡斯卡斯基亞|French Jesuits set up a mission at Kaskaskia on the Mississippi.|法國耶穌會士在密西西比河畔建立卡斯卡斯基亞傳教站。|Kaskaskia,_Illinois
+1704-02-29|42.54,-72.61|Deerfield, Massachusetts|麻薩諸塞迪爾菲爾德|French and Native raiders burn the town and march over 100 captives to Canada.|法軍與原住民突襲焚鎮，把一百多名俘虜押往加拿大。|Raid_on_Deerfield
+1705|37.27,-76.7|Virginia|維吉尼亞|The Virginia Slave Codes harden slavery along racial lines.|《維吉尼亞奴隸法典》以種族為界，強化奴隸制。|Virginia_Slave_Codes_of_1705
+1706|35.08,-106.65|Albuquerque, New Mexico|新墨西哥阿布奎基|Governor Cuervo y Valdés founds Albuquerque.|總督奎爾沃建立阿布奎基。|Albuquerque,_New_Mexico
+1707-06|44.74,-65.52|Port-Royal, Acadia|阿卡迪亞皇家港|New England troops fail twice to capture Port-Royal.|新英格蘭軍兩度進攻皇家港失敗。|Siege_of_Port_Royal_(1707)
+1708-06-08|10.2,-75.9|Off Cartagena, Colombia|哥倫比亞卡塔赫納外海|A British squadron attacks the treasure fleet, and the galleon San José blows up and sinks.|英國分艦隊襲擊財寶船隊，「聖荷西號」爆炸沉沒。|Wager's_Action
+1709-02-02|-33.64,-78.83|Juan Fernández Islands, Chile|智利胡安‧費爾南德斯群島|The castaway Alexander Selkirk, a likely model for Robinson Crusoe, is rescued after four years.|受困四年多的賽爾科克獲救，他可能是《魯賓遜漂流記》的原型之一。|Alexander_Selkirk
+1710-10|44.74,-65.52|Port-Royal, Acadia|阿卡迪亞皇家港|The British capture Port-Royal and with it Acadia.|英軍攻占皇家港，取得阿卡迪亞。|Siege_of_Port_Royal_(1710)
+1711-09|-22.9,-43.18|Rio de Janeiro|里約熱內盧|The French raider Duguay-Trouin captures the city and holds it to ransom.|法國將領迪蓋—特魯安攻占里約並勒索贖金。|Battle_of_Rio_de_Janeiro_(1711)
+1712|16.9,-92.4|Chiapas, Mexico|墨西哥恰帕斯|Tzeltal Maya towns rise against Spanish rule.|澤套馬雅各村起事，反抗西班牙統治。|Tzeltal_Rebellion_of_1712
+1713-04-11|52.09,5.12|Utrecht, Netherlands|荷蘭烏特勒支|France gives up Acadia, Newfoundland and Hudson Bay to Britain.|法國把阿卡迪亞、紐芬蘭與哈德遜灣讓給英國。|Peace_of_Utrecht
+1714|31.76,-93.09|Natchitoches, Louisiana|路易斯安那納基托什|Saint-Denis founds Natchitoches, a French post near Spanish Texas.|聖德尼建立納基托什，是緊鄰西屬德州的法國據點。|Natchitoches,_Louisiana
+1715-04-15|32.6,-80.8|South Carolina|南卡羅來納|The Yamasee and many allied nations go to war and nearly destroy the colony.|雅馬西人與眾多盟族開戰，幾乎摧毀殖民地。|Yamasee_War
+1716|31.6,-94.7|East Texas|德州東部|Franciscans found missions in east Texas to hold the land against the French.|方濟各會在德州東部設立傳教站，以抗衡法國。|Spanish_missions_in_Texas
+1717|4.71,-74.07|Bogotá|波哥大|Spain creates the Viceroyalty of New Granada, at first for only a few years.|西班牙設立新格拉納達總督轄區，初期僅維持數年。|Viceroyalty_of_New_Granada
+1718|29.95,-90.07|New Orleans|紐奧良|Bienville founds New Orleans on Chitimacha land.|比安維爾在奇蒂馬查人的土地上建立紐奧良。|New_Orleans
+1719-05|30.42,-87.22|Pensacola, Florida|佛羅里達彭薩科拉|The French capture Pensacola. Spain retakes it in August.|法軍攻占彭薩科拉，8 月西班牙奪回。|Capture_of_Pensacola_(1719)
+1720-08-14|41.4,-97.3|Loup and Platte Rivers, Nebraska|內布拉斯加普拉特河|Pawnee and Otoe warriors wipe out most of the Spanish Villasur expedition.|波尼與奧托戰士幾乎全殲西班牙的比利亞蘇爾遠征隊。|Villasur_expedition
+1721-06-26|42.36,-71.06|Boston|波士頓|Zabdiel Boylston inoculates patients during a smallpox epidemic, the first to do so in the colonies.|天花流行期間，博伊爾斯頓率先在殖民地施行人痘接種。|1721_Boston_smallpox_outbreak
+1722-04-05|-27.12,-109.35|Easter Island|復活節島|Jacob Roggeveen is the first European known to reach Easter Island.|羅赫芬抵達復活節島，是已知最早到訪的歐洲人。|Jacob_Roggeveen
+1723-03-09|-38,-72.5|Southern Chile|智利南部|The Mapuche rise against Spanish officials in a war that lasts until 1726.|馬普切人起事反抗西班牙官員，戰事持續到 1726 年。|Mapuche_uprising_of_1723
+1724-08|44.77,-69.88|Norridgewock, Maine|緬因諾里奇沃克|New England rangers destroy the Abenaki village and kill the Jesuit Sébastien Râle.|新英格蘭游騎兵摧毀阿貝納基村落，殺死耶穌會士拉勒。|Battle_of_Norridgewock
+1725-05-09|44.02,-70.98|Pequawket, Maine|緬因佩夸基特|Lovewell’s Fight leaves both the colonists and the Abenaki with heavy losses.|洛夫韋爾之戰，殖民者與阿貝納基人都損失慘重。|Battle_of_Pequawket
+1726-12-24|-34.9,-56.17|Montevideo|蒙特維多|Bruno de Zabala records the founding of Montevideo to block Portuguese expansion.|薩瓦拉記載這天建立蒙特維多，以遏止葡萄牙擴張。|Montevideo
+1727|-1.45,-48.5|Pará, Brazil|巴西帕拉|Francisco de Melo Palheta plants Brazil’s first coffee.|弗朗西斯科‧德‧梅洛‧帕列塔種下巴西第一株咖啡。|Coffee_production_in_Brazil
+1728|18.2,-76.8|Jamaica|牙買加|The First Maroon War begins between the British and communities of escaped slaves.|英國人與逃奴社群之間的第一次馬龍戰爭開始。|First_Maroon_War
+1729-11-28|31.54,-91.4|Natchez, Mississippi|密西西比納奇茲|The Natchez attack Fort Rosalie after a demand for their land and kill over 200 French.|納奇茲人因土地遭強索而襲擊羅莎莉堡，殺死兩百多名法國人。|Natchez_revolt
+1730-04-03|35.2,-83.4|Nequassee, North Carolina|北卡羅來納內夸西|Alexander Cuming gets Cherokee leaders to accept the British king. Seven go to London.|卡明促使切羅基領袖承認英王，七人隨他前往倫敦。|Alexander_Cuming
+1731-07-01|39.95,-75.16|Philadelphia|費城|Benjamin Franklin and friends found the Library Company.|富蘭克林與友人創辦費城圖書館公司。|Library_Company_of_Philadelphia
+1732-06-09|32,-81|Georgia|喬治亞|The British Crown approves the charter for Georgia.|英國王室批准喬治亞殖民地特許狀。|Province_of_Georgia
+1733-11-23|18.34,-64.73|St. John, Danish West Indies|丹屬西印度聖約翰島|Akwamu slaves seize the island and hold much of it into 1734.|阿夸穆奴隸奪取島嶼，控制大部分地區到 1734 年。|1733_slave_insurrection_on_St._John
+1734-11-17|40.71,-74.01|New York|紐約|The printer John Peter Zenger is arrested for attacks on the governor.|印刷商曾格因抨擊總督被捕。|John_Peter_Zenger
+1735-08|40.71,-74.01|New York|紐約|A jury acquits Zenger of libel, a landmark for a free press.|陪審團判曾格誹謗罪不成立，成為新聞自由的里程碑。|John_Peter_Zenger
+1736-06|-0.22,-78.51|Quito|基多|French and Spanish scientists reach Quito to measure the shape of the Earth.|法國與西班牙科學家抵達基多，測量地球形狀。|French_Geodesic_Mission_to_the_Equator
+1737-09-19|40.9,-75.6|Eastern Pennsylvania|賓夕法尼亞東部|In the Walking Purchase, Penn’s sons use hired runners to take a vast area from the Lenape.|「步行購地」中，佩恩之子雇人疾行，藉此奪走萊納佩人大片土地。|Walking_Purchase
+1738|29.93,-81.33|Fort Mose, Florida|佛羅里達莫斯堡|Spain sets up a town for free black people who had escaped the English colonies.|西班牙為逃離英國殖民地的黑人設立自由聚落。|Fort_Mose
+1739-09-09|32.8,-80.2|Stono River, South Carolina|南卡羅來納斯托諾河|Jemmy leads about 20 enslaved Angolans in a rising that becomes the largest in the southern colonies.|傑米率約 20 名安哥拉奴隸起事，成為南方殖民地最大的奴隸起義。|Stono_Rebellion
+1740-06|29.89,-81.31|St. Augustine, Florida|佛羅里達聖奧古斯丁|Oglethorpe’s siege of St. Augustine fails.|奧格爾索普圍攻聖奧古斯丁失敗。|Siege_of_St._Augustine_(1740)
+1741-05|10.42,-75.55|Cartagena, Colombia|哥倫比亞卡塔赫納|Blas de Lezo’s garrison and disease defeat a huge British invasion.|布拉斯‧德‧萊索的守軍加上疫病，擊敗英國大軍。|Battle_of_Cartagena_de_Indias
+1742-05|-10.8,-74.2|Gran Pajonal, Peru|秘魯大帕霍納爾|Juan Santos Atahualpa starts a rising that drives the missions from the central forest.|胡安‧桑托斯‧阿塔瓦爾帕起事，把傳教區逐出中部叢林。|Juan_Santos_Atahualpa
+1743|39.95,-75.16|Philadelphia|費城|Franklin helps found the American Philosophical Society.|富蘭克林參與創立美國哲學會。|American_Philosophical_Society
+1744|40.04,-76.3|Lancaster, Pennsylvania|賓夕法尼亞蘭開斯特|At the Treaty of Lancaster, Canasatego of the Onondaga advises the colonies to form a union like his own confederacy.|簽訂《蘭開斯特條約》時，奧農達加領袖卡納薩特戈建議各殖民地仿效易洛魁聯盟團結起來。|Canasatego
+1745-06-28|45.89,-59.99|Louisbourg, Cape Breton|布雷頓角路易斯堡|New England militia take the French fortress of Louisbourg.|新英格蘭民兵攻下法國的路易斯堡要塞。|Siege_of_Louisbourg_(1745)
+1746-10-28|-12.05,-77.13|Lima and Callao|利馬與卡亞俄|An earthquake ruins Lima, and a tsunami wipes out Callao.|地震摧毀利馬，海嘯淹沒卡亞俄。|1746_Lima–Callao_earthquake
+1747-02|45.1,-64.3|Grand-Pré, Nova Scotia|新斯科細亞大普雷|Canadian, Mi’kmaq and Acadian fighters surprise New England troops in a snowstorm.|加拿大人、米克馬克人與阿卡迪亞人在風雪中突襲新英格蘭軍。|Battle_of_Grand_Pré
+1748-10-12|23.3,-82.4|Off Havana|哈瓦那外海|British and Spanish squadrons fight a last battle as peace is being made.|和談之際，英西艦隊爆發最後一戰。|Battle_of_Havana_(1748)
+1749-06-21|44.65,-63.57|Halifax, Nova Scotia|新斯科細亞哈利法克斯|Edward Cornwallis founds Halifax.|愛德華‧康華利建立哈利法克斯。|Halifax,_Nova_Scotia
+1750-01-13|40.42,-3.7|Madrid, Spain|西班牙馬德里|Spain and Portugal redraw their border in South America, giving Brazil much of its present shape.|西葡重劃南美邊界，奠定今日巴西疆域的大致輪廓。|Treaty_of_Madrid_(13_January_1750)
+1751|31.1,-111.4|Sáric, Sonora|索諾拉薩里克|Luis Oacpicagigua leads the Pima Revolt.|路易斯‧瓦克皮卡西瓜領導皮馬人起事。|Pima_Revolt
+1752-06-21|40.15,-84.25|Pickawillany, Ohio|俄亥俄皮卡威拉尼|French-allied warriors destroy the Miami town that traded with the British.|親法戰士摧毀與英國人通商的邁阿密人城鎮。|Raid_on_Pickawillany
+1753-12-11|41.94,-79.98|Fort Le Boeuf, Pennsylvania|賓夕法尼亞勒伯夫堡|George Washington, 21, delivers a demand that the French leave the Ohio country. They refuse.|21 歲的華盛頓送信要求法軍撤離俄亥俄，遭到拒絕。|Fort_Le_Boeuf
+1754-05-28|39.88,-79.65|Jumonville Glen, Pennsylvania|賓夕法尼亞朱蒙維爾谷|Washington’s men ambush a French party, the first fight of the French and Indian War.|華盛頓部隊伏擊法軍，揭開法國與印第安人戰爭序幕。|Battle_of_Jumonville_Glen
+1755-08|45.1,-64.3|Acadia|阿卡迪亞|The British begin deporting the Acadians from their homes.|英國開始把阿卡迪亞人強制驅離家園。|Expulsion_of_the_Acadians
+1756-02-10|-30.3,-54.3|Caiboaté, Brazil|巴西凱博阿特|Spanish and Portuguese troops kill about 1,500 Guaraní who refused to leave their missions.|西葡聯軍殺死約一千五百名拒絕離開傳教區的瓜拉尼人。|Guaraní_War
+1757-08|43.42,-73.71|Fort William Henry, New York|紐約威廉亨利堡|Montcalm takes the fort, and his Native allies attack the departing garrison.|蒙特卡姆攻下堡壘，其原住民盟軍攻擊撤離的守軍。|Siege_of_Fort_William_Henry
+1758-07-26|45.89,-59.99|Louisbourg, Cape Breton|布雷頓角路易斯堡|The British capture Louisbourg, opening the way to Quebec.|英軍攻占路易斯堡，打開通往魁北克之路。|Siege_of_Louisbourg_(1758)
+1759-09-13|46.8,-71.22|Quebec|魁北克|Wolfe defeats Montcalm on the Plains of Abraham. Both generals die.|沃爾夫在亞伯拉罕平原擊敗蒙特卡姆，兩位將領皆陣亡。|Battle_of_the_Plains_of_Abraham
+1760-04-07|18.37,-76.9|St Mary, Jamaica|牙買加聖瑪麗|Tacky’s Revolt breaks out, one of the largest slave risings in the British Caribbean.|塔基起義爆發，是英屬加勒比最大的奴隸起義之一。|Tacky's_Revolt
+1761-11|20.6,-88.95|Cisteil, Yucatán|猶加敦西斯泰伊|Jacinto Canek calls the Maya to revolt. The rising is crushed within weeks and he is executed.|哈辛托‧卡內克號召馬雅人起事，數週內遭鎮壓並被處決。|Jacinto_Canek
+1762-08|23.14,-82.35|Havana|哈瓦那|The British capture Havana after a two-month siege.|英軍圍攻兩個月後攻占哈瓦那。|Siege_of_Havana

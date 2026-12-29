@@ -1,0 +1,81 @@
+1946|6-26|Full civil war begins|全面內戰爆發|Talks led by the American general Marshall fail.|美國將軍馬歇爾主持的調停失敗。|Chinese Civil War|1946
+1947|10-0|The Communists order land to be divided among the peasants|《中國土地法大綱》公布|Landlords lose everything, and many are killed.|地主失去一切，許多人被殺。|Land Reform Movement|1947
+1948|8-19|A new currency tries to stop runaway prices|發行金圓券|It collapses within a year and ruins savers.|不到一年就崩潰，民眾積蓄化為烏有。|Chinese gold yuan|1948
+1949|10-1|Mao Zedong proclaims the People's Republic in Beijing|中華人民共和國成立|The Nationalist government moves to Taipei in December.|12 月，國民政府遷往臺北。|Proclamation of the People's Republic of China|1 October 1949
+1950|5-1|A marriage law bans forced marriage|《婚姻法》施行|In October Chinese troops enter the Korean War.|10 月，中國軍隊參加韓戰。|New Marriage Law|1950
+1951|5-23|Tibet's delegates sign the Seventeen Point Agreement|《十七條協議》簽訂|The Dalai Lama later says that it was signed under pressure.|達賴喇嘛後來表示協議是在壓力下簽訂的。|Seventeen Point Agreement|23 May 1951
+1952|1-26|The Five-anti Campaign targets business owners|「五反」運動|Fines, public accusation and suicides follow.|商人遭罰款與公開批鬥，許多人自殺。|Three-anti and Five-anti Campaigns;zh:三反五反運動|1952
+1953|6-30|The first modern census counts 583 million on the mainland|第一次全國人口普查|The first five-year plan has just begun with Soviet help.|大陸人口約 5.83 億。第一個五年計畫也在蘇聯協助下展開。|1953 Chinese census;First five-year plan (China)|58[23]
+1954|9-20|The first constitution is adopted|通過第一部憲法|Floods on the Yangtze that summer killed about 33,000 people.|同年夏天，長江大水造成約三萬三千人死亡。|1954 Constitution of the People's Republic of China;1954 Yangtze floods|20 September 1954
+1955|10-1|The Xinjiang Uyghur Autonomous Region is founded|新疆維吾爾自治區成立|In April Zhou Enlai had spoken at Bandung.|4 月，周恩來出席萬隆會議。|Xinjiang;Bandung Conference;zh:新疆维吾尔自治区|1955
+1956|0|The State Council publishes a scheme of simplified characters|公布《漢字簡化方案》|Taiwan, Hong Kong and Macau keep the traditional forms.|臺灣、香港與澳門仍使用傳統字形。|Simplified Chinese characters|1956
+1957|10-15|The first bridge over the Yangtze opens at Wuhan|武漢長江大橋通車|That summer hundreds of thousands were branded "rightists".|同年夏天起，數十萬人被打成右派。|Wuhan Yangtze River Bridge;Anti-Rightist Campaign|October 1957
+1958|1-9|A household registration law ties peasants to their villages|《戶口登記條例》公布|The Great Leap Forward starts in the same year.|農民從此難以遷入城市。同年展開「大躍進」。|Hukou|1958
+1959|9-26|Oil is struck at Daqing|發現大慶油田|The famine that follows the Great Leap is already spreading.|大躍進後的饑荒已經蔓延。|Daqing Oil Field;Great Chinese Famine|1959
+1960|5-25|Three Chinese climbers report reaching Everest from the north|中國隊宣布從北坡登上珠穆朗瑪峰|Doubts were raised because they climbed in the dark and had no photograph.|因在黑夜登頂、沒有照片，外界曾有懷疑。|1960 Chinese Mount Everest expedition|25 May
+1961|7-11|China and North Korea sign a treaty of alliance|《中朝友好合作互助條約》簽訂|It is still China's only defence treaty.|至今仍是中國唯一的共同防禦條約。|China–North Korea relations|11 July 1961
+1962|10-20|War with India in the Himalayas|中印戰爭|Chinese troops advance, then withdraw after a month.|中國軍隊推進後，一個月左右宣布停火撤回。|Sino-Indian War|20 October
+1963|3-5|The campaign "Learn from Lei Feng" begins|「向雷鋒同志學習」運動展開|A soldier who died in 1962 is held up as a model of selfless service.|1962 年殉職的士兵雷鋒，被樹立為無私奉獻的榜樣。|Lei Feng|1963
+1964|10-16|China explodes its first atomic bomb|第一顆原子彈試爆成功|France had recognised Beijing in January.|1 月，法國與北京建交。|Project 596;China–France relations|16 October 1964
+1965|0|Scientists make synthetic insulin|人工合成牛胰島素|The Tibet Autonomous Region is founded in the same year.|同年，西藏自治區成立。|Synthetic crystalline bovine insulin;Tibet Autonomous Region|1965
+1966|5-16|The Cultural Revolution begins|文化大革命開始|Red Guards attack teachers, temples and officials.|紅衛兵批鬥師長、破壞寺廟、打倒官員。|Cultural Revolution|May 1966
+1967|6-17|China explodes a hydrogen bomb|第一顆氫彈試爆成功|In cities rival groups of rebels fight each other.|各地造反派互相武鬥。|Test No. 6;Violent Struggle|17 June 1967
+1968|12-22|Mao sends city youth to the countryside|知識青年上山下鄉|Around 17 million young people go in the end.|前後約一千七百萬人下鄉。|Down to the Countryside Movement|17 million
+1969|3-2|Chinese and Soviet troops fight on the Ussuri River|珍寶島事件|The two nuclear powers come close to war.|兩個核武國家險些開戰。|Sino-Soviet border conflict|2 March 1969
+1970|4-24|China launches its first satellite|東方紅一號衛星升空|It plays the song "The East Is Red" by radio.|衛星以無線電播送樂曲〈東方紅〉。|Dong Fang Hong 1|24 April 1970
+1971|4-10|American table-tennis players arrive in Beijing|乒乓外交|In October Beijing takes China's seat in the United Nations.|10 月，北京取得聯合國的中國席位。|Ping-pong diplomacy|April 10
+1972|2-21|President Nixon meets Mao in Beijing|尼克森訪華|A joint statement follows in Shanghai.|隨後在上海發表聯合公報。|1972 visit by Richard Nixon to China|February 21
+1973|2-0|Deng Xiaoping returns to Beijing|鄧小平回到北京|He had spent years in disgrace, working in a tractor factory.|他失勢多年，曾在拖拉機廠勞動。|Deng Xiaoping|1973
+1974|3-29|Farmers digging a well find the terracotta army|農民挖井發現兵馬俑|In January China had seized the western Paracels from South Vietnam.|1 月，中國從南越手中奪取西沙群島西部。|Terracotta Army;Battle of the Paracel Islands|1974
+1975|8-8|The Banqiao dam bursts|板橋水庫潰壩|Estimates of deaths range from 26,000 to 240,000. It was kept secret for years.|死亡估計從兩萬六千到二十四萬人不等，消息封鎖多年。|1975 Banqiao Dam failure|1975
+1976|7-28|An earthquake destroys Tangshan|唐山大地震|At least 242,000 die. Mao dies in September.|至少二十四萬二千人死亡。9 月，毛澤東去世。|1976 Tangshan earthquake|28 July 1976
+1977|0|University entrance examinations return|恢復高考|During the Cultural Revolution, committees had chosen the students.|文革期間改由革命委員會推薦入學，如今恢復考試錄取。|Gaokao|1977
+1978|12-18|Deng Xiaoping's reforms are launched|改革開放展開|That month farmers in Xiaogang secretly divide their common land.|同月，小崗村農民私下把公有田分到各戶。|3rd plenary session of the 11th Central Committee of the Chinese Communist Party;Xiaogang, Anhui|18
+1979|2-17|China invades northern Vietnam|中越戰爭|In January it had opened relations with the United States.|1 月，中美建交。|Sino-Vietnamese War|17 February 1979
+1980|0|Shenzhen becomes a special economic zone|設立深圳經濟特區|Foreign firms may build factories there.|允許外資設廠。|Special economic zones of China|1980
+1981|1-0|The "Gang of Four" are sentenced|四人幫被判刑|Mao's widow Jiang Qing receives a suspended death sentence.|毛澤東遺孀江青被判死刑緩期執行。|Gang of Four|1981
+1982|12-4|A new constitution is adopted|通過現行憲法|The census that year counts over one billion people.|同年人口普查，人口突破十億。|Constitution of the People's Republic of China|4 December 1982
+1983|9-0|A harsh campaign against crime begins|「嚴打」展開|An estimated 30,000 people are sentenced to death in just over three years.|三年多裡，估計約三萬人被判死刑。|Strike Hard Against Crime Campaign (1983)|1983
+1984|12-19|Britain agrees to hand back Hong Kong in 1997|《中英聯合聲明》簽訂|In July China had won its first Olympic gold.|7 月，中國奪得奧運首金。|Sino-British Joint Declaration|19 December 1984
+1985|5-19|Football fans riot in Beijing|五一九足球騷亂|China had lost at home to Hong Kong.|中國隊主場輸給香港隊。|1985 China v Hong Kong football match|Hong Kong
+1986|12-5|Students march for democracy|學生遊行要求民主|The party leader Hu Yaobang is forced out in January.|隔年 1 月，總書記胡耀邦被迫下台。|1986 Chinese student demonstrations|December 1986
+1987|5-6|A great fire burns the forests of the north-east|大興安嶺特大森林火災|The fire burns for almost a month. In April Lisbon had agreed to return Macau.|大火延燒近一個月。4 月，葡萄牙已同意交還澳門。|1987 Black Dragon fire;Joint Declaration on the Question of Macau|May 1987
+1988|3-14|China and Vietnam fight in the Spratly Islands|赤瓜礁海戰|China takes the reef. Vietnam reports 64 dead.|中國取得赤瓜礁，越南稱有 64 人喪生。|Johnson South Reef skirmish|64
+1989|6-4|Troops fire on protesters in Beijing|六四事件|Estimates of the dead run from several hundred to several thousand.|死亡人數估計從數百人到數千人不等。|1989 Tiananmen Square protests and massacre|4 June
+1990|12-19|The Shanghai Stock Exchange opens|上海證券交易所開業|The Asian Games had been held in Beijing in the autumn.|同年秋天，北京舉辦亞運。|Shanghai Stock Exchange;1990 Asian Games|1990
+1991|12-15|The Qinshan nuclear plant starts up|秦山核電廠併網發電|It is the first on the mainland.|是中國大陸第一座核電廠。|Qinshan Nuclear Power Plant|1991
+1992|1-18|Deng Xiaoping tours the south to revive reform|鄧小平南巡|The party accepts a "socialist market economy" in October.|10 月，中共確立「社會主義市場經濟」。|Deng Xiaoping's southern tour|1992
+1993|3-27|Jiang Zemin becomes president|江澤民出任國家主席|He now heads the party, the army and the state.|他同時掌管黨、軍、國家。|Jiang Zemin|27 March 1993
+1994|12-14|Work begins on the Three Gorges Dam|三峽大壩開工|More than a million people will have to move.|一百多萬人必須遷移。|Three Gorges Dam|December 14, 1994
+1995|9-4|The UN conference on women opens in Beijing|世界婦女大會在北京開幕|Hillary Clinton says that women's rights are human rights.|希拉蕊‧柯林頓在會中說：女權就是人權。|World Conference on Women, 1995|4–15 September 1995
+1996|3-8|Missiles land in the sea near Taiwan|對臺灣外海試射飛彈|The United States sends two aircraft carrier groups.|美國派出兩個航空母艦戰鬥群。|Third Taiwan Strait Crisis|March 1996
+1997|7-1|Hong Kong returns to China|香港回歸|Deng Xiaoping had died in February.|2 月，鄧小平去世。|Handover of Hong Kong|1 July 1997
+1998|0|The worst Yangtze floods in 40 years|四十年來最嚴重的長江大水|Over 3,000 people die across the country that summer.|當年夏天，全國三千多人喪生。|1998 China floods|1998
+1999|4-25|Falun Gong followers gather outside the leaders' compound|法輪功信徒聚集中南海|The movement is banned in July. Macau returns in December.|7 月遭取締。12 月，澳門回歸。|Persecution of Falun Gong|April 1999
+2000|10-0|Gao Xingjian wins the Nobel Prize in Literature|高行健獲諾貝爾文學獎|He writes in Chinese and is a French citizen; Beijing objects.|他以中文寫作、入籍法國，北京表示不滿。|Gao Xingjian|2000
+2001|12-11|China joins the World Trade Organization|加入世界貿易組織|In April a US spy plane had collided with a Chinese fighter near Hainan.|4 月，美國偵察機在海南島附近與中國戰機相撞。|China and the World Trade Organization|11 December 2001
+2002|11-15|Hu Jintao becomes party leader|胡錦濤接任中共總書記|The first cases of SARS appear in Guangdong that month.|同月，廣東出現首批 SARS 病例。|Hu Jintao|2002
+2003|10-15|Yang Liwei flies into space|楊利偉搭乘神舟五號升空|SARS had killed hundreds that spring.|同年春天，SARS 奪走數百條人命。|Shenzhou 5;SARS|15 October 2003
+2004|3-14|The constitution now protects private property|私有財產保護寫入憲法|It also says that the state respects human rights.|同時寫入國家尊重和保障人權。|Constitution of the People's Republic of China|2004
+2005|11-13|A chemical plant explosion poisons the Songhua River|松花江水污染事件|Harbin turns off its water for days.|哈爾濱停水數日。|2005 Jilin chemical plant explosions|13 November 2005
+2006|7-1|Trains run to Lhasa|青藏鐵路全線通車|The line climbs above 5,000 metres. The agricultural tax ended that January.|最高處超過五千公尺。同年 1 月，農業稅廢除。|Qinghai–Tibet railway;zh:农业税|1 July 2006
+2007|10-24|A probe leaves for the Moon|嫦娥一號升空|In the summer hundreds of people had been freed from slavery in brick kilns.|同年夏天，數百名遭奴役的磚窯工人獲救。|Chang'e 1|24 October 2007
+2008|5-12|A great earthquake strikes Sichuan|汶川大地震|More than 87,000 people are dead or missing. The Olympics open in Beijing in August.|死亡與失蹤超過八萬七千人。8 月，北京舉辦奧運。|2008 Sichuan earthquake|May 12, 2008
+2009|7-5|Deadly riots break out in Ürümqi|烏魯木齊七五事件|The government counts 197 dead; Uyghur groups say more.|官方稱 197 人死亡，維吾爾團體認為更多。|July 2009 Ürümqi riots|197
+2010|10-8|The jailed writer Liu Xiaobo wins the Nobel Peace Prize|獄中作家劉曉波獲諾貝爾和平獎|China passes Japan as the second largest economy that year.|同年，中國超越日本成為第二大經濟體。|2010 Nobel Peace Prize|8 October 2010
+2011|7-23|Two high-speed trains collide near Wenzhou|溫州動車追撞事故|40 people die. The line from Beijing to Shanghai had just opened.|40 人喪生，京滬高鐵才剛通車。|Wenzhou train collision;Beijing–Shanghai high-speed railway|40
+2012|11-15|Xi Jinping becomes party leader|習近平接任中共總書記|The fall of Bo Xilai had shaken the party that spring.|同年春天，薄熙來案震動黨內。|Xi Jinping|15 November 2012
+2013|12-14|A rover lands on the Moon|嫦娥三號登陸月球|Xi had proposed the Belt and Road that autumn.|同年秋天，習近平提出「一帶一路」。|Chang'e 3;Belt and Road Initiative|14 December 2013
+2014|9-28|The Umbrella Movement begins in Hong Kong|香港雨傘運動|Crowds block the streets for 79 days to demand free elections.|民眾占領街道 79 天，要求真普選。|2014 Hong Kong protests|28 September
+2015|8-12|Explosions wreck the port of Tianjin|天津港爆炸事故|173 people die. In October the one-child policy is ended.|173 人喪生。10 月，中國宣布終止一胎化政策。|2015 Tianjin explosions|173
+2016|7-12|A tribunal rejects China's claims in the South China Sea|南海仲裁案裁決|Beijing does not accept it.|北京不接受裁決。|South China Sea Arbitration|12 July 2016
+2017|7-13|Liu Xiaobo dies in custody|劉曉波在監禁中病逝|From this year very large numbers of Uyghurs are held in camps, which Beijing calls training centres.|這一年起，大量維吾爾人被關進營區，北京稱為職業培訓中心。|Liu Xiaobo;Xinjiang re-education camps|13 July 2017
+2018|3-11|Limits on the president's terms are removed|修憲取消國家主席任期限制|In July a trade war with the United States begins.|7 月，中美貿易戰開打。|2018 National People's Congress;China–United States trade war|11 March
+2019|6-9|Huge marches fill Hong Kong|香港反送中運動|People protest against a bill to allow extradition to the mainland.|民眾反對允許引渡到中國大陸的修例。|2019–2020 Hong Kong protests|9 June
+2020|1-23|Wuhan is locked down|武漢封城|The new coronavirus spreads worldwide. In June a security law is imposed on Hong Kong.|新型冠狀病毒蔓延全球。6 月，香港實施國安法。|COVID-19 lockdown in Hubei|23 January 2020
+2021|5-14|A rover lands on Mars|天問一號登陸火星|In September the property giant Evergrande nears collapse.|9 月，地產巨頭恒大瀕臨倒閉。|Tianwen-1|14 May 2021
+2022|11-26|Protesters hold up blank sheets of paper|白紙抗議|The strict Covid rules are dropped in December.|12 月，嚴格的防疫措施取消。|2022 COVID-19 protests in China|November 2022
+2023|3-10|Xi Jinping begins a third term as president|習近平展開第三任國家主席任期|India passes China in population that year.|同年，印度人口超越中國。|Xi Jinping|10 March 2023
+2024|6-25|Chang'e 6 brings back rock from the far side of the Moon|嫦娥六號帶回月球背面岩石|No other mission had done so.|這是人類首次。|Chang'e 6|25 June 2024
+2025|9-3|A great parade marks 80 years since Japan's defeat|抗戰勝利八十週年閱兵|Xi stands between Putin and Kim Jong Un.|習近平與普丁、金正恩並肩出席。|2025 China Victory Day Parade|3 September 2025
+2026|5-13|President Trump visits Beijing|美國總統川普訪問中國|He meets Xi Jinping. President Putin comes to China days later.|他與習近平會談，幾天後普丁也到訪中國。|2026 in China|state visit

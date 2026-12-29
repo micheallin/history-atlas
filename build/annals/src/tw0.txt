@@ -1,0 +1,41 @@
+-900|NONE|Taiwan had no written records of its own in this period, and Chinese histories do not mention it with a certain date/這段時間臺灣沒有文字記載，中國史書也沒有年代明確、可確定指臺灣的記錄|229
+231|NONE|No dated record is known that clearly refers to Taiwan/查無年代明確、可確定指臺灣的記錄|606
+608|NONE|No dated record is known that clearly refers to Taiwan, apart from the raid on Liuqiu around 610, whose place is disputed/除了610年前後隋軍攻流求（地點有爭議）之外，查無可確定指臺灣的記錄|1291
+1293|NONE|No dated record found/查無有年代的記錄|1296
+1298|NONE|No dated record found/查無有年代的記錄|1348
+1350|NONE|No dated record found/查無有年代的記錄|1543
+1545|NONE|No dated record found/查無有年代的記錄|1581
+1583|NONE|No dated record found/查無有年代的記錄|1591
+1689|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1689
+1698|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1698
+1702|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1702
+1709|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1709
+1718|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1718
+1748|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1748
+1751|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1751
+1767|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1767
+1769|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1769
+1773|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1773
+1774|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1774
+1775|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1775
+1779|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1779
+1781|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1781
+1785|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1785
+1789|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1789
+1793|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1793
+1794|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1794
+1798|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1798
+1801|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1801
+1819|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1819
+1829|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1829
+1836|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1836
+1838|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1838
+1849|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1849
+1856|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1856
+1859|NONE|Lian Heng's General History of Taiwan lists this year with no event/查過連橫《臺灣通史》，這一年只列年號，沒有記事|1859
+1594|NONE|Neither Lian Heng's General History of Taiwan nor Wikipedia's timeline of Taiwan records an event for these years/查過連橫《臺灣通史》與英文維基臺灣史年表，這幾年沒有記事|1596
+1598|NONE|Neither Lian Heng's General History of Taiwan nor Wikipedia's timeline of Taiwan records an event for these years/查過連橫《臺灣通史》與英文維基臺灣史年表，這幾年沒有記事|1602
+1605|NONE|Neither Lian Heng's General History of Taiwan nor Wikipedia's timeline of Taiwan records an event for these years/查過連橫《臺灣通史》與英文維基臺灣史年表，這幾年沒有記事|1608
+1610|NONE|Neither Lian Heng's General History of Taiwan nor Wikipedia's timeline of Taiwan records an event for these years/查過連橫《臺灣通史》與英文維基臺灣史年表，這幾年沒有記事|1615
+1618|NONE|Neither Lian Heng's General History of Taiwan nor Wikipedia's timeline of Taiwan records an event for these years/查過連橫《臺灣通史》與英文維基臺灣史年表，這幾年沒有記事|1620
+1657|NONE|Neither Lian Heng's General History of Taiwan nor Wikipedia's timeline of Taiwan records an event for these years/查過連橫《臺灣通史》與英文維基臺灣史年表，這幾年沒有記事|1658

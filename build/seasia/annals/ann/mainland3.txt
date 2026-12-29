@@ -1,0 +1,150 @@
+1500|TGO|Rebels find shelter in Toungoo|東吁收留叛軍|Mingyi Nyo of Toungoo, still loyal to Ava in name, takes in a thousand rebels from Yamethin after their leader dies in August.|雅美丁叛軍領袖八月去世，名義上仍效忠阿瓦的東吁領主明吉紐，收留了約一千名叛軍。|Mingyi_Nyo
+1501-04-07|AVA|A new king of Ava|阿瓦新王即位|Minkhaung II dies and his son Shwenankyawshin succeeds him. An assassin nearly kills the new king before the year is out.|明康二世去世，兒子瑞難喬信繼位，年底前險些遇刺身亡。|Shwenankyawshin
+1502|AVA|Ava buys Toungoo's loyalty|阿瓦割地拉攏東吁|The weak king of Ava gives Toungoo the rice lands of Kyaukse to keep it on his side.|國力衰弱的阿瓦王把糧倉皎克西讓給東吁，換取支持。|Mingyi_Nyo
+1503|TGO|Toungoo turns against Ava|東吁暗助叛軍|Toungoo's troops begin quietly helping the rebels in the south of the kingdom.|東吁軍隊開始暗中支援王國南部的叛亂。|First_Toungoo_Empire
+1504|HAN|Emperor Lê Hiến Tông dies|黎憲宗駕崩|His death at 44 ends the strong age of the Lê dynasty in Đại Việt.|黎憲宗得年四十四歲，大越黎朝由盛轉衰。|Later_Lê_dynasty
+1505|HAN|Lê Uy Mục takes the throne|黎威穆帝即位|The young emperor has his own grandmother murdered, and an era of instability begins.|年輕的新帝派人殺害祖母，大越從此動盪。|Lê_Uy_Mục
+1507|SUK|Lan Na raids Ayutthaya|蘭納出兵阿育陀耶|King Kaew of Chiang Mai invades the south and is thrown back.|清邁國王孟高南侵阿育陀耶，被擊退。|Lan_Na
+1508|AVA|Prome raids the kingdom of Ava|卑謬襲擾阿瓦|Ava is raided from the north by the Shan of Mohnyin and from the south by Prome, up to Magwe.|阿瓦北有孟養撣族，南有卑謬，卑謬軍一路打到馬圭。|Shwenankyawshin
+1509|HAN|Coup against Lê Uy Mục|黎威穆帝被推翻|His cousin escapes from prison and overthrows him, and rules as Lê Tương Dực.|堂弟逃出監牢起兵，推翻威穆帝，即位為黎襄翼帝。|Lê_Uy_Mục
+1510|TGO|Toungoo declares independence|東吁獨立|Mingyi Nyo breaks with Ava and builds a new walled city.|明吉紐脫離阿瓦獨立，並興建有城牆的新都。|Mingyi_Nyo
+1511|AYU|Portuguese envoys in Ayutthaya|葡萄牙使者抵達阿育陀耶|While he is taking Malacca, Afonso de Albuquerque sends Duarte Fernandes to Siam, the first European envoy there.|阿爾布開克攻打麻六甲期間，派杜阿爾特‧費南德斯出使暹羅，是第一位到訪的歐洲使者。|Duarte_Fernandes
+1512|PNH|Sdach Korn seizes eastern Cambodia|坎奪取柬埔寨東部|The usurper Korn takes the capital. Prince Chan flees to Siam.|篡位者坎攻下都城，王子安贊逃往暹羅。|Ang_Chan_I
+1513|SUK|Lan Na attacks Sukhothai|蘭納進攻素可泰|King Kaew invades again, and Ramathibodi II of Ayutthaya strikes back at the north.|孟高王再度南侵，阿育陀耶的拉瑪鐵菩提二世隨後北上反擊。|Ramathibodi_II
+1514|KSV|Korn kills King Srei Sokunthor Bat|坎殺害柬埔寨國王|Korn takes the king's last fortress with ships and guns and has him killed.|坎以水軍與火砲攻下國王最後的堡壘，並殺死國王。|Ang_Chan_I
+1515|PHI|Ayutthaya sacks Lampang|阿育陀耶洗劫南邦|Ramathibodi II leads an army into Lan Na and takes Lampang, then goes home.|拉瑪鐵菩提二世率軍攻入蘭納，洗劫南邦後撤軍。|Ramathibodi_II
+1516|HAN|Trần Cảo's revolt|陳暠起事|The emperor Lê Tương Dực is murdered by his own general. Rebels under Trần Cảo take the capital.|黎襄翼帝遭部將殺害，陳暠率領的叛軍攻入京城。|Trần_Cảo_Rebellion Lê_Chiêu_Tông
+1517|HAN|Floods and famine in Đại Việt|大越水災饑荒|A great flood in the Red River delta comes on top of years of floods and civil war.|紅河三角洲連年水患又逢內戰，這一年再遭大水。|Lê–Mạc_War
+1518|AYU|Siam sets up labour service|暹羅建立徭役制度|Ramathibodi II registers all free men for labour service, a system that lasts until 1905.|拉瑪鐵菩提二世把所有平民編入徭役，這套制度一直沿用到 1905 年。|Ramathibodi_II
+1519|HAN|Rival emperors in Đại Việt|大越雙帝並立|Warlords put up their own emperors against Lê Chiêu Tông. Mạc Đăng Dung defeats and kills one of them in July.|軍閥另立皇帝與黎昭宗對抗，其中一人七月被莫登庸擊敗處死。|Later_Lê_dynasty
+1520|HAN|Mạc Đăng Dung controls the court|莫登庸掌控朝政|The general who put down the rebellions becomes the real power in Đại Việt.|平定各路叛軍的將領莫登庸，成為大越朝廷的實際掌權者。|Lê–Mạc_War
+1521|HAN|Trần Cảo's rebellion crushed|陳暠之亂平定|Royal forces finally defeat the rebels and kill Trần Cảo's son.|朝廷軍終於擊潰叛軍，殺死陳暠之子陳昇。|Trần_Cảo_Rebellion
+1522|HAN|A puppet emperor|傀儡皇帝|Lê Chiêu Tông flees the capital, and Mạc Đăng Dung sets his younger brother on the throne.|黎昭宗逃離京城，莫登庸改立其弟為帝。|Mạc_dynasty
+1523|LPB|Buddhist scriptures for Lan Xang|瀾滄迎請佛經|King Photisarath asks Chiang Mai for a copy of the Buddhist canon.|波提薩拉王向清邁請求一套佛教三藏經典。|Lan_Xang
+1524|AVA|Shan princes sack Ava|撣族洗劫阿瓦|The Confederation of Shan States plunders Ava, though the king escapes.|撣族聯軍洗劫阿瓦城，國王逃出。|Thohanbwa
+1525|TGO|Ava besieges Toungoo in vain|阿瓦圍攻東吁失敗|Ava's army surrounds Toungoo in April and gives up after a month.|阿瓦軍四月包圍東吁，一個月後無功而返。|Mingyi_Nyo
+1526-12-18|HAN|Lê Chiêu Tông murdered|黎昭宗遇害|Mạc Đăng Dung has the captured emperor killed.|莫登庸殺害被俘的黎昭宗。|Lê_Chiêu_Tông
+1527|HAN|Mạc Đăng Dung takes the crown|莫登庸稱帝|He deposes the last puppet emperor and founds the Mạc dynasty. In March the Shan conquer Ava and kill its king.|他廢黜傀儡皇帝，建立莫朝。同年三月，撣族攻陷阿瓦，國王戰死。|Revival_Lê_dynasty Shwenankyawshin
+1528|HAN|The Mạc win over the Ming|莫朝安撫明朝|With humble words and rich gifts Mạc Đăng Dung persuades China not to attack.|莫登庸以恭順態度與重金，說服明朝暫不出兵。|Mạc_dynasty
+1529|HAN|Mạc Đăng Dung passes the throne to his son|莫登庸讓位|He steps down for his son but keeps power. In Ayutthaya, Ramathibodi II dies after 38 years as king.|莫登庸讓位給兒子，自己仍掌大權。同年在位三十八年的阿育陀耶國王拉瑪鐵菩提二世去世。|Mạc_Đăng_Dung Ramathibodi_II
+1530-11-24|TGO|Tabinshwehti becomes king of Toungoo|德彬瑞蒂即位|The boy of 14 will turn the small state into an empire.|年僅十四歲的新王，日後將把東吁小國擴張成帝國。|Tabinshwehti
+1531-05-27|MRK|Min Bin takes Arakan|明彬奪取若開王位|Min Bin seizes the throne at Mrauk-U and strengthens the city against raids.|明彬在妙烏奪位，並加強城防抵禦海盜。|Min_Bin
+1532|PRM|Shan armies sack Prome|撣族攻破卑謬|The Confederation of Shan States turns on its former ally.|撣族聯軍轉而攻打昔日盟友卑謬。|Toungoo–Hanthawaddy_War_(1534–1541)
+1533|AYU|Smallpox kills the king of Ayutthaya|阿育陀耶國王染天花身亡|Borommarachathirat IV dies and his son, a small child, is put on the throne. In exile, the Lê are restored as emperors by Nguyễn Kim.|波隆摩羅闍四世病逝，年幼的兒子被扶上王位。同年阮淦在流亡中擁立黎氏後裔為帝。|Borommarachathirat_IV Revival_Lê_dynasty
+1534|AYU|Chairachathirat seizes the throne|猜耶羅闍篡位|He kills his five-month king of a nephew. In Burma, Tabinshwehti begins his war on Hanthawaddy.|他殺死在位才五個月的姪子自立為王。同年緬甸的德彬瑞蒂開始進攻漢達瓦底。|Chairachathirat Burmese–Siamese_War_(1547–1549)
+1535|MRK|Shitthaung Temple begun|八萬佛塔寺動工|Min Bin starts the great temple of eighty thousand Buddha images on 9 November.|明彬 11 月 9 日興建供奉八萬尊佛像的大寺。|Min_Bin
+1536|HAN|The Lê ask the Ming for help|黎朝向明朝求援|Envoys go to Beijing to denounce Mạc Đăng Dung as a usurper.|黎朝派使者前往北京，指控莫登庸篡位。|Later_Lê_dynasty Tây_Sơn_wars
+1537|HAN|A Chinese army gathers on the border|明軍集結邊境|The Ming court decides that Mạc Đăng Dung is a usurper and threatens war.|明朝認定莫登庸得位不正，調集大軍準備南征。|Mạc_Đăng_Dung
+1538|PGU|Toungoo moves on Pegu|東吁進軍勃固|Tabinshwehti opens the campaign that wins him the Hanthawaddy capital.|德彬瑞蒂發動攻勢，拿下漢達瓦底王國的首都勃固。|Toungoo–Ava_War_(1538–1545)
+1539|PGU|Pegu becomes Toungoo's capital|東吁遷都勃固|Tabinshwehti moves his court to the rich port city.|德彬瑞蒂把王廷遷到富庶的港城勃固。|Toungoo–Ava_War_(1538–1545)
+1540|LSN|Mạc Đăng Dung submits to the Ming|莫登庸向明朝請降|He goes to the border and gives himself up in person, and China calls off the invasion. Ayutthaya's invasion of Lan Xang ends in defeat.|他親赴邊境請降，明朝因此罷兵。同年阿育陀耶進攻瀾滄，大敗而回。|Mạc_Đăng_Dung Photisarath
+1541|MTB|Martaban sacked|馬達班陷落|After a seven-month siege Tabinshwehti takes the port of Martaban, and Lower Burma is his.|圍城七個月後，德彬瑞蒂攻陷馬達班港，下緬甸盡入掌握。|Toungoo–Hanthawaddy_War_(1534–1541)
+1542|PRM|Prome falls to Toungoo|東吁攻下卑謬|After a siege of five months Prome surrenders.|被圍五個月後，卑謬投降。|Toungoo–Ava_War_(1538–1545)
+1543|THA|The Lê win back Thanh Hóa|黎朝收復清化|Nguyễn Kim takes the western capital, and Đại Việt is split between a Lê south and a Mạc north.|阮淦奪回西都，大越分裂為南方的黎朝與北方的莫朝。|Nguyễn_lords
+1544|PGN|Tabinshwehti crowned at Pagan|德彬瑞蒂在蒲甘加冕|He takes the old capital and is crowned in the manner of its ancient kings.|他攻下古都，並依蒲甘諸王的儀典加冕。|Tabinshwehti
+1545|THA|Nguyễn Kim poisoned|阮淦遭毒殺|The leader of the Lê cause is killed, and his son-in-law Trịnh Kiểm takes over. Ava makes peace with Toungoo.|黎朝中興的領袖遇害，女婿鄭檢接掌兵權。同年阿瓦與東吁議和。|Nguyễn_Kim Toungoo–Ava_War_(1538–1545)
+1546|AYU|King Chairachathirat dies|猜耶羅闍王去世|His young son Yodfa follows, with his mother Sisudachan as regent.|幼子約法繼位，由母親西蘇達占攝政。|Maha_Chakkraphat
+1547-01-30|MRK|Toungoo gives up on Mrauk-U|東吁自妙烏撤軍|Unable to take the fortified city, Tabinshwehti makes peace and leaves Arakan. Setthathirath becomes king of Lan Xang.|城防堅固難以攻克，德彬瑞蒂議和後撤出若開。同年賽塔提臘繼任瀾滄國王。|Toungoo–Mrauk-U_War_(1545–1547) Setthathirath
+1548|AYU|First Burmese invasion of Siam|緬甸首度入侵暹羅|Burmese armies cross Three Pagodas Pass and besiege Ayutthaya. By tradition Queen Suriyothai dies fighting on elephant back.|緬軍越過三塔山口圍攻阿育陀耶。相傳王后素麗瑤泰騎象出戰陣亡。|Burmese–Siamese_War_(1547–1549)
+1549|AYU|The Burmese withdraw|緬軍撤退|Counter-attacks break the siege in January. The Burmese capture Siamese princes and trade them for a safe retreat.|暹羅一月反擊解圍；緬軍俘虜暹羅王族，以此換得安全撤退。|Tabinshwehti
+1550-04-30|PGU|Tabinshwehti assassinated|德彬瑞蒂遇刺|The empire he built falls apart at once, and his general Bayinnaung has to win it back.|他一手打造的帝國隨即瓦解，部將莽應龍必須從頭收復。|Burmese–Siamese_War_(1547–1549)
+1551-01-11|TGO|Bayinnaung crowned|莽應龍加冕|He retakes Toungoo and is crowned there. Prome falls in August.|他收復東吁並在當地加冕，八月再攻下卑謬。|Bayinnaung
+1552-03|PGU|Bayinnaung takes Pegu|莽應龍攻下勃固|He wins a battle against Smim Htaw, the last leader of the Hanthawaddy revolt.|他擊敗漢達瓦底復國領袖斯明陶，奪回勃固。|Bayinnaung
+1553|LVK|Ang Chan crowned at Longvek|安贊一世在洛韋加冕|Cambodia's king makes his fortress city of Longvek the royal capital.|柬埔寨國王以洛韋城為都，在此加冕。|Ang_Chan_I
+1554|HUE|The Lê take the far south|黎朝收復順化廣南|Trịnh Kiểm sends an army that wins Thuận Hóa and Quảng Nam from the Mạc.|鄭檢派兵從莫朝手中奪下順化與廣南。|Lê–Mạc_War
+1555-01|AVA|Bayinnaung conquers Ava|莽應龍征服阿瓦|Upper and Lower Burma are under one king for the first time since Pagan.|上下緬甸自蒲甘王朝以來首度由同一位國王統治。|Ava_Kingdom Burmese–Siamese_War_(1759–1760)
+1556|THA|The Lê line nearly dies out|黎朝皇統險絕|Emperor Lê Trung Tông dies without an heir, and Trịnh Kiểm finds a distant relative to follow him.|黎中宗無嗣而終，鄭檢找來遠房宗室繼位。|Trịnh_Kiểm
+1557|SHN|Bayinnaung conquers the Shan states|莽應龍征服撣邦|Five armies march into the hills. The Shan princes submit.|五路大軍進入山區，撣族諸土司歸順。|Bayinnaung
+1558|HUE|Nguyễn Hoàng goes south|阮潢南下順化|Trịnh Kiểm makes him governor of Thuận Hóa, where he will found the realm of the Nguyễn lords. Bayinnaung takes Chiang Mai.|鄭檢派他鎮守順化，他在此奠定日後阮主政權。同年莽應龍攻取清邁。|Lê–Mạc_War Burmese–Siamese_War_(1802–1805)
+1559|HAN|The Lê attack the north|黎朝北伐|Trịnh Kiểm marches on the Mạc with sixty thousand men, elephants and heavy guns.|鄭檢率六萬兵馬、戰象與重砲進攻莫朝。|Lê–Mạc_War
+1560|VTE|Vientiane becomes the capital of Lan Xang|瀾滄遷都永珍|King Setthathirath moves the court from Luang Prabang. Burma takes Manipur.|賽塔提臘王把都城從龍坡邦遷到永珍。同年緬甸征服曼尼普爾。|Lao_rebellion_(1826–1828) Restored_Toungoo_dynasty
+1561|THA|Mạc fleet raids Thanh Hóa|莫朝水軍襲擊清化|A surprise landing forces the Lê army to come home from the north.|莫軍突襲登陸，迫使北伐的黎朝軍隊回師。|Lê–Mạc_War
+1562|TVY|Burmese garrison at Tavoy|緬軍進駐土瓦|Bayinnaung stations troops on a coast that Siam also claims.|莽應龍派兵駐守暹羅也主張擁有的沿海地區。|Burmese–Siamese_War_(1547–1549)
+1563|SUK|Bayinnaung invades Siam|莽應龍入侵暹羅|He demands white elephants, is refused, and takes Sukhothai in December.|他向暹羅索討白象遭拒，十二月攻下素可泰。|Burmese–Siamese_War_(1563–1564) Nanda_Bayin
+1564-02|AYU|Ayutthaya surrenders|阿育陀耶投降|The guns of the Burmese force the king to accept their overlordship.|緬軍砲轟之下，國王被迫稱臣。|Burmese–Siamese_War_(1563–1564)
+1565-01-02|VTE|The Burmese take Vientiane|緬軍攻占永珍|Setthathirath escapes to the forest, and hunger and disease force the Burmese to leave.|賽塔提臘退入叢林打游擊，緬軍因飢餓與疫病被迫撤離。|Setthathirath Bayinnaung
+1566|LVK|Ang Chan I dies|安贊一世去世|The king who rebuilt Cambodia's strength at Longvek dies.|在洛韋重振柬埔寨國勢的國王去世。|Ang_Chan_I
+1567|AYU|First Christian missionaries in Siam|首批傳教士抵達暹羅|Two Portuguese Dominicans arrive in Ayutthaya.|兩名葡萄牙道明會修士抵達阿育陀耶。|Timeline_of_Thai_history
+1568-05|AYU|Ayutthaya revolts against Burma|阿育陀耶反叛緬甸|King Maha Chakkraphat leaves the monkhood and throws off Burmese rule. Bayinnaung returns with a huge army.|摩訶‧查克臘帕王還俗起兵，脫離緬甸控制；莽應龍隨即率大軍再度南下。|Maha_Chakkraphat
+1569-08|AYU|First fall of Ayutthaya|阿育陀耶第一次陷落|The city falls after a long siege, and Maha Thammaracha becomes king as Burma's vassal.|長期圍城後都城陷落，摩訶‧曇摩羅闍出任緬甸扶立的藩王。|Bayinnaung Ayutthaya_Kingdom
+1570|THA|Trịnh Kiểm dies|鄭檢去世|His sons fight over the succession and Trịnh Tùng wins.|兩個兒子爭奪權位，由鄭松勝出。|Lê–Mạc_War
+1571|VTE|Setthathirath vanishes|賽塔提臘失蹤|The king of Lan Xang disappears on a campaign in the south, probably murdered. Some sources give 1572.|瀾滄國王南征途中失蹤，可能遭人謀害；也有史料記為 1572 年。|Setthathirath
+1572|HUE|The Mạc beaten in the south|莫軍敗於順化|Nguyễn Hoàng destroys a Mạc fleet sent to take Thuận Hóa.|阮潢擊潰前來奪取順化的莫朝水軍。|Lê–Mạc_War
+1573|THA|A child emperor|幼帝即位|Trịnh Tùng has Emperor Lê Anh Tông killed and puts a boy of six in his place.|鄭松害死黎英宗，改立六歲的黎世宗。|Lê_Anh_Tông
+1574|VTE|Burma takes Lan Xang|緬甸征服瀾滄|Bayinnaung occupies Vientiane and carries off the Lao regent and the heir.|莽應龍占領永珍，把攝政與王儲帶回緬甸。|Lan_Xang
+1575|VTE|A Burmese vassal in Vientiane|緬甸扶立瀾滄國王|Bayinnaung makes a brother of Setthathirath king of Lan Xang.|莽應龍立賽塔提臘的弟弟為瀾滄國王。|Bayinnaung
+1576-07-14|PGU|A tooth relic for Pegu|佛牙送抵勃固|Bayinnaung receives a tooth from Ceylon said to be the Buddha's.|莽應龍迎接來自錫蘭、據稱是佛陀的牙舍利。|Bayinnaung
+1577-09|SHN|The last Shan rebel captured|最後一名撣族叛將被俘|The rebel prince of Mogaung is shown in chains at the gates of Pegu.|孟拱土司被俘，戴著鐐銬在勃固各城門示眾。|Bayinnaung
+1578|KOR|Cambodia raids Siam|柬埔寨襲擊暹羅|Cambodian troops come through Khorat and reach Saraburi.|柬埔寨軍經呵叻深入到北標。|Maha_Thammarachathirat_(king_of_Ayutthaya)
+1579-01|CNX|A Burmese prince for Lan Na|緬甸王子治理蘭納|After Queen Visuddhadevi dies, Bayinnaung sends his son to rule Chiang Mai.|維蘇提黛維女王去世後，莽應龍派兒子統治清邁。|Bayinnaung
+1580|HAN|The Mạc lose their best general|莫敬典去世|Mạc Kính Điển dies, and the northern court begins to lose the war.|名將莫敬典去世，北朝自此逐漸敗退。|Lê–Mạc_War
+1581-10-10|PGU|Bayinnaung dies|莽應龍去世|His son Nanda inherits the largest empire in the history of Southeast Asia.|兒子莽應裏繼承了東南亞史上版圖最大的帝國。|Nanda_Bayin
+1582|SHN|Border states revolt against Pegu|邊境土司反叛|Two Shan states on the Chinese side rise, and Nanda has to send two armies.|靠近中國的兩個撣族土司起兵，莽應裏派出兩路大軍鎮壓。|Nanda_Bayin
+1583-10|AVA|Ava rises against Nanda|阿瓦反叛莽應裏|The new king's own uncle, viceroy at Ava, revolts.|新王的叔父、阿瓦總督起兵反叛。|Bayinnaung
+1584|AYU|Naresuan breaks with Burma|納黎萱宣布獨立|The Siamese prince renounces Burmese rule. The Burmese will invade five times in the next nine years.|暹羅王子宣布脫離緬甸，此後九年間緬軍五度來攻。|Burmese–Siamese_wars Timeline_of_Thai_history
+1585|HUE|Pirates plunder Thuận Hóa|海盜劫掠順化|Five large foreign ships, recorded as Japanese pirates, raid the coast until the Nguyễn beat them.|史書記載五艘日本海盜大船劫掠沿海，後被阮軍擊退。|Lê–Mạc_War
+1586|AYU|Nanda leads the invasion himself|莽應裏親征暹羅|He marches on 19 October with 25,000 men and besieges Ayutthaya, but goes home in 1587 without taking it.|他 10 月 19 日率兩萬五千人出征，圍攻阿育陀耶，隔年仍攻不下而退兵。|Nanda_Bayin
+1587|LVK|Naresuan attacks Cambodia|納黎萱進攻柬埔寨|To punish Cambodian raids he marches on Longvek but cannot hold the siege.|為報復柬埔寨襲擾，他出兵洛韋，但圍城沒有成功。|Dark_ages_of_Cambodia
+1588-12|VTE|Nanda names a king for Lan Xang|莽應裏另立瀾滄國王|The regent Sen Soulintha's line is set up again as Burma's vassal.|莽應裏再次扶立藩王統治瀾滄。|Nanda_Bayin
+1589|THA|Hideyoshi's letter|豐臣秀吉來使|Envoys ask the Lê court to join Japan against Ming China and Korea.|日本使者請黎朝加入，共同對抗明朝與朝鮮。|Later_Lê_dynasty
+1590|AYU|Naresuan becomes king|納黎萱即位|He succeeds his father. The Burmese attack again and are beaten.|他繼承父親的王位，並再度擊退來犯的緬軍。|Naresuan
+1591|VTE|Lan Xang free again|瀾滄復國|Nokeo Koumane, son of Setthathirath, comes home from Burma and is crowned in Vientiane.|賽塔提臘之子諾喬‧庫曼從緬甸歸來，在永珍即位。|Lan_Xang
+1592|HAN|The Lê retake Hanoi|黎朝光復昇龍|Trịnh Tùng captures the last Mạc emperor in Hanoi and drives the family north to Cao Bằng.|鄭松攻入昇龍，俘獲莫朝皇帝，莫氏餘部退守高平。|Lê–Mạc_War Mạc_dynasty
+1593-01-18|SUK|Battle of Nong Sarai|農沙萊之戰|The Burmese crown prince is killed fighting Naresuan. Siamese tradition tells of a duel on elephants, while Burmese chronicles say he was shot.|緬甸王儲與納黎萱交戰陣亡。暹羅傳說兩人騎象決鬥，緬甸編年史則說他中彈而死。|Naresuan Burmese–Siamese_War_(1584–1593)
+1594|LVK|Siam takes Longvek|暹羅攻陷洛韋|Naresuan sacks the Cambodian capital and carries the royal family to Ayutthaya.|納黎萱洗劫柬埔寨首都，把王室擄往阿育陀耶。|Dark_ages_of_Cambodia
+1595|PRM|Nanda's own son revolts|王子據卑謬反叛|The viceroy of Prome turns on his father, and Siam attacks Pegu.|卑謬總督起兵反抗父王，暹羅也趁機進攻勃固。|Nyaungyan_Min Naresuan
+1596|CNX|Lan Na breaks away from Pegu|蘭納脫離勃固|Its Burmese ruler Nawrahta Minsaw declares himself independent.|緬甸王族出身的蘭納統治者宣布獨立。|Lan_Na
+1597|TGO|All of Burma's vassals revolt|緬甸諸藩全面反叛|Toungoo joins the rebels and makes an alliance with Arakan.|東吁也加入反叛，並與若開結盟。|Nanda_Bayin Min_Razagyi
+1598|CBA|The Mạc keep Cao Bằng|莫氏保有高平|With Chinese backing the Mạc hold on to the mountains near the border.|莫氏在明朝支持下，保有鄰近中國的高平山區。|Mạc_dynasty
+1599-12|PGU|Pegu destroyed|勃固毀滅|The armies of Toungoo and Arakan take Pegu and divide its treasures. Nanda's empire is gone.|東吁與若開聯軍攻陷勃固，瓜分財寶，莽應裏的帝國滅亡。|Nyaungyan_Min
+1600|TGO|Naresuan besieges Toungoo|納黎萱圍攻東吁|He wants the captive king Nanda, runs short of food and turns back. Nanda is killed in November.|他想要回被俘的莽應裏，因缺糧退兵。莽應裏十一月遇害。|Nanda_Bayin
+1601|CNX|Lan Na splits in three|蘭納一分為三|Chiang Mai, Chiang Rai and Nan each have a ruler with different backers.|清邁、清萊與難府各有統治者，背後支持者也不同。|First_Toungoo_Empire
+1602|CNX|Lan Na bows to Siam|蘭納臣服暹羅|Chiang Mai becomes a vassal of Naresuan. De Brito is named captain of Syriam by the Portuguese viceroy.|清邁成為納黎萱的藩屬。同年葡萄牙副王任命德布里托為沙廉長官。|Burmese–Siamese_wars Filipe_de_Brito_e_Nicote
+1603|SYR|De Brito's Portuguese state|德布里托割據沙廉|The Portuguese captain of Syriam breaks with Arakan and rules the port himself.|葡萄牙人德布里托脫離若開，自行統治沙廉港。|Filipe_de_Brito_e_Nicote
+1604|SYR|Arakan ransoms its crown prince|若開贖回王儲|King Razagyi pays 50,000 ducats and accepts Syriam as a Portuguese colony.|若開王拉扎吉付出五萬杜卡特贖金，並承認沙廉為葡萄牙殖民地。|Min_Razagyi
+1605|SHN|Naresuan dies on campaign|納黎萱病逝軍中|The Siamese king dies on his way into the Shan country. In November King Nyaungyan of Burma dies too.|暹羅國王出征撣邦途中病逝。同年十一月，緬甸國王良淵也去世。|Naresuan Anaukpetlun
+1606-05|HOI|Letters to the shogun|阮潢致書德川家康|Nguyễn Hoàng writes to Tokugawa Ieyasu about trade between Japan and his ports.|阮潢寫信給德川家康，商談日本與轄下港口的貿易。|Nguyễn_Hoàng
+1607|AYU|Siam's envoys leave for Holland|暹羅使節啟程赴荷|King Ekathotsarot sends an embassy on Dutch ships, the first from Siam to Europe.|厄迦陀沙律王派使節搭荷蘭船出發，是暹羅首次遣使歐洲。|Ekathotsarot
+1608|PRM|Burma's new king takes Prome|阿那畢隆攻下卑謬|Anaukpetlun begins to put Burma back together. Siamese envoys meet Prince Maurice in The Hague.|阿那畢隆著手重新統一緬甸。同年暹羅使節在海牙謁見莫里斯親王。|Thalun Ekathotsarot
+1609|RAK|A pirate king on Sandwip|海盜占據桑德韋普島|The Portuguese adventurer Tibao seizes the island and raids the coast of Arakan.|葡萄牙冒險家蒂包奪島，並劫掠若開沿海。|Min_Razagyi
+1610|TGO|Toungoo submits to Ava|東吁歸順阿瓦|Anaukpetlun takes the city of his ancestors. King Ekathotsarot of Siam dies about this time.|阿那畢隆收復祖先的城邑。暹羅國王厄迦陀沙律約在此時去世。|First_Toungoo_Empire Songtham
+1611|PHR2|The Nguyễn take Phú Yên from Champa|阮主奪占婆富安|A Nguyễn army pushes the border further south.|阮軍把國界再往南推。|Champa–Đại_Việt_War_(1471)
+1612|AYU|The English arrive in Siam|英國人抵達暹羅|The ship Globe brings a letter from King James I asking for trade.|英船「環球號」帶來英王詹姆士一世的信，請求通商。|Songtham
+1613|SYR|De Brito executed|德布里托伏法|Anaukpetlun takes Syriam and has the Portuguese lord impaled. Nguyễn Hoàng dies in July.|阿那畢隆攻下沙廉，以木樁刺死葡萄牙領主。同年七月阮潢去世。|Filipe_de_Brito_e_Nicote Nguyễn_Hoàng
+1614|CNX|Burma takes back Chiang Mai|緬甸收復清邁|Anaukpetlun invades Lan Na, which had been a vassal of Siam.|阿那畢隆攻入原本臣屬暹羅的蘭納。|First_Toungoo_Empire
+1615|HOI|Jesuits land at Hội An|葡萄牙人進駐會安|The Portuguese set up a trading centre at the Nguyễn port, and help cast cannon.|葡萄牙人在阮主港口設立商館，並協助鑄造大砲。|Nguyễn_lords
+1616-08-28|PAT|The Green Queen of Patani dies|北大年綠女王去世|Raja Hijau is followed by her sister, the Blue Queen.|綠女王去世，由妹妹藍女王繼位。|Pattani_Kingdom
+1617-06-12|AYU|Siam's treaty with the Dutch|暹荷條約|King Songtham signs a trade treaty with the Dutch company.|頌曇王與荷蘭東印度公司簽訂通商條約。|Songtham
+1618|OUD|Cambodia stops paying tribute to Siam|柬埔寨停止向暹羅進貢|Chey Chettha II declares himself free and marries a Nguyễn princess.|吉‧哲塔二世宣布獨立，並迎娶阮主的公主。|Dark_ages_of_Cambodia Chey_Chettha_II
+1619|HAN|Emperor plots against Trịnh Tùng|皇帝密謀除鄭松|Lê Kính Tông and one of the lord's own sons plan to kill him. The emperor is forced to hang himself.|黎敬宗與鄭松之子合謀行刺，事敗後皇帝被迫自縊。|Trịnh_Tùng
+1620|HUE|The Nguyễn stop sending taxes north|阮主停止納稅|Nguyễn Phúc Nguyên refuses to send money to the Trịnh court. War is now only a matter of time.|阮福源拒絕向鄭氏朝廷繳納稅賦，南北戰爭一觸即發。|Nguyễn_lords
+1621|OUD|Siamese invasion of Cambodia fails|暹羅攻柬埔寨失敗|King Songtham leads the army himself and is beaten back.|頌曇王御駕親征，仍被擊退。|Songtham
+1622|OUD|Siam fails in Cambodia again|暹羅再攻柬埔寨失利|A land army and a fleet attack Cambodia and go home without success. Burma takes Tavoy.|暹羅水陸並進，仍無功而返。同年緬甸奪回土瓦。|Chey_Chettha_II Burmese–Siamese_War_(1609–1622)
+1623|SGN|A Vietnamese customs post at Prey Nokor|越南在西貢設稅站|The king of Cambodia lets the Nguyễn collect duties at the place that will become Saigon.|柬埔寨國王准許阮主在日後的西貢設站收稅。|Chey_Chettha_II
+1624|HOI|Alexandre de Rhodes arrives|亞歷山大‧羅德抵達越南|The Jesuit begins learning Vietnamese. His dictionary will spread its Latin spelling.|這位耶穌會士開始學越南語，日後編纂的辭典推廣了拉丁字母拼寫法。|Alexandre_de_Rhodes
+1625|RAK|Arakan raids Dhaka|若開襲擊達卡|Arakan's fleet sacks the Mughal capital of Bengal.|若開水軍劫掠蒙兀兒帝國孟加拉省的首府。|Kingdom_of_Mrauk_U Timeline_of_Burmese_history
+1626|HAN|First Jesuit in Tonkin|耶穌會士進入北圻|Giuliano Baldinotti visits the Trịnh court, and a mission follows.|巴爾迪諾蒂造訪鄭主宮廷，傳教團隨後到來。|Alexandre_de_Rhodes
+1627|QBI|Trịnh and Nguyễn go to war|鄭阮戰爭爆發|The first campaign of a war that will divide Vietnam for a century and a half.|鄭阮首度交戰，越南自此南北分裂約一百五十年。|Later_Lê_dynasty
+1628|PGU|Anaukpetlun murdered|阿那畢隆遇弒|His own son kills him. In Siam King Songtham dies and a struggle for the throne begins.|緬王死於親生兒子之手。同年暹羅頌曇王去世，王位之爭展開。|Burmese–Siamese_War_(1802–1805) Ayutthaya_Kingdom
+1629|AYU|Prasat Thong takes the throne|巴薩通篡位|The powerful minister puts a child king to death and founds a new dynasty.|權臣處死年幼的國王，開創新王朝。|Prasat_Thong
+1630|NST|Yamada Nagamasa dies|山田長政去世|The Japanese captain who opposed Prasat Thong is killed, by most accounts poisoned, at Nakhon Si Thammarat.|反對巴薩通的日本人首領在洛坤遇害，一般認為是中毒。|Yamada_Nagamasa
+1631|QBI|The Nguyễn wall finished|阮主長壘完工|Two great walls near Đồng Hới now guard the south against the Trịnh.|洞海附近兩道長牆落成，抵擋北方鄭軍。|Revival_Lê_dynasty
+1632|CNX|Thalun retakes Chiang Mai|他隆收復清邁|The Burmese king ends three years of war in Lan Na. A Japanese pilgrim leaves his name at Angkor Wat.|緬王結束在蘭納的三年戰事。同年一名日本朝聖者在吳哥窟題字留名。|Thalun Angkor_Wat
+1633|QBI|Trịnh fleet beaten at Nhật Lệ|日麗海口之戰|The Trịnh try to go round the walls by sea and lose.|鄭軍想從海上繞過長壘，結果戰敗。|Nguyễn_Phúc_Nguyên
+1634|PAT|Siam attacks Patani|暹羅進攻北大年|Patani has cut its ties with Prasat Thong. The Siamese attack fails.|北大年與巴薩通決裂，暹羅出兵攻打，未能得手。|Pattani_Kingdom
+1635|AVA|Burma counts its people|緬甸普查戶口|Thalun, who has moved the capital back to Ava, orders the first great census.|遷都回阿瓦的他隆王下令全面清查戶口。|Restored_Toungoo_dynasty
+1636|HUE|The Nguyễn court moves|阮主遷府|The Nguyễn lords move their seat to a new site near Huế.|阮主把首府遷到順化附近的新址。|Nguyễn_lords
+1637|VTE|Souligna Vongsa's long reign begins|蘇里亞旺薩即位|His 57 years are remembered as the golden age of Lan Xang. The Dutch open a factory in Hanoi.|他在位五十七年，被視為瀾滄的黃金時代。同年荷蘭人在河內設立商館。|Souligna_Vongsa Tây_Sơn_wars
+1638-05-31|MRK|King of Arakan dies suddenly|若開國王暴斃|Thiri Thudhamma dies in suspicious circumstances, and a minister takes the crown.|若開王離奇死亡，由權臣奪得王位。|Thiri_Thudhamma
+1639|PHR2|Nguyễn galleys watch Champa|阮主水師監視占婆|De Rhodes notes warships kept at Phú Yên against raids from Champa.|羅德記載，阮主在富安部署戰船防範占婆襲擊。|Panduranga_(Champa)
+1640|HOI|Dutch shut out of Hội An|荷蘭人被逐出會安|The Nguyễn lord closes the Dutch trading post, since the company sides with the Trịnh.|荷蘭東印度公司支持鄭主，阮主因此關閉會安的荷蘭商館。|Later_Lê_dynasty
+1641|VTE|A Dutch merchant in Vientiane|荷蘭商人到訪永珍|Gerrit van Wuysthoff travels up the Mekong and leaves the first detailed European account of Laos.|范‧韋斯特霍夫溯湄公河而上，留下歐洲人對寮國最早的詳細記述。|Lan_Xang
+1642-01-05|OUD|Palace murder in Cambodia|柬埔寨宮廷政變|Ponhea Chan kills his uncle and his cousin and becomes king. He later converts to Islam.|昌王子殺害叔父與堂兄弟自立為王，後來改信伊斯蘭教。|Ramathipadi_I
+1643|PNH|Dutch killed in Phnom Penh|荷蘭人在金邊遇害|Cambodia's king has the staff of the Dutch company massacred. The Nguyễn beat a Dutch squadron at sea.|柬埔寨國王屠殺荷蘭東印度公司人員。同年阮軍在海上擊敗荷蘭船隊。|Cambodian–Dutch_War
+1644-06|PNH|Dutch fleet beaten on the Mekong|荷蘭艦隊湄公河慘敗|Five ships sent to punish Cambodia are trapped in the river and driven off.|荷蘭派五艘船前來報復，在湄公河受困後敗退。|Ramathipadi_I
+1645|MRK|Famine in Arakan|若開饑荒|Weavers forcibly moved from Bengal die in great numbers, and the cloth trade collapses.|從孟加拉強遷來的織工大量死亡，紡織業隨之崩潰。|Kingdom_of_Mrauk_U
+1646|PAT|Patani revolts against Ayutthaya|北大年反叛阿育陀耶|Patani joins other southern states against Siam and is brought back under control.|北大年與南部其他藩屬起兵反抗暹羅，後遭平定。|Pattani_Kingdom
+1647|VTE|The Jesuit leaves Laos|耶穌會士離開寮國|After five years in Vientiane Father Leria goes home with hardly any converts.|萊里亞神父在永珍傳教五年，幾乎無人改信，只好離去。|Lan_Xang
+1648|QBI|Trịnh offensive fails|鄭軍南征慘敗|The Trịnh are badly beaten at Trường Dục. King Thalun of Burma dies.|鄭軍在長育之役大敗。同年緬甸他隆王去世。|Trịnh_Tráng Thalun
+1649|PAT|Kelantan takes Patani|吉蘭丹入主北大年|Raja Sakti of Kelantan invades and puts his son on the throne.|吉蘭丹的拉惹沙克提入侵，扶立自己的兒子。|Pattani_Kingdom
+1650|PRM|Pye governs Prome|卑謬親王出鎮|King Pindale of Burma sends his brother to rule Prome. Eleven years later that brother will take his crown.|緬王平達格力派弟弟鎮守卑謬，十一年後王位就被這個弟弟奪走。|Pye_Min

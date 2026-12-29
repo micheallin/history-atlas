@@ -1,0 +1,192 @@
+1393|Drought: the king tells the council to relieve the poor and right wrongs.|太祖憂旱，命都評議使司撫卹貧困、審理冤獄。|卹貧困|Q:KB
+1394|Officials ask that the surviving princes of Goryeo be sent to the islands; the king refuses.|臺諫、刑曹請把前朝王氏諸君遷到海島，太祖不准。|徙王康|Q:KB
+1395|The king asks for frank criticism because of calamities.|因災異下教求言。|以災求言|Q:KB
+1396|The Ming emperor takes offence at a Joseon New Year letter and demands its author, Jeong Dojeon.|明太祖認為賀正表箋語帶戲侮，要求交出撰文的鄭道傳。|徵撰表人鄭道傳|Q:KB
+1397|The king of Ryukyu sends envoys.|琉球國王遣使來朝鮮。|琉球國王|Q:KB
+1398|Jeong Dojeon and Gwon Geun are put in charge of Seonggyungwan, the royal academy.|鄭道傳、權近任成均館提調。|成均館提調|Q:KB
+1399|The Jiphyeonjeon, a royal study hall, is set up.|設置集賢殿。|置集賢殿|Q:KB
+1400|Private armies are abolished. The high council becomes the State Council.|廢除私兵。都評議使司改為議政府。|罷私兵&爲議政府|Q:KB
+1401|Long drought: the king bans alcohol and has the ode “Yunhan” expounded.|久旱，太宗命人講〈雲漢〉詩，並下禁酒令。|雲漢篇|Q:KB
+1402|A petition drum is set up so that people can appeal to the king.|始設申聞鼓，讓下情上達。|申聞皷|Q:KB
+1403|The king founds a type foundry and has bronze type cast to print books.|設鑄字所，用銅鑄活字印書。|置鑄字所|Q:KB
+1404|The king sets rules for his eldest son's tutors.|太宗告誡元子的師傅侍從。|召元子諭善|Q:KB
+1405|Censors demand punishment for Yi Baekon, who killed a slave's husband.|元尹李伯溫殺婢女的丈夫，司憲府請求治罪。|李伯溫|Q:KB
+1406|Prisoners die in jail; the king orders cases decided without delay.|有囚犯死於獄中，太宗要求不得拖延刑案。|瘐死獄中|Q:KB
+1407|The king corrects the wording of state prayers.|太宗審閱祈禱祝文，要求詞臣改變寫法。|祈禱祝文|Q:KB
+1408|The retired king Taejo (Yi Seonggye) dies.|太上王李成桂去世。|太上王|Q:KB
+1409|Famine in the northeast; the king urges people there to sow barley and wheat.|東北面饑荒，太宗談到當地人不種麥。|不種麰麥|Q:KB
+1410|The king deals with people who had themselves registered as palace slaves.|太宗處理有人把奴婢投屬本宮的問題。|投屬本宮|Q:KB
+1411|Severe drought in the northwest and Hwanghae.|西北面、豐海道大旱。|大旱|Q:KB
+1412|Seo Gyeon writes a poem mourning fallen Goryeo; the king does not punish it.|前朝官員徐甄作詩懷念高麗，太宗得知。|徐甄|Q:KB
+1413|The king holds a military hunt at Haeju and Pyongju.|太宗在海州、平州講武。|講武海州|Q:KB
+1414|The Donnyeongbu, an office for royal kin, is set up.|初設敦寧府，安置宗親外戚。|初置敦寧府|Q:KB
+1415|The king reviews the burden on people who hunt game for the royal table.|太宗過問百姓獵禽供御膳的負擔。|獵禽|Q:KB
+1416|Famine in Gyeonggi; granaries are opened.|京畿饑荒，開倉賑濟。|發倉賑之|Q:KB
+1417|Books of prophecy are ordered destroyed.|下令除去讖緯怪異之書。|讖緯|Q:KB
+1418|The crown prince is deposed. King Taejong abdicates to Sejong.|廢世子禔。太宗傳位給世宗。|世子禔&傳位世子|Q:KB
+1420|Sejong visits the retired king at Nakcheonjeong pavilion.|世宗到樂天亭朝見上王。|樂天亭|Q:KB
+1421|Relief grain loans are discussed because of poor harvests. The retired king weeps over the ruined city wall.|因歉收討論義倉借糧。太上王為都城頹圮落淚。|義倉&都城頹圮|Q:KB
+1422|The retired king asks after wall builders in the cold. He dies later that year.|太上王關心嚴寒中的築城軍夫。同年去世。|築城軍夫&太上昇遐|Q:KB
+1423|Drought: the king blames himself and asks for criticism.|世宗因旱災下教自責。|人主不德|Q:KB
+1424|A farmer insults the king over a slow land suit; Sejong tells officials to let it go.|農民曹元因田地訴訟拖延而出言不敬，世宗不追究。|曺元|Q:KB
+1425|Scholars of the Jiphyeonjeon oppose six-year terms for magistrates; the king keeps them.|集賢殿上書反對守令六期制，世宗不採納。|六期|Q:KB
+1426|Fires and robbers trouble the capital; household tags are discussed again.|火災與盜賊未平，朝廷再議號牌法。|火灾未息&號牌|Q:KB
+1427|Thunder in winter is taken as a warning to the king.|冬天打雷下雨，世宗視為上天譴責。|大雷電|Q:KB
+1428|A man of Jinju kills his father; the shocked king turns to moral teaching.|晉州有人弒父，世宗大驚，思考教化。|弑父|Q:KB
+1429|A farming manual, Nongsa jikseol, is completed.|《農事直說》編成頒行。|農事直說|Q:KB
+1430|The king discusses matching punishments to the seasons.|世宗論賞罰應順天時。|當順天道|Q:KB
+1431|Sejong asks to read his father's annals; ministers dissuade him.|世宗想看《太宗實錄》，大臣勸止。|太宗實錄|Q:KB
+1433|Ritual court music (aak) is used at court. Choe Yundeok attacks the Jurchens of Li Manzhu.|朝祭始用雅樂。崔潤德征討婆豬江李滿住。|始用雅樂&上遣崔潤德|Q:KB
+1434|The Samgang haengsil, illustrated stories of virtue, is made and distributed.|編成附圖的《三綱行實》並頒布。|三綱行實|Q:KB
+1435|Over forty scholars compile an annotated Zizhi tongjian.|召集四十餘名文臣撰《資治通鑑訓義》。|資治通鑑訓義|Q:KB
+1436|The State Council regains supervision of the six ministries.|恢復議政府統領六曹之制。|今依太祖成憲|Q:KB
+1437|The king plans the northern frontier with Kim Jongseo.|世宗密諭金宗瑞經營東北邊境。|金宗瑞|Q:KB
+1438|Armillary spheres, sundials and other instruments are complete.|大小簡儀、渾象、仰釜日晷等天文儀器製成。|仰釜日晷|Q:KB
+1439|The king forbids royal clansmen's slaves to bully the people.|世宗要約束宗室奴僕橫行民間。|宗室僕隷|Q:KB
+1441|A picture book on Emperor Xuanzong and Lady Yang is made as a warning.|世宗命人以唐明皇、楊貴妃故事作圖為鑑戒。|明皇楊妃|Q:KB
+1442|Border people are hungry; the king writes to the governor of Pyeongan.|平安道邊民饑饉，世宗諭觀察使。|迫於饑饉|Q:KB
+1444|The king issues an edict urging farming.|世宗下教勸農。|民以食爲天|Q:KB
+1445|The Yongbieocheonga, songs on the dynasty's founders, are finished.|歌頌開國先祖的《龍飛御天歌》寫成。|龍飛御天|Q:KB
+1446|Hunminjeongeum, the Korean alphabet, is promulgated.|訓民正音（韓文字母）頒布。|訓民正音|Q:KB
+1449|News of trouble north of China reaches the court.|中國北方有警，消息傳到朝鮮。|北方聲息|Q:KB
+1450|Sejong dies; Munjong succeeds.|世宗去世，文宗即位。|世宗薨|Q:KB
+1451|Epidemics in Hwanghae and Gyeonggi.|黃海道、京畿疫病嚴重。|癘氣甚熾|Q:KB
+1452|Munjong dies.|文宗去世。|昇遐|Q:KB
+1454|The military history Yeokdae byeongyo is completed.|《歷代兵要》編成。|歷代兵要成|Q:KB
+1455|The boy king Danjong yields the throne to his uncle Sejo.|端宗讓位給叔父世祖。|禪位|Q:KB
+1456|Seong Sammun and others plot against Sejo.|成三問等人密謀反對世祖。|成三問|Q:KB
+1457|Sejo performs the sacrifice to Heaven in person.|世祖親自在圓丘祭天。|始親祀圓丘|Q:KB
+1458|The Gukjo bogam, a digest of royal acts, is completed.|《國朝寶鑑》編成。|國朝寶鑑成|Q:KB
+1459|The king watches a hunt at Pungyang.|世祖在豐壤觀獵。|觀獵于豐壤|Q:KB
+1460|The tax section of the national code is issued. Sin Sukju strikes the Jurchens.|頒布《經國大典》戶典。申叔舟出兵打擊女真。|戶典&申叔舟|Q:KB
+1461|The Ministry of Taxation plans soldier farms.|戶曹奏請推行屯田。|屯田之法|Q:KB
+1462|The king receives the Ryukyu envoy.|世祖召見琉球使臣。|召見琉球使臣|Q:KB
+1463|The Hongmungwan library is established.|設置弘文館。|設弘文館|Q:KB
+1464|Japanese and Jurchen guests attend the New Year banquet.|正旦宴會，倭人、野人也參加。|野人倭人|Q:KB
+1465|The king discusses state affairs with princes and ministers at Gangnyeongjeon.|世祖在康寧殿與宗親大臣議事。|康寧殿|Q:KB
+1466|Rank land is replaced by office land.|廢科田，改置職田。|置職田|Q:KB
+1467|Yi Siae rebels in the northeast. Joseon troops kill Li Manzhu of the Jianzhou Jurchens.|李施愛在東北叛亂。朝鮮軍斬建州衛李滿住。|會寧節制使李施愛&斬建州衛李滿住|Q:KB
+1468|The retired king Sejo dies.|太上王世祖去世。|太上王昇遐|Q:KB
+1469|Yejong dies after a short reign.|睿宗去世，在位僅一年多。|昇遐于|Q:KB
+1470|Tamna (Jeju) sends pearls to the court.|耽羅（濟州）進獻珍珠。|獻眞珠|Q:KB
+1471|Buddhist prayer halls are banned inside the capital.|禁止都城內設念佛所。|念佛所|Q:KB
+1472|The king reads the Zhenguan zhengyao with his lecturers at night.|成宗夜間與講官講讀《貞觀政要》。|貞觀政要|Q:KB
+1473|The royal falconries are closed.|撤除左右鷹坊。|鷹坊|Q:KB
+1474|The Gukjo oryeui, a manual of state rites, is completed.|《國朝五禮儀》完成。|五禮儀|Q:KB
+1475|The king ploughs the royal field in person for the first time.|成宗首次親耕籍田。|始親耕耤田|Q:KB
+1476|Dozens are caught with books in the state examination.|科舉搜出數十人夾帶書籍。|搜塲中|Q:KB
+1477|Sons of remarried women are barred from office. The royal archery rite is held.|規定再嫁婦女的子孫不得任官應試。首次舉行大射禮。|禁婦女再嫁&大射禮|Q:KB
+1478|Scholars are appointed to the Hongmungwan and take turns on duty.|弘文館設學士，輪值侍講。|設弘文館|Q:KB
+1479|Yun Pilsang crosses the river against the Jianzhou Jurchens.|尹弼商率軍渡江攻打建州女真。|尹弼商|Q:KB
+1480|The geography Yeoji seungnam is completed.|《輿地勝覽》編成。|輿地勝覽成|Q:KB
+1481|Stories of virtuous women are to be printed in the Korean alphabet.|命以諺文刊印《三綱行實》列女圖。|以諺文|Q:KB
+1482|An envoy brings gifts from a ruler styled king of “Gubyeon”.|自稱「久邊國」的使者來獻土產。|久邊國|Q:KB
+1483|The retired scholar Yi Gwanui is summoned and honoured.|召見學者李寬義並賜衣。|李寬義|Q:KB
+1484|Changgyeonggung palace is built. The Dongguk tonggam history is completed.|建昌慶宮。《東國通鑑》完成。|建昌慶&東國通鑑成|Q:KB
+1485|A preliminary round is added to the state examination.|文科改設初試。|設文科初試|Q:KB
+1486|The king gives instructions on famine relief in Gyeongsang.|成宗指示慶尚道賑災。|慶尙道賑恤使|Q:KB
+1487|A lecturer advises the king on appointing officials.|侍讀官鄭誠謹在夕講論用人之道。|鄭誠謹|Q:KB
+1488|Common remedies from a Korean medical book are printed for the people.|摘印《鄉藥集成方》常用藥方給民間。|鄕藥集成方|Q:KB
+1489|A provincial examination is held in Hwanghae.|李承健到黃海道主持鄉試。|設鄕試|Q:KB
+1490|A comet appears in December.|十二月出現彗星。|彗星見|Q:KB
+1491|Jurchens kill a border commander; Heo Jong is sent against them.|女真入寇殺邊將，命許琮出征。|許琮爲|Q:KB
+1492|Heo Jong's army marches beyond the northern forts and returns.|許琮率軍越過六鎮後班師。|班師|Q:KB
+1493|The music treatise Akhak gwebeom is completed.|音樂典籍《樂學軌範》完成。|樂學軌範成|Q:KB
+1494|King Seongjong dies.|成宗去世。|昇遐于|Q:KB
+1506|A coup deposes Yeonsangun, who is exiled to Gyodong. Jungjong becomes king.|政變廢黜燕山君，流放喬桐。中宗即位。|喬桐|Q:KB
+1507|Property is returned to the families of Kim Jongjik and other purge victims.|發還金宗直、金馹孫等人被抄沒的家產。|金宗直|Q:KB
+1508|The king issues an edict against luxury.|中宗下教戒奢。|事奢華|Q:KB
+1509|Censors submit a seven-point memorial.|大司諫柳世琛等上疏陳述七事。|陳七事|Q:KB
+1510|Japanese residents of the Three Ports rise and are crushed.|三浦倭人作亂，被平定。|三浦倭叛|Q:KB
+1511|The Hongmungwan presents a world map. The Samgang haengsil is reprinted.|弘文館進呈天下輿地圖。印頒《三綱行實》。|天下輿地圖&三綱行實|Q:KB
+1512|The king asks for collections of Korean poetry.|中宗命校書館收集本國人詩集。|東人詩集|Q:KB
+1513|The tomb of Danjong's mother is restored to royal rank.|恢復端宗生母的昭陵。|昭陵|Q:KB
+1514|The king lectures the personnel ministry on choosing officials.|中宗告誡吏曹用人得失。|用人得失|Q:KB
+1515|Queen Yun dies. Officials ask to restore the deposed Queen Sin.|王妃尹氏去世。金淨等上疏請復立廢妃慎氏。|王妃尹氏昇遐&故妃愼氏|Q:KB
+1516|Buddhist memorial services for past kings are ended.|廢除忌辰齋。|罷忌辰齋|Q:KB
+1517|The Lü family village compact is recommended for all. Jeong Mongju is enshrined in the Confucian temple.|有人上疏請推行呂氏鄉約。鄭夢周從祀文廟。|呂氏鄕約&鄭夢周|Q:KB
+1518|The Taoist shrine office Sogyeokseo is abolished.|罷除道教祭祀機構昭格署。|罷昭格署|Q:KB
+1519|A special exam for men of virtue is held.|舉行賢良科。|設賢良科|Q:KB
+1520|The king's eldest son is named crown prince.|冊立元子為王世子。|冊元子爲王世子|Q:KB
+1521|Soldier farms are opened on Jeju against famine.|濟州開屯田以備荒年。|屯田|Q:KB
+1522|A Japanese envoy presents three polished “dragon mirror” stones.|日本小二殿使者來獻龍鏡石。|龍鏡石|Q:KB
+1523|Joseon hands Ming the Japanese raiders who had attacked Ningbo.|朝鮮把侵擾明朝寧波的倭人獻俘給明朝。|獻倭俘|Q:KB
+1524|Magistrate Yi Hyeonbo of Seongju is commended for good rule.|星州牧使李賢輔治績良好，受到褒獎。|李賢輔|Q:KB
+1525|A great epidemic in Pyeongan.|平安道疫病大流行。|癘疫大熾|Q:KB
+1526|Lawsuits between close relatives are refused.|下令不受理至親之間的訴訟。|至親相訟|Q:KB
+1527|The king honours Confucius and debates the classics with scholars.|中宗到文廟祭孔，並在明倫堂討論經義。|釋菜于文廟|Q:KB
+1528|War horses are to be moved from pastures to the districts.|命把牧場馬匹分養各邑，以備戰事。|牧塲生馬|Q:KB
+1529|The king ploughs and the queen tends silkworms in state rites.|中宗親耕籍田，王妃親蠶。|親蠶|Q:KB
+1530|Royal inspectors are sent out to check famine relief.|派御史到各道查察賑災。|賑政措置|Q:KB
+1531|A comet appears; the king fasts and asks for criticism.|彗星出現，中宗減膳求言。|彗星見|Q:KB
+1532|The eunuch Yi Seungho is jailed.|宦官李承豪因罪下獄。|李承豪|Q:KB
+1533|A night lecture recalls the misrule of Yeonsangun.|夜對時，具壽聃談到燕山君時制度敗壞。|具壽聃|Q:KB
+1534|The king and crown prince shoot at a royal archery rite.|中宗與世子行大射禮。|大射禮|Q:KB
+1535|A naval post is set up for Gadeok Island.|在熊川設加德鎮。|設加德鎭|Q:KB
+1536|An office is set up to continue the Gukjo bogam.|設纂集廳續撰《國朝寶鑑》。|纂集廳|Q:KB
+1537|Dress rules cut back wide sleeves and long robes. The minister Kim Anro falls.|改正衣服制度，限制寬袖長袍。權臣金安老失勢。|濶袖長裾&金安老|Q:KB
+1538|Yi Eonjeok lectures on the duties of ministers and censors.|李彥迪在朝講論大臣與臺諫的職責。|李彦迪|Q:KB
+1539|Choe Sejin presents books and is promoted.|崔世珍進獻書籍，獲升官階。|崔世珍|Q:KB
+1540|Senior officials are told to recommend men living in retirement.|命二品以上官員薦舉隱逸之士。|擧遺逸之士|Q:KB
+1541|Song Heum retires at 83 by Korean count and is given wine by the king.|宋欽年老辭官，中宗賜酒送行。|宋欽|Q:KB
+1542|Yi Hwang (Toegye) is sent to inspect famine relief in Chungcheong.|李滉奉派到忠清道查察賑災。|李滉于忠淸道|Q:KB
+1543|The scholar Kim Anguk dies.|學者金安國去世。|金安國|Q:KB
+1544|Japanese raiders attack. King Jungjong dies.|倭寇來犯。中宗去世。|倭奴侵境&昇遐于|Q:KB
+1545|King Injong dies after some months. The Yun faction purges its rivals.|仁宗在位數月即去世。尹元衡一派整肅政敵。|上昇遐于&尹元衡|Q:KB
+1546|Rules are issued for schools in and outside the capital.|頒布京外學校節目。|學校節目|Q:KB
+1547|Terms for trade with Tsushima are fixed. A wall poster at Yangjae starts a new purge.|議定對馬島約條。良才驛壁書引發新的整肅。|對馬島約條&良才驛|Q:KB
+1548|Relief stations open east and west of the capital.|設東西賑濟場，開常平倉救饑。|東西賑濟塲|Q:KB
+1549|The Hongmungwan presents a design for an armillary sphere.|弘文館進呈璿璣玉衡圖制。|璿璣玉衡|Q:KB
+1550|The Baegundong academy gets a royal name-board, Sosu Seowon.|白雲洞書院獲賜額「紹修」。|賜額曰紹修|Q:KB
+1551|The king doubts whether relief inspectors help the people.|明宗檢討派救荒御史是否真能惠民。|救荒御史|Q:KB
+1552|The king gives a banquet for honest officials.|設宴款待廉謹官員。|廉謹人|Q:KB
+1553|A fire at Gyeongbokgung palace.|景福宮失火。|景福宮|Q:KB
+1554|Censors ask to abolish the Border Defence Council.|司諫院上奏批評備邊司。|備邊司|Q:KB
+1555|Over seventy Japanese ships attack Dallyang in the southwest; Yi Jungyeong is sent.|倭船七十餘艘進犯達梁，命李浚慶領兵禦敵。|倭船七十餘艘|Q:KB
+1556|A white halo crosses the sun; the king asks for criticism.|白虹貫日，明宗下教求言。|白虹貫日|Q:KB
+1557|Joseon hands Japanese prisoners to Ming and is praised.|獻倭俘給明朝，獲敕書褒獎。|獻倭俘|Q:KB
+1558|The king watches the crops outside the west gate.|明宗到西郊觀稼。|觀稼于西郊|Q:KB
+1559|The king holds New Year banquets for the two queen dowagers.|元旦為兩宮大妃設宴。|豐呈宴|Q:KB
+1560|Leading writers are selected and examined.|命抄選尹春年等文臣並考試製述。|尹春年等|Q:KB
+1561|Magistrate Yang Saeon pleads for relief for poor Pyeongchang.|平昌郡守楊士彥上疏陳述百姓困苦。|楊士彦|Q:KB
+1562|The bandit leader Im Kkeokjeong is executed.|大盜林巨正伏誅。|林巨正等伏誅|Q:KB
+1563|The power-holder Yi Ryang is banished.|權臣李樑被流放。|李樑及其黨|Q:KB
+1564|Palace historians are sent to check attendance at the state schools.|派史官到館學點名考試儒生。|遣史官于館學|Q:KB
+1565|The queen dowager Munjeong dies. Yun Wonhyeong falls and the monk Bou is exiled.|文定王后去世。尹元衡被削爵，僧人普雨被流放。|大王大妃昇遐&流妖僧普雨&尹元衡有罪|Q:KB
+1566|Censors complain that they are shut out of policy.|司諫院抱怨未能參與國事。|臺諫耳目之官|Q:KB
+1567|King Myeongjong dies; Seonjo succeeds.|明宗去世，宣祖即位。|昇遐于|Q:KB
+1568|Yi Hwang presents his Ten Diagrams on Sage Learning.|李滉進呈《聖學十圖》。|聖學十圖|Q:KB
+1569|Baek Ingeol is recalled as chief censor.|宣祖召白仁傑任大司憲。|白仁傑|Q:KB
+1570|Great famine in Gyeongsang. The philosopher Yi Hwang dies.|嶺南大饑。大儒李滉去世。|嶺南大饑&李滉卒|Q:KB
+1571|A shrine hall at the royal tomb Gangneung burns.|康陵丁字閣失火。|康陵丁字閣|Q:KB
+1572|The king ploughs the royal field.|宣祖親耕籍田。|親耕耤田|Q:KB
+1573|Officials ask to introduce the village compact nationwide.|三司請推行呂氏鄉約。|呂氏鄕約|Q:KB
+1574|Yi I submits his Ten-Thousand-Word Memorial.|李珥上〈萬言疏〉直陳時弊。|萬言䟽|Q:KB
+1575|The queen dowager Insun dies.|仁順王后去世。|仁順王后|Q:KB
+1576|Yi Hwang and Kim Jeong receive posthumous titles.|李滉獲諡文純，金淨獲諡文簡。|謚文純|Q:KB
+1577|Great flood in Gyeonggi. Earthquake in Gangwon.|京畿大水。江原道地震。|京畿大水&江原道地震|Q:KB
+1578|Hwang Rim returns from Ming over the disputed royal lineage.|奏請使黃琳自北京返回，處理宗系辨誣。|黃琳|Q:KB
+1579|Baek Ingeol submits a memorial on the state of the court.|知中樞府事白仁傑上疏論政。|白仁傑上䟽|Q:KB
+1580|The scholar Jeong Gu takes office in Changnyeong.|學者鄭逑出任昌寧縣監。|鄭逑|Q:KB
+1581|Seong Hon is summoned but declines office because of illness.|成渾應召入京，因病辭職。|成渾|Q:KB
+1582|Yi I presents a code for schools.|李珥進呈《學校模範》。|學校模範|Q:KB
+1583|Jurchens under Nitanggae attack the northern forts.|女真尼湯介等侵擾北界。|尼湯介|Q:KB
+1584|The statesman Yi I (Yulgok) dies.|政治家李珥（栗谷）去世。|李珥卒|Q:KB
+1585|An office is set up to edit Korean glosses of the classics.|設校正廳，校訂經書訓解。|校正經書|Q:KB
+1586|The king sends wine to the retired minister Bak Sun.|宣祖遣使賜酒給退隱的朴淳。|朴淳|Q:KB
+1587|Hideyoshi's envoy Tachibana Yasuhiro comes from Japan.|日本使者橘康廣來聘。|橘康廣|Q:KB
+1588|Troops cross the ice and raid the Jurchens of Chudo.|朝鮮軍渡冰襲擊楸島女真。|楸島叛胡|Q:KB
+1589|Hideyoshi's envoys return captives. Jeong Yeorip is accused of rebellion.|秀吉的使者送還俘虜。鄭汝立被控謀反。|平義智&鄭汝立|Q:KB
+1591|Hwang Yungil returns from Japan and warns of war.|通信使黃允吉返國，回報必有兵禍。|必有兵禍|Q:KB
+1594|The Military Training Agency is founded.|設置訓鍊都監。|設訓鍊都監|Q:KB
+1595|Yi Wonik is rewarded for restoring Pyeongan after the war.|李元翼安撫戰後平安道有功，獲升階。|李元翼|Q:KB
+1596|Yi Monghak rebels in Chungcheong.|李夢鶴在忠清道起兵作亂。|李夢鶴|Q:KB
+1599|Joseon thanks Ming for its troops and grain.|遣韓應寅赴明，謝援軍與糧餉。|謝恩使|Q:KB
+1600|Queen Pak dies.|王妃朴氏去世。|王妃朴氏薨|Q:KB
+1601|Officials urge a new land survey after wartime ruin.|戰後田制蕩然，朝廷討論量田。|田制蕩然|Q:KB
+1602|The king declines a plan to open silver mines.|戶曹請開採銀礦，宣祖有所顧慮。|請採銀|Q:KB
+1603|A shrine to Onjo, founder of Baekje, is rebuilt at Jiksan.|准修建稷山的百濟始祖溫祚廟。|溫祚廟|Q:KB
+1604|Merit lists for the war with Japan are settled.|議定扈聖、宣武等壬辰戰爭功臣。|爲宣武|Q:KB
+1605|The monk Yujeong brings captives home from Japan.|僧惟政自日本返國，帶回被擄百姓。|惟政還自日本|Q:KB
+1606|A letter of thanks comes from Prince Shō Nei of Ryukyu.|琉球中山王世子尚寧來咨致謝。|世子尙寧|Q:KB
+1608|King Seonjo dies.|宣祖去世。|正殿|Q:KB

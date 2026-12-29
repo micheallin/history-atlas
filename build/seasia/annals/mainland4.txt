@@ -1,0 +1,137 @@
+1506|HAN|A new emperor is born to troubled times|黎昭宗出生|Lê Chiêu Tông is born on 4 October. He will be the last Lê ruler to fight Mạc Đăng Dung from the capital.|黎昭宗 10 月 4 日出生，他日後與莫登庸爭權失敗，黎朝隨之中斷。|Lê_Chiêu_Tông
+1651|PAR|De Rhodes's Vietnamese dictionary|越南語辭典出版|His Vietnamese, Portuguese and Latin dictionary is printed in Rome. Its spelling is the root of the modern script.|羅德的越葡拉三語辭典在羅馬付印，是今日越南國語字的源頭。|Alexandre_de_Rhodes
+1652|MRK|A boy king in Arakan|若開少年國王|Sanda Thudhamma takes the throne at 13 and will rule for 32 years.|桑達都達摩十三歲即位，在位三十二年。|Sanda_Thudhamma
+1653|PHR2|The Nguyễn take Kauthara|阮主併吞古笪|The Cham land around today's Nha Trang is annexed, and only Panduranga is left.|占婆在今日芽莊一帶的領地遭併，只剩下賓童龍。|Champa
+1654|PHR2|A new Cham king|占婆新王即位|After the defeat Po Saktiraydapaghoh rules what is left of Champa.|戰敗之後，新王統治占婆僅存的領地。|Panduranga_(Champa)
+1655|NGH|The Nguyễn strike north|阮軍北伐|The Nguyễn army enters Nghệ An and stays for several years, until its generals quarrel.|阮軍攻入乂安並占領數年，後因將領失和而失利。|Nguyễn_Phúc_Tần
+1656|AYU|Three kings in one year in Siam|暹羅一年換三王|After Prasat Thong's death a son and a brother of his each rule for weeks before Narai wins the throne.|巴薩通去世後，兒子與弟弟先後短暫在位，最後由那萊奪得王位。|Narai
+1657-05-28|HAN|Trịnh Tráng dies|鄭梉去世|His son Trịnh Tạc takes over the war against the south.|兒子鄭柞接掌大權，繼續與南方作戰。|Trịnh_Tráng Trịnh_Tạc
+1658|OUD|The Nguyễn depose Cambodia's Muslim king|阮主廢黜柬埔寨國王|A Vietnamese army takes Ramathipadi I prisoner at the request of rival princes.|阮軍應王室對手之請出兵，俘虜改信伊斯蘭教的國王。|Ramathipadi_I
+1659|SAG|The last Ming emperor flees to Burma|永曆帝逃入緬甸|Chased out of Yunnan, the Yongli Emperor asks King Pindale for shelter near Ava.|永曆帝被清軍逐出雲南，向緬王平達格力請求庇護，安置在實皆。|Burmese–Siamese_War_(1662–1664)
+1660|AVA|Ming loyalists attack Burma|南明軍攻打緬甸|Generals loyal to the Yongli Emperor ravage the country to get him back.|忠於永曆帝的將領在緬甸境內四處征戰，想迎回皇帝。|Timeline_of_Burmese_history
+1661|AVA|Pye overthrows his brother|卑謬親王奪位|Pindale is blamed for the Chinese disaster and loses his throne. The Mons of Martaban revolt.|平達格力被究責引來戰禍，遭弟弟推翻；馬達班的孟族也起兵。|Pye_Min
+1662|AVA|Burma hands over the Yongli Emperor|緬甸交出永曆帝|King Pye gives the last Ming claimant to Wu Sangui's army, and he is put to death in Yunnan.|緬王把永曆帝交給吳三桂大軍，永曆帝在雲南遇害。|Yongli_Emperor
+1663-02|CNX|Narai takes Chiang Mai|那萊攻占清邁|The Siamese hold the city for a time, but cannot keep Lan Na.|暹羅短暫占領清邁，但沒能長期控制蘭納。|Burmese–Siamese_War_(1662–1664)
+1664|LOP|Narai's treaty with the Dutch|暹荷條約|After a Dutch blockade Siam grants the company a monopoly on hides. The war with Burma ends in May.|荷蘭船隊封鎖後，暹羅把獸皮專賣權給予荷蘭東印度公司。與緬甸的戰事五月結束。|Narai Burmese–Siamese_War_(1662–1664)
+1665|CTG|The Mughals prepare to strike Arakan|蒙兀兒備戰若開|Governor Shaista Khan of Bengal builds a fleet and wins over the Portuguese who had served Arakan.|孟加拉總督沙斯塔汗組建船隊，並拉攏原本為若開效力的葡萄牙人。|Kingdom_of_Mrauk_U
+1666-01-27|CTG|Arakan loses Chittagong|若開失去吉大港|The Mughals take the port after a three-day siege, and Arakan's decline begins.|蒙兀兒軍圍攻三天後奪港，若開從此走下坡。|Kingdom_of_Mrauk_U
+1667|CBA|The Trịnh seize Cao Bằng|鄭軍攻取高平|Trịnh Tạc drives out the Mạc, but the Kangxi Emperor makes him give the province back.|鄭柞逐走莫氏，但康熙帝要求他歸還高平。|Trịnh_Tạc Mạc_dynasty
+1669-07-13|HAN|Foreign ships kept away from Hanoi|外國船禁入昇龍|Foreign vessels must stop at Phố Hiến, further down the Red River.|外國船隻只能停靠紅河下游的庯憲。|Trịnh_Tạc
+1670|PAT|A new line of queens in Patani|北大年再立女王|Queens from the Kelantan family rule Patani from about this time.|約從此時起，吉蘭丹王族的女王統治北大年。|Pattani_Kingdom
+1671|BTV|The Trịnh ask Batavia for help|鄭主向巴達維亞求援|Trịnh Tạc wants Dutch ships for one last campaign against the south.|鄭柞希望荷蘭派船，協助對南方發動最後一戰。|Trịnh_Tạc
+1672|QBI|Last Trịnh campaign|鄭軍最後一次南征|The great attack on the Nguyễn walls fails. An English factory opens in Hanoi.|鄭軍大舉進攻阮主長壘失敗。同年英國人在河內設立商館。|Nguyễn_Phúc_Tần Tây_Sơn_wars
+1673|QBI|Truce between Trịnh and Nguyễn|鄭阮停戰|The Gianh River becomes the border, and peace lasts for a hundred years. In Burma a new king is chosen by ministers.|雙方以𤅶江為界，和平維持約一百年。同年緬甸大臣推立新王。|Nguyễn_lords Minye_Kyawhtin
+1674|HAN|The Trịnh turn to government|鄭主轉向內政|With the war over the court in Hanoi works to restore the old laws and examinations.|戰事結束，昇龍朝廷著手恢復洪德年間的典章制度。|Tây_Sơn_wars
+1675|AYU|Phaulkon arrives in Siam|華爾康抵達暹羅|A Greek sailor from the English company comes as a merchant. Within ten years he is King Narai's chief adviser.|曾在英國公司任職的希臘人華爾康來到暹羅經商，不到十年就成為那萊王的首席顧問。|Constantine_Phaulkon Narai
+1676|HAN|Tonkin silk at its height|北圻絲綢貿易鼎盛|The Dutch bring in nearly forty million Japanese copper coins to buy silk.|荷蘭人運來近四千萬枚日本銅錢採購生絲。|Tây_Sơn_wars
+1677|CBA|End of the Mạc in Cao Bằng|莫氏失去高平|The Trịnh finally destroy the last Mạc state while China is busy with a revolt.|鄭軍趁中國忙於三藩之亂，消滅莫氏最後的政權。|Lê–Mạc_War Mạc_dynasty
+1679|SGN|Ming refugees settle the south|明朝遺民南來|Three thousand Ming loyalists arrive by ship, and the Nguyễn send them to open up the land around Saigon.|約三千名明朝遺民乘船來投，阮主安排他們開墾西貢一帶。|Nguyễn_lords Tây_Sơn_wars
+1680|AYU|Siam sends envoys to France|暹羅遣使法國|The ship carrying King Narai's first embassy to Louis XIV is lost at sea.|那萊王派往法國的首批使節，途中船沉人亡。|Narai
+1681|AYU|Luang Prasoet chronicle|《銮巴塞編年史》|The oldest surviving chronicle of Ayutthaya is compiled at Narai's order.|現存最早的阿育陀耶編年史，奉那萊王之命編成。|Ayutthaya_Kingdom
+1682|HAN|Trịnh Tạc dies|鄭柞去世|His son Trịnh Căn follows. A French mission brings a letter from Louis XIV.|兒子鄭根繼位。同年法國使團帶來路易十四的信函。|Trịnh_Tạc Tây_Sơn_wars
+1683|TNS|An Englishman governs Mergui|英國人出任丹老長官|King Narai puts Richard Burnaby in charge of Siam's port on the Bay of Bengal.|那萊王任命英國人柏納比管理暹羅在孟加拉灣的港口。|Burmese–Siamese_War_(1759–1760)
+1684-01-05|AYU|Second embassy leaves for France|暹羅使節再赴法國|Two Siamese envoys sail with the priest Bénigne Vachet and see Versailles.|兩名暹羅使者與瓦謝神父一同啟程，後來抵達凡爾賽。|Timeline_of_Thai_history
+1685|AYU|The Chevalier de Chaumont in Siam|法國大使蕭蒙來訪|Louis XIV's ambassador brings a treaty, and hopes to convert the king.|路易十四的大使帶來條約，並希望勸國王改信天主教。|Siamese_revolution_of_1688 Constantine_Phaulkon
+1686|AYU|Makassar revolt in Ayutthaya|望加錫人起事|Refugees from Makassar try to replace Narai with a Muslim king and are crushed.|來自望加錫的流亡者企圖另立穆斯林國王，遭到鎮壓。|Narai Ayutthaya_Kingdom
+1687|TNS|Siam and the English company clash|暹羅與英國公司開戰|English ships blockade Mergui, and Siam declares war on the company. French troops land at Bangkok.|英國船隻封鎖丹老，暹羅向英國東印度公司宣戰。同年法軍登陸曼谷。|Burmese–Siamese_War_(1759–1760) Siege_of_Bangkok
+1688|LOP|Revolution in Siam|暹羅政變|General Phetracha seizes power as Narai lies dying, executes Phaulkon and drives out the French.|那萊王病危，帕碧羅闍將軍奪權，處死華爾康並驅逐法軍。|Siamese_revolution_of_1688
+1689|KOR|Rebellions against Phetracha|各地反抗帕碧羅闍|The governor of Nakhon Ratchasima refuses to accept the new king.|呵叻地方官員拒絕承認新王。|Burmese–Siamese_War_(1759–1760)
+1690|AYU|Kaempfer visits Siam|坎普弗到訪暹羅|The German doctor stops on his way to Japan and leaves a detailed account of Ayutthaya.|德國醫師前往日本途中停留，留下阿育陀耶的詳細記述。|Suriyenthrathibodi
+1691|HUE|Nguyễn Phúc Chu becomes lord|阮福淍繼位|The new ruler of the south will push the border down to the Mekong.|南方新主上任，日後把疆界推進到湄公河。|Nguyễn_Phúc_Chu
+1692|PHR2|The Nguyễn conquer Panduranga|阮主征服賓童龍|King Po Saut is captured and his country is renamed.|婆蘇國王被俘，占婆末代領地被改名。|Panduranga_(Champa)
+1693|PHR2|Cham revolts|占人起義|The Cham rise against Vietnamese rule, and the lord later gives them back a king as his vassal.|占人反抗越南統治，阮主後來讓步，恢復占王並納為藩屬。|Panduranga_(Champa)
+1694|VTE|Souligna Vongsa dies|蘇里亞旺薩去世|He had executed his only grown son for adultery, and Lan Xang falls into a fight over the throne.|他生前因通姦罪處死唯一成年的兒子，死後瀾滄陷入王位之爭。|Souligna_Vongsa Lan_Xang
+1695|VTE|Siam intervenes in Vientiane|暹羅出兵永珍|Troops from Ayutthaya take part in the Lao succession struggle.|阿育陀耶派兵介入寮國的王位爭端。|Burmese–Siamese_War_(1759–1760)
+1696-08|MRK|A king of two weeks|在位兩週的若開王|Palace guards make and unmake kings in Arakan. Nawrahta lasts from 4 to 18 August.|若開王位任由禁衛軍擺布，那羅多只在位兩週。|List_of_Burmese_monarchs
+1697|HAN|The Complete Annals printed|《大越史記全書》刊行|The court publishes the great chronicle of Đại Việt. The English close their factory in Hanoi.|朝廷刊刻大越官修史書。同年英國關閉河內商館。|Trưng_sisters Trịnh_Tạc
+1698|SGN|Founding of Saigon|西貢建城|Nguyễn Hữu Cảnh sets up Vietnamese administration on Cambodian land around Prey Nokor.|阮有鏡在原屬柬埔寨的地區設立府縣，奠定西貢的基礎。|Nguyễn_Hữu_Cảnh
+1699|KOR|New revolt in Khorat|呵叻再度叛亂|It takes King Phetracha great effort to put it down.|帕碧羅闍王費盡力氣才平定。|Burmese–Siamese_War_(1759–1760)
+1700|PNH|Vietnamese troops in Phnom Penh|越軍攻入金邊|Nguyễn Hữu Cảnh forces the Cambodian king to submit and dies on the way home. The Dutch leave Hanoi.|阮有鏡迫使柬埔寨國王屈服，歸途中病逝。同年荷蘭人撤離河內。|Nguyễn_Hữu_Cảnh Trịnh_Tạc
+1701|CNX|Burma splits Lan Na|緬甸分割蘭納|The eastern half is put under Chiang Saen instead of Chiang Mai.|蘭納東半部改由清盛管轄，不再歸清邁。|Burmese–Siamese_War_(1802–1805)
+1702|THA|Floods in Thanh Hóa|清化水災|The dikes of the Mã and Chu rivers break, one of the causes of three bad harvests.|馬江與朱江潰堤，導致連續三次歉收。|Tây_Sơn_wars
+1703-02-05|AYU|The Tiger King|「虎王」即位|Phetracha dies and his son Suriyenthrathibodi, remembered for his harshness, succeeds him.|帕碧羅闍去世，由以殘暴聞名的兒子素里延他拉鐵菩提繼位。|Suriyenthrathibodi Phetracha
+1704|NST|Ligor rebels|洛坤叛亂|A regional revolt in the south ties down Siamese troops into the next year.|南部叛亂持續到隔年，牽制暹羅大軍。|Burmese–Siamese_War_(1759–1760)
+1705|LPB|Prince Kingkitsarat marches home|景基薩拉奪回龍坡邦|He leads a small army from Sipsong Panna and takes Luang Prabang from his cousin's men.|他率領小軍隊自西雙版納南下，從堂兄弟手中奪下龍坡邦。|Lan_Xang
+1706|MDL|Burma and the Mughals exchange gifts|緬甸與蒙兀兒互贈禮物|Relations begin between the court of Ava and the Mughal court of India.|阿瓦王廷與印度蒙兀兒宮廷開始往來。|Sanay_Min
+1707|LPB|Lan Xang breaks in two|瀾滄分裂|The kingdom is divided between Luang Prabang and Vientiane.|王國分裂為龍坡邦與永珍兩國。|Lan_Xang
+1708|HTI|Hà Tiên accepts the Nguyễn|河仙歸順阮主|Mạc Cửu, the Chinese ruler of the port, sends tribute and is made its governor.|統治河仙的華人鄚玖遣使進貢，獲阮主封為總兵。|Mạc_Cửu
+1709|HAN|Trịnh Căn dies|鄭根去世|His great-grandson Trịnh Cương follows. In Siam King Thai Sa begins his reign about this time.|曾孫鄭棡繼位。暹羅泰沙王也約在此時即位。|Trịnh_Căn Thai_Sa
+1710|MRK|Usurper restores order in Arakan|若開權臣稱王|Sanda Wizaya takes the throne in November and holds it for twenty years.|桑達維扎耶十一月奪位，在位約二十年。|List_of_Burmese_monarchs
+1711-11-01|AVA|Heir to the Burmese throne|緬甸冊立王儲|Taninganway is named heir apparent.|達寧格內受封為王儲。|Taninganway_Min
+1712|HAN|Christianity forbidden again|再禁天主教|Trịnh Cương bans the practice of Christianity in the north.|鄭棡下令北方禁止信奉天主教。|Trịnh_Cương
+1713|CHP|Kingdom of Champasak|占巴塞王國成立|The south breaks away from Vientiane, and there are now three Lao kingdoms.|南部脫離永珍，寮國自此三國並立。|Kingdom_of_Champasak
+1714|PNH|The Nguyễn back Ang Em|阮主支持安恩|A Vietnamese army enters Cambodia to help him to the throne. His rival flees to Siam.|越軍進入柬埔寨助他奪位，對手逃往暹羅。|Nguyễn_lords
+1715|HTI|Cambodians attack Hà Tiên|柬埔寨軍攻河仙|The deposed king Thommo Reachea tries to win back the port with Siam's help.|被廢的柬埔寨國王在暹羅支持下，試圖奪回河仙。|Mạc_Cửu
+1716|AVA|Burma asks Manipur for a bride|緬王向曼尼普爾求親|A quarrel over the match leads to years of Manipuri raids.|婚事引發衝突，此後曼尼普爾騎兵多年襲擾緬甸。|Burmese–Siamese_War_(1759–1760)
+1717|OUD|Siam invades Cambodia|暹羅出兵柬埔寨|King Thai Sa sends a fleet and an army. The fleet is beaten at Hà Tiên, but the army goes on.|泰沙王派水陸兩軍；水軍在河仙一帶戰敗，陸軍則繼續推進。|Thai_Sa
+1718|OUD|Siam wins in Cambodia|暹羅進抵烏棟|The Cambodian king accepts Siam as overlord. In the Lao south the king of Champasak founds Suwannaphum.|柬埔寨國王改奉暹羅為宗主。同年占巴塞國王在東北建立素旺那蓬。|Thai_Sa Lao_rebellion_(1826–1828)
+1719|HAN|Land survey in the north|北方丈量田地|The Trịnh measure all fields in order to tax them.|鄭主全面丈量土地，以便課稅。|Tây_Sơn_wars
+1720|PHR2|More Cham flee to Cambodia|占人逃往柬埔寨|After losing still more land to the Vietnamese, many Cham leave their country.|占婆土地繼續遭越南人侵奪，許多占人流亡柬埔寨。|History_of_Champa
+1721|NGH|Famine and flight in Nghệ An|乂安饑荒逃亡|Peasants run away when officials try to register them for tax.|官府清查稅丁，農民紛紛逃離。|Tây_Sơn_wars
+1722|CAN|Siamese rice for China|暹羅稻米運往中國|Siam starts to send rice to Guangzhou, in time a large trade.|暹羅開始把稻米運到廣州，日後發展成重要貿易。|Burmese–Siamese_War_(1759–1760)
+1723|LPB|Luang Prabang sends tribute to China|龍坡邦向清朝進貢|The small kingdom looks for a counterweight to Burma.|小國尋求靠山，以抗衡緬甸。|List_of_monarchs_of_Laos
+1724|AVA|The Great Chronicle|《大史》完成|U Kala finishes the first full history of Burma. Manipuri horsemen begin raiding the northwest.|吳迦羅寫成第一部完整的緬甸通史。同年曼尼普爾騎兵開始侵擾西北。|Taninganway_Min Konbaung–Hanthawaddy_War
+1725-06-01|HUE|Nguyễn Phúc Chu dies|阮福淍去世|He had ruled the south for 34 years. His son Nguyễn Phúc Trú succeeds him.|他統治南方三十四年，由兒子阮福澍繼位。|Nguyễn_Phúc_Chu
+1726|NGH|Relief for a hungry north|北方大舉賑災|The Trịnh spend two hundred thousand strings of cash on relief in Nghệ An and Thanh Hóa.|鄭主撥出二十萬貫錢，賑濟乂安與清化。|Tây_Sơn_wars
+1727|CNX|Chiang Mai throws off Burma|清邁擺脫緬甸|A revolt drives the Burmese out, and Chiang Mai has its own king for thirty years.|清邁起義逐走緬軍，此後自立約三十年。|Burmese–Siamese_War_(1759–1760)
+1728|PHR2|Cham rebellion|占人起事|The Cham rise against the Nguyễn after their ruler dies.|占王去世後，占人起兵反抗阮主。|History_of_Champa
+1729-12-20|HAN|Trịnh Cương dies|鄭棡去世|His son Trịnh Giang proves a wasteful ruler, and floods strike the Red River delta.|繼位的兒子鄭杠揮霍無度，紅河三角洲又逢水災。|Trịnh_Cương Trịnh_Giang
+1730|AYU|Siam bans Christian books in Thai|暹羅限制傳教|A tract attacking Buddhism angers the court, and missionaries may no longer preach to Siamese.|一本批評佛教的小冊子觸怒王廷，傳教士被禁止向暹羅人傳教。|Burmese–Siamese_War_(1759–1760)
+1731|CNX|Burma fails to win back Chiang Mai|緬甸收復清邁失敗|A second Burmese army is driven off by 1732.|緬甸第二次派兵，到 1732 年仍被擊退。|Lan_Na
+1732-07|SHN|Hill peoples besiege a Qing post|山民圍攻清軍|Higher taxes set off revolts on the border between Yunnan and the Shan states, and Pu'er is besieged for 90 days.|加稅激起雲南與撣邦邊境的叛亂，普洱清軍被圍九十天。|Sino-Burmese_War
+1733|AYU|Civil war in Ayutthaya|阿育陀耶內戰|King Thai Sa's brother defeats his sons and becomes King Borommakot.|泰沙王的弟弟擊敗兩個姪子，即位為波隆摩閣。|Burmese–Siamese_War_(1759–1760) Borommakot
+1734-04-17|AYU|Taksin born|鄭信出生|The future king who will drive out the Burmese is born to a Chinese father.|日後驅逐緬軍的鄭信王出生，父親是華人。|Taksin
+1735|HTI|Mạc Cửu dies|鄚玖去世|His son Mạc Thiên Tứ turns Hà Tiên into a centre of trade and poetry.|兒子鄚天賜把河仙經營成商貿與詩文重鎮。|Mạc_Cửu Mạc_Thiên_Tứ
+1736|SHW|Aung Zeya becomes a village chief|貢榜開國者出任村長|The man who will be King Alaungpaya takes charge of Moksobo.|日後的阿瑙帕雅王當上木梳村長。|Alaungpaya
+1737|HAN|Princes plot against the Trịnh|黎朝宗室政變未遂|Three Lê princes try to overthrow Trịnh Giang and fail.|三名黎朝宗室企圖推翻鄭杠，結果失敗。|Tây_Sơn_wars
+1738|HAN|A eunuch runs the north|宦官掌權|Trịnh Giang leaves government to a favourite as peasant revolts spread.|鄭杠把政務交給寵信的宦官，各地民變蔓延。|Trịnh_Giang
+1739|SAG|Manipur burns Sagaing|曼尼普爾焚毀實皆|King Gharib Niwaz's horsemen reach the river bank opposite Ava.|加里布‧尼瓦茲王的騎兵打到阿瓦對岸。|Burmese–Siamese_War_(1759–1760)
+1740|PGU|Lower Burma breaks away|下緬甸獨立|The Mons of Pegu revolt and restore the kingdom of Hanthawaddy.|勃固孟族起義，重建漢達瓦底王國。|Restored_Toungoo_dynasty
+1741|AYU|The Dutch leave Siam|荷蘭人撤出暹羅|The company closes its trading posts at Ayutthaya and Ligor.|荷蘭東印度公司關閉阿育陀耶與洛坤的商館。|Burmese–Siamese_War_(1765–1767)
+1742|AVA|Pegu raids up the river|勃固北犯|Hanthawaddy's forces begin yearly raids up the Irrawaddy as far as Ava.|漢達瓦底軍隊開始每年溯伊洛瓦底江北上，一路打到阿瓦。|Konbaung–Hanthawaddy_War
+1743-02-06|MRK|King dethroned in Arakan|若開再換國王|Madarit is followed by his uncle Nara Apaya, who rules until 1761.|馬達里特之後由叔父繼位，統治到 1761 年。|List_of_Burmese_monarchs
+1744|HUE|Nguyễn Phúc Khoát calls himself king|阮福濶稱王|The southern lord takes a royal title and orders a new style of dress, the ancestor of the áo dài.|南方阮主改稱王，並頒布新服制，成為長襖的前身。|Nguyễn_lords
+1745|AVA|Siamese envoys in Ava|暹羅使者抵達阿瓦|Siam sends home two Burmese governors who had fled from the Mon revolt.|暹羅遣使送回因孟族起義而逃來的兩名緬甸官員。|Burmese–Siamese_War_(1759–1760)
+1746|PGU|Binnya Dala takes Pegu's throne|平亞達拉即位|Smim Htaw loses the throne of Hanthawaddy and flees. The new king's coronation is often dated 1747.|斯明陶失去漢達瓦底王位而出逃；新王即位年份也有 1747 年之說。|Binnya_Dala Burmese–Siamese_War_(1759–1760)
+1747|OUD|The Nguyễn step into Cambodia again|阮主再干預柬埔寨|Nguyễn Phúc Khoát sends soldiers to help princes fighting the new king.|阮福濶派兵支援反對新王的王子。|Nguyễn_Phúc_Khoát
+1748|AYU|The Dutch come back to Siam|荷蘭人重返暹羅|They fear that the British will take their place.|他們擔心英國人趁機取而代之。|Burmese–Siamese_War_(1765–1767)
+1749|OUD|Siam and Vietnam fight over Cambodia|暹越爭奪柬埔寨|Siam sends an army to put its own candidate on the throne.|暹羅出兵，扶立自己屬意的國王。|Burmese–Siamese_War_(1759–1760)
+1750|OUD|Siam's candidate wins in Cambodia|暹羅扶立的國王勝出|A Vietnamese-backed king is beaten by a Siamese army.|越南支持的國王被暹羅軍擊敗。|Tây_Sơn_wars
+1751|SYR|Pegu turns to the French|勃固與法國結盟|Hanthawaddy signs a treaty with the French agent Bruno, then invades Upper Burma in November.|漢達瓦底與法國代表布魯諾簽約，十一月大舉進攻上緬甸。|Burmese–Siamese_War_(1759–1760) Alaungpaya
+1753|SHW|Alaungpaya retakes the north|阿瑙帕雅收復上緬甸|From his village stronghold he wins most of Upper Burma. The British occupy Negrais island.|他以家鄉為根據地，收復大半上緬甸。同年英國人占據尼格萊斯島。|Konbaung–Hanthawaddy_War
+1754-01-03|AVA|Ava retaken|收復阿瓦|Alaungpaya's son drives Pegu's troops from the old capital.|阿瑙帕雅的兒子把勃固軍逐出故都。|Hsinbyushin
+1756-07|SYR|Fall of Syriam|沙廉陷落|Alaungpaya takes the port, executes the French agent, and puts captured French gunners into his army. Some accounts count the siege from 1755.|阿瑙帕雅攻下港口，處死法國代表，並收編法國砲手。|Burmese–Siamese_War_(1759–1760) Sino-Burmese_War
+1758-06|AYU|The last king of Ayutthaya|阿育陀耶末代國王|King Uthumphon gives way after a few weeks to his brother Ekkathat. Alaungpaya marches on Manipur.|烏通蓬在位數週就讓位給兄長厄伽陀。同年底阿瑙帕雅出征曼尼普爾。|Burmese–Siamese_War_(1759–1760)
+1759-12|TVY|Burma marches on Siam|緬甸進軍暹羅|Alaungpaya sets out with his army down the coast. In October his men destroy the British post on Negrais.|阿瑙帕雅率軍沿海岸南下。同年十月，緬軍摧毀英國在尼格萊斯島的據點。|Burmese–Siamese_War_(1759–1760) Alaungpaya
+1761-11|TGO|Naungdawgyi besieges Toungoo|瑙多基圍攻東吁|Burma's new king fights his own uncle, who has rebelled.|緬甸新王出兵討伐反叛的叔父。|Burmese–Siamese_War_(1759–1760)
+1762|CNX|Burma marches on Chiang Mai|緬軍進攻清邁|An army leaves Shwebo in October and lays siege in December.|緬軍十月自瑞波出發，十二月包圍清邁。|Burmese–Siamese_War_(1759–1760)
+1763-11-28|SHW|Hsinbyushin becomes king|孟駁即位|Burma's most warlike king plans the conquest of Siam.|緬甸最好戰的國王即位，著手籌劃征服暹羅。|Hsinbyushin
+1764|CNX|The road to Ayutthaya opens|緬軍南征前奏|Burmese troops subdue Lan Na before turning on Siam from the north.|緬軍先平定蘭納，準備從北路進攻暹羅。|Burmese–Siamese_War_(1765–1767)
+1766|AYU|Ayutthaya under siege|阿育陀耶被圍|The Burmese stay on through the floods. In December Chinese troops invade northern Burma.|緬軍在雨季洪水中仍不撤圍。同年十二月，清軍入侵緬甸北部。|Burmese–Siamese_War_(1759–1760) Sino-Burmese_War
+1768|BKK|Taksin crowned at Thonburi|鄭信在吞武里加冕|The general who escaped from Ayutthaya makes himself king. In March a Chinese army is destroyed at Maymyo.|自阿育陀耶突圍的將領即位為王。同年三月，清軍在眉苗遭緬軍殲滅。|Rama_I Burmese–Siamese_War_(1775–1776)
+1771|QNH|Tây Sơn brothers rise|西山三兄弟起義|Three brothers from Tây Sơn revolt against the Nguyễn lords.|西山邑的三兄弟起兵反抗阮主。|Tây_Sơn_wars
+1772|PLK|Burma attacks Phichai|緬軍攻披猜|A Burmese force from Chiang Mai is beaten off.|從清邁南下的緬軍被擊退。|Taksin
+1773|QNH|Tây Sơn take Quy Nhơn|西山軍智取歸仁|Nguyễn Nhạc has himself carried into the fort in a cage as a prisoner and opens the gates at night.|阮岳假裝被俘，坐在囚籠中進城，夜裡打開城門。|Tây_Sơn_wars
+1774|HUE|The Trịnh invade the south|鄭軍南下|The hundred-year truce ends as the north attacks the weakened Nguyễn. In Burma the captive king of Pegu is executed.|北方趁阮主勢弱出兵，百年停戰告終。同年緬甸處決被俘的勃固末代國王。|Revival_Lê_dynasty Hsinbyushin
+1776|CNX|Burma leaves Siam|緬軍撤出暹羅|King Hsinbyushin dies in June, and his armies withdraw.|孟駁王六月去世，緬軍隨後撤退。|Burmese–Siamese_War_(1775–1776)
+1777|SGN|The Tây Sơn kill the Nguyễn lords|西山軍殲滅阮主|Nearly the whole ruling family is killed at Saigon. Only the young Nguyễn Ánh escapes.|阮氏幾乎在西貢滅門，只有少年阮映逃脫。|Gia_Long
+1778|VTE|Siam conquers the Lao kingdoms|暹羅征服寮國諸國|Taksin's general, the future Rama I, takes Vientiane and carries off the Emerald Buddha and the Phra Bang. The city falls by early 1779.|鄭信的大將、日後的拉瑪一世攻取永珍，帶走玉佛與勃拉邦佛像。|Phra_Bang Rama_III
+1780|SGN|Nguyễn Ánh calls himself king|阮映稱王|The last of the Nguyễn holds Saigon. In the north a son of Trịnh Sâm plots a coup and is caught.|阮氏僅存的繼承人據守西貢。同年北方鄭森之子密謀政變失敗。|Tây_Sơn_wars Trịnh_lords
+1781|BKK|Taksin loses his mind|鄭信精神失常|The king claims religious powers and has monks flogged. He will be overthrown the next year.|國王自稱修成正果，鞭打不肯行禮的僧侶，隔年就被推翻。|Taksin
+1783-03|SGN|Tây Sơn win back Saigon|西山軍再克西貢|Nguyễn Ánh flees to the islands and then to Siam.|阮映逃往海島，再轉往暹羅。|Pierre_Pigneau_de_Behaine Nguyễn_Huệ
+1785-01-20|MEK|Battle of Rạch Gầm–Xoài Mút|瀝涔吹蔑之戰|Nguyễn Huệ ambushes and destroys a Siamese fleet that came to help Nguyễn Ánh.|阮惠設伏殲滅前來支援阮映的暹羅船隊。|Timeline_of_Vietnamese_history Battle_of_Rạch_Gầm-Xoài_Mút
+1787-11|PAR|Treaty of Versailles with Cochinchina|《凡爾賽條約》|Bishop Pigneau signs for Nguyễn Ánh, and France promises help it never sends.|百多祿主教代表阮映簽約，法國承諾出兵，卻始終沒有兌現。|Pierre_Pigneau_de_Behaine
+1788|HUE|Nguyễn Huệ proclaims himself emperor|阮惠稱帝|He takes the name Quang Trung as a Chinese army enters Hanoi. Nguyễn Ánh wins back Saigon.|清軍進入昇龍之際，他以光中為年號稱帝。同年阮映收復西貢。|Nguyễn_Nhạc
+1789-01-30|HAN|Battle of Ngọc Hồi–Đống Đa|玉洄棟多之戰|Quang Trung surprises the Qing army over the lunar New Year and drives it out of Hanoi. The Lê dynasty ends.|光中皇帝在農曆新年突襲清軍，收復昇龍，黎朝至此滅亡。|Battle_of_Ngọc_Hồi-Đống_Đa
+1790|SGN|Citadel of Saigon|興建嘉定城|French officers help Nguyễn Ánh build a European-style fortress. Bodawpaya begins the giant stupa of Mingun.|法國軍官協助阮映修築歐式城堡。同年波道帕耶開始興建明宮大塔。|Pierre_Pigneau_de_Behaine Bodawpaya
+1791|TVY|Tavoy goes over to Siam|土瓦倒向暹羅|Its governor rebels against Burma, and Siam sends troops.|土瓦總督反叛緬甸，暹羅派兵接應。|Bodawpaya
+1792-09|HUE|Emperor Quang Trung dies|光中皇帝駕崩|The Tây Sơn lose their best general, and a child inherits. Nguyễn Ánh's fleet raids Quy Nhơn.|西山朝失去最善戰的領袖，由幼子繼位。同年阮映的船隊襲擊歸仁。|Tây_Sơn_wars
+1793|TNS|Burma keeps the Tenasserim coast|緬甸保住丹那沙林|Siam's plan to invade Lower Burma from Tavoy falls apart, and Burma holds the coast.|暹羅由土瓦進攻下緬甸的計畫失敗，沿海地區仍歸緬甸。|Bodawpaya Burmese–Siamese_War_(1792–1794)
+1794-01|TVY|Siam defeated at Tavoy|暹羅兵敗土瓦|The Burmese retake the port and throw out the Siamese army.|緬軍奪回土瓦，逐退暹羅軍。|Burmese–Siamese_War_(1792–1794)
+1795|BAT|Siam keeps Battambang and Angkor|暹羅占有馬德望與吳哥|King Ang Eng, crowned in Bangkok, goes home to Cambodia, and Siam takes the northwest provinces.|在曼谷受封的安英王返國即位，柬埔寨西北各省則歸暹羅管轄。|Siamese–Vietnamese_War_(1841–1845) Sisowath_of_Cambodia
+1796|OUD|King Ang Eng dies|安英王去世|He leaves four small sons. Some sources give 1797.|他留下四名幼子；也有史料記為 1797 年。|Ang_Eng Siamese–Vietnamese_War_(1841–1845)
+1797|CNX|Burma attacks Chiang Mai|緬甸進攻清邁|King Bodawpaya sends a large army into Lan Na, and Siam helps Kawila beat it back in early 1798.|波道帕耶王派大軍攻入蘭納，暹羅出兵協助卡維拉，1798 年初將其擊退。|Burmese–Siamese_War_(1802–1805)
+1798-09-17|HUE|Christians persecuted|西山朝迫害教徒|The Tây Sơn court, afraid of Nguyễn Ánh's French friends, executes the priest Emmanuel Triệu.|西山朝廷忌憚阮映的法國盟友，處死越南籍神父趙。|Tây_Sơn_wars
+1799|QNH|Nguyễn Ánh takes Quy Nhơn|阮映攻取歸仁|The Tây Sơn lose their home city. Bishop Pigneau dies there on 9 October.|西山朝失去發跡之地。百多祿主教 10 月 9 日病逝。|Gia_Long Pierre_Pigneau_de_Behaine
+1668|AYU|Muslim preachers from Aceh|亞齊穆斯林到暹羅|They come to Siam hoping to spread their faith.|他們希望在暹羅傳播伊斯蘭教。|Taj_ul-Alam
+1678|AYU|A future king born|泰沙王出生|Prince Phet will be crowned in 1709 and is known as King Thai Sa.|這位王子於 1709 年加冕，後世稱為泰沙王。|Thai_Sa

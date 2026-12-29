@@ -1,0 +1,1 @@
+const s=require('fs').readFileSync('/home/user/w6/site/index.html','utf8');global.window=global;module.exports=[...s.matchAll(/\{id:'([\w-]+)', region:'(\w+)'.*?from:(-?\d+).*?data:'([^']+)'/g)].map(m=>{require('/home/user/w6/site/'+m[4]);return {id:m[1],region:m[2],from:+m[3],data:m[4],A:ATLAS_DATA[m[1]]}});

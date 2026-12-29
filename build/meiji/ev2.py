@@ -126,11 +126,19 @@ ev('tokyo','state',(1869,7,25),'edo',['court'],['meiji','kido','okubo'],['restor
  ['Tokyo, and the lords give up their lands','定都東京與版籍奉還'],
  ["Edo was renamed Tokyo, \"eastern capital\", in September 1868, and in 1869 the emperor takes up residence there. Satsuma, Chōshū, Tosa and Hizen lead the lords in offering their lands back to the throne, which formally accepts on 25 July. For now the lords stay on as governors.","江戶在 1868 年 9 月改名東京，1869 年天皇遷居於此。薩摩、長州、土佐、肥前帶頭請求把領地奉還天皇，7 月 25 日正式獲准。藩主們暫時改任知藩事，留在原地。"],
  r=[r('court','meiji','kyoto',[34.95,136.6],[34.75,137.5],'sunpu',[35.25,139.15],'edo')])
+ev('hokkaido','state',(1869,9,20),'sapporo',['court','ainu'],[],['hokk','shimoda'],
+ ['Ezo becomes Hokkaido','蝦夷地改名北海道'],
+ ["Worried about Russia, the government renames the northern island, sets up a Colonisation Office and builds Sapporo from nothing. Settlers and soldier-farmers follow. The Ainu lose hunting and fishing grounds, and an 1899 law calls them former natives. The islands of Kunashiri and Etorofu had been recognised as Japanese in the treaty with Russia of 1855.","政府擔心俄國南下，把北方大島改名北海道，設置開拓使，從荒野中建起札幌，移民與屯田兵陸續進駐。愛努人失去獵場與漁場，1899 年的法律還稱他們為「舊土人」。國後、擇捉兩島則早在 1855 年日俄條約中劃歸日本。"],
+ r=[r('court',['Colonisation Office settlers','開拓使與移民'],'hakodate',[42.35,140.4],'sapporo')],set={'ezoN':'court','kurilS':'court'})
 ev('haihan','state',(1871,8,29),'edo',['court'],['saigoT','okubo','kido','meiji'],['han','restoration'],
  ['The domains are abolished','廢藩置縣'],
  ["Backed by about 8,000 troops gathered in Tokyo, the government tells the lords that their domains no longer exist. The 261 domains become prefectures, merged into about 75 within months. The lords are paid off with stipends. Centuries of rule by local lords end without a battle.","政府以集結在東京的約八千名兵力作後盾，直接宣布藩不復存在。261 個藩改為縣，幾個月內合併成七十多個，藩主改領俸祿。大名統治地方數百年，就這樣不戰而終。"],
- set={k:'court' for k in ['satsumaR','choshuR','tosaR','sagaR','hamadaR','kokuraR']},
+ set={k:'court' for k in ['satsumaR','amamiR','choshuR','tosaR','sagaR','hamadaR','kokuraR']},
  works=[wk(DAWN,TOSON,["Hanzō had believed the Restoration would bring back an older Japan. Instead the state closes the Kiso forests to the villagers, and he loses his post for protesting. He ends his life mad, locked up by his own family.","半藏原以為維新會帶回古代的日本，結果政府把木曾山林收歸國有、禁止村民伐木，他因抗議丟了職務，最後發狂，被家人關到病死。"],uD)])
+ev('ryukyu1872','state',(1872,10,16),'shuri',['ryukyu','court'],['shotai'],['ryuhan'],
+ ['The king of Ryukyu is made a Japanese lord','琉球國王被改封為藩王'],
+ ["Ryukyu has paid tribute to China since 1372 and has been under Satsuma's control since 1609. When Satsuma is abolished, Tokyo declares the kingdom a domain and Shō Tai its lord. He goes on sending tribute to China, and keeps ruling until police and troops arrive in 1879.","琉球從 1372 年起向中國朝貢，1609 年起又受薩摩藩控制。薩摩藩廢除後，東京宣布把王國改為琉球藩，尚泰改稱藩王。他仍照常向清朝進貢，也繼續治理琉球，直到 1879 年軍警抵達為止。"],
+ r=[r('ryukyu',['Ryukyuan envoys','琉球使節'],'shuri',[28.4,129.9],'kagoshima','edo')])
 ev('conscript','state',(1873,1,10),'edo',['court'],[],['jConscript','restoration'],
  ['Every man a soldier','徵兵令'],
  ["The conscription law calls up men of twenty by lottery for three years. War is no longer the samurai's privilege. Peasants hate it too: the decree's phrase \"blood tax\" is taken literally and riots break out, while household heads, heirs, officials and those who can pay 270 yen are exempt.","徵兵令規定年滿二十歲的男子抽籤服役三年，打仗不再是武士的特權。農民同樣反感：告諭裡的「血稅」被當真以為要抽血，引發暴動；而戶主、繼承人、官員和付得起 270 圓的人都能免役。"])
@@ -144,6 +152,15 @@ ev('saga','state',{'y':1874,'m':2,'d':16,'note':['castle retaken 1 March','3 月
  ['The Saga Rebellion','佐賀之亂'],
  ["Etō Shinpei, until recently in the government, leads thousands of former samurai in revolt. Ōkubo takes charge of putting it down, and Saga Castle is recovered within two weeks. Etō is caught on 28 March and executed in April.","不久前還在政府任職的江藤新平，率數千名舊武士起兵。大久保主持平亂，兩週內收復佐賀城。江藤 3 月 28 日被捕，4 月處決。"],
  r=[r('court','okubo',[33.6,130.4],'saga')],set={'sagaR':'shizoku'})
+ev('taiwan1874','state',(1874,5,22),'mudan',['court','ryukyu'],['saigoJ','okubo'],['tw1874','mudanin'],
+ ['The first expedition abroad: Taiwan','出兵臺灣（牡丹社事件）'],
+ ["In 1871 Paiwan people in southern Taiwan killed 54 shipwrecked sailors from Miyako in the Ryukyus. Tokyo uses this to send some 3,600 men under Saigō's younger brother. Most of the more than 500 Japanese dead fall to disease. China pays compensation, and Japan reads this as proof that the Ryukyuans are its subjects.","1871 年，琉球宮古島的船民漂流到臺灣南部，五十四人遭排灣族人殺害。東京以此為由，派西鄉隆盛的弟弟率約三千六百人出兵。日軍死亡五百多人，多半病死。清朝付出撫卹，日本則把這解讀為中國承認琉球人是日本國民。"],
+ r=[r('court','saigoJ','nagasaki',[30.0,127.0],[26.0,123.0],'mudan')],
+ unc=["China said that it paid relief and the cost of buildings, not that it gave up any claim to Ryukyu. The two governments went on arguing until the war of 1894.","清朝認為付的是撫卹與房舍費用，並沒有放棄對琉球的主張。兩國為此爭執到 1894 年甲午戰爭。"])
+ev('karafuto1875','state',(1875,5,7),'etorofu',['court','foreign'],['enomoto'],['spb'],
+ ['Sakhalin for the Kurils','樺太千島交換條約'],
+ ["Enomoto Takeaki, once the rebel president in Hakodate, signs for Japan in Saint Petersburg. Russia gets all of Sakhalin, which the 1855 treaty had left undivided, and Japan gets the whole Kuril chain. More than 800 Sakhalin Ainu are moved to Hokkaido, where many die of disease.","當年的箱館政權總裁榎本武揚，如今代表日本在聖彼得堡簽約：1855 年條約沒有劃分的樺太（庫頁島）全歸俄國，千島群島全歸日本。八百多名樺太愛努人被遷到北海道，許多人後來病死。"],
+ set={'karafutoR':'foreign','kurilN':'court'})
 ev('y1876','state',{'y':1876,'m':10,'d':24,'note':['and the days after','及其後數日']},'kumamoto',['shizoku','court'],[],['shinpuren','jShizoku','restoration'],
  ['Three risings in one autumn','神風連、秋月、萩之亂'],
  ["Former samurai have lost their swords, and in 1876 their stipends are forcibly turned into bonds. In Kumamoto about 200 men of the Shinpūren storm the garrison at night and kill its commander and the governor; by morning they are defeated. Akizuki and Hagi, led by Maebara Issei, rise within days and are put down.","舊武士失去佩刀的權利，1876 年俸祿又被強制換成公債。在熊本，「神風連」約兩百人夜襲鎮台，殺死司令官與縣令，隔天早晨就被擊潰。幾天內秋月以及前原一誠率領的萩也起兵，都被平定。"],
@@ -168,7 +185,7 @@ ev('sein4','seinan',{'y':1877,'m':3,'d':19,'note':['castle relieved mid-April','
  ["A second government army lands at Yatsushiro Bay, behind the besiegers, and grows to about 8,000 men. Kuroda Kiyotaka and Yamakawa Hiroshi, once a commander on the losing side at Aizu, relieve the castle in mid-April after more than fifty days.","另一支政府軍在圍城軍背後的八代灣登陸，最後增加到約八千人。4 月中旬，黑田清隆與山川浩（當年會津戰敗方的將領）為熊本城解圍，圍城歷時五十多天。"],
  grp='seinanG',r=[r('court','kuroda',[32.65,129.5],[32.42,129.85],[32.45,130.35],'yatsushiro',[32.745,130.68],'kumamoto')],set={'kumamotoR':'court'},
  unc=["The relief is dated 12 or 14 April.","解圍日期有 4 月 12 日與 14 日兩種記載。"])
-ev('sein5','seinan',{'y':1877,'m':4,'d':19,'note':['Hitoyoshi falls 1 June','6 月 1 日人吉陷落']},'mifune',['court','saigo'],['yamagata','kirino','saigoT'],['jSeinan'],
+ev('sein5','seinan',{'y':1877,'m':4,'d':19,'note':['Hitoyoshi falls 1 June','6 月 1 日人吉陷落']},'mifune',['court','saigo'],['yamagata','kirino','saigoT'],['jSeinan','satsuma'],
  ['Beaten on the plain, back to the hills','城東會戰與退守人吉'],
  ["On the plain east of Kumamoto about 8,000 of Saigō's men face some 30,000. They lose Mifune and withdraw to Hitoyoshi, which falls on 1 June. From there the army moves into Hyūga (Miyazaki) and makes it its new base.","在熊本城東的平原上，約八千薩軍對上約三萬政府軍。薩軍失去御船，退往人吉，6 月 1 日人吉也陷落。薩軍接著轉進日向（宮崎），作為新的根據地。"],
  grp='seinanG',r=[r('saigo','saigoT','mifune',[32.6,131.05],[32.35,130.95],'hitoyoshi'),r('court',['Yamada Akiyoshi','山田顯義'],'yatsushiro','hitoyoshi')],set={'hyuga':'saigo'})

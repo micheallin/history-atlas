@@ -1,0 +1,8 @@
+-900|NONE|No dated records of Korea survive from this time. The Dangun founding story is legend./沒有留下可以確定年份的紀錄；檀君建國屬於傳說。|-196
+-195|When Lu Wan, king of Yan, flees to the Xiongnu, Wiman of Yan leaves for Joseon and later becomes its king.|燕王盧綰逃入匈奴，燕人衛滿出奔朝鮮，後來稱王。|滿亡命|ws:史記 (維基文庫點校本)/卷115
+-128|Namnyeo, lord of the Ye, submits to the Han with 280,000 people, and the Han set up the Canghai commandery.|薉君南閭率二十八萬人歸降漢朝，漢設蒼海郡。|為蒼海郡|ws:漢書 (維基文庫點校本)/卷006
+-126|The Han give up the Canghai commandery.|漢朝廢除蒼海郡。|罷蒼海郡|ws:漢書 (維基文庫點校本)/卷006
+-109|The king of Joseon kills the Han commandant of Liaodong, and Emperor Wu sends an army against Joseon.|朝鮮王攻殺遼東都尉，漢武帝派兵攻朝鮮。|朝鮮王攻殺遼東都尉|ws:漢書 (維基文庫點校本)/卷006
+-82|The Han give up the Zhenfan commandery.|漢朝廢除真番郡。|真番郡|ws:漢書 (維基文庫點校本)/卷007
+-75|The Han build a new town for the Xuantu commandery in Liaodong.|漢朝徵發郡國徒眾修築遼東玄菟城。|築遼東玄菟城|ws:漢書 (維基文庫點校本)/卷007
+342|Murong Huang of Yan takes Hwando, the capital of Goguryeo.|燕王慕容皝攻入高句麗丸都。|遂入丸都|Q:SG

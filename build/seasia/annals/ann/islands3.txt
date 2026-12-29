@@ -1,0 +1,243 @@
+78|BGR|The Saka era and Aji Saka|薩迦曆元年與阿吉薩迦|Javanese legend has Aji Saka bring civilisation to the island in the first year of the Saka calendar; this is a myth, not a record.|爪哇傳說中，阿吉薩迦在薩迦曆元年把文明帶到島上。這是神話，不是史實紀錄。|Yavadvipa
+~150|BGR|Sunda in Ptolemy's Geography|托勒密《地理學》寫到巽他|The name Sunda appears in the Greek geographer's work, written in Roman Egypt.|這部在羅馬統治下的埃及寫成的希臘文地理書，已經出現「巽他」這個名稱。|Sundaland
+245|PHG|A port on the Malay coast|馬來半島東岸的港口|An Indian embassy on its way home from Funan sails from Kiu-Li, thought to be in Pahang.|往來扶南的印度使者由「九稚」出海，學者認為在今彭亨。|Old_Pahang_Kingdom
+412..413|BGR|Faxian on Java|法顯在耶婆提|The Chinese monk waits five or six months for a ship and finds more Brahmans than Buddhists.|中國僧人等船數月，見當地婆羅門教興盛、佛法不行。|Tarumanagara
+449|PHG|An envoy from Pahang|婆皇國遣使|The king of Pohuang sends forty-one kinds of goods to the Liu Song court.|婆皇國王向劉宋朝廷進獻四十一種物產。|Old_Pahang_Kingdom
+456|PHG|Pahang sends again|婆皇國再遣使|A senapati leads the mission to Jiankang.|由將軍率使團到建康。|Old_Pahang_Kingdom
+535|BGR|A mission from West Java|西爪哇遣使中國|Tarumanagara, which had cut canals and raised stones to King Purnawarman, is heard of in China.|曾立碑頌揚普爾納跋摩王的多羅摩國派使節到中國。|Tarumanagara
+634|KDH|Kedah's Hindu kings|吉打的印度教王國|Kedah tradition puts the start of a new kingdom here.|當地傳說新王國建立於此年。|Kedah_Sultanate
+666|BGR|Tarumanagara and the Tang|多羅摩遣使唐朝|West Java's oldest kingdom sends envoys, and again in 669.|西爪哇最早的王國遣使，669 年再度前來。|Tarumanagara
+669|BGR|Last word of Tarumanagara|多羅摩最後紀錄|After this mission the kingdom drops out of the records.|此次遣使後，這個王國不再見於紀錄。|Tarumanagara
+671|PLB|Yijing in Srivijaya|義淨到室利佛逝|The Chinese monk stops six months to learn Sanskrit on his way to India.|中國僧人赴印途中停留六個月學習梵文。|Srivijaya
+682|PLB|Srivijaya's founder sets out|室利佛逝王出征|The Kedukan Bukit stone tells of Dapunta Hyang's voyage with twenty thousand men. Some read the date as 683.|格度干武吉碑記述大頭領率兩萬人出航；年代另有 683 年說。|Srivijaya
+684-03-23|PLB|A royal garden|王家園林|King Jayanasa opens a park for the good of all beings, says the Talang Tuwo stone.|闍耶那沙王為眾生闢建園林，刻石為記。|Talang_Tuwo_inscription
+686-02-28|BGK|A curse on traitors|邦加島詛咒碑|A stone on Bangka warns the disloyal as Srivijaya makes ready to attack Java.|室利佛逝在邦加島立碑詛咒叛徒，並準備出兵爪哇。|Kota_Kapur_inscription
+689|GZH|Yijing fetches paper and ink|義淨回廣州取紙墨|Then he sails back to Srivijaya to go on translating.|隨後再返室利佛逝繼續譯經。|Yijing_(monk)
+695|PLB|Yijing goes home for good|義淨返國|Empress Wu Zetian welcomes him in Luoyang.|武則天在洛陽親迎。|Yijing_(monk)
+718|PLB|A letter to the caliph|致哈里發的信|The king of Srivijaya is said to have written to Umar II and asked for a teacher of Islam.|相傳室利佛逝王致書歐麥爾二世，請求派人講授伊斯蘭教。|Srivijaya
+724|PLB|Gifts for the Tang|室利佛逝入貢唐朝|The gifts include an African slave.|貢品中包括一名非洲奴隸。|Srivijaya
+732|MGG|Sanjaya's inscription|珊闍耶碑|The Canggal stone names the first king of Mataram in Central Java.|章加爾碑記載中爪哇馬打蘭王國的首位國王。|Canggal_inscription Mataram_Kingdom
+767|HAN|Javanese ships raid Vietnam|爪哇船隊襲擊安南|They are beaten off near Hanoi.|在河內附近被擊退。|Mataram_Kingdom
+774|NTR|Raiders from Java burn a Cham temple|爪哇人焚毀占婆寺廟|Po Nagar at Nha Trang is destroyed.|芽莊的婆那加寺遭毀。|Mataram_Kingdom
+778|PRB|Kalasan temple|卡拉桑寺|A Mataram king gives a village to this shrine of the goddess Tara.|馬打蘭國王捐出村莊供養這座多羅菩薩廟。|Mataram_Kingdom Kalasan_inscription
+782|PRB|A teacher from Bengal|孟加拉僧人在爪哇|He sets up an image of Manjusri, says the Kelurak stone.|克魯拉克碑記載他安奉文殊菩薩像。|Mataram_Kingdom
+787|PHR2|Another raid on Champa|爪哇再襲占婆|Warriors arrive in ships and burn a temple.|戰士乘船而來，焚毀寺廟。|Mataram_Kingdom
+792|PRB|Sewu temple finished|塞武寺完工|With 249 buildings it is the grandest temple in Java before Borobudur.|共有二百四十九座建築，是婆羅浮屠以前最宏偉的寺院。|Mataram_Kingdom
+802|ANG|The Khmers break with Java|高棉脫離爪哇|Jayavarman II swears that Cambodia will not be subject to it again.|闍耶跋摩二世宣告柬埔寨不再受其支配。|Mataram_Kingdom Srivijaya
+824|MGL|Karangtengah inscription|卡朗登阿碑|It records King Samaratungga's temples near Borobudur.|記載娑摩羅東伽王在婆羅浮屠一帶的寺院。|Mataram_Kingdom
+825|MGL|Borobudur|婆羅浮屠|The largest Buddhist monument in the world is thought to be finished about now.|世界最大的佛教建築約在此時完成。|Srivijaya
+853|JMB|Jambi trades on its own|占碑自行遣使中國|The ruler of Malayu sends his own envoys to China, and again in 871.|末羅瑜統治者派出自己的使節，871 年再來。|Srivijaya
+856-11-12|PRB|Prambanan consecrated|普蘭巴南落成|King Lokapala dedicates the great temple of Shiva.|羅迦波羅王為濕婆大廟舉行落成典禮。|Prambanan
+860|NLD|A Sumatran monastery in India|那爛陀的蘇門答臘寺院|Balaputra of Srivijaya pays for a house for monks at Nalanda.|室利佛逝王婆羅補多羅出資興建。|Srivijaya
+869|MGG|A noblewoman keeps up a dam|貴族婦女修護堤壩|She sets aside land in Central Java to pay for it.|她捐出中爪哇的田產支應開銷。|Balitung
+871|JMB|Jambi's second mission|占碑再度遣使|Srivijaya's hold on it has weakened.|顯示室利佛逝對它的控制已經減弱。|Srivijaya
+896|SNR|Bali's early inscriptions|峇里早期銘文|They name villages and monks but not yet a king.|提到村莊與僧侶，尚未出現國王之名。|Bali
+898-05-10|MGG|King Balitung|巴利通王即位|He will rule both Central and East Java.|他日後統有中爪哇與東爪哇。|Balitung
+899-03-11|MGG|Balitung's first known stone|巴利通最早的石碑|It is the first of dozens of grants he issues.|他一生頒布的許多敕書，以此為首。|Balitung
+900-04-21|LGN|The Laguna copperplate|內湖銅版|The oldest dated writing in the Philippines clears a family of its debt.|菲律賓最早署有日期的文字，內容是免除一家人的債務。|Laguna_Copperplate_Inscription
+902|PLB|Srivijaya writes to the Tang again|室利佛逝重新遣使|It is among the last missions the dying Tang dynasty receives.|這是唐朝末年最後幾次來貢之一。|Srivijaya
+904-11-12|MGG|Monasteries freed from tax|寺院免稅|Balitung makes every Buddhist monastery in Java independent.|巴利通宣布爪哇所有佛寺自主且免稅。|Balitung
+905-10-15|MGG|A new palace|巴利通遷入新宮|Two days later he rewards loyal lords with land.|兩天後，他賜地給忠誠的貴族。|Mataram_Kingdom
+907-04-11|MGG|The Mantyasih charter|曼迪亞西銘文|It lists the kings of Mataram back to Sanjaya.|列出自珊闍耶以來的歷代馬打蘭國王。|Balitung Mataram_Kingdom
+908|MGG|Cham envoys in Java|占婆使者到爪哇|The two courts exchange visits again in 911.|兩國在 911 年再度通好。|Mataram_Kingdom
+910-12-21|MGG|Two lords divide land|兩貴族分地|A charter settles the bounds of Taji Gunung.|銘文確定塔吉古農的地界。|Balitung
+911|MGG|Balitung's reign ends|巴利通統治結束|How Daksha came to follow him is unclear.|達克沙如何繼位至今不明。|Balitung Mataram_Kingdom
+914|SNR|The pillar of Sanur|沙努爾石柱|King Sri Kesari Warmadewa leaves Bali's first royal inscription.|吉薩里王留下峇里首件王室銘文。|Bali
+916|PLB|A tale of the maharaja|大王的故事|An Arab writer tells how the ruler of Zabag sailed against the Khmers with a thousand ships.|阿拉伯作家記述闍婆格大王率千艘船征討高棉。|Mataram_Kingdom Shailendra_dynasty
+923|BLI|An inscription in north Bali|峇里北岸銘文|It speaks of ships calling on this coast.|提到停靠此處海岸的船隻。|Srivijaya
+928-08-02|MLG|The Sangguran stone|桑古蘭碑|King Wawa's grant now stands in a Scottish garden, where a colonial governor sent it.|瓦瓦王的賜地碑後來被殖民官員運往蘇格蘭。|Mataram_Kingdom
+929|NGJ|Mataram moves east|馬打蘭東遷|Mpu Sindok takes the court from Central to East Java, perhaps because of a volcano or of enemies.|辛鐸王將宮廷遷往東爪哇，原因可能是火山或外敵。|Mpu_Sindok Mataram_Kingdom
+932|BGR|Sunda in the west|巽他王國|An inscription near Bogor says power has gone back to the king of Sunda.|茂物附近的碑文說，權力交還巽他王。|Sunda_Kingdom
+937|NGJ|Villagers help beat an invasion|村民助王退敵|King Sindok rewards Anjukladang for its help against raiders from Malayu.|辛鐸王獎賞協助擊退末羅瑜入侵者的村莊。|Mataram_Kingdom
+945..946|PLB|Ships from the isles raid Africa|海島船隊遠征東非|An Arab account tells of a thousand boats off Mozambique, manned by Sumatrans or Javanese.|阿拉伯文獻記載千艘船抵莫三比克沿岸，來者或為蘇門答臘人或爪哇人。|Mataram_Kingdom
+960|PLB|Envoys to the new Song|三佛齊遣使宋朝|Srivijaya is quick to greet the new dynasty.|宋朝初立，三佛齊隨即通好。|Srivijaya Shailendra_dynasty
+962|PLB|Srivijaya's trade with China|三佛齊入貢|Its ports live from the traffic between China and India.|其港口仰賴中國與印度間的貿易。|Shailendra_dynasty
+988|GZH|A Srivijayan envoy to China|三佛齊使者赴宋|War will keep him from going home.|他日後因戰爭無法返國。|Srivijaya
+990|PLB|Java attacks Srivijaya|爪哇進攻三佛齊|King Dharmawangsa tries to take Palembang.|達摩旺夏王企圖奪取巨港。|Srivijaya Mataram_Kingdom
+991|GZH|An envoy stranded|使者滯留中國|The Srivijayan cannot sail home while the war goes on.|戰事未歇，三佛齊使者無法返國。|Srivijaya
+992|MLG|Java tells its side|爪哇遣使入宋|Its envoys say their country is always at war with Srivijaya.|使者說爪哇與三佛齊連年交戰。|Mataram_Kingdom Srivijaya
+996|MLG|The Mahabharata in Javanese|古爪哇語《摩訶婆羅多》|King Dharmawangsa orders the great Indian epic translated.|達摩旺夏王下令翻譯印度史詩。|Mataram_Kingdom
+999|PLB|Still no way home|三佛齊使者再試返國|The envoy gets as far as Champa, hears no news and turns back.|使者航至占婆，仍得不到祖國消息。|Srivijaya
+1003|PLB|A temple for the Chinese emperor|三佛齊為宋帝建寺|The king asks for a name and bells for a Buddhist temple where he will pray for the emperor's long life.|國王為宋帝祝壽建佛寺，請求賜名與鐘。|Srivijaya
+1006|PLB|Srivijaya's monastery in India|三佛齊在南印度建寺|King Maravijayattungavarman builds it at Nagapattinam in the Chola lands.|國王在注輦國的那伽缽亶那興建佛寺。|Srivijaya
+1016|MLG|The palace of Dharmawangsa destroyed|達摩旺夏王宮覆滅|A vassal burns it, with Srivijaya behind him, and the king dies.|三佛齊支持下，屬邦領主焚毀王宮，國王喪命。|Dharmawangsa Kahuripan
+1019|KHR|Airlangga crowned|愛爾朗加即位|A prince of Bali who had hidden in the forest starts to put Java together again.|曾藏身山林的峇里王子著手重建爪哇。|Kahuripan
+1025|PLB|The Chola attack|注輦遠征三佛齊|Rajendra Chola's fleet from south India sacks the ports of the Strait.|南印度羅貞陀羅‧注輦的艦隊洗劫海峽各港。|Srivijaya Kahuripan
+1028|JMB|Jambi takes the lead|占碑取代巨港|The mission sent to China in the name of Sanfoqi may already be Jambi's.|以三佛齊之名赴宋的使團，可能已由占碑派出。|Srivijaya
+1030|TNJ|A list of conquests|注輦碑文列出征服地|The Thanjavur inscription names the ports taken from Srivijaya.|坦賈武爾碑文列出自三佛齊奪得的港口。|Srivijaya
+1035|KHR|Arjuna's wedding|《阿周那的婚禮》|The poet Mpu Kanwa writes it at Airlangga's court. It is still played as shadow theatre.|詩人甘瓦在愛爾朗加宮中寫成，至今仍以皮影戲演出。|Kahuripan
+1037|KHR|Kahuripan|遷都卡胡里班|Airlangga has won his wars and moves his capital.|愛爾朗加戰事告捷，遷移都城。|Kahuripan
+1041|KHR|Airlangga tells his story|愛爾朗加自述碑|The stone, now in Calcutta, recalls the burning of the old palace.|今存加爾各答的石碑追述舊王宮焚毀之難。|Kahuripan
+1045|KHR|Java divided between two sons|爪哇分治|Airlangga splits the kingdom into Janggala and Panjalu.|愛爾朗加將王國分為戎牙路與班查盧。|Kahuripan
+1049|KHR|Airlangga dies|愛爾朗加去世|His ashes are laid at the bathing pool of Belahan.|骨灰安放於貝拉漢聖浴池。|Kahuripan
+1052|KDR|Civil war in Java|爪哇內戰|Janggala and Panjalu have been fighting since Airlangga's death.|愛爾朗加死後，兩國交戰至此年。|Kahuripan
+1059|KHR|King Samarotsaha|薩瑪羅薩訶即位|Airlangga's son-in-law rules Janggala.|愛爾朗加之婿統治戎牙路。|Kahuripan
+1067|KDH|Cholas in Kedah|注輦攻吉打|They put a king back on his throne.|注輦人扶助當地國王復位。|Srivijaya
+1077|GZH|Sanfoqi's envoys in China|三佛齊遣使宋朝|They are the first in nearly fifty years. More follow in 1079, 1082, 1088 and 1090.|這是近五十年來首次，其後 1079、1082、1088、1090 年陸續前來。|Srivijaya
+1079|KDH|A second mission|三佛齊再遣使|The Chinese name for the country hints that it came from Kedah, then under the Chola of India.|宋人所記國名顯示，使者可能來自注輦勢力下的吉打。|Srivijaya
+1082|GZH|Envoys and a Muslim grave|三佛齊入貢與穆斯林墓碑|A Muslim tombstone at Leran in Java, long read as this year, is among the oldest signs of Islam in the islands.|爪哇一塊穆斯林墓碑也常定為此年，是群島最早的伊斯蘭遺跡之一。|Srivijaya Samudera_Pasai_Sultanate
+1088|JMB|Jambi and Srivijaya|占碑奪取舊都|Jambi is said to have captured the old capital.|相傳占碑攻占室利佛逝故都。|Srivijaya Singhasari
+1090|GZH|Another mission|三佛齊入貢|It is the last in a busy run.|為這一波頻繁來往的最後一次。|Srivijaya
+1098|BLI|A queen in Bali|峇里女王|Sakalendukirana appears in an inscription.|薩迦蓮度吉羅那之名見於銘文。|Bali
+1112..1135|KDR|King Bameswara|巴密斯瓦拉在位|Ten or more inscriptions record his rule in Kediri.|至少十件銘文記錄他在諫義里的統治。|Kediri_Kingdom
+1115..1119|BLI|King Suradhipa of Bali|峇里王蘇羅提波|He is known only from the inscriptions of these years.|他的事蹟僅見於這幾年的銘文。|Bali
+1146..1150|BLI|King Jayasakti of Bali|峇里王闍耶沙克提|Inscriptions name him in these years.|銘文記錄他在這幾年在位。|Bali
+1178|KDR|Zhou Qufei on Java and Sumatra|周去非記闍婆與三佛齊|His Lingwai daida calls them the richest foreign lands after the Arabs.|《嶺外代答》將兩地列為僅次於大食的富國。|Kediri_Kingdom Srivijaya
+1178..1181|BLI|King Jayapangus|峇里王闍耶龐固斯|He leaves forty-three inscriptions in about three years.|約三年間留下四十三件銘文。|Jayapangus
+1183|JMB|The Buddha of Grahi|揭羅醯佛像|A king with the title Mauli has it cast on the isthmus of Thailand.|冠有「毛利」稱號的國王在泰國地峽鑄造此像。|Srivijaya
+1185|KDR|The name Kediri|諫義里之名|An inscription tells of the king's return to Kadiri.|銘文提到國王返回諫義里。|Kediri_Kingdom
+1204|BLI|Bali's next kings|峇里新王|Adikuntiketana and his son are named.|銘文記下阿迪貢提計多那父子。|Bali
+1222|MLG|Ken Arok founds Singhasari|庚安洛建立新柯沙里|A bandit turned lord beats the king of Kediri at Ganter.|盜賊出身的領主在甘特擊敗諫義里王。|Ken_Arok Kediri_Kingdom
+1225|BRU|Zhao Rukuo on Brunei|趙汝适記渤泥|He says it has a hundred warships and great wealth.|他說當地有戰船百艘、十分富庶。|Brunei
+1227|MLG|Ken Arok murdered|庚安洛遇害|His stepson avenges his father with the same cursed dagger, legend says.|傳說繼子以同一把受詛咒的短劍為父報仇。|Ken_Arok Singhasari
+1248|MLG|Two cousins share the throne|兩王共治|Vishnuvardhana and Mahisa Campaka end the family's murders.|毗濕奴跋陀那與堂兄弟共治，結束王室仇殺。|Singhasari
+1254|MLG|Kertanegara made heir|格爾達納伽羅立為儲君|The capital takes the name Singhasari.|都城改名新柯沙里。|Singhasari Kertanegara
+1257|TER|Ternate's first ruler|德那第首位統治者|Tradition gives this year for the clove island's kingdom.|傳說丁香之島的王國始於此年。|Ternate_Sultanate
+1267|PSI|Pasai, a Muslim port|蘇木都剌王國|Tradition puts the start of the first Muslim kingdom in Sumatra here.|相傳群島最早的穆斯林王國之一建立於此年。|Samudera_Pasai_Sultanate
+1268..1292|MLG|Kertanegara|格爾達納伽羅在位|The last king of Singhasari dreams of ruling all the islands.|新柯沙里末代國王立志統有群島。|Kertanegara
+1270|MLG|A rebel put down|平定叛亂|Kertanegara beats Bhayaraja.|格爾達納伽羅擊敗巴耶羅闍。|Kertanegara
+1275|JMB|The Pamalayu expedition|末羅瑜遠征|Kertanegara sends his army to Sumatra.|格爾達納伽羅出兵蘇門答臘。|Singhasari Kertanegara
+1280|MLG|Mahisa Rangkah's revolt|瑪希沙朗卡之亂|Another rebellion at home fails.|國內另一場叛亂失敗。|Kertanegara
+1284|BLI|Java takes Bali|爪哇征服峇里|Kertanegara's men bring back the queen as a prisoner.|格爾達納伽羅的軍隊俘回峇里女王。|Kertanegara Bali
+1286|JMB|A statue as a gift|贈送不空罥索觀音像|Kertanegara sends it to the king of Malayu. It is now in Jakarta's museum.|格爾達納伽羅贈予末羅瑜王，今藏雅加達博物館。|Padang_Roco_Inscription Amoghapasa
+1289|MLG|An insult to Kublai Khan|羞辱元使|Kertanegara has the envoy's face branded and sends him home.|格爾達納伽羅在元使孟琪臉上刺字後遣回。|Mongol_invasion_of_Java Kertanegara
+1290|JMB|Singhasari rules the Strait|新柯沙里稱霸海峽|Its fleet and vassals have pushed Srivijaya aside.|其艦隊與屬邦已取代三佛齊。|Kertanegara Singhasari
+1292|PSI|Marco Polo in Sumatra|馬可‧波羅在蘇門答臘|He waits five months for the wind and finds Muslims in the town of Perlak.|他等候季風五個月，見八兒剌居民已信奉伊斯蘭教。|Samudera_Pasai_Sultanate Islam_in_Indonesia
+1293|MJP|Mongols beaten, Majapahit born|元軍敗退，滿者伯夷建立|Raden Wijaya uses Kublai's army to kill his rival, then turns on it. He is crowned on 10 November.|羅登韋查雅借元軍除掉對手後反擊元軍，十一月十日加冕。|Majapahit Mongol_invasion_of_Java
+1294|MJP|The Kudadu charter|庫達杜銘文|Raden Wijaya thanks the villagers who had hidden him.|羅登韋查雅答謝當年掩護他的村民。|Majapahit Raden_Wijaya
+1295|MJP|Ranggalawe's revolt|朗加拉威之亂|An old comrade rises in Tuban, and Prince Jayanegara is named heir.|昔日戰友在杜板起事；王子闍耶納伽羅立為儲君。|Raden_Wijaya Jayanegara
+1296|MJP|The Sukamerta charter|蘇卡默爾塔銘文|It tells of the king's four wives, all daughters of Kertanegara.|記載國王的四位后妃皆為格爾達納伽羅之女。|Majapahit Raden_Wijaya
+1297|PSI|Sultan Malik al-Salih's grave|馬利克‧薩利赫蘇丹墓|The first Muslim ruler of Pasai is buried under a stone brought from India.|巴賽首位穆斯林君主之墓，墓碑來自印度。|Samudera_Pasai_Sultanate Islam_in_Indonesia
+1299|SGP|Singapura|獅城建立|The Malay Annals say a prince from Palembang saw a lion here.|《馬來紀年》說，巨港王子在此見到獅子。|Kingdom_of_Singapura
+1300..1325|KTE|Kutai's first king|古戴首位國王|Tradition gives Aji Batara Agung Dewa Sakti these years in eastern Borneo.|傳說阿吉‧巴達拉‧阿貢在此期間統治婆羅洲東部。|Kutai
+1303-02-22|TRG|Malay in Arabic letters|登嘉樓石碑|The Terengganu stone proclaims Islamic law. The date is worn and may be as late as 1387.|碑文宣布伊斯蘭律法；年代殘缺，也可能晚至 1387 年。|Terengganu_Inscription_Stone
+1309|MJP|Jayanegara king|闍耶納伽羅即位|Raden Wijaya, founder of Majapahit, is dead.|滿者伯夷開國君主羅登韋查雅去世。|Majapahit Jayanegara
+1310|JOL|A Muslim grave in Sulu|蘇祿的穆斯林墓|Tuan Mashaikha is buried on Bud Dato near Jolo.|端‧馬沙伊卡葬於霍洛附近的達多山。|Sultanate_of_Sulu
+1314|MJP|Gajah Biru's rebellion|伽查比魯之亂|One of several revolts against Jayanegara.|反闍耶納伽羅的多次叛亂之一。|Majapahit Jayanegara
+1318|MJP|Semi's rebellion|塞米之亂|Another of the founder's old companions falls.|又一名開國舊部敗亡。|Majapahit
+1319|MJP|Gajah Mada saves the king|伽查瑪達救駕|Kuti seizes the capital. A guard captain hides the king and wins the city back.|庫提攻占都城，侍衛長伽查瑪達護王出逃並收復都城。|Gajah_Mada Majapahit
+1320|SGP|Yuan envoys at the Dragon's Tooth Strait|元朝使者至龍牙門|They want tame elephants.|元廷派人求取馴象。|Kingdom_of_Singapura
+1321|MJP|Friar Odoric in Java|鄂多立克訪爪哇|The Italian friar marvels at a palace covered with gold.|義大利修士讚嘆以黃金裝飾的王宮。|Majapahit
+1323|MJP|The Tuhanyaru charter|杜漢雅魯銘文|It likens Majapahit to a temple with the king as its god.|銘文將王國比作寺廟，國王為其中神明。|Majapahit
+1325|MJP|Embassies to China|滿者伯夷遣使元朝|Jayanegara sends them each year until 1328. Singapore sends one too.|闍耶納伽羅至 1328 年間持續遣使；龍牙門亦來貢。|Jayanegara Kingdom_of_Singapura
+1328|MJP|Jayanegara murdered|闍耶納伽羅遇弒|His doctor stabs him during an operation. Gajah Mada kills the doctor.|御醫在手術中行刺，隨即被伽查瑪達處死。|Jayanegara Majapahit
+1329..1350|MJP|Queen Tribhuwana|特里布婆那女王在位|Majapahit grows into an empire under a woman.|滿者伯夷在女王治下擴張為帝國。|Majapahit
+1331|MJP|Revolt at Sadeng|薩登之亂|Gajah Mada helps to put it down and wins the queen's trust.|伽查瑪達協助平亂，贏得女王信任。|Majapahit Gajah_Mada
+1334|MJP|Hayam Wuruk born|哈奄武祿出生|Majapahit's greatest king is born the year Kelud erupts.|滿者伯夷最著名的國王出生，同年克盧德火山爆發。|Hayam_Wuruk Jayanegara
+1336|MJP|Gajah Mada's oath|伽查瑪達立誓|The new prime minister will not taste spice until all the islands are under Majapahit.|新任宰相發誓，群島未歸滿者伯夷前不享用香料。|Majapahit Gajah_Mada
+1343|BLI|Majapahit takes Bali|滿者伯夷征服峇里|Javanese lords bring their court culture to the island.|爪哇貴族將宮廷文化帶入島上。|Majapahit Bali
+1345|PSI|Ibn Battuta in Pasai|伊本‧巴杜達訪蘇木都剌|The Moroccan traveller finds a sultan who walks humbly to prayer.|摩洛哥旅行家見到謙恭步行赴禮拜的蘇丹。|Samudera_Pasai_Sultanate
+1347|WSM|Adityawarman|阿迪帝耶跋摩稱王|A prince brought up in Majapahit makes himself king in the gold country of Sumatra.|在滿者伯夷長大的王子於蘇門答臘產金地稱王。|Pagaruyung_Kingdom Adityawarman
+1349|SGP|Siam besieges Singapore|暹羅圍攻新加坡|Seventy ships fail to take the walled town, writes Wang Dayuan.|汪大淵記載，七十艘船圍城一個月未能攻下。|Kingdom_of_Singapura
+1350|MJP|Hayam Wuruk king|哈奄武祿即位|With Gajah Mada at his side he rules the height of Majapahit.|他與伽查瑪達共創滿者伯夷全盛期。|Majapahit Hayam_Wuruk
+1351|MLG|A shrine for a murdered king|為先王建祠|Gajah Mada builds it at Singhasari for Kertanegara.|伽查瑪達在新柯沙里為格爾達納伽羅立祠。|Kertanegara Majapahit
+1355|BJM|War in southern Borneo|婆羅洲南部之戰|Majapahit attacks the Dayak land of Nan Sarunai.|滿者伯夷進攻達雅族的南薩魯奈。|Majapahit
+1357|MJP|The massacre at Bubat|布巴特慘案|Gajah Mada demands that a Sundanese bride come as tribute. Her family fights and dies.|伽查瑪達要求巽他公主以貢女身分入宮，其家族奮戰而死。|Battle_of_Bubat Majapahit
+1358-04|BJM|Fighting at Nan Sarunai|南薩魯奈戰役|The Dayak hold out against the first landing.|達雅人抵抗登陸部隊。|Majapahit
+1362|MJP|A feast for the queen's grandmother|太后追薦大典|The court honours Gayatri, wife of the founder. In December fighting starts again in Borneo.|宮廷追念開國王后伽耶特里；十二月婆羅洲戰事再起。|Majapahit
+1364|MJP|Gajah Mada dies|伽查瑪達去世|No one man can take his place.|他身後無人能獨當其職。|Majapahit Gajah_Mada
+1365|MJP|Nagarakretagama|《爪哇史頌》|The monk Prapanca describes a realm reaching from Sumatra to New Guinea.|僧人普臘班扎歌頌自蘇門答臘延伸至新幾內亞的王國。|Majapahit
+1368|MJP|Muslims at the capital|京城的穆斯林墓|A tombstone at Troloyo shows Islam near the Hindu court.|特洛洛約墓碑顯示印度教王都附近已有穆斯林。|Majapahit
+1369|BRU|Sulu raids Brunei|蘇祿攻渤泥|A Majapahit fleet drives the raiders off.|滿者伯夷艦隊將其逐退。|Brunei Sultanate_of_Sulu
+1370..1381|MJP|Hayam Wuruk writes to the Ming|哈奄武祿遣使明朝|Majapahit sends envoys to the new Chinese dynasty again and again.|滿者伯夷多次派使節前往新建立的明朝。|Hayam_Wuruk
+1371|JMB|Sumatra looks to the Ming|三佛齊遣使明朝|It sends six missions by 1377.|至 1377 年共六度遣使。|Pagaruyung_Kingdom
+1375|WSM|Adityawarman's last stone|阿迪帝耶跋摩最後銘文|After it the highlands of Sumatra go silent for more than a century.|此後蘇門答臘高地沉寂逾百年。|Pagaruyung_Kingdom
+1376|MJP|A second Muslim grave|特洛洛約另一墓碑|Some of these graves carry the sun of Majapahit.|部分墓碑刻有滿者伯夷的太陽標誌。|Majapahit
+1377|PLB|Majapahit crushes Palembang|滿者伯夷攻滅巨港|The city had asked the Ming to recognise its own king.|巨港曾請明朝冊封自己的國王。|Majapahit
+1380|SMN|Islam reaches the Philippines|伊斯蘭教傳入菲律賓|The preacher Karim ul-Makhdum builds a mosque on Simunul.|傳教者馬赫杜姆在錫穆努爾島建立清真寺。|Sultanate_of_Sulu
+1384..1386|BLI|Bali's Javanese ruler|峇里的爪哇統治者|Hayam Wuruk's uncle signs its charters.|哈奄武祿的叔父頒布當地敕書。|Bali
+1389|MJP|Hayam Wuruk dies|哈奄武祿去世|His son-in-law and his son will fight over what he left.|女婿與兒子日後為繼承權開戰。|Majapahit
+1390|JOL|Rajah Baguinda in Sulu|巴金達王至蘇祿|A prince from Sumatra marries into the local nobility.|蘇門答臘王子與當地貴族通婚。|Sultanate_of_Sulu
+1398|SGP|Fall of Singapura|獅城陷落|Majapahit sacks it, and Parameswara flees north.|滿者伯夷攻陷獅城，拜里米蘇剌北逃。|Majapahit Kingdom_of_Singapura
+1400|MLK|Malacca founded|滿剌加建立|Parameswara stops at a fishing village where, says legend, a mouse deer kicked his dog.|拜里米蘇剌落腳漁村，傳說在此見鼷鹿踢倒獵犬。|Majapahit Parameswara_of_Malacca Malacca_Sultanate
+1403|MLK|A Chinese envoy in Malacca|明使尹慶至滿剌加|Yin Qing invites Parameswara to deal with the Ming.|尹慶邀拜里米蘇剌與明朝通好。|Parameswara_of_Malacca
+1405|MLK|Zheng He's first voyage|鄭和首航|The emperor recognises Malacca as a kingdom. In Java the Regreg war begins.|永樂帝承認滿剌加為國；爪哇爆發巴列格列內戰。|Malacca_Sultanate Zheng_He Regreg_War
+1406|MJP|End of the Regreg war|巴列格列戰爭結束|The eastern court is beaten and its prince beheaded. A hundred and seventy of Zheng He's men are killed by mistake.|東王戰敗被斬，鄭和部下一百七十人遭誤殺。|Regreg_War Majapahit
+1407|PLB|Pirate king Chen Zuyi|海盜陳祖義|Zheng He takes him at Palembang and has him beheaded in Nanjing.|鄭和在巨港將他擒獲，送南京處斬。|Chen_Zuyi
+1408-10-19|NJG|Brunei's king dies in China|渤泥國王病逝南京|He falls ill while visiting the Ming court. His tomb still stands in Nanjing.|他朝見明帝時患病去世，陵墓今仍在南京。|Abdul_Majid_Hassan Tomb_of_the_King_of_Boni
+1409|MLK|Malacca under Ming protection|鄭和冊封滿剌加|Siam is told to leave it alone. Majapahit may have sent troops to the Minang highlands.|明廷告誡暹羅不得侵擾。|Malacca_Sultanate Ming_treasure_voyages
+1411|MLK|Parameswara in Nanjing|拜里米蘇剌朝明|He takes a party of 540 people.|他率五百四十人隨鄭和赴京。|Malacca_Sultanate Parameswara_of_Malacca
+1412|PHG|Zheng He sent to Pahang|鄭和出使彭亨|The visit answers a Pahang mission.|此行為回訪。|Old_Pahang_Kingdom
+1413|JPR|Ma Huan in Java|馬歡在爪哇|Zheng He's interpreter writes of its ports, markets and wedding feasts.|鄭和的通事記錄當地港口、市集與婚俗。|Majapahit
+1414|MLK|Malacca's new ruler|滿剌加新王|Megat Iskandar Shah brings the Ming news of his father's death.|伊斯干達沙向明廷報告父親死訊。|Malacca_Sultanate Megat_Iskandar_Shah_of_Malacca
+1415|PSI|Zheng He fights in Sumatra|鄭和擒蘇幹剌|He captures a rebel of Semudera.|他俘獲蘇門答剌的叛亂者。|Ming_treasure_voyages
+1416|PHG|Pahang, Java and Calicut in Nanjing|彭亨等國同赴明廷|Zheng He sails to take their envoys home.|鄭和奉命護送使者返國。|Old_Pahang_Kingdom
+1417-10-23|DHZ|A Sulu king dies in China|蘇祿東王病逝德州|Paduka Pahala's tomb and his descendants are still there.|巴都葛‧叭哈剌之墓與後裔至今仍在。|Paduka_Pahala
+1418|DHZ|The emperor's epitaph|永樂帝御製碑文|He praises the king who came so far.|頌揚遠道來朝的蘇祿王。|Paduka_Pahala
+1420|JOL|Fujian traders in Sulu|福建商人往來蘇祿|The king's visit opens a brisk trade.|蘇祿王朝貢後，雙方貿易興盛。|Paduka_Pahala
+1421|JOL|A pearl for the emperor|蘇祿獻巨珠|The late king's brother brings one of more than two hundred grams.|已故國王之弟獻上重逾兩百公克的珍珠。|Paduka_Pahala
+1423|DHZ|The Sulu queen comes back|蘇祿王妃重返中國|She settles in Dezhou the next year.|次年起定居德州。|Paduka_Pahala
+1424|PLB|Zheng He to Palembang|鄭和奉使舊港|In Malacca Muhammad Shah takes the throne.|同年馬六甲穆罕默德沙即位。|Ming_treasure_voyages Muhammad_Shah_of_Malacca
+1425..1432|BRU|Sharif Ali of Brunei|汶萊的謝里夫‧阿里|A holy man from Arabia, he builds the first mosque in the land.|來自阿拉伯的聖裔，興建當地首座清真寺。|Sharif_Ali
+1429|MJP|Queen Suhita|蘇希達女王即位|She rules a shrinking Majapahit until 1447.|她統治日漸衰落的滿者伯夷至 1447 年。|Suhita Majapahit
+1431|MLK|Malacca asks for help|滿剌加向明求援|Its envoys complain that Siam has blocked their king.|使者申訴暹羅阻撓國王入朝。|Ming_treasure_voyages
+1432|SBY|Zheng He's last fleet in Java|鄭和末次下西洋抵爪哇|It sails home by way of Malacca the year after.|隔年經滿剌加返航。|Ming_treasure_voyages
+1433|MLK|The Ming voyages end|下西洋結束|Malacca must now look after itself, and more Muslim traders come.|滿剌加此後須自立，穆斯林商人日增。|Ming_treasure_voyages Majapahit
+1444|MLK|Muhammad Shah dies|穆罕默德沙去世|His sons will quarrel over the throne.|諸子爭位。|Muhammad_Shah_of_Malacca
+1445|MLK|Siam attacks Malacca|暹羅進攻馬六甲|Tun Perak brings men from Klang to help.|敦霹靂率巴生居民馳援。|Tun_Perak
+1446|MLK|Sultan Muzaffar Shah|穆扎法爾沙即位|He makes Islam the religion of the state.|他將伊斯蘭教定為國教。|Muzaffar_Shah_of_Malacca
+1447|MJP|Queen Suhita dies|蘇希達女王去世|Her brother Kertawijaya follows her.|其弟格爾達威闍耶繼位。|Suhita Majapahit
+1451|MJP|A new king in Java|滿者伯夷易主|Rajasawardhana takes over from Kertawijaya.|羅闍薩跋陀那繼位。|Majapahit
+1453|MJP|Three years without a king|滿者伯夷三年無主|Nobody follows Rajasawardhana until 1456.|羅闍薩跋陀那死後，王位空缺至 1456 年。|Majapahit
+1456|MLK|Siam's fleet beaten|暹羅艦隊敗退|Tun Perak wins off Batu Pahat with fires lit along the shore.|敦霹靂在岸邊燃火惑敵，於峇株巴轄獲勝。|Tun_Perak Muzaffar_Shah_of_Malacca
+1457|JOL|The Sultanate of Sulu|蘇祿蘇丹國|Tradition gives this year for Sharif ul-Hashim's rule. Others say 1405.|傳說謝里夫‧哈希姆於此年建國，另有 1405 年說。|Sultanate_of_Sulu
+1459|MLK|Mansur Shah's Malacca|曼蘇爾沙在位|The Malay Annals say a Chinese princess came to marry him.|《馬來紀年》說，中國公主漢麗寶遠嫁而來。|Mansur_Shah_of_Malacca Timeline_of_Malaysian_history
+1466|MJP|Singhawikramawardhana|辛哈威克拉瑪跋陀那即位|He will lose the capital to a rebel prince.|他不久便被起事王子逐出都城。|Majapahit
+1468|MJP|Prince Kertabhumi rebels|格爾達布米起事|He takes the throne at Trowulan, and the old king moves to Daha.|他在特洛武蘭奪位，舊王退往達哈。|Majapahit
+1470|PHG|Sultan of Pahang|彭亨蘇丹國|A son of Mansur Shah is sent there after a killing at court.|曼蘇爾沙之子因宮廷命案被派往當地為王。|Pahang_Sultanate
+1474|MJP|Girindrawardhana|吉凌德羅跋陀那即位|He plans revenge on Kertabhumi.|他圖謀向格爾達布米復仇。|Majapahit
+1475|PHG|Death of Pahang's first sultan|彭亨首位蘇丹去世|Muhammad Shah had been passed over in Malacca.|他曾被取消馬六甲繼承權。|Pahang_Sultanate
+1477|MLK|Alauddin Riayat Shah|阿勞丁沙即位|Stories tell how he walked the streets at night to catch thieves.|傳說他夜間親自上街緝捕盜賊。|Alauddin_Riayat_Shah_of_Malacca
+1478|DMK|Traditional end of Majapahit|滿者伯夷滅亡的傳統年代|Kertabhumi is beaten, and the Muslim port of Demak stops paying tribute.|格爾達布米敗亡，穆斯林港口淡目停止進貢。|Demak_Sultanate Majapahit
+1480|JOL|Second sultan of Sulu|蘇祿第二任蘇丹|Kamal ud-Din follows his father.|卡瑪魯丁繼承父位。|Sharif_ul-Hashim_of_Sulu
+1482|BGR|Pajajaran|巴查查蘭|King Siliwangi rules Sunda from Pakuan, where Bogor now stands.|西利旺義王以今茂物所在的巴光統治巽他。|Sunda_Kingdom
+1485|BRU|Bolkiah of Brunei|汶萊蘇丹博爾基亞|The Singing Captain will make Brunei the great power of Borneo.|人稱「歌唱船長」，日後使汶萊稱雄婆羅洲。|Bolkiah
+1486|MJP|The Trailokyapuri charters|特萊羅迦補梨銘文|Girindrawardhana speaks of his victory over Kertabhumi.|吉凌德羅跋陀那記述戰勝格爾達布米。|Majapahit
+1488|MLK|Mahmud Shah|馬末沙即位|He will be the last sultan in Malacca.|他是馬六甲最後一位蘇丹。|Alauddin_Riayat_Shah_of_Malacca Mahmud_Shah_of_Malacca
+1498|MLK|Tun Perak dies|敦霹靂去世|The chief minister had served four sultans.|這位宰相歷事四朝蘇丹。|Tun_Perak
+716..746|MGG|King Sanjaya of Mataram|珊闍耶王|He is the first king named in the inscriptions of Central Java.|中爪哇碑文中最早留名的國王。|Mataram_Kingdom
+747..784|MGG|King Panangkaran|帕南卡蘭王|He starts several of the great Buddhist temples of Central Java.|中爪哇數座大型佛寺由他開始興建。|Mataram_Kingdom
+785..803|MGL|King Panaraban|帕納拉班王|Old Javanese king lists give him these years.|古爪哇王表記他在此期間在位。|Mataram_Kingdom
+804..827|MGL|King Warak|瓦拉克王|Borobudur rises in this time.|婆羅浮屠在這段時期興建。|Mataram_Kingdom
+829..847|MGL|King Garung|伽隆王|The king lists place him between the builders of Borobudur and of Prambanan.|王表將他列在婆羅浮屠與普蘭巴南兩代建造者之間。|Mataram_Kingdom
+847..855|PRB|King Pikatan|皮卡丹王|A Hindu king with a Buddhist queen, he starts the temples of Prambanan.|信奉濕婆的國王迎娶佛教徒王后，並開始興建普蘭巴南。|Mataram_Kingdom Prambanan
+855..885|PRB|King Lokapala|羅迦波羅王|His reign seems to have been a peaceful one.|他在位期間似乎相對太平。|Mataram_Kingdom
+898..910|MGG|King Balitung's reign|巴利通王在位|He joins Central and East Java and leaves many inscriptions.|他統合中爪哇與東爪哇，留下大量銘文。|Mataram_Kingdom Balitung
+911..918|MGG|King Daksha|達克沙王|He follows his brother-in-law Balitung.|他繼承姻親巴利通的王位。|Mataram_Kingdom Balitung
+919..924|MGG|King Tulodong|杜洛東王|He rules from Poh Pitu in Central Java.|他以中爪哇的波比杜為都。|Mataram_Kingdom
+924..929|MGG|King Wawa|瓦瓦王|The last king to rule from Central Java.|最後一位以中爪哇為都的馬打蘭國王。|Mataram_Kingdom
+929..947|NGJ|King Sindok in East Java|辛鐸王治東爪哇|He settles the kingdom on the Brantas river and starts a new royal line.|他在布蘭塔斯河流域重建王國，開創新的王系。|Mpu_Sindok Mataram_Kingdom
+990..1016|MLG|King Dharmawangsa|達摩旺夏王在位|He fights Srivijaya at sea and has the Mahabharata put into Javanese.|他與三佛齊海上爭雄，並下令翻譯《摩訶婆羅多》。|Dharmawangsa
+1019..1045|KHR|King Airlangga's reign|愛爾朗加在位|He puts Java back together from the ruins and keeps poets at his court.|他從廢墟中重建王國，宮中詩人輩出。|Kahuripan
+1042..1051|KDR|First king of Kediri|諫義里首位國王|Samaravijaya, a son of Airlangga, rules the western half of the divided realm.|愛爾朗加之子薩瑪拉威闍耶統治分治後的西半部。|Kediri_Kingdom
+1051..1112|KDR|King Jitendrakara of Kediri|諫義里王吉登德拉卡拉|He is the first king of Kediri to leave an inscription.|他是首位留下銘文的諫義里國王。|Kediri_Kingdom
+1135..1159|KDR|King Jayabhaya|闍耶巴耶王|Javanese still quote prophecies that are said to be his.|爪哇人至今仍流傳託名於他的預言。|Kediri_Kingdom
+1159..1171|KDR|King Sarweswara|薩爾威斯瓦拉王|He follows Jayabhaya in Kediri.|他繼闍耶巴耶之後統治諫義里。|Kediri_Kingdom
+1171..1181|KDR|King Aryeswara|阿利耶斯瓦拉王|His royal seal shows the elephant-headed god Ganesha.|他的王印刻有象頭神。|Kediri_Kingdom
+1182..1194|KDR|King Kameswara|迦美斯瓦拉王|The king lists of Kediri give him these years.|諫義里王表記他在此期間在位。|Kediri_Kingdom
+1194..1222|KDR|King Kertajaya|格爾達闍耶王|The last king of Kediri quarrels with his priests, who turn to Ken Arok.|諫義里末代國王與婆羅門失和，祭司轉而投靠庚安洛。|Kediri_Kingdom Ken_Arok
+1222..1227|MLG|King Ken Arok|庚安洛在位|His descendants will rule Singhasari and Majapahit.|其後裔日後統治新柯沙里與滿者伯夷。|Singhasari Ken_Arok
+1227..1248|MLG|King Anusapati|阿努沙巴底在位|Stepson and killer of Ken Arok, he is killed in his turn by a half-brother.|他弒繼父庚安洛自立，日後又遭異母弟殺害。|Singhasari Anusapati
+1250..1268|MLG|King Vishnuvardhana|毗濕奴跋陀那在位|He rules alone and passes the throne to his son Kertanegara.|他單獨執政，傳位其子格爾達納伽羅。|Singhasari
+1297..1326|PSI|Gold coins of Pasai|巴賽金幣|Sultan Muhammad brings in the gold coin that other ports will copy.|穆罕默德蘇丹開始鑄行金幣。|Samudera_Pasai_Sultanate
+1326..1340|PSI|Sultan Ahmad of Pasai|巴賽蘇丹艾哈邁德|He rules the leading Muslim port of Sumatra.|他統治蘇門答臘最重要的穆斯林港口。|Samudera_Pasai_Sultanate
+1350..1389|MJP|King Hayam Wuruk's reign|哈奄武祿在位|Majapahit is at its height.|滿者伯夷國勢達到頂點。|Majapahit Hayam_Wuruk
+1389..1429|MJP|King Wikramawardhana|威格拉瑪跋陀那在位|He wins a civil war, but Majapahit starts to lose its islands.|他雖贏得內戰，滿者伯夷卻開始失去各島。|Majapahit
+1406..1428|PSI|Queen Nahrasiyah of Pasai|巴賽女王娜拉希雅|A woman rules the Muslim port in its best years.|女王統治巴賽的全盛時期。|Samudera_Pasai_Sultanate
+1424..1444|MLK|Sultan Muhammad Shah of Malacca|馬六甲蘇丹穆罕默德沙在位|He reigns for twenty years while the port grows on trade.|他在位二十年，港口因貿易日益繁榮。|Muhammad_Shah_of_Malacca Malacca_Sultanate
+1429..1447|MJP|Queen Suhita's reign|蘇希達女王統治時期|Java is ruled by a queen for eighteen years.|女王統治爪哇十八年。|Suhita
+1446..1459|MLK|Muzaffar Shah's reign|穆扎法爾沙統治時期|Malacca becomes the leading port of the Strait.|馬六甲躍居海峽第一大港。|Muzaffar_Shah_of_Malacca Malacca_Sultanate
+1459..1477|MLK|Mansur Shah's reign|曼蘇爾沙統治時期|Malacca conquers its neighbours on both sides of the Strait.|馬六甲征服海峽兩岸鄰邦。|Mansur_Shah_of_Malacca Malacca_Sultanate
+1477..1488|MLK|Alauddin's reign|阿勞丁沙統治時期|He dies after eleven years. Some accounts say his rivals poisoned him.|他在位十一年後去世，有說法指他遭對手毒殺。|Alauddin_Riayat_Shah_of_Malacca
+1482..1499|BGR|King Siliwangi of Sunda|巽他西利旺義王|His reign lasts until 1521 and is remembered as a golden age.|他在位至 1521 年，後世視為黃金時代。|Sunda_Kingdom
+1488..1499|MLK|Mahmud Shah's Malacca|馬末沙的馬六甲|The city is at its richest, a few years before the Portuguese come.|葡萄牙人到來前夕，馬六甲富庶至極。|Mahmud_Shah_of_Malacca Malacca_Sultanate
+702|PLB|Srivijaya's embassy to the Tang|室利佛逝遣使唐朝|King Sri Indravarman sends envoys, and again in 716.|釋利因陀羅跋摩王遣使，716 年再度來朝。|Srivijaya
+716|PLB|Another embassy to the Tang|室利佛逝再遣使|The same king will write to the caliph two years later.|同一位國王兩年後致書哈里發。|Srivijaya
+728|PLB|New king, new embassy|新王遣使唐朝|Rudra Vikrama sends envoys from Srivijaya.|室利佛逝王樓陀羅毗訖羅摩派出使節。|Srivijaya
+742|PLB|Srivijaya writes to China again|室利佛逝遣使|The same king as in 728 sends envoys.|與 728 年同一位國王再度遣使。|Srivijaya
+775|NST|The Ligor stone|單馬令碑|An inscription on the Malay Peninsula names a king of Srivijaya and, on its other face, a Shailendra.|馬來半島碑文，一面記室利佛逝王，另一面記夏連特拉王。|Srivijaya
+980|GZH|Srivijaya in Song China|三佛齊遣使宋朝|Envoys come again in 983.|983 年再度前來。|Srivijaya
+983|GZH|One more Srivijayan mission|三佛齊再遣使|Trade with China is brisk before the war with Java.|與爪哇開戰前，對華貿易熱絡。|Srivijaya
+1008|GZH|The builder of the Indian monastery writes to China|三佛齊王遣使宋朝|King Maravijayattungavarman sends envoys east as well as west.|在印度建寺的國王也派使節前往中國。|Srivijaya
+1017|GZH|King Haji Sumatrabhumi's embassy|三佛齊「霞遲蘇勿吒蒲迷」遣使|The title means King of the land of Sumatra.|稱號意為「蘇門答臘之地的國王」。|Srivijaya
+1248..1250|MLG|Tohjaya's short reign|多闍耶短暫在位|He has killed his half-brother Anusapati and is soon driven out.|他殺害異母兄長阿努沙巴底，不久便遭逐出。|Singhasari

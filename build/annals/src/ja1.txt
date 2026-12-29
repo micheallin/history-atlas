@@ -1,0 +1,234 @@
+57|A Wa state in Japan sends tribute to Han China and gets a seal.|倭奴國向東漢朝貢，獲賜印綬。|倭奴國奉貢|Q:WA
+59|Wa makes friendly contact with Silla in Korea.|倭國與新羅結好。|與倭國結好|Q:SG
+73|Wa raiders attack an island off Silla.|倭人侵擾新羅木出島。|倭人侵木出|Q:SG
+107|King Suishō of Wa sends 160 slaves to the Han court.|倭國王帥升向東漢獻生口一百六十人。|帥升|Q:WA
+121|Wa raiders attack Silla's east coast.|倭人侵擾新羅東部。|倭人侵東邊|Q:SG
+123|Wa and Silla make peace.|倭國與新羅講和。|與倭國講和|Q:SG
+158|A Wa envoy visits Silla.|倭人聘問新羅。|倭人來聘|Q:SG
+173|Korean annals say Queen Himiko of Wa sent an envoy to Silla.|《三國史記》說倭女王卑彌呼遣使到新羅，與中國史書年代不合。|倭女王卑彌乎|Q:SG
+193|Famine among the Wa: over 1,000 people seek food in Silla.|倭人大饑，千餘人到新羅求食。|倭人大饑|Q:SG
+208|Wa raiders cross Silla's border.|倭人侵犯新羅邊境。|倭人犯境|Q:SG
+232|Wa raiders surround Silla's capital and are driven off.|倭人圍攻新羅金城，敗退。|倭人猝至圍金城|Q:SG
+233|Silla burns a Wa fleet at Sado.|新羅在沙道火攻倭船。|倭兵寇東邊|Q:SG
+238|Queen Himiko of Yamatai sends envoys to Wei China.|邪馬台國女王卑彌呼遣使到曹魏。|倭女王遣大夫|Q:WA
+240|Wei envoys bring a seal and title to the Wa queen.|曹魏使者攜印綬到倭國冊封女王。|奉詔書印綬|Q:WA
+243|The Wa queen sends a second mission to Wei.|倭王再次遣使到曹魏。|倭王復遣使|Q:WA
+245|Wei grants a yellow battle standard to the Wa envoy Nashime.|曹魏賜倭使難升米黃幢。|難升米黃幢|Q:WA
+247|Wa reports its war with Kunu to a Wei governor. Himiko dies about this time.|倭國向帶方郡報告與狗奴國交戰。卑彌呼約在此時去世。|太守王頎|Q:WA
+249|A Silla general is killed by the Wa.|倭人殺死新羅將領于老。|倭人殺舒弗邯于老|Q:SG
+266|Wa envoys bring gifts to the new Jin dynasty.|倭人向西晉獻方物。|倭人來獻|Q:WA
+287|Wa raiders burn a district of Silla and carry off 1,000 people.|倭人襲擊新羅，擄走一千人。|倭人襲一禮部|Q:SG
+289|Silla repairs boats and armour on news of a Wa attack.|新羅聽說倭兵將至，整備船隻兵甲。|聞倭兵至|Q:SG
+292|Wa troops take a Silla fortress.|倭兵攻陷新羅沙道城。|倭兵攻陷沙道城|Q:SG
+294|Wa troops fail to take Silla's Jangbong fort.|倭兵攻新羅長峯城，未克。|倭兵來攻長峯|Q:SG
+295|The king of Silla considers a strike across the sea against the Wa.|新羅王因倭人屢犯，打算渡海反擊。|倭人屢犯|Q:SG
+300|Wa and Silla exchange envoys.|倭國與新羅互派使者。|與倭國交聘|Q:SG
+312|The Wa king asks Silla for a bride for his son.|倭王遣使到新羅為子求婚。|倭國王遣使|Q:SG
+344|Silla refuses a Wa request for a bride.|倭國再向新羅求婚，被婉拒。|倭國遣使請婚|Q:SG
+345|The Wa king breaks off relations with Silla.|倭王移書與新羅絕交。|倭王移書絶交|Q:SG
+346|Wa troops besiege Silla's capital.|倭兵襲擊風島，進圍新羅金城。|倭兵猝至風島|Q:SG
+364|A large Wa force is ambushed in Silla.|大批倭兵入侵新羅，中伏大敗。|倭兵大至|Q:SG
+393|Wa troops besiege Silla's capital for five days.|倭人圍新羅金城五日。|倭人來圍金城|Q:SG
+397|Baekje allies with Wa and sends its crown prince as a hostage.|百濟與倭國結好，送太子腆支為質。|與倭國結好|Q:SG
+402|Silla sends Prince Misaheun to Wa as a hostage.|新羅以王子未斯欣為質，與倭國通好。|未斯欣爲質|Q:SG
+403|A Wa envoy is warmly received in Baekje.|倭國使者到百濟，受到厚待。|倭國使者至|Q:SG
+405|Wa troops attack Silla's Myeonghwal fortress.|倭兵攻新羅明活城，不克而歸。|倭兵來攻明活城|Q:SG
+407|Wa raids Silla twice in one year.|倭人一年內兩次侵擾新羅。|倭人侵東邊|Q:SG
+408|Silla hears of a Wa base on Tsushima.|新羅得知倭人在對馬島設營。|對馬島置營|Q:SG
+409|Wa sends Baekje a luminous pearl.|倭國送夜明珠給百濟。|送夜明珠|Q:SG
+413|Wa envoys reach Eastern Jin.|倭國向東晉獻方物。|倭國及西南夷|Q:WA
+415|Silla beats a Wa force at Pungdo.|新羅在風島擊敗倭人。|與倭人戰於風島|Q:SG
+418|Prince Misaheun escapes from Wa back to Silla.|新羅王子未斯欣從倭國逃回。|自倭國逃還|Q:SG
+421|King San of Wa sends tribute to Liu Song.|倭王讚向劉宋進貢。|倭讚萬里修貢|Q:WA
+425|King San sends another mission to Liu Song.|倭王讚再遣使到劉宋。|司馬曹達|Q:WA
+428|A Wa mission of fifty visits Baekje.|倭國使者率五十人到百濟。|倭國使至|Q:SG
+430|The Wa king sends envoys to Liu Song.|倭國王遣使到劉宋。|倭國王遣使|Q:WA
+431|Wa troops attack Silla without success.|倭兵侵新羅東邊，無功而退。|倭兵來侵東邊|Q:SG
+438|Liu Song names King Chin of Wa “General Who Pacifies the East”.|劉宋封倭王珍為安東將軍。|倭國王珍|Q:WA
+440|Wa raiders seize captives in southern Silla.|倭人侵新羅南部，擄走人口。|倭人侵南邊|Q:SG
+443|Wa envoys visit Liu Song.|倭國遣使到劉宋。|倭國並遣使|Q:WA
+444|Wa troops besiege Silla's capital for ten days.|倭兵圍新羅金城十日。|倭兵圍金城|Q:SG
+451|King Sai of Wa gets a higher title from Liu Song.|倭王濟進號安東大將軍。|倭濟進號|Q:WA
+459|Over 100 Wa ships attack eastern Silla.|倭船百餘艘襲擊新羅東部。|倭人以兵船百餘艘|Q:SG
+460|Wa sends envoys to Liu Song.|倭國遣使到劉宋。|倭國遣使獻方物|Q:WA
+462|King Kō of Wa is given a title by Liu Song.|劉宋封倭王世子興為安東將軍。|世子興|Q:WA
+463|Wa raiders are beaten in Silla.|倭人侵新羅歃良城，大敗。|倭人侵歃良城|Q:SG
+476|Silla beats a Wa raid.|倭人侵新羅東邊，被擊退。|倭人侵東邊|Q:SG
+477|Wa sends envoys to Liu Song. Wa troops invade Silla by five routes in vain.|倭國遣使到劉宋。倭人分五道侵新羅，無功而還。|倭國遣使獻方物&&倭人擧兵|Q:WA&&Q:SG
+478|King Bu of Wa sends a famous letter to Liu Song and is made a general.|倭王武上表劉宋，受封安東大將軍。|倭國王武遣使|Q:WA
+479|The new Southern Qi dynasty raises King Bu's title.|南齊封倭王武為鎮東大將軍。|倭王武號|Q:WA
+482|Wa raiders attack Silla's border.|倭人侵新羅邊境。|倭人侵邊|Q:SG
+486|Wa raiders attack Silla's border.|倭人犯新羅邊境。|倭人犯邊|Q:SG
+493|Silla builds two forts against the Wa.|新羅設臨海、長嶺二鎮防備倭人。|以備倭賊|Q:SG
+497|Wa raiders attack Silla's border.|倭人犯新羅邊境。|倭人犯邊|Q:SG
+500|Wa troops take Silla's Jangbong fort.|倭人攻陷新羅長峰鎮。|倭人攻陷長峰鎭|Q:SG
+502|The Liang dynasty confirms the title of King Bu.|南朝梁為倭王武進號征東大將軍。|倭王武進號|Q:WA
+507|Keitai is brought from the provinces and becomes ruler.|繼體天皇由地方被迎立即位。|男大迹王|Q:NS
+508|Buretsu is buried.|安葬武烈天皇。|傍丘磐杯丘陵|Q:NS
+509|An envoy goes to Baekje.|遣使到百濟。|遣使于百濟|Q:NS
+511|The court moves to Tsutsuki in Yamashiro.|遷都山背筒城。|遷都山背筒城|Q:NS
+512|Japan sends 40 horses to Baekje.|贈百濟筑紫馬四十匹。|筑紫國馬|Q:NS
+513|Baekje sends a scholar of the Five Classics.|百濟獻五經博士段楊爾。|五經博士|Q:NS
+514|A consort of the crown prince weeps at having no child.|太子妃春日皇女因無子嗣而悲嘆。|春日皇女|Q:NS
+515|Baekje's envoy goes home with a Japanese escort.|百濟使者文貴將軍歸國，物部連同行。|文貴將軍|Q:NS
+516|Baekje receives the Japanese envoys and sends another scholar.|百濟迎勞物部連等使者。|迎勞物部連|Q:NS
+518|The court moves to Otokuni.|遷都弟國。|遷都弟國|Q:NS
+523|King Muryeong of Baekje dies.|百濟武寧王去世。|百濟國王武寧薨|Q:NS
+526|The court moves to Iware in Yamato.|遷都磐余玉穗。|遷都磐余玉穗|Q:NS
+527|Iwai of Kyushu rebels and blocks an army bound for Korea.|筑紫國造磐井叛亂，阻擋渡海大軍。|磐井|Q:NS
+528|Iwai is defeated and killed.|物部麁鹿火擊敗並斬殺磐井。|賊帥磐井|Q:NS
+529|Baekje asks for a safer sea route through Gaya.|百濟請求取道加羅多沙津。|百濟王謂|Q:NS
+530|An envoy in Korea is recalled for misrule.|毛野臣在任那施政不當，被召回。|毛野臣|Q:NS
+531|Keitai dies.|繼體天皇去世。|天皇崩于磐余|Q:NS
+534|Ankan rules from a new palace at Magari.|安閑天皇遷都勾金橋。|勾金橋|Q:NS
+535|Royal estates (miyake) are set up in many provinces.|在各國廣設屯倉。|屯倉|Q:NS
+536|Senka succeeds. Grain is stored in Kyushu against famine.|宣化天皇即位。命在筑紫那津貯糧備荒。|廬入野&那津|Q:NS
+537|Troops are sent to help Mimana against Silla.|派兵援助任那抵抗新羅。|以助任那|Q:NS
+539|Senka dies; Kinmei succeeds.|宣化天皇去世，欽明天皇即位。|桧隈廬入野宮|Q:NS
+540|Kinmei asks how many soldiers it would take to defeat Silla.|欽明天皇詢問征討新羅所需兵力。|新羅|Q:NS
+541|Baekje plans with Japan to revive Mimana.|百濟聖明王商議復興任那。|任那|Q:NS
+543|King Seong of Baekje sends gifts.|百濟聖明王遣使獻物。|百濟聖明王|Q:NS
+544|Baekje calls a meeting on Mimana.|百濟召集任那官員與「日本府」會商。|日本府執事|Q:NS
+545|An envoy goes to Baekje.|遣膳臣巴提便出使百濟。|巴提便|Q:NS
+546|Baekje's envoys go home with horses and ships.|贈百濟使者良馬與船隻。|良馬七十匹|Q:NS
+547|Baekje asks for troops.|百濟請求救兵。|乞救軍|Q:NS
+548|Baekje's request for troops is discussed again.|百濟再次遣使商議救兵。|所乞救兵|Q:NS
+551|Baekje and its allies take land from Goguryeo.|百濟聖明王攻高句麗，收復失地。|往伐高麗|Q:NS
+552|Baekje presents a Buddha image and sutras; the court is divided.|百濟獻佛像、經論，朝臣為是否信佛爭論。|釋迦佛金銅像|Q:NS
+553|Baekje asks for troops; Japan asks for doctors and calendar experts.|百濟乞軍兵。日本請派醫、易、曆博士。|乞軍兵&醫博士|Q:NS
+554|Baekje sends new scholars, monks and doctors.|百濟派五經、曆、醫等博士。|醫博士|Q:NS
+555|Baekje reports that King Seong has been killed.|百濟王子惠來告聖明王被殺。|聖明王爲賊見殺|Q:NS
+556|Prince Hye returns to Baekje with an escort.|護送百濟王子惠歸國。|百濟王子惠請罷|Q:NS
+557|Prince Yeochang becomes king of Baekje.|百濟王子餘昌即位為威德王。|威徳王|Q:NS
+560|Silla sends tribute.|新羅獻調賦。|新羅遣彌至己知|Q:NS
+561|A Silla envoy leaves angry at his poor reception.|新羅使者不滿待遇，憤而歸國。|忿恨而罷|Q:NS
+562|Silla destroys Mimana (Gaya).|新羅滅任那。|打滅任那官家|Q:NS
+565|People from Goguryeo settle in Yamashiro.|高句麗人投化，安置在山背國。|投化於筑紫|Q:NS
+567|Floods and famine; people are said to eat one another.|各地大水饑荒，甚至人相食。|郡國大水|Q:NS
+569|Registers of royal farm workers are drawn up.|檢定白猪田部名籍。|白猪田部|Q:NS
+570|Soga no Iname dies. Goguryeo envoys land on the Japan Sea coast.|蘇我稻目去世。高句麗使者漂抵越國。|稻目宿禰薨|Q:NS
+571|Kinmei dies, asking his heir to restore Mimana.|欽明天皇去世，遺命復興任那。|問任那滅由|Q:NS
+572|Bidatsu succeeds. A scholar reads a letter written on crow feathers.|敏達天皇即位。王辰爾解讀寫在烏羽上的高句麗國書。|烏羽|Q:NS
+573|Goguryeo envoys are shipwrecked and turned away.|高句麗使者船破，朝廷不加款待即遣返。|破船溺死|Q:NS
+574|Goguryeo envoys reach the capital.|高句麗使者入京。|高麗使人入京|Q:NS
+575|Envoys come and go over the fate of Mimana.|朝廷繼續交涉任那問題。|任那|Q:NS
+576|Princess Nukatabe, later Empress Suiko, becomes queen.|立額田部皇女（後來的推古天皇）為皇后。|豐御食炊屋姫尊爲皇后|Q:NS
+577|Baekje sends monks, a temple architect and an image maker.|百濟派來僧尼、造佛工與造寺工。|造寺工|Q:NS
+578|A princess serving at Ise is dismissed.|侍奉伊勢的菟道皇女被解任。|菟道皇女|Q:NS
+579|Silla sends a Buddha image.|新羅送來佛像。|送佛像|Q:NS
+580|Tribute from Silla is refused.|拒收新羅的調物。|不納以還|Q:NS
+581|Emishi leaders swear loyalty.|蝦夷入寇，首領綾糟等宣誓歸順。|蝦夷數千|Q:NS
+582|Tribute from Silla is refused again.|再次拒收新羅的調物。|不納以還|Q:NS
+583|The adviser Nichira is called from Baekje and murdered.|召日羅自百濟返國，隨後遇害。|日羅|Q:NS
+584|Soga no Umako enshrines a Buddha image from Baekje.|蘇我馬子供奉百濟傳來的彌勒石像。|彌勒石像|Q:NS
+585|Plague: Buddhist images and halls are burned.|疫病流行，物部守屋焚毀佛像佛殿。|燒佛像|Q:NS
+586|Prince Anahobe tries to seize power.|穴穗部皇子圖謀奪位。|穴穗部皇子|Q:NS
+587|The Soga destroy the Mononobe in war.|蘇我馬子消滅物部守屋。|物部守屋大連|Q:NS
+588|Baekje sends relics and craftsmen; work on Hokoji temple starts.|百濟獻佛舍利與工匠，始建法興寺。|佛舍利|Q:NS
+589|Officials are sent to inspect the eastern frontiers.|派員巡察東山、東海、北陸諸國境。|觀蝦夷國境|Q:NS
+590|The nun Zenshin returns from study in Baekje.|善信尼等自百濟學成歸國。|學問尼善信|Q:NS
+591|An army of over 20,000 gathers in Kyushu to restore Mimana.|為復興任那，兩萬餘軍進駐筑紫。|任那|Q:NS
+592|Soga no Umako has Emperor Sushun killed. Suiko becomes empress.|蘇我馬子派人殺死崇峻天皇。推古天皇即位。|獻山猪|Q:NS
+593|Prince Shotoku is made crown prince and regent.|立廄戶皇子（聖德太子）為太子，總攝政務。|立廐户豐聰耳皇|Q:NS
+594|An edict promotes Buddhism.|下詔興隆三寶。|興隆三寶|Q:NS
+595|The monk Hyeja comes from Goguryeo and teaches Shotoku.|高句麗僧慧慈來日，成為太子的老師。|慧慈|Q:NS
+596|Hokoji, Japan's first great temple, is completed.|法興寺建成。|法興寺造竟|Q:NS
+597|Prince Asa comes from Baekje.|百濟王子阿佐來朝。|王子阿佐|Q:NS
+598|An envoy brings magpies from Silla.|難波磐金自新羅帶回喜鵲。|獻鵲二隻|Q:NS
+599|An earthquake destroys houses.|大地震，房屋倒塌。|地動|Q:NS
+600|Japan sends an army against Silla.|派兵一萬餘攻新羅。|將萬餘衆|Q:NS
+601|Prince Shotoku builds a palace at Ikaruga.|聖德太子在斑鳩建宮。|宫室于斑鳩|Q:NS
+602|The Baekje monk Gwalleuk brings books on calendars and astronomy.|百濟僧觀勒帶來曆本與天文書。|觀勒|Q:NS
+603|The twelve cap ranks are set up.|制定冠位十二階。|冠位|Q:NS
+604|Prince Shotoku writes the Seventeen-Article Constitution.|聖德太子制定《憲法十七條》。|憲法十七條|Q:NS
+605|Large Buddha images are ordered from the sculptor Tori.|命鞍作鳥造丈六佛像。|丈六佛像|Q:NS
+606|Prince Shotoku lectures on the Lotus Sutra.|聖德太子講《法華經》。|法華經|Q:NS
+607|Ono no Imoko is sent to Sui China.|遣小野妹子出使隋朝。|小野臣妹子|Q:NS
+608|The Sui envoy Pei Shiqing comes to Japan.|隋使裴世清來日。|裴世清|Q:NS
+609|Seventy-five drifting people from Baekje land in Kyushu.|百濟僧俗七十五人漂抵肥後。|百濟僧道欣|Q:NS
+610|The monk Damjing brings paint, paper and ink making.|高句麗僧曇徵傳入彩色、紙墨與碾磑製法。|曇徴|Q:NS
+611|The court goes herb hunting at Uda.|在菟田野舉行藥獵。|藥獦|Q:NS
+612|Mimaji of Baekje teaches masked dance.|百濟人味摩之傳入伎樂舞。|味摩之|Q:NS
+613|A great road is built from Naniwa to the capital.|開闢難波到京城的大道。|大道|Q:NS
+614|Envoys leave for Sui China.|派犬上御田鍬等出使隋朝。|御田鍬|Q:NS
+615|The envoys return from Sui with men from Baekje.|犬上御田鍬等自隋返國。|至自大唐|Q:NS
+616|People of Yaku island settle in Japan.|掖玖島人前來歸化。|掖玖人|Q:NS
+617|A good harvest is recorded.|記載五穀豐收。|五穀登|Q:NS
+618|Goguryeo reports its victory over the Sui.|高句麗遣使告知擊敗隋軍。|隋煬帝|Q:NS
+619|Strange creatures are caught in rivers.|近江、攝津報告出現怪異水物。|其形如人|Q:NS
+620|Shotoku and Umako compile histories of the court.|聖德太子與蘇我馬子編錄《天皇記》《國記》。|國記|Q:NS
+621|Prince Shotoku dies.|聖德太子去世。|豐聰耳皇子命薨|Q:NS
+623|An army attacks Silla.|派兵征討新羅。|新羅|Q:NS
+624|A census counts 46 temples, 816 monks and 569 nuns.|清查全國佛寺四十六所及僧尼人數。|校寺及僧尼|Q:NS
+625|Goguryeo sends the monk Hyegwan.|高句麗送來僧惠灌。|惠潅|Q:NS
+626|Soga no Umako dies. Long rains bring famine.|蘇我馬子去世。霖雨成災，發生大饑。|桃原墓|Q:NS
+627|Swarms of flies are recorded.|記載蠅群蔽天。|有蝿聚集|Q:NS
+628|Empress Suiko dies.|推古天皇去世。|天皇痛甚|Q:NS
+629|Jomei becomes emperor.|舒明天皇即位。|即天皇位|Q:NS
+630|The first envoys are sent to Tang China.|首次派遣遣唐使。|遣於大唐|Q:NS
+631|Baekje sends Prince Pung as a hostage.|百濟王子豐章入日為質。|豐章為質|Q:NS
+632|The Tang envoy Gao Biaoren arrives.|唐使高表仁來日。|高表仁|Q:NS
+633|The Tang envoy goes home.|唐使高表仁歸國。|高表仁|Q:NS
+634|A comet is seen in the south.|南方出現彗星。|長星見|Q:NS
+635|Baekje sends tribute.|百濟遣使朝貢。|百濟遣達率|Q:NS
+636|Drought and famine.|大旱，天下饑荒。|饑|Q:NS
+637|The Emishi rebel and are beaten.|蝦夷叛亂，上毛野形名征討。|蝦夷|Q:NS
+638|Storms and long rains.|大風霖雨。|霖雨|Q:NS
+639|Work starts on a great palace and temple at Kudara.|始建百濟大宮與大寺。|大寺|Q:NS
+640|Scholars return from long study in Tang.|留學生高向玄理等自唐歸國。|學問僧|Q:NS
+641|Emperor Jomei dies.|舒明天皇去世。|天皇崩于百濟宮|Q:NS
+642|Kogyoku becomes empress. Soga no Iruka holds power.|皇極天皇即位，蘇我入鹿專權。|自執國政|Q:NS
+643|Soga no Iruka forces Prince Yamashiro to his death.|蘇我入鹿逼死山背大兄王。|山背大兄王|Q:NS
+644|The Soga build fortified mansions.|蘇我氏築城柵般的宅邸自衛。|城柵|Q:NS
+645|Iruka is killed in the palace. The Taika reform era starts.|中大兄皇子等誅殺蘇我入鹿。改元大化，展開改革。|入鹿&大化元年|Q:NS
+646|The Reform Edict ends private land and people.|頒布改新之詔，廢除私地私民。|改新之詔|Q:NS
+647|Thirteen cap ranks are introduced.|制定冠位十三階。|七色一十三階|Q:NS
+648|A frontier fort is built at Iwafune against the Emishi.|設磐舟柵防備蝦夷。|磐舟柵|Q:NS
+649|Nineteen cap ranks are set. Soga no Kurayamada is driven to suicide.|改冠位十九階。蘇我倉山田石川麻呂被誣自盡。|冠十九階|Q:NS
+650|A white pheasant is presented and the era is renamed Hakuchi.|獻白雉，改元白雉。|白雉|Q:NS
+651|The court moves into the Naniwa palace.|遷居難波長柄豐碕宮。|豐碕宮|Q:NS
+652|Fields are allotted to households.|班田完成，並造戶籍。|班田既訖|Q:NS
+653|Baekje renews ties with Wa.|百濟王與倭國通好。|與倭國通好|Q:SG
+654|A large embassy leaves for Tang. Emperor Kotoku dies.|遣高向玄理等赴唐。孝德天皇去世。|高向史玄理|Q:NS
+655|Saimei takes the throne, her second reign.|齊明天皇（皇極）再度即位。|皇祖母尊即天皇位|Q:NS
+656|Saimei builds palaces, walls and a canal; people complain.|齊明天皇大興宮室石垣與水渠，民怨。|狂心渠|Q:NS
+657|Strangers from Tokhara drift to Kyushu.|吐火羅人漂抵筑紫。|覩貨邏國|Q:NS
+658|Abe no Hirafu leads 180 ships against the Emishi. Prince Arima is executed.|阿倍比羅夫率船一百八十艘征蝦夷。有間皇子被處死。|船師一百八十艘&有間皇子|Q:NS
+659|Envoys take Emishi people to the Tang court.|遣唐使帶蝦夷人謁見唐高宗。|蝦夷|Q:NS
+660|Baekje falls and asks for help. A water clock is built.|百濟滅亡，遺臣求援。造漏刻。|鬼室福信&漏剋|Q:NS
+661|Empress Saimei dies in Kyushu on the way to save Baekje.|齊明天皇西征救援百濟，死於筑紫。|御船西征|Q:NS
+662|Arms and grain are sent to the Baekje loyalists.|送武器糧布給百濟復國軍。|鬼室福信|Q:NS
+663|Tang and Silla destroy the Japanese fleet at Baekgang.|白村江之戰，日軍敗於唐、新羅聯軍。|白村江|Q:NS
+664|Beacons, border guards and a water fortress are set up in Kyushu.|在對馬、筑紫設防人、烽火，築水城。|水城|Q:NS
+665|Forts are built with help from Baekje refugees.|由百濟人督造長門、筑紫山城。|築城|Q:NS
+666|Goguryeo sends envoys. Baekje refugees are settled in the east.|高句麗遣使。安置百濟人於東國。|東國|Q:NS
+667|The court moves to Otsu in Omi.|遷都近江大津。|遷都|Q:NS
+668|Tenji is enthroned. Goguryeo falls.|天智天皇即位。高句麗滅亡。|皇太子即天皇位|Q:NS
+669|Nakatomi no Kamatari dies and gets the name Fujiwara.|中臣鎌足去世，獲賜姓藤原。|藤原|Q:NS
+670|The first full census is made. Horyuji temple burns.|編造庚午年籍。法隆寺火災。|造戶籍&法隆寺|Q:NS
+671|Emperor Tenji dies.|天智天皇去世。|天皇崩|Q:NS
+672|Prince Oama wins the Jinshin War.|大海人皇子在壬申之亂獲勝。|瀨田|Q:NS
+673|Tenmu is enthroned at Asuka.|天武天皇在飛鳥淨御原宮即位。|即帝位|Q:NS
+674|Silver is found on Tsushima.|對馬首次產銀。|銀始|Q:NS
+675|Eating cattle, horses, dogs, monkeys and chickens is restricted.|限制食用牛馬犬猿雞。|牛馬|Q:NS
+676|Drought and famine: officials report people wanting to sell children.|饑荒，下野百姓欲賣子。|飢之欲賣|Q:NS
+677|Tanegashima islanders are entertained at Asukadera.|在飛鳥寺宴請多禰島人。|多禰嶋人|Q:NS
+678|A great earthquake hits Tsukushi.|筑紫大地震。|地動|Q:NS
+679|The Tenmu princes swear loyalty at Yoshino.|天武諸皇子在吉野立誓。|吉野宮|Q:NS
+680|Yakushiji temple is vowed for the sick empress.|為皇后病癒發願建藥師寺。|藥師寺|Q:NS
+681|Work starts on a law code and a history.|下令編纂律令與帝紀。|帝紀|Q:NS
+682|A new dictionary is begun and dress rules change.|命編《新字》，改服飾髮式。|新字|Q:NS
+683|Copper coins are ordered to be used.|下詔使用銅錢。|銅錢|Q:NS
+684|New clan titles are created. A huge earthquake strikes.|制定八色之姓。發生大地震。|八色之姓&地震|Q:NS
+685|New ranks are set; every house is to have a Buddhist altar.|更改爵位。詔諸國家家作佛舍。|佛舍|Q:NS
+686|Emperor Tenmu dies. Prince Otsu is put to death.|天武天皇去世。大津皇子被賜死。|皇子大津|Q:NS
+687|Mourning for Tenmu goes on.|為天武天皇舉行殯宮哀悼。|殯宮|Q:NS
+688|Tenmu is buried.|安葬天武天皇。|大內陵|Q:NS
+689|The Asuka Kiyomihara code is issued. Crown Prince Kusakabe dies.|頒布飛鳥淨御原令。草壁皇子去世。|令一部&皇太子草壁|Q:NS
+690|Jito is enthroned. A new census is made.|持統天皇即位。編造庚寅年籍。|即天皇位|Q:NS
+691|The site of a new capital is blessed.|行新益京鎮祭。|新益京|Q:NS
+692|Jito visits Ise despite a minister's protest.|持統天皇不顧三輪高市麻呂諫阻，行幸伊勢。|高市麻呂|Q:NS
+693|The emperor orders grain and other crops to be planted widely.|詔天下勸種桑、苧、梨、栗等。|勸殖桑|Q:NS
+694|The court moves to Fujiwara-kyo.|遷都藤原京。|遷居藤原宮|Q:NS
+695|Envoys go to Silla.|遣使到新羅。|新羅|Q:NS
+696|Prince Takechi dies.|高市皇子去世。|後皇子尊|Q:NS

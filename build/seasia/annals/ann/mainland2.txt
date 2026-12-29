@@ -1,0 +1,469 @@
+938|HAP|Battle of Bạch Đằng|白藤江之戰|Ngô Quyền destroys the Southern Han fleet on iron-tipped stakes set in the river bed.|吳權在河床埋設鐵頭木樁，殲滅南漢艦隊。|Dương_Đình_Nghệ Ngô_Quyền
+939|HAN|Vietnam gets a king of its own|吳權稱王|Ngô Quyền rules from Cổ Loa, and a thousand years of Chinese control come to an end.|吳權定都古螺，結束中國長達千年的統治。|Đại_Việt Vietnam_under_Chinese_rule
+940..943|HAN|Ngô Quyền's reign|吳權在位|The founder of the Ngô dynasty governs the Red River delta until his death in 944.|吳朝開國君主治理紅河三角洲，直到 944 年去世。|Ngô_Quyền
+941-08-10|THA|Lê Hoàn born|黎桓出生|The future founder of the Early Lê dynasty is born in Ái province.|前黎朝開國皇帝出生於愛州。|Lê_Hoàn
+944|HAN|Ngô Quyền dies|吳權去世|His brother-in-law Dương Tam Kha pushes his sons aside and takes the throne.|妻弟楊三哥排擠吳權諸子，奪取王位。|Ngô_Quyền
+945..950|PHR|Khmer troops in Kauthara|高棉軍進犯占婆|The Khmer raid the south of Champa and sack the holy town near today's Nha Trang.|高棉軍攻入占婆南部，洗劫今日芽莊附近的聖地。|Champa Khmer–Cham_wars
+950|HAN|Two kings together|吳氏兄弟共治|Ngô Quyền's sons remove their uncle and share the throne.|吳權之子推翻舅父，兄弟並立為王。|Đại_Việt
+951|NIB|Đinh Bộ Lĩnh defies the Ngô|丁部領據華閭抗命|From his valley at Hoa Lư he challenges the two kings.|丁部領憑藉華閭山谷，與吳氏二王對抗。|Đinh_dynasty Ngô_dynasty
+954..964|HAN|Ngô Xương Văn rules alone|吳昌文獨力支撐|After his brother's death the last Ngô king fights one rebellious lord after another.|兄長去世後，吳朝末王連年對付各地叛亂的豪強。|Ngô_dynasty
+960|HUE|Champa sends tribute to the Song|占城入貢宋朝|King Jaya Indravarman I greets the first Song emperor in China.|占城國王遣使祝賀宋太祖。|History_of_Champa
+965|HAN|The last Ngô king killed|吳昌文戰死|He dies in battle, and the country breaks up among warlords.|吳昌文陣亡，國家陷入割據。|Đinh_dynasty
+966..968|HAN|Twelve warlords|十二使君之亂|Rival lords fight for the delta until Đinh Bộ Lĩnh beats them all.|十二位豪強混戰，最後由丁部領一一平定。|Đại_Việt Đinh_dynasty
+968|NIB|Đại Cồ Việt|大瞿越國|Đinh Bộ Lĩnh unites the country, takes the title of emperor and builds his capital at Hoa Lư.|丁部領統一全國，稱帝並定都華閭。|History_of_Champa Đinh_dynasty
+969..979|NIB|The Đinh court at Hoa Lư|丁朝統治|The first Đinh emperor sets up a court with civil, military and Buddhist officials.|丁先皇設立文武百官與僧官。|Đinh_dynasty
+970|NIB|First Vietnamese coins|太平通寶|The emperor takes the era name Thái Bình and mints coins.|丁先皇建元太平，並鑄造錢幣。|Đinh_dynasty
+971|NIB|Monks at court|丁朝設僧統|The emperor ranks the leading Buddhist monks along with his ministers.|丁先皇任命大臣時，也為高僧訂立品階。|Đinh_dynasty
+972|CAN|Envoys to the Song|丁朝遣使入宋|They take rhinoceros horn, elephant tusks and scented tea.|使者帶去犀角、象牙與香茶。|Đinh_dynasty
+973|NIB|Prince Liễn's stone columns|丁璉立經幢|The eldest son of the emperor sets up a hundred columns carved with Buddhist texts.|皇長子丁璉豎立一百座佛教經幢。|Đinh_dynasty
+974-03-08|HAN|Lý Công Uẩn born|李公蘊出生|Brought up in a temple, he will found the Lý dynasty and move the capital to Hanoi.|他自幼在寺院長大，日後建立李朝並遷都河內。|Lý_Thái_Tổ
+975|NIB|Second embassy to the Song|丁朝再度遣使|Đinh Bộ Lĩnh keeps peace with China by sending tribute.|丁部領以朝貢維持與宋朝的和平。|Đại_Việt
+979|NIB|Emperor Đinh murdered|丁先皇遇弒|He and Prince Liễn are killed in the palace, and a six-year-old becomes emperor.|皇帝與丁璉在宮中被殺，六歲幼主即位。|Đinh_dynasty Ngô_dynasty
+980|NIB|Lê Hoàn takes the throne|黎桓稱帝|With a Song army on the way, the general marries the queen mother and becomes emperor.|宋軍將至，大將黎桓娶太后並即位為帝。|Lê_Hoàn
+981|HAP|A Song invasion fails|擊退宋軍|Lê Hoàn beats the invaders by land, and their fleet leaves the Bạch Đằng River.|黎桓在陸上擊敗宋軍，白藤江的宋朝水師隨之撤退。|Timeline_of_Vietnamese_history Early_Lê_dynasty
+982|DAD|Sack of Indrapura|攻破因陀羅補羅|Lê Hoàn marches into Champa, kills its king and burns the capital.|黎桓攻入占婆，斬殺國王並焚毀都城。|History_of_Champa Early_Lê_dynasty
+983|DAD|Champa submits|占婆稱臣|The new Cham king agrees to be a vassal of Đại Cồ Việt.|占婆新王承認大瞿越為宗主。|Early_Lê_dynasty
+984|PGN|Burmese writing|緬甸文字的早期證據|An inscription recast in the eighteenth century carries this date, which would make it the oldest known Burmese text. Scholars are unsure.|一方十八世紀重刻的碑文署有這個年代，若屬實就是最早的緬文，學者仍有疑問。|Timeline_of_Burmese_history
+985..1005|NIB|Reign of Lê Hoàn|黎桓在位|The general who beat the Song rules from Hoa Lư for a quarter of a century.|擊退宋軍的黎桓坐鎮華閭，在位二十餘年。|Lê_Hoàn
+986|NIB|The Song recognise Lê Hoàn|宋朝冊封黎桓|Emperor Taizong names him governor of Annam.|宋太宗任命他為安南都護。|Early_Lê_dynasty
+987|NIB|The emperor ploughs a field|黎桓行籍田禮|Lê Hoàn starts the spring ploughing ceremony. A Song envoy is surprised to meet a monk who can finish his poem.|黎桓首行春耕籍田禮。同年宋使吟詩，竟有僧人能接下句。|Early_Lê_dynasty Vietnam_under_Chinese_rule
+988|DAD|Vietnam and Champa in an Arab book|阿拉伯書目記越占戰爭|About this time a scholar of Baghdad notes that the king of Luqin has attacked Champa.|約在此時，巴格達學者記下「盧金」國王進攻占婆一事。|Đại_Việt
+989|NGH|A tax collector rebels|收稅官叛變|Dương Tiến Lộc, sent south to collect taxes, rises against Lê Hoàn and is beaten.|奉派南下收稅的楊進祿反叛，被黎桓平定。|Lê_Hoàn
+990|NIB|A Song mission at Hoa Lư|宋使抵華閭|Relations with China are normal again nine years after the war.|戰後九年，兩國關係恢復正常。|Song–Đại_Cồ_Việt_war
+992|DAD|Champa asks for its prisoners|占婆請求釋俘|King Harivarman II sends an envoy to win back 360 captives.|占婆王遣使請求釋放三百六十名戰俘。|Early_Lê_dynasty
+993|NIB|King of Jiaozhi|受封交趾郡王|The Song give Lê Hoàn a higher title.|宋朝晉封黎桓為交趾郡王。|Song–Đại_Cồ_Việt_war
+995|NIB|One Pillar at Hoa Lư|華閭一柱寺|Lê Hoàn has a temple built with a stone column carved with a Buddhist sutra.|黎桓興建寺院，立石柱刻《楞嚴經》文句。|Lê_Hoàn
+996|NIB|War on the hill tribes|征討山地部族|Lê Hoàn leads an army against four peoples in the mountains.|黎桓親征四個山地部族。|Lê_Hoàn
+997|NIB|King of the Pacified South|受封南平王|The new Song emperor raises Lê Hoàn's rank again.|宋朝再晉封黎桓為南平王。|Song–Đại_Cồ_Việt_war
+998|QNH|New king in Champa|占婆新王|Yang Pu Ku Vijaya begins his reign about this year.|楊甫俱毘茶室離約在此年即位。|List_of_monarchs_of_Vietnam
+999|NIB|Campaign at Hà Động|親征何洞|The emperor subdues forty-nine clans.|黎桓平定四十九個部落。|Lê_Hoàn
+1000|NIB|The crown prince dies|黎朝太子去世|Lê Hoàn must choose a new heir among his many sons, who are already at odds.|黎桓得在互不相讓的諸子中另選繼承人。|Early_Lê_dynasty
+1001|THA|Revolt at Cử Long|舉隆叛亂|Lê Hoàn marches to Thanh Hóa himself to put it down.|黎桓親自前往清化平亂。|Lê_Hoàn
+1002..1010|ANG|Civil war in Angkor|吳哥內戰|Two kings are crowned in the same year. After nine years Suryavarman I beats Jayaviravarman.|兩王同年加冕，九年內戰後由蘇利耶跋摩一世勝出。|Tambralinga
+1004|PGN|Pagan appears in Chinese records|蒲甘初見於宋朝記錄|Envoys from the Burmese kingdom reach the Song capital.|緬甸蒲甘的使者抵達宋朝首都。|Pagan_Kingdom
+1005|NIB|Lê Hoàn dies|黎桓去世|His sons fight for eight months. The winner is murdered after three days on the throne.|諸子爭位八個月，勝者在位三天即遇害。|Lý_Thái_Tổ Lê_Hoàn
+1006..1009|NIB|Lê Long Đĩnh|黎龍鋌在位|The last Early Lê ruler is remembered as a cruel man too ill to sit up at court.|前黎朝末帝以殘暴聞名，傳說因病只能臥著上朝。|Early_Lê_dynasty Lý_Thái_Tổ
+1009-11-21|NIB|Start of the Lý dynasty|李朝建立|Court officials and monks put the guard commander Lý Công Uẩn on the throne.|大臣與僧侶擁立禁衛將領李公蘊為帝。|Lý_Thái_Tổ
+1010|HAN|Capital at Thăng Long|遷都昇龍|Lý Thái Tổ moves from Hoa Lư to the site of Hanoi and names it Rising Dragon.|李太祖自華閭遷都今日河內，取名昇龍。|Lý_Thái_Tổ Lý_dynasty
+1011|THA|War in Thanh Hóa|征討清化|Lý Thái Tổ leads an army against rebels in the south.|李太祖出兵討伐南方叛亂者。|Lý_Thái_Tổ
+1012|NGH|Storm at sea|海上遇風暴|Caught in a gale, the emperor prays to heaven and asks if his wars are just.|皇帝回程遇暴風，祭天反省征戰是否正當。|Lý_Thái_Tổ
+1013|HAN|First tax system of the Lý|李朝訂稅制|Taxes are set on fields, ponds, salt and goods from the mountains.|朝廷對田地、池塘、鹽與山產等訂定稅目。|Đại_Việt
+1014-05-11|PGN|Anawrahta born|阿奴律陀出生|He will unite the Irrawaddy valley and found the Pagan empire.|日後統一伊洛瓦底江流域、建立蒲甘王朝的國王出生。|Anawrahta
+1016|HAN|Earthquake|昇龍地震|Lý Thái Tổ prays to the mountain gods. The Song grant him the title of governor.|李太祖向山神祈禱。同年宋朝授予他節度使名銜。|Lý_Thái_Tổ Lý_dynasty
+1009..1028|HAN|Reign of Lý Thái Tổ|李太祖在位|The founder of the Lý dynasty builds temples and dikes and rules from Thăng Long.|李朝開國皇帝坐鎮昇龍，廣建寺院與宮室。|Lý_Thái_Tổ
+1020|QBI|The crown prince attacks Champa|太子出征占婆|Phật Mã leads an army south and wins a victory.|太子佛瑪率軍南征得勝。|Lý_Thái_Tông
+1021|PGN|A king forced into a monastery|蒲甘王遭逼退位|Two stepsons overthrow Anawrahta's father.|阿奴律陀的父親被兩名繼子推翻。|Anawrahta
+1023|HAN|Lý Thánh Tông born|李聖宗出生|He will give the country the name Đại Việt.|他日後定國號為大越。|Lý_Thánh_Tông
+1024|HAN|A royal chapel|昇龍建真教寺|Lý Thái Tổ builds a temple where he can read the scriptures.|李太祖建寺供自己誦讀佛經。|Lý_Thái_Tổ
+1025|NST|Chola raids|注輦艦隊來襲|A fleet from south India attacks ports in Sumatra and the Malay Peninsula, Tambralinga among them.|南印度注輦王朝艦隊襲擊蘇門答臘與馬來半島諸港，包括單馬令。|Tambralinga
+1026|DAD|Another attack on Champa|再攻占婆|Vietnamese troops again raid the northern Cham lands.|越軍再次進犯占婆北部。|History_of_Champa
+1028|HAN|Revolt of the three princes|三王之亂|Lý Thái Tổ dies. The crown prince beats his brothers and becomes Lý Thái Tông.|李太祖駕崩，太子擊敗爭位的兄弟，即位為李太宗。|Lý_Thái_Tông
+1028..1054|HAN|Reign of Lý Thái Tông|李太宗在位|A soldier and a pious Buddhist, he leads many of his campaigns in person.|李太宗能征善戰，又篤信佛教，多次親自領兵。|Lý_Thái_Tông
+1030|PGN|Kyansittha born|江喜陀出生|One of Pagan's greatest kings is born in this year according to the chronicles. Some give 1041.|蒲甘名王江喜陀據說在此年出生，也有 1041 年之說。|Kyansittha
+1033|HAN|Lý Thánh Tông named heir|立李聖宗為儲|The boy receives the title of prince and a residence outside the palace.|少年受封開皇王，在宮外開府。|Lý_Thánh_Tông
+1035|PGN|Burmese script in use|緬文通行的證據|Inscriptions show that Burmese was being written by about this time.|碑文顯示緬文最晚在此時已開始使用。|Anawrahta
+1038|CBA|Nùng rebellion|儂存福叛亂|The Nùng chief Nùng Tồn Phúc sets up his own state on the Chinese border.|儂族首領儂存福在邊境自立。|Timeline_of_Vietnamese_history
+1039|CBA|The Nùng defeated|平定儂存福|Lý Thái Tông captures the chief, but his young son Nùng Trí Cao gets away.|李太宗俘虜儂存福，其子儂智高逃脫。|Đại_Việt Lý_Thái_Tông
+1040|HAN|A thousand Buddhas|造佛像千尊|The emperor orders more than a thousand statues and a thousand paintings.|李太宗下令造佛像千餘尊、佛畫千餘幅。|Lý_Thái_Tông
+1041|HAN|Statue of Maitreya|鑄彌勒佛像|Lý Thái Tông has the Buddha of the future cast in bronze.|李太宗鑄造彌勒佛像。|Lý_Thái_Tông
+1042|HAN|First written law of Vietnam|頒布《刑書》|The code of the Minh Đạo era replaces harsh and uncertain punishments.|明道年間頒布的法典，是越南最早的成文法。|Lý_Thái_Tông
+1044|QNH|Vietnam raids Champa|李太宗攻占婆|The Cham king falls and thousands of captives are brought north. In December Anawrahta becomes king of Pagan.|占婆王戰死，數千人被俘北歸。同年十二月阿奴律陀在蒲甘即位。|History_of_Champa Anawrahta
+1045|LPB|War on the Lao border|出兵哀牢|Lý Thái Tông raids the lands of the Lao.|李太宗進攻寮國方向的哀牢。|Đại_Việt
+1048|CBA|Nùng Trí Cao rebels|儂智高起兵|He proclaims the state of Heavenly South and will soon turn against Song China.|他建立南天國，不久轉而進攻宋朝。|Lý_Thái_Tông
+1049|HAN|One Pillar Pagoda|獨柱寺落成|The emperor dreams of Guanyin on a lotus and has the vision built in wood.|李太宗夢見觀音坐在蓮花上，因而建寺。|Lý_dynasty Lý_Thái_Tông
+1050|ANG|Suryavarman I dies|蘇利耶跋摩一世去世|His successor builds the Baphuon temple and the great West Baray reservoir.|繼任者興建巴芳寺與西巴萊大水池。|Khmer_Empire Suryavarman_I
+1052|LOP|A Mon king claims Lopburi|哈里奔猜據有華富里|Adityaraja of Hariphunchai is said to have put his brother on the throne of Lavo.|相傳哈里奔猜王立弟弟為羅斛國王。|Hariphunchai
+1053|SRE|Sdok Kak Thom inscription|斯多卡通碑文|A Khmer priestly family records two centuries of service to the kings of Angkor.|高棉祭司家族刻碑，記錄兩百多年間侍奉歷代吳哥國王的經過。|Chenla
+1054|HAN|The name Đại Việt|定國號大越|Lý Thánh Tông comes to the throne and renames his country Great Việt.|李聖宗即位，改國號為大越。|Đại_Việt
+1055|HAN|Champa sends tribute|占婆來貢|The mission arrives in January.|使團在一月抵達昇龍。|Lý_Thánh_Tông
+1056|PGN|Shin Arahan comes to Pagan|信阿羅漢抵蒲甘|The Mon monk wins Anawrahta for Theravada Buddhism.|孟族僧人讓阿奴律陀改信上座部佛教。|Anawrahta
+1057-05-17|THN|Pagan conquers Thaton|蒲甘征服直通|After a three-month siege Anawrahta carries off the Mon king, his monks and the scriptures.|圍城三個月後，阿奴律陀帶走孟族國王、僧侶與佛經。|Anawrahta Kyansittha
+1058|PGN|Burmese alphabet|緬文字母|Traditional scholarship says it was made from Mon letters the year after Thaton fell.|傳統說法認為緬文字母在直通陷落次年由孟文改造而成。|Pagan_Kingdom
+1059|PGN|Shwezigon Pagoda|興建瑞西光塔|Anawrahta starts Pagan's great gilded stupa. In the east Vietnam raids Song Qinzhou in March.|阿奴律陀開始興建金色大塔。同年三月大越攻入宋朝欽州。|Anawrahta Lý_Thánh_Tông
+1060|LSN|Border clash with the Song|宋越邊境衝突|The chief of Lạng Châu chases deserters into Song territory.|諒州首領追捕逃兵，攻入宋境。|Lý_Thánh_Tông
+1061-02-07|SHN|Forty-three forts|阿奴律陀設四十三堡|An order from Pagan fortifies the foot of the eastern hills.|蒲甘下令沿東部山麓設置堡壘。|Anawrahta
+1062|HAN|A strange turtle|進獻異龜|Gia Lâm district presents the court with a three-legged turtle, taken as a sign.|嘉林縣進獻三足龜，朝廷視為祥瑞。|Lý_Thánh_Tông
+1063-02-08|CAN|Nine elephants for the Song|獻宋馴象九頭|Vietnamese envoys deliver the animals at Kaifeng.|大越使者把九頭馴象送抵開封。|Lý–Song_War Lý_Thánh_Tông
+1064-10|HAN|Rising in the mountains|沙麻反叛|People of the Đà River country rebel against the court.|沱江一帶山民反抗朝廷。|Lý_Thánh_Tông
+1065|DAD|A white rhinoceros|占婆獻白犀|Champa sends it to the Vietnamese court as tribute.|占婆向大越進貢白犀牛。|History_of_Champa
+1066-02-22|HAN|An heir at last|李仁宗出生|Ỷ Lan, a commoner consort, gives birth to the future Lý Nhân Tông.|平民出身的倚蘭妃生下日後的李仁宗。|Lý_Nhân_Tông
+1067-02|HAN|Tribute from the Lao|哀牢來貢|They bring gold, ivory, rhinoceros horn and scented wood.|貢品有金銀、沉香、犀角與象牙。|Lý_Thánh_Tông
+1068|DAD|A white elephant|占婆獻白象|The gift does not prevent war the next year.|厚禮並未阻止次年的戰爭。|History_of_Champa
+1069|QNH|Champa loses its northern lands|占婆割地|Lý Thánh Tông captures King Rudravarman, who buys his freedom with three districts.|李聖宗俘虜占婆王，占婆割讓三州換回國王。|Champa Lý_dynasty
+1070|HAN|Temple of Literature|昇龍文廟|Vietnam's oldest temple to Confucius is founded in Hanoi.|越南最早的孔廟在今日河內建立。|Lý_dynasty
+1071|PGN|Monks for Ceylon|蒲甘援助錫蘭佛教|Anawrahta sends monks and scriptures to restore the order after the Chola wars.|阿奴律陀派僧侶攜佛經，協助錫蘭在注輦戰禍後重建僧團。|Anawrahta Pagan_Kingdom
+1072|HAN|A child emperor|李仁宗即位|He is six. His mother and the general Lý Thường Kiệt will run the state.|年僅六歲，由母后與大將李常傑輔政。|Lý_dynasty Lý_Nhân_Tông
+1072..1127|HAN|Reign of Lý Nhân Tông|李仁宗在位|The longest reign in Vietnamese history sees the first examinations and a war with the Song.|越南史上在位最久的皇帝，任內開科取士，並與宋朝交戰。|Lý_Nhân_Tông Lý_dynasty
+1073|LSN|Border clans turn to the Song|邊境部族向宋朝進貢|A group from the Five Clans sends 890 people to the Song court.|五姓蕃派出八百九十人的使團前往宋廷。|Lý–Song_War
+1074|QNH|New king in Champa|占婆訶黎跋摩四世即位|Harivarman IV restores the country after a civil war and fights off the Khmer.|他在內戰後重整國家，並擊退高棉。|Khmer–Cham_wars
+1075|CAN|Lý Thường Kiệt strikes first|李常傑攻宋|Vietnamese troops take Qinzhou and Lianzhou in southern China. The first scholars are examined at home.|越軍攻下欽州、廉州。同年大越首次舉行科舉。|Lý_Nhân_Tông Lý_dynasty
+1076|HAN|Imperial Academy|國子監成立|Vietnam's first school for officials opens at the Temple of Literature. In March Yongzhou in China falls.|越南第一所官學設於文廟。同年三月越軍攻陷邕州。|Lý_Nhân_Tông Lý–Song_War
+1077|HAN|The Song army stopped|如月江之戰|The invaders are held at the Như Nguyệt River and go home. In April Anawrahta of Pagan dies.|宋軍受阻於如月江後撤兵。同年四月蒲甘王阿奴律陀去世。|Lý–Song_War Kyansittha
+1078|LSN|Peace with the Song|宋越議和|The two sides begin to talk about prisoners and the border.|雙方開始商議換俘與劃界。|Lý–Song_War
+1079|CBA|Nùng leader executed|宋朝處決儂智春|The Song tighten their hold on the hill peoples of the frontier.|宋朝加強控制邊境的山地部族。|Lý–Song_War
+1080|QNH|The Khmer sack Vijaya|高棉軍劫掠毗闍耶|Temples in northern Champa are looted before the invaders are driven out.|占婆北部寺廟遭劫，入侵者隨後被逐退。|History_of_Champa
+1082|PGU|Revolt of Pegu|勃固叛亂|Governor Yamankan captures King Sawlu of Pagan in November.|勃固總督耶曼干十一月俘虜蒲甘王修羅。|Kyansittha
+1083|CBA|Last clash on the border|歸化州衝突|Vietnamese troops cross into Song territory in pursuit of a Nùng chief.|越軍追捕儂族首領，越境進入宋朝歸化州。|Lý–Song_War
+1084|PGN|Kyansittha becomes king|江喜陀即位|He defeats the rebels who have killed King Sawlu.|他擊敗殺死前王的叛軍。|Kyansittha Sawlu
+1084..1112|PGN|Reign of Kyansittha|江喜陀在位|His peaceful reign blends Mon and Burmese ways and fills Pagan with temples.|江喜陀在位期間融合孟緬文化，在蒲甘廣建佛寺。|Kyansittha Pagan_Kingdom
+1086|HAN|Dạm Pagoda|興建覽山寺|Lý Nhân Tông builds the temple in Bắc Ninh. Its stone pillar shows Cham influence.|李仁宗在北寧建寺，寺中石柱帶有占婆風格。|Đại_Việt Champa
+1089|HAN|Nine ranks of officials|李朝定文武九品|A fixed ladder of civil and military posts is set up.|朝廷訂立文武官員九品制度。|Lý_dynasty
+1090|PGN|Ananda Temple|阿難陀寺|Kyansittha builds the finest temple of Pagan about this year.|江喜陀約在此年興建蒲甘最美的寺院。|Timeline_of_Burmese_history
+1093|PGN|The name Pagan in Mon records|孟文碑銘出現「蒲甘」|It is the earliest mention of the city by the Mon.|這是孟族對這座城市最早的記載。|Pagan_Kingdom
+1095|ANG|Khmer envoys to Đại Việt|高棉遣使大越|It is the third mission in ten years.|這是十年間的第三次遣使。|Đại_Việt
+1096|HAN|Chancellor Lê Văn Thịnh banished|太師黎文盛獲罪|The winner of the first examination is accused of trying to kill the emperor by magic.|首屆科舉榜首出身的太師，被控以妖術謀害皇帝。|Lý_Nhân_Tông
+1101..1102|PGN|Kyansittha's new palace|江喜陀新宮|The long inscription for its opening has the first known mention of the Burmese.|落成碑文最早提到緬人之名。|Kyansittha
+1103|DAD|War with Champa|李常傑征占婆|King Jaya Indravarman tries to win back lost land and is defeated.|占婆王企圖收復失土而失敗。|Đại_Việt
+1104|DAD|Lý Thường Kiệt's last victory|李常傑最後一戰|He beats Champa a year before his death.|他擊退占婆，次年去世。|Lý_Nhân_Tông
+1105|HAN|Lý Thường Kiệt dies|李常傑去世|A poem linked to his war with the Song is called Vietnam's first declaration of independence.|相傳出自他抗宋時期的詩，被譽為越南第一篇獨立宣言。|Lý_Nhân_Tông
+1106|PGN|Burmese envoys in China|蒲甘遣使入宋|The Song receive Pagan's mission as that of a sovereign state.|宋朝以獨立國家之禮接待蒲甘使團。|Timeline_of_Burmese_history
+1107|ANG|Jayavarman VI dies|闍耶跋摩六世去世|His brother Dharanindravarman takes over a divided Khmer realm.|兄長繼承分裂中的高棉王國。|Timeline_of_Cambodian_history
+1112|PGN|Myazedi inscription|妙齊提碑文|A prince records his gift for the dying king in Pyu, Mon, Pali and Burmese, the key to reading Pyu.|王子為臨終的國王立碑，以驃、孟、巴利、緬四種文字書寫，成為解讀驃文的關鍵。|Kyansittha
+1113|ANG|Suryavarman II seizes power|蘇利耶跋摩二世奪位|The builder of Angkor Wat is said to have killed his great-uncle in battle.|日後興建吳哥窟的國王，相傳在戰場上殺死叔祖奪位。|Timeline_of_Cambodian_history
+1114|ANG|A gift for the Chola king|高棉與注輦通好|The Khmer king sends a precious stone to south India.|高棉國王把寶石贈予南印度注輦國王。|Suryavarman_II Khmer_Empire
+1115..1117|HAN|An emperor without a son|李仁宗無嗣|Lý Nhân Tông looks among his nephews and in 1117 makes the infant Dương Hoán crown prince.|李仁宗在姪兒中挑選繼承人，1117 年立李陽煥為太子。|Lý_Nhân_Tông
+1116|ANG|Khmer embassy to China|高棉遣使入宋|Formal relations begin again after a long break.|中斷多年後，兩國恢復正式往來。|Suryavarman_II
+1118|MRK|Pagan puts a king back in Arakan|蒲甘扶立若開王|A second expedition restores Letya Min Nan. The Arakanese date it to 1103.|第二次出兵成功復立若開王子；若開史書則記為 1103 年。|Alaungsithu
+1119|ANG|Coronation of Suryavarman II|蘇利耶跋摩二世加冕|The priest Divakarapandita performs the rites.|由祭司地婆羯羅班智達主持儀式。|Suryavarman_II
+1120|SHN|The word Shan|「撣」字初見|A Pagan inscription uses the name for the Tai-speaking peoples of the east.|蒲甘碑文首度以此稱呼東方的泰語族群。|Shan_people
+1121|HAN|Long Đọi Pagoda|隊山寺碑|A stele praising Lý Nhân Tông's reign is set up.|立碑頌揚李仁宗的功業。|Lý_Nhân_Tông Đại_Việt
+1122..1150|ANG|Building Angkor Wat|興建吳哥窟|The largest religious monument in the world goes up over nearly thirty years.|世界最大的宗教建築歷時近三十年建成。|Angkor_Wat
+1127-12|HAN|Lý Nhân Tông dies|李仁宗駕崩|His nephew follows as Lý Thần Tông. By the Western calendar he dies on 15 January 1128 in some accounts.|姪兒即位為李神宗。換算西曆，也有記為 1128 年 1 月 15 日。|Lý_Thần_Tông Lý_Nhân_Tông
+1128|NGH|The Khmer invade Vietnam|高棉進攻大越|Suryavarman II sends twenty thousand men across the mountains, and China grants him high honours.|蘇利耶跋摩二世派兩萬人越過山區。同年宋朝授予他高位。|Suryavarman_II
+1129|HAN|The emperor honours his parents|李神宗尊生父母|He gives his real father and mother imperial titles, which later historians criticise.|他追尊親生父母，遭後世史家批評。|Lý_Thần_Tông
+1130|HAN|Daughters of officials|李神宗選妃令|No daughter of an official may marry until the emperor has made his choice.|官員之女須待皇帝選妃後才可婚嫁。|Lý_Thần_Tông
+1132|NGH|Khmer and Cham attack together|高棉占婆聯軍入侵|They seize Nghệ An for a short time and plunder Thanh Hóa.|聯軍一度占領乂安，並劫掠清化。|Đại_Việt Suryavarman_II
+1134|HAN|Temples for foreign gods|李朝祀天神|The Lý build shrines and statues for Indra and Brahma.|李朝建寺塑像，供奉帝釋與梵天。|Đại_Việt
+1135|NGH|The Khmer driven out|擊退高棉軍|Đỗ Anh Vũ leads the Vietnamese counter-attack.|杜英武率軍反攻。|Đại_Việt
+1136|HAN|The sick emperor and the monk|高僧治癒皇帝|The monk Minh Không is said to have cured Lý Thần Tông of a strange disease.|相傳明空禪師治好李神宗的怪病。|Lý_Thần_Tông
+1137|NGH|Last Khmer attempt on Vietnam|高棉最後一次攻越|It fails like the others.|與前幾次一樣無功而返。|Suryavarman_II
+1138|HAN|Lý Thần Tông dies|李神宗駕崩|He is 22. A child of two becomes emperor Lý Anh Tông.|年僅二十二歲，由兩歲幼子李英宗繼位。|Lý_Thần_Tông
+1140|TGN|Rebel priest Thân Lợi|申利起事|Claiming to be a son of Lý Nhân Tông, he gathers an army in the north.|他自稱李仁宗之子，在北方聚眾起兵。|Lý_Anh_Tông
+1142|HAN|Temple of the Trưng sisters|立二徵夫人祠|Lý Anh Tông honours the women who rose against China eleven centuries before.|李英宗立祠紀念一千一百年前反抗漢朝的徵氏姊妹。|Lý_Anh_Tông
+1144|PGN|Thatbyinnyu Temple|他冰瑜寺落成|King Alaungsithu dedicates the tallest temple in Pagan.|阿隆悉都王為蒲甘最高的寺院祝聖。|Alaungsithu
+1145..1149|QNH|The Khmer hold Vijaya|高棉占領毗闍耶|Suryavarman II invades Champa and removes its king.|蘇利耶跋摩二世攻入占婆，廢黜國王。|Khmer_Empire Suryavarman_II
+1147|PHR2|A prince of Panduranga|賓童龍王子即位|Jaya Harivarman I is crowned in the south and leads the fight against the Khmer.|闍耶訶黎跋摩一世在南方即位，領導抗高棉。|Khmer–Cham_wars
+1148|PHR2|Battle of Rajapura|羅闍補羅之戰|The Cham beat a Khmer army.|占婆擊敗高棉軍。|Khmer–Cham_wars
+1149|QNH|Champa free again|占婆收復毗闍耶|Jaya Harivarman marches north and drives out the Khmer.|闍耶訶黎跋摩北上，逐走高棉人。|Khmer–Cham_wars
+1150|ANG|Death of Suryavarman II|蘇利耶跋摩二世去世|He dies about this year, with Angkor Wat almost finished.|他約在此年去世，吳哥窟已近完工。|Suryavarman_II
+1151|QNH|Cham rebels|占婆內亂|The province of Amaravati rises against its king, and civil war goes on until 1161.|阿摩羅波底省反抗國王，內戰延續到 1161 年。|Panduranga_(Champa) Champa
+1112..1167|PGN|Reign of Alaungsithu|阿隆悉都在位|The king travels the length of Burma, repairs dams and standardises weights.|國王巡遊全緬，修築水利並統一度量衡。|Alaungsithu
+1152|QNH|Vietnam meddles in Champa|大越介入占婆王位|Lý Anh Tông sends five thousand men to back a claimant, who loses.|李英宗派五千人支持爭位者，結果失敗。|Lý_Anh_Tông
+1154|HAN|A Cham princess|占婆獻公主|Jaya Harivarman sends his daughter to the Vietnamese emperor to make peace.|占婆王把女兒嫁給李英宗以修好。|Lý_Anh_Tông
+1155|QNH|A shipload of incense|占婆香料入宋|A Cham envoy brings China some 55,000 catties of scented wood and spices.|占婆使者向中國運去約五萬五千斤香料。|Champa
+1156|HAN|A shrine for Confucius alone|昇龍專祀孔子|Lý Anh Tông builds a temple for him apart from the other sages.|李英宗另建廟宇專門祭祀孔子。|Lý_Anh_Tông
+1157|DAD|New building at Mỹ Sơn|美山聖地新建寺塔|King Jaya Harivarman adds a temple at Champa's holy place.|占婆王在美山聖地增建寺塔。|Champa
+1158|HAN|Đỗ Anh Vũ dies|杜英武去世|The queen mother's favourite had controlled the court for twenty years. Tô Hiến Thành takes over.|太后寵臣把持朝政二十年後去世，由蘇憲誠接手輔政。|Lý_Anh_Tông Lý_dynasty
+1159|NGH|War on the western border|平定西境|Tô Hiến Thành defeats rebels among the hill peoples and the Ai Lao.|蘇憲誠平定牛吼與哀牢。|Lý_Anh_Tông
+1160|ANG|Khmer king dies|高棉王去世|Dharanindravarman II, father of the great Jayavarman VII, dies about this year.|闍耶跋摩七世之父約在此年去世。|Timeline_of_Cambodian_history
+1161|QNH|Champa reunited|占婆重歸統一|Jaya Harivarman wins the eleven-year civil war.|闍耶訶黎跋摩贏得十一年內戰。|Champa
+1163|SPB|Early Tai towns on the Chao Phraya|素攀地區政權|Later chronicles say King Uthong took Suphanburi about this time.|後世編年史說，烏通王約在此時取得素攀。|Ayutthaya_Kingdom
+1164|NST|Quarrel with Ceylon|蒲甘與錫蘭交惡|Pagan and Ceylon fall out over trade across the Malay Peninsula.|雙方為馬來半島的通商路線起衝突。|Tambralinga
+1167|QNH|Champa's warrior king|占婆闍耶因陀羅跋摩四世即位|Jaya Indravarman IV will sack Angkor ten years later.|他將在十年後洗劫吳哥。|History_of_Champa
+1168|HAN|A Jin envoy in Hanoi|金朝遣使大越|The rulers of north China make contact with the Lý.|統治華北的金朝與李朝建立聯繫。|Lý_dynasty
+1169|SAG|Forest monks of Sagaing|實皆林僧派|A Buddhist sect is founded there about this year.|約在此年，當地出現一支佛教派別。|Sagaing_Kingdom
+1170|ANG|Champa attacks Angkor|占婆攻高棉|The first overland campaign ends without a winner.|占婆首度自陸路進攻，未分勝負。|Khmer–Cham_wars
+1171|QNH|Crossbows from China|占婆自宋學得弩|A Chinese official teaches the Cham to shoot from horseback.|一名宋朝官員教占婆人騎射用弩。|Khmer–Cham_wars Champa
+1173|HAN|Lý Cao Tông born|李高宗出生|The younger prince will replace his disgraced brother as heir.|他日後取代獲罪的兄長成為太子。|Lý_Cao_Tông
+1174|HAN|King of Annam|宋朝冊封安南國王|The Song treat Đại Việt as a kingdom for the first time. The crown prince falls in disgrace.|宋朝首度承認大越為「國」。同年太子因醜聞被廢。|Lý_Anh_Tông Lý_dynasty
+1175|HAN|Lý Anh Tông dies|李英宗駕崩|The regent Tô Hiến Thành refuses bribes to change the heir.|輔政的蘇憲誠拒收賄賂，不肯更換繼承人。|Lý_dynasty Lý_Anh_Tông
+1176|HAN|A Chinese view of Vietnam|范成大筆下的安南|The Song official Fan Chengda describes the country's markets and people.|宋朝官員范成大記錄當地的市集與民情。|Đại_Việt
+1177|ANG|Champa sacks Angkor|占婆洗劫吳哥|A Cham fleet comes up the river and across the great lake, and the Khmer king is killed.|占婆水軍溯河越過洞里薩湖，殺死高棉國王。|History_of_Champa Jayavarman_VII
+1178|ANG|Angkor under Cham occupation|占婆占領吳哥|A Khmer prince, the future Jayavarman VII, gathers the resistance.|高棉王子集結抵抗力量，他就是日後的闍耶跋摩七世。|Khmer_Empire
+1179|HAN|Tô Hiến Thành dies|蘇憲誠去世|The upright regent is remembered as the Lý dynasty's best minister.|這位正直的輔政大臣，後世譽為李朝第一賢臣。|Lý_dynasty
+1180|PGN|Ceylon raids Burma|錫蘭攻緬甸|King Parakramabahu sends ships over a trade dispute, according to Pali chronicles.|據巴利文史書，錫蘭王因通商糾紛出兵。|Narapatisithu
+1181|ANG|Jayavarman VII|闍耶跋摩七世即位|He drives out the Cham and becomes the greatest builder of Angkor.|他逐走占婆人，成為吳哥興建工程最多的國王。|Khmer–Cham_wars Jayavarman_VII
+1182|ANG|A Cham prince at Angkor|占婆王子投奔吳哥|Vidyanandana joins the Khmer and will lead their army against his own country.|他投靠高棉，日後率軍攻打自己的祖國。|Khmer–Cham_wars
+1183|NST|Bronze Buddha of Chaiya|猜耶銅佛|Its dated base names a ruler of the northern Malay Peninsula.|佛像底座刻有年代，並記下馬來半島北部君主之名。|Tambralinga
+1184..1190|ANG|Hospitals of Jayavarman VII|闍耶跋摩七世大興土木|The king has roads, rest houses and 102 hospitals built across his realm.|國王在全國興建道路、驛站與一百零二所醫院。|Jayavarman_VII
+1186|ANG|Ta Prohm|塔普倫寺|Jayavarman VII dedicates the temple to his mother.|闍耶跋摩七世建寺獻給母親。|Jayavarman_VII
+1188|HAN|Regent Đỗ An Di dies|杜安頤去世|Ngô Lý Tín takes over, and the Lý court goes downhill.|吳履信接任輔政，李朝逐漸衰敗。|Lý_dynasty
+1189-03|HAN|An emperor on tour|李高宗巡遊|He builds temples wherever a spirit is said to live, at great cost.|傳說有神靈之處便建寺院，耗費巨大。|Lý_Cao_Tông
+1190|QNH|Khmer army marches on Champa|高棉反攻占婆|The Cham king is captured and taken to Angkor.|占婆王被俘往吳哥。|History_of_Champa
+1190..1203|QNH|War for Champa|高棉與占婆之戰|Jayavarman VII fights for over ten years to rule the Cham.|闍耶跋摩七世為控制占婆征戰十餘年。|Khmer–Cham_wars
+1191|ANG|Preah Khan|普拉坎寺|The king dedicates the temple to his father.|國王建寺獻給父親。|Preah_Khan
+1192|QNH|Vidyanandana turns on the Khmer|毗多難陀反高棉|The Cham prince unites his country and breaks with Angkor.|占婆王子統一國土，脫離吳哥。|Panduranga_(Champa)
+1194|HAN|Lý Huệ Tông born|李惠宗出生|He will be the last man of his line to rule Vietnam.|他是李朝最後一位男性皇帝。|Lý_Huệ_Tông
+1195|PGU|The Khmer empire at its widest|高棉帝國版圖極盛|Chinese sources say it now includes Pegu in Lower Burma.|中國史料稱其領土遠及下緬甸的勃固。|Khmer_Empire
+1196|NST|Two Tai courts make peace|單馬令與阿瑜陀耶議和|A border dispute ends in marriage ties, according to the chronicles.|編年史說邊界爭端以聯姻收場。|Ayutthaya_Kingdom
+1198|THA|Rebels claim the Đinh name|自稱丁朝後裔起事|Two revolts break out in the south of Đại Việt.|大越南部爆發兩起叛亂。|Lý_Cao_Tông
+1200|HAN|The dowager empress dies|昭靈太后去世|She had tried to put her own son back on the throne.|她曾企圖扶立被廢的親生兒子。|Lý_Cao_Tông
+1203|QNH|Champa a Khmer province|占婆成為高棉行省|Vidyanandana is defeated and flees to Vietnam.|毗多難陀戰敗，逃往大越。|Khmer–Cham_wars
+1203..1220|QNH|Khmer rule in Champa|高棉統治占婆|A governor loyal to Angkor holds the country.|由效忠吳哥的總督治理。|Khmer–Cham_wars
+1204|TVY|Founding of Tavoy|土瓦建城傳說|A later legend says King Narapatisithu of Pagan founded the port.|後世傳說蒲甘王那羅波帝悉都建立此港。|Burmese–Siamese_War_(1759–1760)
+1205|AYU|Early Ayodhya|阿瑜陀耶前身|Chronicles tell of a King Uthong who moved his capital because of an epidemic.|編年史記載烏通王因瘟疫而遷都。|Ayutthaya_Kingdom
+1207|HAP|Đoàn Thượng's revolt|段尚起事|Lords in the lower delta stop obeying the Lý.|三角洲下游豪強不再服從李朝。|Lý_dynasty
+1208|HAN|Famine|大越大饑荒|Many die while the court goes on spending.|朝廷依然奢侈，民間餓死者眾。|Lý_Cao_Tông
+1209|HAN|Mutiny in the capital|昇龍兵變|The emperor kills a loyal general, whose officers storm the palace. The Trần family brings him back.|皇帝殺害忠臣，部將攻入皇宮，靠陳氏家族才得以返京。|Lý_dynasty
+1210|HAN|Lý Cao Tông dies|李高宗駕崩|His son Lý Huệ Tông has married a girl of the Trần clan.|繼位的李惠宗已娶陳氏之女。|Lý_Cao_Tông
+1211-08-18|PGN|Narapatisithu dies|那羅波帝悉都去世|Under him Pagan ruled the whole Irrawaddy valley and more.|他在位時蒲甘國勢鼎盛。|Narapatisithu
+1211..1235|PGN|Reign of Htilominlo|悌羅明羅在位|He builds the last of Pagan's great temples.|他興建蒲甘最後一批大型寺院。|Htilominlo
+1213|HAR|Inscriptions of Lamphun|南奔碑銘|King Sabbadhisiddhi of Hariphunchai gives land to Buddhist monasteries.|哈里奔猜王薩婆悉提捐地給佛寺。|Hariphunchai
+1214|HAN|Trần Tự Khánh takes the capital|陳嗣慶攻占京城|The Trần clan sets up an emperor of its own for a while.|陳氏一度另立皇帝。|Lý_dynasty
+1215|SHN|Shan state of Mogaung|撣邦孟拱建立|Tai chronicles date the first of the large Shan states to this year.|泰人編年史說，第一個大型撣邦建於此年。|Shan_States
+1217|HAN|The emperor goes mad|李惠宗精神失常|The Trần brothers govern in his name.|陳氏兄弟代掌朝政。|Lý_dynasty
+1218|HAN|A future royal couple|陳太宗與李昭皇出生|The boy and girl who will hand the throne from the Lý to the Trần are both born in this year.|日後完成李陳易代的男女主角同在此年出生。|Trần_Thái_Tông Lý_Chiêu_Hoàng
+1219-05-28|HAR|A king becomes a monk for a time|哈里奔猜王短期出家|A Mon stone at Lamphun gives the exact day and mentions an earthquake.|南奔的孟文碑記下確切日期，並提到地震。|Hariphunchai
+1220|QNH|The Khmer leave Champa|高棉撤出占婆|The Cham king takes back his land without a fight.|占婆王和平收回國土。|Khmer–Cham_wars
+1223|SHN|Shan state of Mongnai|撣邦孟乃建立|In Vietnam Trần Tự Khánh dies, and his family keeps its power.|同年大越權臣陳嗣慶去世，陳氏仍掌權。|Shan_States Lý_dynasty
+1224|HAN|Vietnam's only empress regnant|李昭皇即位|Lý Huệ Tông leaves the throne to his six-year-old daughter and enters a monastery.|李惠宗傳位六歲女兒，自己出家。|Lý_dynasty Đại_Việt
+1225|HAN|Trần dynasty|陳朝建立|Married to Trần Cảnh, the girl empress hands him the throne.|女皇嫁給陳煚後禪位給他。|Lý_dynasty Đại_Việt
+1226|QNH|Champa crowns a king|占婆王加冕|Jaya Paramesvaravarman II restores Vijaya. In Vietnam the retired Lý emperor is forced to die.|闍耶波羅密首羅跋摩二世重建毗闍耶。同年大越的李惠宗被迫自盡。|History_of_Champa Lý_Huệ_Tông
+1229|HAN|The Trần put down their rivals|陳守度平定群雄|The last strong warlord dies of illness.|最後的強大豪強阮嫩病逝。|Trần_dynasty Lý_dynasty
+1230|NST|Chandrabhanu of Tambralinga|單馬令王旃陀羅婆奴|A Sanskrit inscription names the ambitious king of Nakhon Si Thammarat.|梵文碑記錄了洛坤這位雄心勃勃的國王。|Tambralinga
+1232|HAN|Massacre of the Lý|李氏遭滅族|Trần Thủ Độ is said to have trapped the old royal family at a memorial service.|相傳陳守度趁李氏祭祖時將其一網打盡。|Lý_Chiêu_Hoàng Lý_dynasty
+1234|HAN|Doctoral examination|陳朝科舉|Nguyễn Quan Quang comes first in his year.|阮觀光名列榜首。|Trần_dynasty
+1235-07-19|PGN|Htilominlo dies|悌羅明羅去世|His son Kyaswa is a scholar who finds the treasury empty.|兒子迦娑婆好學，卻面對空虛的國庫。|Htilominlo
+1235..1249|PGN|Reign of Kyaswa|迦娑婆在位|Too much tax-free land belongs to the monasteries, and Pagan runs short of money.|寺院擁有過多免稅土地，蒲甘財政吃緊。|Kyaswa_of_Pagan
+1237|HAN|A wife taken from a brother|陳太宗被迫換后|Regent Trần Thủ Độ makes the emperor marry his brother's pregnant wife, and the brother rebels.|陳守度逼皇帝改娶懷孕的嫂嫂，兄長因而起兵。|Trần_dynasty Trần_Thái_Tông
+1238|SUK|Sukhothai independent|素可泰獨立|Si Inthrathit throws off the Khmer. Thais look back on it as their first kingdom.|室利因陀羅提脫離高棉，泰國人視為第一個王國。|List_of_monarchs_of_Thailand Sukhothai_Kingdom
+1239|HAN|Examinations every seven years|七年一科|The Trần make them a regular way to find officials.|陳朝把科舉定為常制。|Trần_dynasty
+1240|HAN|Trần Thánh Tông born|陳聖宗出生|He will face the Mongols as emperor and as retired emperor.|他日後先後以皇帝與太上皇身分抗擊蒙古。|Trần_Thánh_Tông
+1242|PHR2|Po Klong Garai|婆克朗加萊塔|The date is linked with the Cham towers that still stand at Phan Rang.|藩朗現存的占婆塔群與這個年代有關。|Champa
+1243|ANG|Indravarman II dies|因陀羅跋摩二世去世|His successor Jayavarman VIII turns Angkor back to Hinduism.|繼任的闍耶跋摩八世恢復信奉印度教。|Timeline_of_Cambodian_history
+1244|HAN|Dikes along the Red River|紅河築堤|Trần Thái Tông orders a new system against the yearly floods.|陳太宗下令興建堤防系統以防水患。|Trần_dynasty
+1247|NST|Tambralinga invades Ceylon|單馬令遠征錫蘭|King Chandrabhanu lands with an army and holds Jaffna for a time.|旃陀羅婆奴率軍登陸，一度占據賈夫納。|Tambralinga
+1248|HAN|Fighting bad omens|陳朝鎮風水|Trần Thủ Độ has places dug up that might produce a rival king.|陳守度派人破壞可能出現新王的風水寶地。|Trần_dynasty
+1249|PGN|Kyaswa's edicts on crime|迦娑婆頒布刑律|Copies are set up in every large village.|各大村落都立碑公布。|Kyaswa_of_Pagan
+1250|PGN|The burden of piety|捐獻拖垮蒲甘|Two centuries of gifts have given much of the land to temples.|兩百年的捐獻讓大片土地落入寺院手中。|Pagan_Kingdom
+1251|PGN|King Uzana|烏娑那即位|Kyaswa dies about this time, and his son prefers hunting to government.|迦娑婆約在此時去世，兒子熱中狩獵而疏於政務。|Kyaswa_of_Pagan Narathihapate
+1252..1253|TNG|The Mongols take Dali|蒙古滅大理|Kublai's conquest of Yunnan brings the Mongols to the borders of Burma and Vietnam.|忽必烈征服雲南，蒙古勢力直抵緬甸與越南邊境。|First_Mongol_invasion_of_Burma Narathihapate
+1253|HAN|National college|國學院成立|It teaches the Four Books and Five Classics.|教授四書五經。|Trần_dynasty
+1254..1257|TNG|Uriyangkhadai in Yunnan|兀良合台經略雲南|The Mongol general subdues the hill peoples north of Đại Việt.|蒙古大將平定大越以北的山地部族。|Mongol_invasions_of_Vietnam
+1256-05|PGN|Uzana killed while hunting|烏娑那狩獵身亡|Ministers pass over the elder son and crown Narathihapate.|大臣越過長子，擁立那羅梯訶波帝。|Narathihapate Pagan_Kingdom
+1257|HAN|First Mongol invasion of Vietnam|蒙古首次攻越|Uriyangkhadai marches down the Red River as winter begins.|兀良合台在入冬時沿紅河南下。|Trần_dynasty Mongol_invasions_of_Vietnam
+1258|HAN|The Mongols leave Hanoi|蒙古退兵|They find the capital empty, run out of food and are beaten on the way back. The throne passes to Trần Thánh Tông.|蒙古軍占領空城、缺糧撤退時遭反擊。同年陳太宗傳位陳聖宗。|Trần_Thái_Tông Mongol_invasions_of_Vietnam
+1258..1278|HAN|Reign of Trần Thánh Tông|陳聖宗在位|Vietnam buys twenty years of uneasy peace with tribute.|大越以朝貢換得二十年的緊張和平。|Trần_Thánh_Tông
+1259|TNG|Mongol troops go north|蒙古軍轉攻南宋|Uriyangkhadai's men leave to fight the Song, and Möngke Khan dies in August.|兀良合台轉往攻宋，蒙哥汗八月去世。|Mongol_invasions_of_Vietnam
+1260|KYA|Refugees in Myinsaing|明昌三兄弟之父|A Shan chief's brother settles there. His three sons will bring down Pagan.|撣族首領之弟到此定居，三個兒子日後取代蒲甘。|Thihathu
+1261|HAN|Imperial physicians|陳朝太醫院|The emperor sets up an institute of medicine and tests clerks in writing and arithmetic.|朝廷設立太醫院，並以書算考選吏員。|Trần_dynasty Trần_Thánh_Tông
+1262|CRI|Chiang Rai founded|清萊建城|King Mangrai moves down from the Mekong and gives the city his name.|孟萊王自湄公河畔南遷，以己名命名新城。|Lan_Na Mangrai
+1265|HAN|Medicine for the poor|太醫院施藥|The court hands out red pills against many diseases.|朝廷發放紅玉霜丸給貧民治病。|Trần_dynasty
+1266|QNH|Indravarman V of Champa|占婆因陀羅跋摩五世加冕|He will hold out against Kublai Khan.|他日後抗拒忽必烈。|History_of_Champa
+1267|HAN|Kublai's six demands|忽必烈提出六事|He wants the emperor in person, hostages, a census, soldiers, taxes and a Mongol overseer.|要求君主親朝、遣質子、編戶籍、出兵役、納稅賦，並設達魯花赤。|Mongol_invasions_of_Vietnam
+1268|HAN|A new Mongol overseer|元朝派駐達魯花赤|He watches the Vietnamese court for Kublai.|他代表忽必烈監督大越朝廷。|Trần_Thánh_Tông
+1269|HAN|Two dead merchants|回鶻商人之辯|Kublai asks for two Muslim traders to question about the west. The Vietnamese answer that both have died.|忽必烈索要兩名穆斯林商人，大越回覆兩人都已去世。|Trần_Thánh_Tông
+1270|SUK|Si Inthrathit dies|室利因陀羅提去世|Ban Mueang rules Sukhothai after his father.|兒子班孟繼任素可泰國王。|Sukhothai_Kingdom
+1271|PGN|Kublai demands tribute from Pagan|元朝要求蒲甘朝貢|King Narathihapate will not see the envoys.|那羅梯訶波帝王拒見使者。|Narathihapate First_Mongol_invasion_of_Burma
+1272|HAN|First history of Vietnam|《大越史記》完成|Lê Văn Hưu finishes the chronicle in thirty volumes. Pagan takes back rebellious border lands.|黎文休完成三十卷史書。同年蒲甘收復反叛的邊地。|Lê_Văn_Hưu First_Mongol_invasion_of_Burma
+1273|PGN|Kublai's envoys vanish|元使失蹤|Their death in Burma gives the Mongols a reason for war.|使者在緬甸遇害，成為元朝用兵的理由。|First_Mongol_invasion_of_Burma
+1274|HAN|Tutors for the crown prince|大越太子受教|Lê Phụ Trần, a hero of the first Mongol war, teaches the future Trần Nhân Tông.|抗蒙名將黎輔陳教導日後的陳仁宗。|Trần_Nhân_Tông
+1275|TNG|Kublai secures the Burma road|元朝經略緬北|Yunnan is told to control the border and shut Pagan's trade routes.|雲南奉命控制邊境，切斷蒲甘通路。|First_Mongol_invasion_of_Burma
+1276|HAN|The Mongols turn south|元朝目光南移|With the Song court captured, Kublai presses Champa and Đại Việt.|南宋朝廷投降後，忽必烈轉向占婆與大越施壓。|Mongol_invasions_of_Vietnam
+1277-04|BHA|Battle of Ngasaunggyan|牙嵩延之戰|Mongol archers scatter Pagan's war elephants, a scene Marco Polo describes.|元軍弓箭擊潰蒲甘象兵，馬可波羅曾記述此戰。|First_Mongol_invasion_of_Burma Battle_of_Ngasaunggyan
+1278-11-08|HAN|Trần Nhân Tông takes the throne|陳仁宗即位|He will lead Vietnam through two Mongol wars and end his life as a monk.|他率領國人兩度擊退元軍，晚年出家。|Trần_Nhân_Tông
+1279|SUK|Ramkhamhaeng|蘭甘亨在位|Sukhothai's best-known king begins his reign about this year.|素可泰最著名的國王約在此年即位。|Ram_Khamhaeng
+1280|NST|The Thai move down the peninsula|泰人進入馬來半島北部|Sukhothai's influence reaches Nakhon Si Thammarat.|素可泰的影響力及於洛坤。|Timeline_of_Thai_history
+1281|MRK2|Kublai's new demands|忽必烈再度要求朝貢|He orders Pagan, the Khmer, Đại Việt and Champa to submit.|他命令蒲甘、高棉、大越與占婆臣服。|First_Mongol_invasion_of_Burma
+1282|QNH|Mongol envoys seized by Champa|占婆扣押元使|Kublai sends a fleet. In Vietnam the court meets at Bình Than to plan its defence.|忽必烈派艦隊問罪。同年大越在平灘集會商議防禦。|Ayutthaya_Kingdom Trần_Nhân_Tông
+1283|QNH|The Mongols land in Champa|元軍攻占婆|They take the port and capital, but the king fights on from the mountains.|元軍攻下港口與都城，國王退入山中續戰。|Mongol_invasions_of_Vietnam
+1284|HAN|The old men's council|延洪會議|Village elders called to the palace shout for war. In Burma the Mongols take and leave Tagaung.|陳朝召集各地父老，眾人齊聲主戰。同年元軍攻占緬北太公後撤離。|Trần_dynasty First_Mongol_invasion_of_Burma
+1285|HAN|Second Mongol invasion|元軍第二次攻越|Hanoi falls, but Trần Hưng Đạo destroys the exhausted army by June.|昇龍失守，但陳興道在六月前擊潰疲憊的元軍。|Trần_Thánh_Tông Mongol_invasions_of_Vietnam
+1286|CNX|Wiang Kum Kam|孟萊王建古甘城|The first capital near Chiang Mai is founded in 1286 or 1287.|清邁附近的第一座都城建於 1286 或 1287 年。|Lan_Na
+1287|PGN|End of the Pagan empire|蒲甘王朝瓦解|The king is murdered by his son in July. Wareru sets up a Mon kingdom at Martaban.|國王七月遭兒子殺害。伐麗流在馬達班建立孟族王國。|First_Mongol_invasion_of_Burma Hanthawaddy_Kingdom
+1288|HAP|Third Mongol invasion beaten|白藤江大捷|Trần Hưng Đạo repeats the trick of the stakes on the Bạch Đằng River.|陳興道在白藤江重施木樁戰術，殲滅元軍水師。|Trần_dynasty Battle_of_Bạch_Đằng_(1288)
+1289-05|PGN|A powerless king|覺蘇瓦即位|Kyawswa is king of Pagan in name while three brothers hold the rice lands.|覺蘇瓦名義上為蒲甘王，實權在控制糧倉的三兄弟手中。|First_Mongol_invasion_of_Burma
+1290|HAN|Trần Thánh Tông dies|陳聖宗去世|The retired emperor had held the country together through two invasions.|這位太上皇曾帶領國家度過兩次入侵。|Trần_Thánh_Tông
+1291|HAN|A Mongol envoy calls|元使張立道訪越|He asks Trần Nhân Tông to come to China in person. The emperor declines.|他勸陳仁宗親自入朝，遭到婉拒。|Mongol_invasions_of_Vietnam
+1292|HAR|Mangrai takes Lamphun|孟萊滅哈里奔猜|The old Mon kingdom becomes part of Lan Na. Ramkhamhaeng's stone is dated to this year.|古老的孟族王國併入蘭納。蘭甘亨石碑也署此年。|Hariphunchai Ram_Khamhaeng
+1293|HAN|Trần Anh Tông becomes emperor|陳英宗即位|His father Nhân Tông retires and later founds the Trúc Lâm school of Zen.|父親陳仁宗退位，日後創立竹林禪派。|Trần_Nhân_Tông
+1293..1314|HAN|Reign of Trần Anh Tông|陳英宗在位|Vietnam enjoys peace with the Yuan and grows at Champa's expense.|大越與元朝和平共處，並向占婆擴張。|Trần_Anh_Tông
+1294|HAN|Trần Quang Khải dies|陳光啟去世|He had won battles against the Mongols and wrote a famous short poem about it.|他曾擊敗元軍，並以短詩傳世。|Trần_dynasty
+1295|PGN|Lower Burma slips away|三兄弟南征|The lords of Myinsaing march south but cannot bring the Mon back under Pagan.|明昌三兄弟南征，仍無法讓孟族重歸蒲甘。|Pagan_Kingdom
+1296|CNX|Founding of Chiang Mai|清邁建城|Mangrai makes it the capital of Lan Na. In August the Chinese envoy Zhou Daguan reaches Angkor.|孟萊王定都於此。同年八月元朝使者周達觀抵達吳哥。|Lan_Na Zhou_Daguan
+1297-12-17|KYA|Myinsaing kingdom|明昌王國成立|Three brothers overthrow the king of Pagan, who had asked the Mongols for help.|蒲甘王向元朝求援，遭三兄弟推翻。|Pagan_Kingdom
+1298|SUK|Ramkhamhaeng dies|蘭甘亨去世|Vassals break away from Sukhothai at once.|各屬國隨即脫離素可泰。|Ram_Khamhaeng
+1299-05-10|KYA|The last Pagan king executed|覺蘇瓦遭處決|His family appeals to the Mongols for revenge.|家族向元朝求援報仇。|Myinsaing_Kingdom
+1300|HAN|Trần Hưng Đạo dies|陳興道去世|The victor over the Mongols is still worshipped as a national saint. In Burma a new Mongol invasion begins.|擊退元軍的名將至今被奉為聖人。同年元軍再度入緬。|Trần_dynasty Pinya_Kingdom
+1301|KYA|Siege of Myinsaing|明昌圍城戰|The Mongols attack for months and leave after taking a bribe.|元軍圍攻數月，收受賄賂後撤兵。|Thihathu Pagan_Kingdom
+1303-04-04|TGO2|The Mongols quit Burma|元軍撤出緬甸|They give up their province at Tagaung and go back to Yunnan.|元朝廢除緬中行省，撤回雲南。|First_Mongol_invasion_of_Burma
+1304|HAN|Mạc Đĩnh Chi comes first|莫挺之中狀元|The ugly but brilliant scholar is the ancestor of the later Mạc emperors.|這位貌醜而才高的狀元，是日後莫朝皇帝的祖先。|Trần_dynasty
+1305|QNH|A princess for two provinces|以公主換兩州|King Jaya Simhavarman of Champa asks for Princess Huyền Trân.|占婆王制旻求娶玄珍公主。|Mongol_invasions_of_Vietnam
+1306|HUE|Vietnam gains Ô and Lý|大越取得烏里二州|The bride price is the land around today's Huế.|聘禮是今日順化一帶的土地。|Trần_dynasty
+1307|MTB|Wareru murdered|伐麗流遇刺|The founder of the Mon kingdom is killed in January. In Champa King Chế Mân dies within a year of his wedding.|孟族王國創建者一月遇害。同年占婆王制旻新婚一年即去世。|Timeline_of_Burmese_history History_of_Champa
+1308|YTU|The monk-emperor dies|陳仁宗圓寂|Trần Nhân Tông dies at his hermitage on Mount Yên Tử.|陳仁宗在安子山修行處圓寂。|Trần_Nhân_Tông
+1309-10-20|PNY|Thihathu calls himself king|梯訶都稱王|The youngest of the three brothers wants the crown of Pagan for himself.|三兄弟中的老么自立為王。|Pinya_Kingdom
+1310|KYA|The eldest brother dies|明昌長兄去世|Thihathu is left with one rival fewer.|梯訶都又少了一名對手。|Pinya_Kingdom
+1311|CNX|King Mangrai dies|孟萊王去世|The founder of Lan Na is said to have been struck by lightning in the market. Others give 1317.|相傳蘭納開國君主在市集遭雷擊身亡，也有 1317 年之說。|Mangrai
+1312|QNH|Champa's king captured|占婆王被俘|Trần Anh Tông takes King Chế Chí back to Vietnam as a prisoner.|陳英宗俘虜占婆王制至北返。|History_of_Champa Trần_Minh_Tông
+1313-02-07|PNY|Pinya kingdom|邦牙王國|Thihathu is crowned at a new capital near the rice fields of Kyaukse.|梯訶都在皎克西糧倉附近的新都加冕。|Pinya_Kingdom
+1314|HAN|Envoy to the Yuan|阮忠彥使元|The poet Nguyễn Trung Ngạn writes about his journey. Trần Minh Tông becomes emperor.|詩人阮忠彥以詩記行。同年陳明宗即位。|Trần_dynasty Trần_Minh_Tông
+1315-05-15|SAG|Sagaing breaks away|實皆自立|Prince Saw Yun sets up his own court across the river from his father.|王子修雲與父親隔江對峙，自立朝廷。|Sagaing_Kingdom List_of_Burmese_monarchs
+1316-03-26|SAG|Brick walls of Sagaing|實皆築磚城|Saw Yun finishes them without his father's leave.|修雲未經父王同意便築成。|Thihathu Sagaing_Kingdom
+1317|TGO|Toungoo revolts|東吁反叛|The small town in the south begins to go its own way.|南方小城東吁開始走自己的路。|Pinya_Kingdom Thihathu
+1318|QNH|Vietnam attacks Champa again|大越再攻占婆|General Phạm Ngũ Lão wins his last campaign.|范五老贏得最後一戰。|Trần_Minh_Tông
+1319|MTB|Martaban leaves Sukhothai|馬達班脫離素可泰|The Mon stop paying tribute to the Thai king.|孟族不再向素可泰進貢。|Sukhothai_Kingdom
+1320|HAN|Phạm Ngũ Lão dies|范五老去世|The basket weaver who became a general had fought the Mongols. The retired emperor Anh Tông dies too.|這位編籃出身的抗元名將去世，太上皇陳英宗也在同年駕崩。|Trần_Anh_Tông Trần_Minh_Tông
+1321|TAK|Lan Na takes Tak|蘭納奪取達府|Sukhothai loses one of its oldest towns.|素可泰失去古老的城鎮。|Sukhothai_Kingdom
+1322|CNX|Brothers fight over Lan Na|蘭納王位之爭|King Saenphu gets his throne back in 1322 or 1324.|盛普王於 1322 或 1324 年復位。|Lan_Na
+1323|SUK|New king of Sukhothai|素可泰換王|Loe Thai is followed by his cousin Ngua Nam Thum.|樂泰由堂兄弟繼位。|Sukhothai_Kingdom
+1324|AYU|Great Buddha of Wat Phanan Choeng|帕南春寺大佛|The seated image is older than the city of Ayutthaya itself.|這尊坐佛比阿育陀耶建城還早。|Phra_Nakhon_Si_Ayutthaya_(city)
+1325|CSN|Chiang Saen founded|清盛建城|King Saenphu builds it on the Mekong in 1325 or 1328. In Burma Thihathu of Pinya dies.|盛普王於 1325 或 1328 年在湄公河畔建城。同年邦牙王梯訶都去世。|Lan_Na Thihathu
+1326|QNH|Champa breaks free|占婆擺脫大越|Chế A Nan beats the Vietnamese and ends his country's vassalage.|制阿難擊敗越軍，不再稱臣。|History_of_Champa Trần_Minh_Tông
+1327-02-05|SAG|Saw Yun dies|修雲去世|His half-brother takes over Sagaing.|由同父異母的弟弟繼承實皆王位。|List_of_Burmese_monarchs
+1328|HAN|An innocent minister starved|陳國瑱冤死|The emperor's father-in-law is falsely accused and dies in prison.|國丈遭誣告，斷食死於獄中。|Trần_Minh_Tông
+1329|HAN|Trần Hiến Tông|陳憲宗即位|The boy emperor reigns while his father rules.|少年皇帝在位，實權由太上皇掌握。|Trần_Hiến_Tông
+1329..1341|HAN|Father rules through son|陳明宗以太上皇掌政|The Trần custom of retired emperors keeps power with Minh Tông.|陳朝的太上皇制度讓陳明宗繼續掌權。|Trần_Minh_Tông Trần_Hiến_Tông
+1330|MTB|Murder in Martaban|馬達班宮廷謀殺|A king is killed, and the Mon state breaks its last tie with Sukhothai.|國王遇害，孟族王國徹底脫離素可泰。|Hanthawaddy_Kingdom Binnya_U
+1333..1334|MRK|Arakan raids Burma|若開襲擊緬甸|The raiders carry off the governor of Thayet and his family, one of them the future king Swa Saw Ke.|若開人擄走德耶總督全家，其中包括日後的阿瓦王明吉斯伐修寄。|Pinya_Kingdom Swa_Saw_Ke
+1335|NGH|A defeat in Laos|大越敗於哀牢|General Đoàn Nhữ Hài drowns in the campaign.|大將段汝諧溺斃。|Trần_Hiến_Tông
+1336|THA|Hồ Quý Ly born|胡季犛出生|The minister who will end the Trần dynasty is born in Thanh Hóa.|日後終結陳朝的權臣出生於清化。|Hồ_Quý_Ly
+1337|HAN|Trần Duệ Tông born|陳睿宗出生|He will be killed fighting Champa.|他日後在占婆戰死。|Trần_Duệ_Tông
+1339|SAG|Palace plot in Sagaing|實皆宮廷政變|The chief minister puts it down and holds on to power.|首席大臣平定政變並繼續掌權。|Sagaing_Kingdom
+1340|PNY|Uzana I of Pinya gives up|邦牙王讓位|His half-brother Kyawswa has won their long struggle.|與異母兄弟長年爭權後落敗。|Sagaing_Kingdom
+1341|HAN|Trần Dụ Tông|陳裕宗即位|He is five. His reign ends in drinking and gambling.|五歲即位，晚年沉迷酒賭。|Timeline_of_Vietnamese_history Trần_Dụ_Tông
+1341..1369|HAN|Reign of Trần Dụ Tông|陳裕宗在位|Famine and revolt spread as the Trần lose their grip.|饑荒與民變蔓延，陳朝日漸衰落。|Trần_Dụ_Tông Trần_dynasty
+1342|SAG|Shan raids on Sagaing|撣人進犯實皆|Forces of Maw come down from the north and are driven back.|來自北方的麓川軍被擊退。|Sagaing_Kingdom
+1343|LPB|A quarrel in Muang Sua|孟騷王位之爭|The dead king's grandson Fa Ngum lives in exile at Angkor.|老王去世，孫子法昂仍流亡吳哥。|Lan_Xang
+1344|AYU|The founder of Ayutthaya|烏通王繼位|The future Ramathibodi I succeeds his father as king of Xiān, one account says.|據一說，日後的拉瑪鐵菩提一世此年繼承父位。|Ramathibodi_I
+1347|SUK|A scholar king|立泰王即位|Li Thai of Sukhothai writes a famous book on the Buddhist universe.|素可泰的立泰王著有闡述佛教宇宙觀的名著《三界論》。|Sukhothai_Kingdom
+1348|MTB|Binnya U|頻耶宇即位|He rules the Mon for 36 years and moves their capital to Pegu.|他統治孟族三十六年，並遷都勃固。|Binnya_U
+1349|SUK|Ayutthaya's armies in Sukhothai|素可泰臣服|The older Thai kingdom begins to pay tribute to the new one.|老牌泰人王國開始向新興勢力進貢。|Sukhothai_Kingdom
+1350|AYU|Ayutthaya kingdom|阿育陀耶王國建立|Ramathibodi I founds the state that will rule Siam for 417 years. Its formal date is often given as 4 March 1351.|拉瑪鐵菩提一世建國，國祚四百一十七年；建城日也常記為 1351 年 3 月 4 日。|Borommarachathirat_I Ekkathat
+1351|MTB|Lan Na raids Martaban|蘭納進攻馬達班|A rebel governor has called the invaders in, and Binnya U drives them off.|反叛的地方長官引兵入侵，被頻耶宇擊退。|Binnya_U
+1352|ANG|Siam besieges Angkor|暹羅圍攻吳哥|King Uthong is said to have taken the city the next year.|相傳烏通王次年攻陷。|Khmer_Empire
+1353|LPB|Lan Xang founded|瀾滄王國建立|Fa Ngum unites the Lao lands with a Khmer army behind him.|法昂在高棉軍支持下統一寮國各地。|Lan_Xang
+1354|MTB|A white elephant dies|頻耶宇的白象|The Mon king searches for another, which he thinks brings victory.|孟族國王相信白象帶來勝利，四處尋找新象。|Binnya_U
+1355|KYA|Poem on stone|早期緬甸詩刻|A village headman has verses carved in stone about this time.|一名村長約在此時將詩句刻於石上。|Ava_Kingdom
+1356|VTE|Fa Ngum takes Vientiane|法昂攻取永珍|The first Shan raid on Sagaing comes in the same year.|同年麓川撣人首次襲擊實皆。|Lan_Xang Pinya_Kingdom
+1357-03-10|HAN|Trần Minh Tông dies|陳明宗去世|The last able Trần ruler is gone.|陳朝最後一位有能力的君主去世。|Trần_Minh_Tông
+1358|TGO|Toungoo independent|東吁獨立|Governor Theingaba breaks with Pinya.|總督登伽巴脫離邦牙。|Binnya_U Pinya_Kingdom
+1359-03-19|PNY|A king dies in the middle of a war|邦牙王去世|Narathu succeeds as Shan raiders plunder the kingdom.|那羅都在撣人劫掠中繼位。|Timeline_of_Burmese_history
+1360..1390|QNH|Chế Bồng Nga of Champa|制蓬峨在位|The last great Cham king turns the tables on Vietnam and sacks its capital more than once.|占婆最後的雄主反守為攻，多次洗劫昇龍。|Chế_Bồng_Nga
+1361|QBI|Cham raid by sea|占婆海上來襲|Chế Bồng Nga attacks the Vietnamese coast for the first time.|制蓬峨首次襲擊大越沿海。|Chế_Bồng_Nga
+1362|RGN|Shwedagon raised|加高大金塔|Binnya U brings the pagoda to a height of twenty metres.|頻耶宇把佛塔加高到約二十公尺。|Binnya_U
+1363|MTB|Martaban lost to a rebel|馬達班失守|Binnya U has to move to Donwun and later Pegu.|頻耶宇被迫遷往敦溫，後來再遷勃固。|Swa_Saw_Ke Binnya_U
+1364|SAG|The Shan sack two capitals|撣人攻破實皆與邦牙|Thado Minbya, a young prince of Sagaing, takes over both ruined cities.|實皆年輕王子他拖彌婆耶接收兩座殘破都城。|Pinya_Kingdom
+1365|AVA|Kingdom of Ava|阿瓦王國建立|Thado Minbya reunites Upper Burma from a new capital where two rivers meet.|他拖彌婆耶在兩河交會處建新都，重新統一上緬甸。|Pinya_Kingdom Sagaing_Kingdom
+1367-09|AVA|Smallpox kills the king of Ava|阿瓦王染天花去世|Thado Minbya dies on campaign.|他拖彌婆耶死於征途。|Swa_Saw_Ke
+1368|AVA|Swa Saw Ke crowned|明吉斯伐修寄加冕|Once a captive in Arakan, he rules Ava for 32 years. In Laos Samsenthai becomes king.|曾被若開俘虜的他統治阿瓦三十二年。同年桑森泰成為瀾滄國王。|Swa_Saw_Ke Fa_Ngum
+1369|AYU|Ramathibodi I dies|拉瑪鐵菩提一世去世|His son must soon give way to an uncle. In Vietnam an actor's son is put on the throne.|兒子即位不久便讓位給舅父。同年大越由優伶之子楊日禮登基。|Borommarachathirat_I Trần_Nghệ_Tông
+1370|HAN|The Trần take back the throne|陳藝宗復國|Nghệ Tông removes the usurper Dương Nhật Lễ. In Burma Ava and the Mon fix their border.|陳藝宗推翻楊日禮。同年阿瓦與孟族劃定邊界。|Trần_Nghệ_Tông Binnya_U
+1371|HAN|Champa burns Hanoi|占婆攻破昇龍|Chế Bồng Nga's fleet sails up the Red River and plunders the palace.|制蓬峨的艦隊溯紅河而上，洗劫皇宮。|Ming_conquest_of_Đại_Ngu
+1372|SHN|Shan raid on Myedu|撣人占領密都|Ava drives them out the next year.|阿瓦在次年將其逐出。|Swa_Saw_Ke
+1373|HAN|Trần Duệ Tông|陳睿宗即位|He prepares a great war of revenge on Champa.|他積極準備向占婆復仇。|Trần_Duệ_Tông
+1374|PLK|Ayutthaya goes north|阿育陀耶北伐|Borommaracha I begins years of campaigns against Sukhothai and Lan Na.|波隆摩羅闍一世開始連年征討素可泰與蘭納。|Borommarachathirat_I
+1375-02-07|SHN|Victory over the "heretic Shans"|阿瓦立碑紀功|King Swa has an inscription carved at Ava.|斯伐王在阿瓦刻碑紀念擊敗撣人。|Swa_Saw_Ke
+1376-12|QNH|The emperor marches on Champa|陳睿宗親征占婆|He takes the field himself with a huge army.|他親率大軍南征。|Trần_Nghệ_Tông
+1377|QNH|Emperor Duệ Tông killed|陳睿宗戰死|He falls into a Cham trap outside Vijaya, and Hanoi is sacked again.|他在毗闍耶城外中計身亡，昇龍再度遭劫。|Lê_Lợi Hồ_Quý_Ly
+1378..1383|HAN|Cham raids|占婆連年北犯|Chế Bồng Nga plunders Đại Việt almost at will.|制蓬峨一再劫掠大越，如入無人之境。|Lê_Lợi Ming_conquest_of_Đại_Ngu
+1379-10-23|SHN|Mohnyin Thado born|孟養他忉出生|The Shan vassal will later take the throne of Ava.|這位撣族封臣日後奪得阿瓦王位。|Mohnyin_Thado
+1380|THA|Hồ Quý Ly checks the Cham|胡季犛擊退占婆|His victories make him the strongest man at court.|戰功讓他成為朝中最有權勢的人。|History_of_Champa
+1381|AVA|Two princes too many|阿瓦王子受排擠|The young Minkhaung is sent away to a monastery to keep him from a bullying brother.|年少的明恭為避開兄長欺凌，被送往寺院。|Minkhaung_I
+1382|THA|War in Thanh Hóa|清化之戰|Hồ Quý Ly stops a Cham attack by land and sea.|胡季犛擋下占婆水陸並進的攻勢。|Hồ_Quý_Ly
+1383|PGU|A prince rebels at Pegu|勃固王子起兵|Binnya Nwe, the future Razadarit, rises against his dying father.|頻耶努背叛垂死的父親，他就是日後的羅娑陀利。|Binnya_U
+1384|PGU|Razadarit|羅娑陀利即位|He is sixteen and will be the most celebrated king of the Mon.|年僅十六歲，日後成為孟族最負盛名的君主。|Razadarit
+1385|THA|Lê Lợi born|黎利出生|The landowner who will drive out the Ming is born at Lam Sơn. War between Ava and Pegu begins about now.|日後逐走明軍的黎利生於藍山。阿瓦與勃固的四十年戰爭也約於此時開始。|Lê_Lợi Forty_Years'_War
+1386|CNX|Doi Suthep|素貼山雙龍寺|King Kue Na founds the temple on the mountain above Chiang Mai. Other sources give 1383.|古納王在清邁城外山上建寺，也有 1383 年之說。|Lan_Na
+1387|MTB|Razadarit takes Martaban|羅娑陀利攻取馬達班|The Mon lands are being united again.|孟族土地逐漸重歸統一。|Swa_Saw_Ke
+1388|AYU|A king of seven days|七日國王|Ramesuan puts his young cousin Thong Lan to death and takes Ayutthaya back.|拉梅萱處死年幼的通蘭，奪回阿育陀耶王位。|Ramathibodi_I
+1389|THA|A desperate year for Vietnam|大越危急|Hồ Quý Ly is beaten by Champa, and Trần Khát Chân takes command in tears.|胡季犛敗於占婆，陳渴真臨危受命，揮淚出征。|Trần_Nghệ_Tông
+1390|HAP|Chế Bồng Nga killed|制蓬峨中砲身亡|A traitor points out his ship, and Vietnamese guns end Champa's last age of glory.|叛徒指認座艦，越軍開砲擊斃他，占婆從此衰落。|Trần_dynasty Champa
+1391|PGU|Truce between Ava and Pegu|阿瓦與勃固停戰|Razadarit keeps the Irrawaddy delta.|羅娑陀利保住伊洛瓦底江三角洲。|Razadarit
+1392|HAN|Hồ Quý Ly removes a prince|胡季犛除掉宗室|Trần Nhật Chương had planned to have him killed.|陳日章曾圖謀刺殺他。|Hồ_Quý_Ly
+1393|ANG|Siam at Angkor again|暹羅再攻吳哥|King Ramesuan lays siege, according to Siamese chronicles.|據暹羅編年史，拉梅萱王率軍圍城。|Khmer_Empire Fall_of_Angkor
+1394|ANG|Seventy thousand captives|吳哥居民被擄|The chronicles say Siam carries them off and leaves a puppet king.|編年史稱暹羅擄走七萬人，並立傀儡國王。|Fall_of_Angkor
+1395|HAN|Trần Nghệ Tông dies|陳藝宗去世|Nobody is left to stand up to Hồ Quý Ly.|再也沒有人能制衡胡季犛。|Hồ_Quý_Ly
+1396|HAN|Paper money|大越發行紙鈔|Hồ Quý Ly calls in copper coins and prints notes.|胡季犛收回銅錢，改用紙鈔。|Trần_dynasty
+1397|THA|The stone citadel|清化西都|Hồ Quý Ly builds a new capital of huge stone blocks, now a World Heritage Site, and limits land holding.|胡季犛以巨石興建新都，今為世界遺產；同年推行限田。|Hồ_Quý_Ly Trần_dynasty
+1398|THA|An emperor of three|三歲皇帝|Hồ Quý Ly makes Thuận Tông abdicate for his infant son.|胡季犛逼陳順宗讓位給幼子。|Trần_dynasty
+1399|THA|Plot against Hồ Quý Ly|謀刺胡季犛失敗|General Trần Khát Chân and hundreds of others are put to death.|名將陳渴真等數百人遭處死。|Hồ_dynasty Hồ_Quý_Ly
+1400|THA|Hồ dynasty|胡朝建立|Hồ Quý Ly takes the throne and calls the country Đại Ngu. In Burma Swa Saw Ke of Ava dies in April.|胡季犛自立為帝，改國號大虞。同年四月阿瓦王去世。|Trần_dynasty Minkhaung_I
+1401|AVA|Razadarit strikes at Ava|羅娑陀利攻阿瓦|The Mon fleet sails up the Irrawaddy. Hồ Quý Ly hands his throne to his son.|孟族船隊溯伊洛瓦底江北上。同年胡季犛傳位給兒子。|Mohnyin_Thado Timeline_of_Vietnamese_history
+1402-12-26|PRM|Battle near Prome|卑謬之戰|Ava breaks the Mon siege, and Pegu asks for terms.|阿瓦解圍，勃固請求議和。|Minkhaung_I Razadarit
+1403|PRM|Peace talks between Ava and Pegu|阿瓦與勃固議和|They begin in January. The Hồ ask the Ming to recognise them.|談判自一月開始。同年胡朝請求明朝冊封。|Razadarit Hồ_dynasty
+1404|HAN|A Trần prince at the Ming court|陳天平赴明|A man who says he is of the royal family asks for help against the Hồ.|他自稱陳朝宗室，請明朝出兵討伐胡氏。|Hồ_dynasty
+1405|SHN|Ava turns to the Shan states|阿瓦經略撣邦|Minkhaung's minister Min Yaza wins over Hsipaw and others by diplomacy.|明恭的大臣彌耶娑以外交收服錫箔等地。|Minkhaung_I
+1406|HAN|Ming invasion|明軍入侵|A great army under Zhang Fu crosses into Vietnam to bring back the Trần, it says.|張輔率大軍以恢復陳朝為名攻入越南。|Lê_Lợi Ming_conquest_of_Đại_Ngu
+1407|HAN|Vietnam a Chinese province|越南併入明朝|Hồ Quý Ly and his son are captured, and the Ming rule for twenty years.|胡季犛父子被俘，明朝統治二十年。|Trần_dynasty
+1408|NDI|Battle of Bô Cô|逋姑之戰|Loyalists under Trần Ngỗi defeat a Ming army but cannot retake Hanoi.|陳頠率領的義軍擊敗明軍，但沒能收復東關。|Trần_dynasty Ming_conquest_of_Đại_Ngu
+1409|NGH|A second Trần pretender|重光帝即位|The generals set up Trùng Quang after their leaders fall out.|義軍內鬨後，諸將另立重光帝。|Trần_dynasty
+1410|AVA|Prince Minye Kyawswa|明耶覺蘇瓦統帥緬軍|Ava's young commander becomes the terror of the Mon.|阿瓦的年輕統帥成為孟族勁敵。|Razadarit
+1411|MRK|Ava invades Arakan|阿瓦出兵若開|Pegu's vassals are driven out, but only for a while.|逐走勃固扶立的君主，但未能持久。|Razadarit
+1412|SHN|Battle of Hsenwi|興威之戰|Minye Kyawswa beats a Shan army sent with Chinese support.|明耶覺蘇瓦擊敗由明朝支持的撣軍。|Razadarit
+1413|HUE|The Later Trần crushed|後陳滅亡|The Ming catch the last pretender, and resistance ends for a few years.|明軍俘獲重光帝，抵抗暫告平息。|Trần_dynasty
+1414|BTH|Ava invades the delta|阿瓦大舉南征|Minye Kyawswa takes most of the Mon country in two years.|明耶覺蘇瓦兩年內攻占孟族大半土地。|Forty_Years'_War
+1415-03|DLA|Minye Kyawswa killed|明耶覺蘇瓦陣亡|He dies in battle near Dala, and Ava's best chance is gone.|他在達拉附近戰死，阿瓦失去最佳戰機。|Forty_Years'_War
+1416|LPB|Samsenthai dies|桑森泰王去世|He had counted 300,000 Tai men in his kingdom, hence his name.|他在位時清查出三十萬泰族男丁，因而得名。|Lan_Xang
+1417|HAN|Risings against the Ming|交趾民變四起|General Li Bin comes to replace Zhang Fu.|李彬接替張輔鎮守交趾。|Lam_Sơn_uprising
+1418-02-07|THA|Lam Sơn uprising|藍山起義|Lê Lợi calls himself Prince of Pacification and starts a ten-year war.|黎利自稱平定王，展開十年抗明戰爭。|Lam_Sơn_uprising
+1419|THA|First successes at Lam Sơn|藍山義軍初勝|Rebels take a post held by a local ally of the Chinese.|義軍攻下親明土豪據守的營寨。|Lê_Lợi
+1420|THA|Li Bin attacks Thanh Hóa|李彬進攻清化|Lê Lợi's men lay ambushes in the mountains.|黎利在山區設伏抵抗。|Lam_Sơn_uprising
+1421|PGU|Razadarit dies|羅娑陀利去世|He is said to have been hurt while catching wild elephants. Minkhaung of Ava dies as well.|相傳他在捕捉野象時受傷。同年阿瓦王明恭也去世。|Razadarit Mohnyin_Thado
+1422|THA|Lê Lợi asks for a truce|黎利求和|His men are starving in the hills.|義軍困守山中，糧食耗盡。|Lê_Lợi
+1423|PGU|Forty Years' War ends|四十年戰爭結束|Ava and Pegu make peace, sealed with a marriage.|阿瓦與勃固聯姻議和。|Razadarit Mohnyin_Thado
+1424|NGH|Lê Lợi moves south|黎利轉戰乂安|On the advice of Nguyễn Chích he takes Đa Căng and marches into Nghệ An.|他採納阮隻建議，攻下多矜，進軍乂安。|Lam_Sơn_uprising
+1425|AVA|Queen Shin Bo-Me's plot|信波梅王后之謀|King Thihathu of Ava is killed, and her lover Nyo takes the throne.|阿瓦王梯訶都遇害，情夫尼奧奪位。|Mohnyin_Thado
+1426-11|HAN|Tốt Động – Chúc Động|崒洞祝洞之戰|Lê Lợi's troops ambush the Ming relief army and shut the rest up in Hanoi.|黎利軍伏擊明軍援兵，將殘部困在東關。|Lam_Sơn_uprising
+1427|LSN|Battle of Chi Lăng|支棱之戰|The Ming general Liu Sheng is killed at the border pass, and his successors agree to leave.|明將柳升在邊關陣亡，明軍同意撤離。|Lam_Sơn_uprising Lê_Lợi
+1428-04-29|HAN|Lê Lợi becomes emperor|黎利稱帝|Nguyễn Trãi writes the Great Proclamation upon the Pacification of the Wu.|後黎朝建立，阮廌撰《平吳大誥》。|Lam_Sơn_uprising
+1429|TGO|Toungoo defies Ava|東吁再抗阿瓦|King Mohnyin Thado loses the rice land of Yamethin.|孟養他忉失去耶麥廷灌溉區。|Mohnyin_Thado
+1430..1431|ANG|Fall of Angkor|吳哥陷落|Siamese chronicles tell of a siege of seven months. The Khmer court moves south soon after.|暹羅編年史記載圍城七個月，高棉王室不久南遷。|Fall_of_Angkor
+1430|MRK|Mrauk-U founded|謬烏建都|Narameikhla, back from exile in Bengal, builds a new capital for Arakan.|那羅彌迦羅自孟加拉流亡歸來，為若開建立新都。|Kingdom_of_Mrauk_U
+1431|PRM|Ava gives up land to Pegu|阿瓦割地|King Binnya Ran marries into the royal family of Ava.|勃固王頻耶蘭並與阿瓦王室聯姻。|Mohnyin_Thado
+1432|HAN|Lê Lợi turns on his comrades|黎利誅殺功臣|General Phạm Văn Xảo is executed.|開國將領范文巧遭處死。|Lê_Lợi
+1433-10-05|THA|Lê Lợi dies|黎利去世|He is buried at Lam Sơn. His ten-year-old son follows.|葬於藍山，十歲兒子繼位。|Lê_Lợi
+1434|CRI|Emerald Buddha found|玉佛現世|Lightning splits a stupa at Chiang Rai and shows the statue inside, says the legend.|傳說清萊佛塔遭雷擊裂開，露出玉佛。|Taksin
+1435|HAN|The Ming recognise the Lê|明朝冊封安南國王|The title comes two years too late for Lê Lợi and goes to his son. Nguyễn Trãi writes a geography.|冊封時黎利已逝，由兒子受封。同年阮廌著《輿地志》。|Lam_Sơn_uprising
+1436|TGO|Pegu picks Toungoo's ruler|勃固干預東吁|Binnya Ran marches in and Ava does nothing.|頻耶蘭率軍進駐，阿瓦袖手旁觀。|Mohnyin_Thado
+1437|HAN|Regent Lê Sát falls|權臣黎察獲罪|Emperor Thái Tông, aged 14, has him put to death.|十四歲的黎太宗將他處死。|Đại_Việt
+1438|SUK|Sukhothai joined to Ayutthaya|素可泰併入阿育陀耶|A prince of Ayutthaya is sent to govern the north from Phitsanulok.|阿育陀耶派王子坐鎮彭世洛，統治北方。|List_of_monarchs_of_Thailand Sukhothai_Kingdom
+1439|HAN|Lê Thái Tông in the hills|黎太宗征西北|He fights Tai chiefs, and Chinese settlers must dress like Vietnamese.|他討伐泰族土司，並要求華人改穿越服。|Đại_Việt
+1440|VTE|Vientiane revolts|永珍叛亂|Lan Xang has gone through a string of murdered kings.|瀾滄接連有國王遇害，政局動盪。|Lan_Xang
+1441-05-28|HAN|Lê Nhân Tông born|黎仁宗出生|The baby replaces his elder brother as heir.|這名嬰兒取代兄長成為太子。|Lê_Nhân_Tông Lê_Nghi_Dân
+1442|HAN|Lychee Garden affair|荔枝園案|The young emperor dies at Nguyễn Trãi's house, and the scholar's whole family is executed. Siam attacks Lan Na.|黎太宗在阮廌家中暴斃，阮廌遭誅三族。同年暹羅進攻蘭納。|Lê_Lợi Borommarachathirat_II
+1442..1459|HAN|Reign of Lê Nhân Tông|黎仁宗在位|His mother governs from behind a curtain, and Vietnam presses on Champa.|太后垂簾聽政，並對占婆用兵。|Lê_Nhân_Tông
+1443-03-24|CNX|Tilokaraj of Lan Na|蘭納三界王|Lan Na's strongest king takes power and will fight Ayutthaya for decades.|蘭納最強的君主即位，與阿育陀耶爭戰數十年。|Tilokaraj
+1444|HUE|Champa raids Huế|占婆進犯化州|King Maha Vijaya attacks two years running.|占婆王摩訶賁該連續兩年來犯。|Lê_Nhân_Tông History_of_Champa
+1445-11-03|BHA|Chinese army in northern Burma|明軍入緬北|Ava gives up Bhamo. The Ming want a rebel Shan chief whom it has captured.|阿瓦撤出八莫；明朝索討被阿瓦俘獲的撣族首領思任發。|Narapati_I_of_Ava
+1446|QNH|Vijaya taken for the first time|大越攻入毗闍耶|Trịnh Khả captures the Cham king.|鄭可俘虜占婆王。|Later_Lê_dynasty
+1448|AYU|King Trailok|戴萊洛迦納即位|He will remake the government of Siam.|他日後全面改革暹羅官制。|Borommarachathirat_II
+1449|SHN|Fall of Möng Mao|麓川覆滅|Ming armies end the power of the great Shan state.|明軍終結撣族強國麓川。|Shan_States
+1450|SHN|The Shan states after the wars|撣邦諸土司|Thihapate of Mohnyin, a loyal governor of Ava, dies.|效忠阿瓦的孟養土司去世。|Narapati_I_of_Ava
+1451|HAN|Trịnh Khả executed|鄭可遭處死|The queen mother removes the last of Lê Lợi's old companions.|太后除去黎利的老戰友。|Đại_Việt Lê_Lợi
+1452|TGO|Governor of Toungoo murdered|東吁總督遇刺|The town rebels against Ava again.|東吁再度反叛阿瓦。|Narapati_I_of_Ava
+1453|PGU|Shin Sawbu, queen of Pegu|信修浮成為勃固女王|She is one of the few women to rule in Burmese history. Some put her accession in 1454.|緬甸史上少見的女王，也有 1454 年即位之說。|Shin_Sawbu
+1454|AYU|Trailok's reforms|戴萊洛迦納改制|He ranks every subject by an allotment of land, the sakdina system. Arakan and Ava fix their border.|他以授田數劃分臣民等級，稱為薩克迪納制。同年若開與阿瓦劃界。|Chulalongkorn Kingdom_of_Mrauk_U
+1455-09-25|MLM|Queen Shin Sawbu gives land|信修浮捐地建塔|She has built the Kyaikmaraw pagoda near Moulmein.|她在毛淡棉附近興建佛塔。|Shin_Sawbu
+1456|PYO|Lan Na takes Phayao|蘭納併吞帕堯|Tilokaraj ends the kingdom's independence. Lan Xang crowns a king after three years without one.|三界王終結其獨立。同年瀾滄在王位虛懸三年後立新王。|Lan_Na Lan_Xang
+1457|RGN|Two thousand years of Buddhism|佛曆兩千年|Shin Sawbu celebrates and covers the Shwedagon with gold in her reign.|信修浮舉行慶典，在位期間為大金塔貼金。|Shin_Sawbu
+1458|AYU|Trailok's law|戴萊洛迦納頒布宮廷法|It lays down court ranks and the duties around the king.|規範宮廷階級與侍奉國王的禮儀。|Trailokkanat
+1459-10-03|HAN|Murder of Lê Nhân Tông|黎宜民弒君|His elder half-brother climbs the palace walls at night and takes the throne.|異母兄長夜襲皇宮，弒君奪位。|Lê_Nghi_Dân
+1460|HAN|Lê Thánh Tông|黎聖宗即位|Generals overthrow the usurper and choose the prince who will be Vietnam's greatest king.|將領推翻篡位者，擁立越南史上最傑出的君主。|Later_Lê_dynasty Lê_Nghi_Dân
+1460..1497|HAN|Reign of Lê Thánh Tông|黎聖宗在位|Laws, examinations and conquest mark the Hồng Đức age.|洪德年間法制完備、科舉興盛，並開疆拓土。|Lê_Thánh_Tông Later_Lê_dynasty
+1461|CNX|Siam and Lan Na at war|暹羅與蘭納交戰|The struggle over the northern cities will last until 1475.|北方諸城的爭奪持續到 1475 年。|Trailokkanat
+1462|SUK|Sukhothai's last revolt|素可泰最後的反叛|It sides with Lan Na for a short time.|一度倒向蘭納。|Sukhothai_Kingdom
+1463|PLK|Trailok moves to Phitsanulok|戴萊洛迦納移駐彭世洛|The king makes it his base against Lan Na. In Vietnam regular examinations begin.|國王以此為對抗蘭納的基地。同年大越恢復定期科舉。|Trailokkanat Later_Lê_dynasty
+1464|HAN|Nguyễn Trãi cleared|為阮廌平反|Lê Thánh Tông restores the scholar's honour. He also bans self-castration.|黎聖宗恢復其名譽，並禁止民間自宮。|Nguyễn_Trãi Later_Lê_dynasty
+1465|HAN|Nguyễn Xí dies|阮熾去世|The last of the old generals from Lam Sơn is gone.|藍山老將凋零殆盡。|Later_Lê_dynasty
+1467|HAN|The Heavenly South|天南國號|Lê Thánh Tông puts the name on his seal.|黎聖宗以「天南」入國璽。|Later_Lê_dynasty
+1468|AVA|A wounded king|阿瓦王遇刺出逃|Narapati is stabbed by his grandson and dies at Prome. Thihathura succeeds in July.|那羅波帝遭孫兒刺傷，死於卑謬；梯訶都羅七月繼位。|Thihathura_of_Ava
+1469|HUE|Champa attacks Hoa-chau|占婆進攻化州|King Trà Toàn gives Vietnam its reason for war.|占婆王茶全給了大越開戰的理由。|History_of_Champa
+1470|HUE|Lê Thánh Tông prepares|黎聖宗備戰|A Cham army is said to have besieged Huế. Ava fights rebels at Toungoo and Prome.|據載占婆大軍圍攻順化。同年阿瓦平定東吁與卑謬。|Lê_Thánh_Tông Thihathura_of_Ava
+1471-03|QNH|Fall of Vijaya|毗闍耶陷落|Lê Thánh Tông takes the Cham capital, and Champa shrinks to the far south.|黎聖宗攻破占婆都城，占婆只剩極南一隅。|Later_Lê_dynasty Champa
+1472|AVA|Ava asks China about the Shan states|阿瓦向明朝要求撣邦|King Thihathura wants the Ming to keep an old promise.|梯訶都羅要求明朝遵守先前承諾。|Thihathura_of_Ava
+1474|SWK|Siam wins back Sawankhalok|暹羅收復宋加洛|The kilns that made its famous pottery are there.|當地窯場以陶瓷聞名。|Trailokkanat
+1475|CNX|Peace between Siam and Lan Na|暹羅與蘭納議和|Neither side has won.|雙方都沒有取得決定性勝利。|Lan_Na
+1477|CNX|Buddhist council at Chiang Mai|清邁佛教結集|Monks revise the Pali scriptures at Wat Chet Yot.|僧侶在七峰塔寺校訂巴利三藏。|Lan_Na
+1478|LPB|Vietnam prepares to invade Laos|大越準備攻寮|Legend blames a box of dung sent in place of a white elephant's hair.|傳說起因是瀾滄以糞便充當白象毛相贈。|Lan_Xang
+1479|LPB|The Vietnamese take Luang Prabang|大越攻陷龍坡邦|They are soon driven out. In Hanoi Ngô Sĩ Liên finishes his great chronicle.|越軍不久被逐退。同年吳士連完成《大越史記全書》。|Lan_Xang Ming_conquest_of_Đại_Ngu
+1480|AVA|Ava starts to fall apart|阿瓦開始瓦解|Thihathura dies, and lords rebel against Minkhaung II.|梯訶都羅去世，各地領主反抗明恭二世。|Minkhaung_II
+1481|TGO|Governor of Toungoo dies in battle|東吁總督陣亡|His family still fights for Ava against the rebels of Yamethin.|家族仍為阿瓦對抗耶麥廷叛軍。|Mingyi_Nyo
+1482|PRM|Prome breaks away|卑謬自立|Ava loses the middle Irrawaddy. In Arakan a prince murders his father.|阿瓦失去伊洛瓦底江中游。同年若開王子弒父奪位。|Minkhaung_II Kingdom_of_Mrauk_U
+1483|HAN|The Hồng Đức code|《洪德律例》|Lê Thánh Tông's laws give women rights to property and inheritance. Mạc Đăng Dung is born in November.|法典承認女性的財產與繼承權。同年十一月莫登庸出生。|Lê_Thánh_Tông Mạc_Đăng_Dung
+1484|RGN|The great bell of Dhammazedi|達摩悉提大鐘|The king of Pegu gives the Shwedagon one of the largest bells ever cast. It now lies in the river.|勃固王獻給大金塔史上最大的銅鐘之一，如今沉在河底。|Timeline_of_Yangon
+1485|TGO|Mingyi Nyo seizes Toungoo|明吉瑜奪取東吁|He kills his uncle and founds the line that will unite Burma.|他殺害叔父，開創日後統一緬甸的王朝。|Minkhaung_II Burmese–Siamese_War_(1568–1569)
+1486|PNH|Ang Chan born|安贊出生|He will be the strongest Khmer king after Angkor.|他是吳哥時代之後最強的高棉國王。|Ang_Chan_I
+1488|TVY|Siam takes Tavoy|暹羅攻取土瓦|King Trailok dies, and his successor turns to the Andaman coast.|戴萊洛迦納王去世，繼任者把目光轉向安達曼海岸。|Burmese–Siamese_War_(1759–1760) Ramathibodi_II
+1489|QNH|The Ming warn Vietnam|明朝告誡大越|They tell Lê Thánh Tông to leave what remains of Champa alone.|要求黎聖宗不要再侵擾占婆殘部。|Lê_Thánh_Tông
+1490|HAN|Census and maps|大越普查與《洪德版圖》|The state counts about eight thousand villages and draws up an atlas.|全國約有八千個村社，朝廷並編成地圖集。|Lê_Thánh_Tông
+1491|AYU|Ramathibodi II|拉瑪鐵菩提二世即位|He will be the first king of Siam to receive Europeans. Mingyi Nyo builds a new fort at Toungoo.|他是首位接見歐洲人的暹羅國王。同年明吉瑜在東吁建新城。|Ramathibodi_II Mingyi_Nyo
+1492|PGU|King Dhammazedi dies|達摩悉提去世|The wise monk-king is followed by Binnya Ran II, and Toungoo starts to raid.|這位僧人出身的賢君去世，由頻耶蘭二世繼位，東吁隨即來犯。|Minkhaung_II Binnya_Ran_II
+1493|MRK|Min Bin born|明賓出生|He will make Mrauk-U a sea power.|他日後讓若開成為海上強國。|Min_Bin
+1494|MRK|Arakan changes kings|若開頻換國王|Two reigns begin in the same year.|一年之內兩度易主。|List_of_Burmese_monarchs
+1495|TGO|Pegu besieges Toungoo|勃固圍攻東吁|Sixteen thousand men cannot take Mingyi Nyo's new fort.|一萬六千大軍仍攻不下明吉瑜的新城。|Mingyi_Nyo
+1496|HAN|Last year of Lê Thánh Tông|黎聖宗晚年|The ageing king is ill. He dies early in the next year.|年邁的國王病重，次年初去世。|Lê_Uy_Mục
+1497|HAN|Lê Thánh Tông dies|黎聖宗去世|His dynasty never sees such days again.|黎朝盛世隨之落幕。|Lê–Mạc_War Đại_Việt
+1497..1504|HAN|Reign of Lê Hiến Tông|黎憲宗在位|The last good years of the Lê before civil war.|內戰爆發前黎朝最後的安定歲月。|Lê_Hiến_Tông
+1499|HAN|Choosing an heir|黎憲宗立太子|Ministers press the king to name a successor early.|大臣勸黎憲宗早日立儲。|Lê_Uy_Mục
+951..954|NIB|The two Ngô kings|吳氏二王並立|Ngô Xương Văn and his elder brother share power until the brother dies.|吳昌文與兄長昌岌並稱為王，至昌岌去世為止。|Ngô_dynasty

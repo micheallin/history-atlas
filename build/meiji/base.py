@@ -20,11 +20,14 @@ F={
 'ezo':fac('Enomoto Takeaki (Ezo Republic)','榎本武揚（蝦夷共和國）','Ezo Republic','蝦夷共和國','#2a6fb0',ch('蝦')),
 'saigo':fac('Saigō Takamori (Satsuma rebel army)','西鄉隆盛（薩軍）',"Saigō's army",'薩軍','#3d3d3d',ch('薩')),
 'shizoku':fac('Rebel former samurai','不平士族（各地叛軍）','Rebel samurai','不平士族','#6b5b4b',ch('士')),
+'ryukyu':fac('Shō Tai (Kingdom of Ryukyu, under Satsuma and tributary to China)','尚泰（琉球王國，受薩摩控制、向清朝朝貢）','Ryukyu','琉球','#5f9a8a',ch('琉')),
+'ainu':dict(n=['Ainu communities (Matsumae domain, then the shogunate, held trading posts)','愛努各聚落（松前藩、幕府設有交易據點）'],short=['Ainu','愛努'],c='#8fa58a'),
 'foreign':fac('Western powers','歐美列強','Western powers','列強','#5b7fbf',ch('洋')),
 'other':dict(n=['Other domains','其他諸藩'],short=['Others','其他'],c='#a59f94'),
 }
 def P(n,z,f,life,r,rz): return dict(n=[n,z],f=f,life=life,role=[r,rz])
 PE={
+'shotai':P('Shō Tai','尚泰','ryukyu','1843–1901','Last king of Ryukyu','琉球末代國王'),'saigoJ':P('Saigō Tsugumichi','西鄉從道','court','1843–1902',"Saigō Takamori's younger brother, commander in Taiwan",'西鄉隆盛之弟，征臺軍司令官'),
 'perry':P('Matthew C. Perry','培里','foreign','1794–1858','US commodore whose "black ships" forced Japan open','率黑船叩關的美國海軍准將'),
 'harris':P('Townsend Harris','哈里斯','foreign','1804–1878','First US consul; negotiated the 1858 treaty','首任美國駐日總領事，談成 1858 年條約'),
 'satow':P('Ernest Satow','薩道義','foreign','1843–1929','British interpreter and diplomat who left a famous memoir','英國公使館翻譯官，留下著名回憶錄'),
@@ -70,7 +73,14 @@ def C(la,lo,n,z,k='city',mod=None):
     return d
 B='battle'
 PL={
-'ezoR':R([42.45,140.9],'Southern Ezo (Hokkaido)','蝦夷地南部（北海道）',[[41.6,140.3],[42.1,140.4],[42.5,141.2],[42.7,143.0]],.5),
+'ezoR':R([42.45,140.9],'Southern Ezo (Hokkaido)','蝦夷地南部（北海道）',[[41.6,140.3],[42.1,140.4],[42.5,141.2],[42.6,140.1]],.7),
+'ezoN':R([43.5,142.6],'Ezo (Hokkaido)','蝦夷地（北海道）',[[43.1,141.5],[42.9,140.5],[43.6,142.5],[43.0,144.3],[42.7,143.4],[42.2,143.1],[44.4,142.3],[43.9,144.2]],2.2),
+'karafutoR':R([47.2,142.6],'Southern Sakhalin','樺太（庫頁島）南部',[[46.3,142.2],[47.0,142.6],[48.0,142.4],[49.0,143.0],[50.0,143.0],[51.0,143.2],[52.0,143.0]],1.0),
+'kurilN':R([46.9,151.9],'Northern Kurils','北千島',[[45.95,150.1],[46.9,151.9],[48.1,153.3],[49.4,154.8],[50.5,156.1]],1.4),
+'kurilS':R([44.8,147.4],'Southern Kurils (Kunashiri and Etorofu)','南千島（國後、擇捉）',[[44.1,145.9],[45.0,147.8]],1.0),
+'ryukyuR':R([26.5,127.95],'Ryukyu Islands','琉球群島',[[26.5,127.9],[24.8,125.3],[24.4,124.0]],1.0),
+'amamiR':R([28.3,129.4],'Amami (held by Satsuma)','奄美群島（薩摩直轄）',[[28.3,129.4],[27.4,128.7]],.8),
+'shuri':C(26.217,127.72,'Shuri Castle','首里城'),'sapporo':C(43.06,141.35,'Sapporo','札幌'),'mudan':C(24.05,121.95,'Towards southern Taiwan','往臺灣南部'),'etorofu':C(45.0,147.7,'Etorofu (Iturup)','擇捉島'),
 'tsugaru':R([40.75,140.4],'Hirosaki (Tsugaru)','弘前藩（津輕）',[[40.7,140.4],[41.0,140.4]],.3),
 'nambu':R([39.8,141.45],'Morioka (Nanbu)','盛岡藩（南部）',[[39.7,141.3],[40.5,141.3],[41.2,141.1],[39.3,141.6]],.35),
 'akitaR':R([39.65,140.35],'Akita (Kubota)','秋田藩（久保田）',[[39.7,140.3],[40.2,140.4],[39.2,140.4]]),
@@ -145,6 +155,7 @@ EN='https://en.wikipedia.org/wiki/'; JA='https://ja.wikipedia.org/wiki/'
 def E_(t,z): return dict(n=[t,t+'（'+z+'）'],url=EN+q(t.replace(' ','_'),safe='_(),:'))
 def J_(t): return dict(n=['Japanese Wikipedia: '+t,'日文維基：'+t],url=JA+q(t,safe='_()'))
 SRC={
+'ryuhan':E_('Ryukyu Domain','琉球藩'),'mudanin':E_('Mudan incident (1871)','牡丹社事件'),'tw1874':E_('Japanese invasion of Taiwan (1874)','1874 年日本出兵臺灣'),'spb':E_('Treaty of Saint Petersburg (1875)','樺太千島交換條約'),'hokk':E_('Hokkaido','北海道'),'shimoda':E_('Treaty of Shimoda','日俄和親通好條約'),
 'bakumatsu':E_('Bakumatsu','幕末'),'restoration':E_('Meiji Restoration','明治維新'),'perryx':E_('Perry Expedition','培里遠征'),'sakurada':E_('Sakuradamon Incident (1860)','櫻田門外之變'),
 'namamugi':E_('Namamugi Incident','生麥事件'),'kagoshima':E_('Bombardment of Kagoshima','薩英戰爭'),'shimonoseki':E_('Shimonoseki campaign','下關戰爭'),'mito':E_('Mito Rebellion','天狗黨之亂'),
 'shinsengumi':E_('Shinsengumi','新選組'),'kinmon':E_('Kinmon incident','禁門之變'),'satcho':E_('Satchō Alliance','薩長同盟'),'ryoma':E_('Sakamoto Ryōma','坂本龍馬'),'choshu2':E_('Second Chōshū expedition','第二次長州征討'),

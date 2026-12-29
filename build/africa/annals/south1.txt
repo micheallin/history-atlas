@@ -1,0 +1,219 @@
+1497|11||Vasco da Gama|Da Gama rounds the Cape|達伽馬繞過好望角|Vasco da Gama’s Portuguese ships round the Cape of Good Hope on their way to India.|達伽馬率領的葡萄牙船隊繞過好望角，航向印度。|ct
+1510|3|1|Francisco de Almeida|A viceroy dies at Table Bay|總督命喪桌灣|Francisco de Almeida, first viceroy of Portuguese India, is killed with dozens of his men in a fight with the Khoikhoi at Table Bay.|葡屬印度首任總督阿爾梅達在桌灣與科伊科伊人衝突時喪命，數十名部下同死。|ct
+1575|2||Paulo Dias de Novais|The Portuguese found Luanda|葡萄牙人建立羅安達|Paulo Dias de Novais lands on the island of Luanda with settlers and soldiers; the town follows in 1576.|迪亞士‧德‧諾瓦斯帶著移民與士兵登上羅安達島，次年建城。|lu
+1598|9||History of Mauritius|The Dutch name Mauritius|荷蘭人命名模里西斯|A Dutch squadron lands on the empty island and names it after Prince Maurice of Nassau.|荷蘭船隊登上無人島，以拿騷的毛里茨親王為它命名。|mu
+1617|||Nzinga of Ndongo and Matamba|A new king in Ndongo|恩東戈新王登位|Ngola Mbandi, brother of Nzinga, takes the throne of Ndongo on their father’s death and does away with his rivals.|父親去世後，恩津加的兄長恩戈拉‧姆班迪登上恩東戈王位，剷除對手。|lu
+1629|||Kingdom of Mutapa;;Rozvi Empire|Mutapa becomes a vassal|穆塔帕稱臣|The ruler Mavura, installed with Portuguese help, accepts vassal status under the Portuguese crown.|靠葡萄牙人扶植上台的國王馬武拉，承認自己是葡萄牙王室的附庸。|mz
+1638|||Dutch Mauritius|A Dutch post on Mauritius|荷蘭人在模里西斯設站|The Dutch East India Company makes its first settlement on Mauritius.|荷蘭東印度公司在模里西斯建立首個據點。|mu
+1641|8||Dutch Loango-Angola|The Dutch take Luanda|荷蘭人奪下羅安達|A Dutch fleet captures Luanda from the Portuguese and holds it for seven years.|荷蘭艦隊從葡萄牙人手中奪下羅安達，占據七年。|lu
+1648|8||Portuguese Angola|Luanda retaken|葡萄牙人收復羅安達|A fleet from Brazil under Salvador Correia de Sá drives the Dutch out of Luanda.|薩爾瓦多‧科雷亞‧德薩從巴西率艦隊前來，把荷蘭人逐出羅安達。|lu
+1653|||Timeline of Cape Town|The first slave at the Cape|開普的第一名奴隸|Abraham van Batavia, the first recorded slave, reaches the year-old Dutch post at Table Bay.|荷蘭人在桌灣設站剛滿一年，有紀錄的第一名奴隸亞伯拉罕‧范‧巴達維亞抵達。|ct
+1657|||Dutch Cape Colony|Farms of their own|第一批自由農民|The company releases some of its servants to farm along the Liesbeek River; they are the first free burghers.|東印度公司讓部分雇員脫離公職，到利斯貝克河邊務農，成為最早的「自由市民」。|ct
+1658|||Dutch Cape Colony|Slave ships reach the Cape|奴隸船抵達開普|The ship Amersfoort brings slaves taken from a Portuguese slaver, and a school is opened for them.|「阿默斯福特」號運來從葡萄牙奴隸船截獲的奴隸，當局並為他們開辦學校。|ct
+1659|||Khoikhoi–Dutch Wars|First Khoikhoi–Dutch War|第一次科伊科伊與荷蘭戰爭|Khoikhoi herders, losing pasture to Dutch farms, attack the settlement; the peace of 1660 leaves the farms in place.|科伊科伊牧民的草場被荷蘭農場占去，起而攻擊；1660 年議和後農場照舊。|ct
+1665|10|29|Battle of Mbwila|Kongo’s king falls at Mbwila|剛果國王陣亡姆布維拉|A Portuguese army from Luanda defeats Kongo and kills King António I.|羅安達的葡萄牙軍擊敗剛果王國，國王安東尼奧一世陣亡。|lu
+1666|1||Castle of Good Hope|Building the Castle|好望堡動工|Work starts on the stone Castle of Good Hope, which still stands in Cape Town.|石砌的好望堡動工，至今仍矗立在開普敦。|ct
+1670|10|18|Battle of Kitombo|Soyo defeats Portugal|索約擊敗葡萄牙|The army of Soyo, a province turned state, destroys a Portuguese invasion force at Kitombo.|從剛果行省自立的索約，在基通博殲滅入侵的葡萄牙軍。|lu
+1671|||History of Angola|The end of Ndongo|恩東戈滅亡|The Portuguese storm the rock fortress of Pungo Andongo and Ndongo submits to their crown.|葡軍攻陷蓬戈安東戈的岩石要塞，恩東戈向葡萄牙王室臣服。|lu
+1673|||Khoikhoi–Dutch Wars|Second Khoikhoi–Dutch War|第二次科伊科伊與荷蘭戰爭|The Dutch begin raids on the Cochoqua chief Gonnema that last until 1677.|荷蘭人開始攻擊科喬夸酋長貢內馬，戰事延續到 1677 年。|ct
+1677|||Khoikhoi–Dutch Wars|The Khoikhoi pay tribute|科伊科伊人納貢|The second war ends with the Cochoqua accepting Dutch authority and a yearly tribute of cattle.|第二次戰爭結束，科喬夸人承認荷蘭權威，每年以牛隻進貢。|ct
+1679|||Simon van der Stel|Stellenbosch|斯泰倫博斯|New commander Simon van der Stel founds the farming settlement that bears his name.|新任長官西蒙‧范德斯泰爾建立以自己姓氏命名的農業聚落。|ct
+1685|||Simon van der Stel;;Timeline of South African history|Groot Constantia|康士坦夏酒莊|Van der Stel is granted the estate of Constantia, the start of the Cape’s best-known wine farm.|范德斯泰爾獲得康士坦夏莊園，開普最有名的酒莊由此開始。|ct
+1688|||Huguenots in South Africa|Huguenots at the Cape|胡格諾教徒來到開普|French Protestant refugees begin arriving and are settled around Franschhoek and Drakenstein.|法國新教難民陸續抵達，安置在法蘭舒克與德拉肯斯坦一帶。|ct
+1693|||Rozvi Empire|Rozvi raid the trading fairs|羅茲維攻擊葡商市集|Changamire Dombo destroys the Portuguese market of Dambarare and drives the traders off the plateau.|昌加米雷‧東博摧毀葡萄牙人的丹巴拉雷市集，把商人趕出高原。|zw
+1699|||Dutch Cape Colony|A governor’s son takes over|子承父業|Willem Adriaan van der Stel succeeds his father as governor at the Cape.|威廉‧阿德里安‧范德斯泰爾接替父親出任開普總督。|ct
+1700|||1700s in South Africa|Limits on Asian slaves|限制輸入亞洲奴隸|A Dutch ordinance restricts bringing slaves from Asia to the Cape.|荷蘭當局頒令，限制把亞洲奴隸輸入開普。|ct
+1702|4|3|1700s in South Africa|Wreck of the Merestein|「梅勒斯坦」號沉沒|The Dutch ship Merestein, carrying silver coin, sinks off Jutten Island.|荷蘭船「梅勒斯坦」號載著銀幣，在尤滕島外沉沒。|ct
+1706|2|28|Adam Tas|Adam Tas in jail|塔斯入獄|The burgher Adam Tas is arrested for a petition accusing Governor van der Stel of corruption.|市民亞當‧塔斯因起草請願書、指控總督貪腐而被捕。|ct
+1707|||Dutch Cape Colony|The governor is recalled|總督遭召回|After the farmers’ complaints the company dismisses Willem Adriaan van der Stel.|農民申訴奏效，公司把范德斯泰爾免職召回。|ct
+1708|2||1700s in South Africa|Van Assenburgh takes over|新總督到任|Louis van Assenburgh becomes governor after the van der Stel scandal.|范德斯泰爾醜聞後，路易‧范‧阿森堡接任總督。|ct
+1710|||Dutch Mauritius|The Dutch leave Mauritius|荷蘭人放棄模里西斯|The Dutch East India Company abandons its settlement on Mauritius.|荷蘭東印度公司放棄模里西斯的據點。|mu
+1713|||History of Cape Colony before 1806|Smallpox at the Cape|開普天花大流行|Smallpox comes ashore at the Cape and devastates the Khoikhoi.|天花傳入開普，重創科伊科伊人。|ct
+1714|3||Dutch Cape Colony|Chavonnes as governor|沙沃納出任總督|Maurits Pasques de Chavonnes takes office; the Chavonnes Battery on the waterfront keeps his name.|帕斯克‧德‧沙沃納就任總督，海濱的沙沃納砲台沿用他的名字。|ct
+1715|9||History of Mauritius|Mauritius turns French|模里西斯歸法國|France claims the abandoned island and renames it Isle de France.|法國占領這座已被放棄的島，改名法蘭西島。|mu
+1721|||Timeline of Port Louis|Port Louis gets its name|路易港得名|The French, now in charge of the Isle de France, rename its north-west harbour Port Louis.|法國人掌管法蘭西島後，把西北港改名路易港。|mu
+1724|9||Dutch Cape Colony|An acting governor|代理總督|After Governor Chavonnes dies, Jan de la Fontaine takes charge at the Cape for the first time.|總督沙沃納去世，揚‧德拉方丹首次代理開普事務。|ct
+1735|||Mahé de La Bourdonnais|La Bourdonnais builds Port Louis|拉布爾多內建設路易港|Governor Mahé de La Bourdonnais arrives and turns Port Louis into a naval base and town.|總督拉布爾多內到任，把路易港建成海軍基地與城鎮。|mu
+1737|7||1730s in South Africa|The first mission|第一位傳教士|The Moravian Georg Schmidt lands at the Cape and starts teaching the Khoikhoi.|摩拉維亞教會的格奧爾格‧施密特抵達開普，開始向科伊科伊人傳教。|ct
+1739|4||Hendrik Swellengrebel|A governor born at the Cape|在開普出生的總督|Hendrik Swellengrebel becomes the first governor born in the colony.|亨德里克‧斯維倫赫雷貝爾成為首位在殖民地出生的總督。|ct
+1745|||History of Cape Colony before 1806|Swellendam|斯維倫丹|A new magistracy is founded in the interior and named after the governor and his wife.|內陸設立新的治安官駐地，以總督夫婦的姓氏命名。|ct
+1751|2||Ryk Tulbagh|Tulbagh takes office|圖爾巴赫就任|Ryk Tulbagh begins twenty years as governor of the Cape.|雷克‧圖爾巴赫開始長達二十年的開普總督任期。|ct
+1752|||Portuguese Mozambique|Mozambique gets its own governor|莫三比克脫離果阿管轄|Portugal separates the government of Mozambique from Goa.|葡萄牙把莫三比克的政務從果阿分出來單獨治理。|mz
+1755|||History of Cape Colony before 1806|Smallpox returns|天花再度來襲|A second great smallpox epidemic breaks up more Khoikhoi communities.|第二次天花大流行，更多科伊科伊社群瓦解。|ct
+1761|||Timeline of Cape Town|A public library|公共圖書館|Joachim von Dessin’s bequest gives Cape Town its first library.|約阿希姆‧馮‧德辛遺贈藏書，開普敦有了第一座圖書館。|ct
+1767|||History of Mauritius|The crown takes the Isle de France|法國王室接管|The bankrupt French company hands the island to the king’s government.|法國公司破產，把島嶼交給王室政府。|mu
+1771|8||Ryk Tulbagh|Death of Governor Tulbagh|圖爾巴赫總督去世|Governor Tulbagh dies in office after twenty years at the Cape.|圖爾巴赫治理開普二十年後，在任內去世。|ct
+1772|4||Carl Peter Thunberg|Thunberg collects plants|通貝里採集植物|The Swedish botanist Carl Peter Thunberg lands at the Cape and starts three years of plant collecting.|瑞典植物學家通貝里抵達開普，展開三年的採集。|ct
+1774|5||Joachim van Plettenberg|Van Plettenberg governor|范普勒滕貝赫任總督|Joachim van Plettenberg takes over as governor; Plettenberg Bay is named after him.|約阿希姆‧范普勒滕貝赫接任總督，普利登堡灣即以他為名。|ct
+1781|4|16|Battle of Porto Praya|A race for the Cape|搶奪開普之爭|A French squadron damages a British fleet at Porto Praya and reaches the Cape first, saving it for the Dutch.|法國艦隊在普拉亞港打傷英國船隊，搶先抵達開普，替荷蘭保住殖民地。|ct
+1785|2||Cornelis Jacob van de Graaff|A soldier as governor|軍人總督|Cornelis Jacob van de Graaff becomes governor; his building works run up heavy debts.|范德赫拉夫就任總督，大興土木而債台高築。|ct
+1786|||History of Cape Colony before 1806;;Cornelis Jacob van de Graaff|Graaff-Reinet|赫拉夫-里內特|The frontier magistracy of Graaff-Reinet is founded.|邊區治安官駐地赫拉夫-里內特設立。|ct
+1787|||Andrianampoinimerina|Unifying Imerina|統一伊默里納|Andrianampoinimerina seizes power at Ambohimanga in highland Madagascar.|安德里亞納姆波伊尼默里納在馬達加斯加高地的安布希曼加奪權。|ta
+1789|||Timeline of South African history|Merino sheep reach the Cape|美麗諾羊抵達開普|Merino sheep are brought to the Cape, and the second frontier war with the Xhosa breaks out.|美麗諾羊引進開普；同年與科薩人的第二次邊境戰爭爆發。|ct
+1795|9||Invasion of the Cape Colony|Britain takes the Cape|英國占領開普|After the French overrun the Netherlands, a British force lands at Simon’s Town and occupies the colony.|法軍占領荷蘭後，英軍在西蒙鎮登陸，接管開普殖民地。|ct
+1798|||Kazembe|Lacerda’s journey inland|拉塞爾達深入內陸|Francisco de Lacerda leaves Tete to find a route across Africa and dies at Kazembe’s capital.|拉塞爾達從太特出發尋找橫越非洲的路線，死於卡曾貝都城。|mz
+1799|||Xhosa Wars|Third Frontier War|第三次邊境戰爭|Khoikhoi servants desert the farms and join the Xhosa in a new frontier war.|科伊科伊僕役離開農場，加入科薩人，邊境戰火再起。|ct
+1800|8|16|1800 in South Africa|The first newspaper|第一份報紙|The Cape Town Gazette and African Advertiser starts publication.|《開普敦公報與非洲廣告報》創刊。|ct
+1801|||1801 in South Africa|Missionaries to the north|傳教士北上|London missionaries push past the colony’s northern border to work among the Tswana and Griqua.|倫敦的傳教士越過殖民地北界，向茨瓦納人與格里夸人傳教。|ct
+1802|3||Cape Colony|The Cape goes back to the Dutch|開普歸還荷蘭|The Peace of Amiens returns the Cape Colony to the Dutch, now the Batavian Republic.|《亞眠和約》把開普歸還荷蘭，此時國號為巴達維亞共和國。|ct
+1803|2||Jan Willem Janssens|A Batavian governor|巴達維亞共和國總督|Jan Willem Janssens takes over the Cape for the Batavian Republic.|揚‧威廉‧揚森斯代表巴達維亞共和國接管開普。|ct
+1804|4|25|Uitenhage|Uitenhage founded|奧伊滕哈赫建城|A new district town, Uitenhage, is laid out near Algoa Bay.|阿爾戈亞灣附近新設奧伊滕哈赫鎮。|ct
+1805|12||1805 in South Africa|The British come back|英軍再臨|A British warship attacks supply ships at the Cape, and an invasion fleet is on its way.|英國軍艦在開普攻擊補給船，入侵艦隊也已在途中。|ct
+1807|3|25|Slave Trade Act 1807|The slave trade is outlawed|禁止販奴|Parliament bans the slave trade in the British Empire, the Cape included; slavery itself goes on.|英國國會禁止帝國境內販奴，包括開普；但奴隸制本身仍在。|ct
+1808|||1808 in South Africa;;Timeline of Cape Town|The slave trade ends|奴隸貿易終止|The trade in slaves is abolished at the Cape, and slaves near Cape Town rise in revolt.|開普廢止奴隸貿易，開普敦一帶的奴隸起而反抗。|ct
+1809|11||1809 in South Africa;;Apartheid|The Caledon Code|卡利登法令|Governor Caledon requires Khoikhoi to carry passes and have a fixed address, tying them to the farms.|總督卡利登要求科伊科伊人攜帶通行證並有固定住所，等於把他們綁在農場上。|ct
+1810|12|3|Invasion of Isle de France|Britain takes Mauritius|英國奪取模里西斯|The French on the Isle de France surrender to a large British landing force.|英軍大舉登陸，法蘭西島上的法軍投降。|mu
+1811|||Xhosa Wars|The Xhosa driven from the Zuurveld|科薩人被逐出祖爾費爾德|In the Fourth Frontier War British and colonial troops push some 20,000 Xhosa across the Fish River.|第四次邊境戰爭，英軍與民兵把約兩萬名科薩人趕過大魚河。|ct
+1812|||Makhanda, South Africa|Grahamstown founded|格雷厄姆斯敦建立|Colonel John Graham sets up a military post on the eastern frontier that becomes Grahamstown.|約翰‧格雷厄姆上校在東部邊境設軍事據點，後來成為格雷厄姆斯敦。|ct
+1813|||1813 in South Africa|The Griqua take a name|格里夸人定名|A frontier people of mixed descent north of the Orange River adopt the name Griqua.|橘河以北的混血邊民採用「格里夸」這個名稱。|ct
+1814|8|13|Anglo-Dutch Treaty of 1814|The Cape is British for good|開普正式歸英國|By treaty the Netherlands leaves the Cape Colony to Britain.|荷蘭在條約中把開普殖民地讓給英國。|ct
+1815|||Slachter's Nek Rebellion|Slachter’s Nek|斯拉赫特山隘事件|Frontier Boers rebel after a farmer is shot resisting arrest; five leaders are hanged the next March.|一名農民拒捕被打死，邊境波耳人起事，次年三月五名首領被處絞刑。|ct
+1816|||Shaka|Shaka becomes chief|夏卡成為酋長|Shaka takes over the small Zulu chiefdom with Dingiswayo’s backing.|夏卡在丁吉斯瓦約支持下，成為小小祖魯部的首領。|dn
+1817|10|23|Radama I;;Merina Kingdom|Madagascar and Britain sign|馬達加斯加與英國簽約|Radama I agrees to end the export of slaves in return for British arms, money and training.|拉達馬一世同意停止輸出奴隸，換取英國的武器、金錢與訓練。|ta
+1829|||Ranavalona I|Queen of Madagascar|馬達加斯加女王|Ranavalona I is crowned after the death of Radama I, and French ships attack the east coast.|拉達馬一世死後，拉納瓦洛娜一世加冕；同年法國軍艦攻擊東岸。|ta
+1830|7||1830 in South Africa|Sir Lowry’s Pass|勞里爵士山口|A proper road over the Hottentots Holland mountains links Cape Town with the eastern districts.|越過霍屯督荷蘭山脈的公路開通，連接開普敦與東部各區。|ct
+1831|12|30|1831 in South Africa;;Makhanda, South Africa|The settlers’ newspaper|移民的報紙|The Graham’s Town Journal, voice of the eastern settlers, appears for the first time.|代表東部移民立場的《格雷厄姆斯敦報》創刊。|ct
+1832|||Mfecane;;Mzilikazi|A Zulu raid on Mzilikazi|祖魯人遠征姆齊利卡齊|Dingane sends an army against Mzilikazi’s Ndebele, who move on west to the Marico.|丁岡派兵攻打姆齊利卡齊的恩德貝萊人，後者再向西遷往馬里科。|pt
+1833|||Eugène Casalis|Missionaries for Moshoeshoe|莫修修迎來傳教士|French Protestants led by Eugène Casalis and Thomas Arbousset settle at Morija at Moshoeshoe’s invitation.|應莫修修之邀，卡薩利斯與阿爾布塞等法國新教傳教士在莫里亞落腳。|ls
+1834|12|1|Great Trek;;Timeline of South African history|Slavery ends at the Cape|開普廢除奴隸制|Slaves in the Cape are freed but must work four more years as apprentices; the Sixth Frontier War begins this month.|開普奴隸獲釋，但須再當四年「學徒」；同月第六次邊境戰爭爆發。|ct
+1835|5||Hintsa ka Khawuta|King Hintsa is shot|辛察王被殺|The Xhosa king Hintsa is killed while a British prisoner in the frontier war.|科薩國王辛察在邊境戰爭中被英軍扣押，遭射殺。|ct
+1837|||Piet Retief|Retief leaves the colony|雷蒂夫離開殖民地|Piet Retief publishes his reasons for leaving and leads his party out of the Cape Colony.|皮特‧雷蒂夫公布離開的理由，率隊走出開普殖民地。|ct
+1839|||Natalia Republic|Natalia Republic|納塔利亞共和國|The Voortrekkers set up a republic in Natal with its capital at Pietermaritzburg.|大遷徙的波耳人在納塔爾建立共和國，首都彼得馬里茨堡。|dn
+1840|||Mpande|Mpande, king of the Zulu|姆潘德成為祖魯王|Mpande defeats his half-brother Dingane with Boer help and becomes king.|姆潘德在波耳人協助下擊敗同父異母兄丁岡，登上王位。|dn
+1841|||1841 in South Africa;;Timeline of South African history|A council at Potchefstroom|波切夫斯特魯姆議會|Voortrekkers beyond the Vaal set up a council at Potchefstroom.|瓦爾河對岸的移民在波切夫斯特魯姆設立議會。|pt
+1842|5|23|Battle of Congella|Battle of Congella|孔格拉之戰|Boers beat off a British force at Port Natal; Dick King rides to Grahamstown for help.|波耳人在納塔爾港擊退英軍，迪克‧金騎馬奔赴格雷厄姆斯敦求援。|dn
+1844|||Colony of Natal|Natal joined to the Cape|納塔爾併入開普|Britain annexes Natal as a district of the Cape Colony.|英國把納塔爾併為開普殖民地的一區。|dn
+1846|||Xhosa Wars|War of the Axe|斧頭之戰|The rescue of a man accused of stealing an axe sets off the Seventh Frontier War.|有人劫走一名被控偷斧頭的嫌犯，引爆第七次邊境戰爭。|ct
+1847|||British Kaffraria|British Kaffraria|英屬卡弗拉里亞|Governor Harry Smith annexes the Xhosa land between the Keiskamma and Kei rivers.|總督哈里‧史密斯併吞凱斯卡馬河與凱河之間的科薩土地。|ct
+1848|8|29|Battle of Boomplaats|Battle of Boomplaats|布姆普拉茨之戰|Harry Smith defeats Andries Pretorius and secures the Orange River Sovereignty for Britain.|哈里‧史密斯擊敗比勒陀利烏斯，替英國鞏固橘河主權區。|bf
+1849|8|1|David Livingstone|Livingstone sees Lake Ngami|李文斯頓見到恩加米湖|After crossing the Kalahari, David Livingstone reaches Lake Ngami.|李文斯頓橫越喀拉哈里沙漠，抵達恩加米湖。|ga
+1850|12||Xhosa Wars|Eighth Frontier War|第八次邊境戰爭|The longest and costliest frontier war begins, inspired by the prophet Mlanjeni.|在先知姆蘭杰尼鼓舞下，歷時最久、代價最高的邊境戰爭開打。|ct
+1851|||1851 in South Africa|Sugar from Natal|納塔爾製糖|Cane sugar is made in Natal for the first time.|納塔爾首次用甘蔗製糖。|dn
+1852|1|17|Sand River Convention|Sand River Convention|沙河協定|Britain recognises the independence of the Boers beyond the Vaal.|英國承認瓦爾河以北波耳人獨立。|pt
+1853|||Timeline of South African history;;History of the Cape Colony from 1806 to 1870|A constitution for the Cape|開普有了憲法|The Cape gets an elected parliament with a vote open to all races above a property line.|開普獲准設民選議會，不分種族，達到財產門檻即可投票。|ct
+1854|2|23|Orange River Convention;;History of South Africa|Orange Free State|橘自由邦|Britain gives up the land between the Orange and Vaal, which becomes the Orange Free State.|英國放棄橘河與瓦爾河之間的土地，成立橘自由邦。|bf
+1858|||Free State–Basotho Wars|First war for the Caledon|卡利登河谷首戰|The Orange Free State attacks Moshoeshoe’s Basotho and is forced to make peace.|橘自由邦攻打莫修修的巴索托人，最後被迫議和。|ls
+1859|9|16|Malawi|Livingstone at Lake Malawi|李文斯頓抵達馬拉威湖|David Livingstone’s Zambezi expedition reaches the lake he calls Nyasa.|李文斯頓的尚比西探險隊抵達他稱為尼亞薩的大湖。|bl
+1860|11|16|Indian South Africans|Indian workers land in Durban|印度勞工抵達德本|The ship Truro brings the first indentured Indian labourers for Natal’s sugar estates.|「特魯羅」號載來首批印度契約工，到納塔爾蔗園工作。|dn
+1861|8||Radama II|Radama II opens the island|拉達馬二世開放門戶|Ranavalona I dies and her son Radama II lets Europeans and missionaries back into Madagascar.|拉納瓦洛娜一世去世，兒子拉達馬二世重新准許歐洲人與傳教士入境。|ta
+1862|||Griqualand East|The Griqua cross the mountains|格里夸人翻山東遷|Adam Kok III leads some 2,000 Griqua over the Drakensberg to the land later called Griqualand East.|亞當‧科克三世帶著約兩千名格里夸人翻越德拉肯斯堡山，前往後來的東格里夸蘭。|dn
+1863|5||Radama II|A king is strangled|國王遭勒斃|Radama II is overthrown in a palace coup and his widow Rasoherina takes the throne.|宮廷政變推翻拉達馬二世，遺孀拉蘇赫里納繼位。|ta
+1864|4||Marthinus Wessel Pretorius;;Timeline of South African history|Pretorius reunites the Transvaal|川斯瓦重歸統一|A civil war among the Transvaal Boers ends and Marthinus Pretorius is president again.|川斯瓦波耳人的內戰結束，馬蒂努斯‧比勒陀利烏斯再任總統。|pt
+1865|||Free State–Basotho Wars|The Seqiti War|塞奇提戰爭|The Free State goes to war again and takes much of the Basotho’s farmland.|橘自由邦再度開戰，奪走巴索托人大片農地。|ls
+1866|4||Free State–Basotho Wars|Peace of Thaba Bosiu|塔巴博修和約|Moshoeshoe signs away much of his fertile land to the Orange Free State.|莫修修簽約，把大片肥沃土地讓給橘自由邦。|ls
+1867|||Timeline of South African history|A diamond at Hopetown|霍普敦的鑽石|A boy near Hopetown finds the stone later called the Eureka Diamond.|霍普敦附近一名男孩撿到後來稱為「尤里卡」的鑽石。|ki
+1869|2|21|Ranavalona II|A Christian queen|女王受洗|Ranavalona II of Madagascar and her prime minister are baptised as Protestants.|馬達加斯加女王拉納瓦洛娜二世與首相受洗為新教徒。|ta
+1870|||Moshoeshoe I|Death of Moshoeshoe|莫修修去世|Moshoeshoe, founder of the Basotho nation, dies in his mountain kingdom.|巴索托國的開創者莫修修在山國去世。|ls
+1872|12|1|John Molteno|Self-government at the Cape|開普自治|John Molteno becomes the Cape’s first prime minister under responsible government.|開普實施責任內閣，約翰‧莫爾蒂諾成為首任總理。|ct
+1873|||Langalibalele|Langalibalele’s rebellion|蘭加利巴萊萊事件|The Hlubi chief refuses to register his people’s guns, flees Natal and is caught in Basutoland.|赫盧比酋長拒絕登記族人槍枝，逃離納塔爾，在巴蘇托蘭被捕。|dn
+1874|||Timeline of South African history|Gold at Pilgrim’s Rest|朝聖者安息地的黃金|Diggers rush to the gold of Pilgrim’s Rest in the eastern Transvaal.|淘金客湧向川斯瓦東部的朝聖者安息地。|pt
+1875|8|14|Genootskap van Regte Afrikaners|Afrikaans gets champions|為南非語請命|A society formed in Paarl sets out to make Afrikaans a written language.|一群人在帕爾成立協會，要讓南非語成為書寫語言。|ct
+1876|||Sekhukhune|Sekhukhune holds out|塞庫庫內抵抗|The Pedi king Sekhukhune beats back a Transvaal attack on his mountain stronghold.|佩迪國王塞庫庫內在山寨擊退川斯瓦的進攻。|pt
+1877|4|12|South African Republic|Britain annexes the Transvaal|英國併吞川斯瓦|Theophilus Shepstone raises the British flag in Pretoria.|西奧菲勒斯‧謝普斯通在普利托利亞升起英國國旗。|pt
+1878|3|12|Walvis Bay;;History of Namibia|Britain takes Walvis Bay|英國取得鯨灣|Britain annexes the harbour of Walvis Bay on the Namib coast.|英國併吞納米比沙漠海岸的鯨灣港。|wh
+1880|||Basuto Gun War|The Gun War|繳槍戰爭|The Basotho rise against a Cape order to hand in their guns; the Transvaal Boers rebel in December.|開普下令繳槍，巴索托人起兵反抗；十二月川斯瓦波耳人也起事。|ls
+1882|||Stellaland|Two tiny Boer republics|兩個迷你波耳共和國|Boer freebooters proclaim Stellaland, soon joined with Goshen, on Tswana land.|波耳人在茨瓦納人土地上宣布成立斯泰拉蘭，不久與歌珊合併。|ga
+1883|||Franco-Hova Wars|France attacks Madagascar|法國攻打馬達加斯加|French ships shell the ports of Madagascar at the start of the first Franco-Hova War.|法艦砲轟馬達加斯加港口，第一次法國與梅里納戰爭開打。|ta
+1884|8|7|German South West Africa|Germany in South West Africa|德國取得西南非|The German flag goes up at Angra Pequena, the later Lüderitz.|德國國旗在安格拉佩克納（後來的呂德里茨）升起。|wh
+1885|3|31|Bechuanaland Protectorate|Bechuanaland under Britain|貝專納成為英國保護地|Britain declares a protectorate over the Tswana lands, today’s Botswana.|英國宣布保護茨瓦納人的土地，即今日波札那。|ga
+1886|||Witwatersrand Gold Rush|Gold on the Witwatersrand|威瓦特斯蘭金礦|The world’s richest goldfield is found and Johannesburg springs up beside it.|世界最富的金礦被發現，約翰尼斯堡隨之興起。|jb
+1887|5||Zulu Kingdom|Zululand annexed|英國併吞祖魯蘭|Britain annexes Zululand; King Dinuzulu resists and is later exiled to St Helena.|英國併吞祖魯蘭，國王迪努祖魯抗拒，後來被流放到聖赫勒拿島。|dn
+1888|3|12|De Beers|De Beers Consolidated|戴比爾斯聯合礦業|Cecil Rhodes merges the Kimberley mines into De Beers Consolidated Mines.|羅德茲把金伯利各礦併為戴比爾斯聯合礦業。|ki
+1889|10|29|British South Africa Company|A charter for Rhodes|羅德茲獲特許狀|Queen Victoria grants the British South Africa Company its royal charter.|維多利亞女王頒發皇家特許狀給英國南非公司。|bw
+1891|6|11|Copperbelt strike of 1935|Mozambique’s borders drawn|劃定莫三比克邊界|An Anglo-Portuguese treaty settles the borders of Mozambique and Angola with the British territories.|英葡條約劃定莫三比克與安哥拉同英國領地的邊界。|mz
+1892|||Timeline of South African history|Fewer black voters|限縮黑人選票|Rhodes passes a Franchise and Ballot Act at the Cape that triples the property needed to vote.|羅德茲在開普通過選舉權法，把投票的財產門檻提高為三倍。|ct
+1894|8||Natal Indian Congress|Natal Indian Congress|納塔爾印度人大會|Gandhi helps found the congress to fight a bill taking the vote from Indians.|為反對剝奪印度人投票權的法案，甘地協助成立納塔爾印度人大會。|dn
+1898|3|26|Kruger National Park|The Sabi reserve|薩比保護區|President Kruger proclaims the Sabi Game Reserve, the seed of the Kruger National Park.|克魯格總統宣布設立薩比野生動物保護區，是克魯格國家公園的前身。|pt
+1900|5|17|Siege of Mafeking|Relief of Mafeking|馬弗京解圍|The 217-day Boer siege of Mafeking is lifted, and London celebrates in the streets.|波耳人圍困馬弗京 217 天後解圍，倫敦街頭狂歡。|ga
+1902|5|31|Treaty of Vereeniging|Peace of Vereeniging|弗里尼欣和約|The Boer republics accept British rule and the war ends.|波耳兩共和國接受英國統治，戰爭結束。|pt
+1903|||Bondelswarts|A rising in the south|南部邦德爾斯瓦特起事|The Bondelswarts Nama rise against the Germans in the south of South West Africa.|西南非南部的邦德爾斯瓦特納馬人起兵反抗德國。|wh
+1905|1|26|Cullinan Diamond|The Cullinan Diamond|庫利南鑽石|A 3,106-carat stone, the largest gem diamond then found, is taken from a mine near Pretoria.|普利托利亞附近的礦場挖出 3,106 克拉巨鑽，是當時所見最大的寶石級鑽石。|pt
+1906|||Satyagraha|Satyagraha begins|堅持真理運動開始|At a mass meeting in Johannesburg, Gandhi and Transvaal Indians vow to resist compulsory registration.|甘地與川斯瓦印度人在約翰尼斯堡集會，誓言抵制強制登記。|jb
+1908|10||National Convention (South Africa)|Talks on union|統一會談|Delegates of four colonies open a convention in Durban to plan a united South Africa.|四個殖民地的代表在德本開會，籌劃統一的南非。|dn
+1909|9|20|South Africa Act 1909|South Africa Act|南非法案|The British act creating the Union gets royal assent, despite a delegation led by W. P. Schreiner against its colour bar.|成立聯邦的法案獲英王批准；施賴納率團赴倫敦反對其中的種族條款，未能成功。|ct
+1911|||Mines and Works Act|A colour bar in the mines|礦場種族限制|The Mines and Works Act opens the way to keep skilled mining jobs for whites.|《礦場與工廠法》讓技術性礦工職位得以保留給白人。|jb
+1912|1|8|African National Congress|The future ANC|非洲民族議會前身|The South African Native National Congress is founded in Bloemfontein; it later becomes the ANC.|南非原住民國民大會在布隆泉成立，後來改名非洲民族議會。|bf
+1914|10||Maritz rebellion|Boer generals rebel|波耳將領叛變|Some 12,000 Boers rebel rather than invade German South West Africa.|約一萬兩千名波耳人不願出兵德屬西南非，起而叛變。|pt
+1916|7|15|Battle of Delville Wood|Delville Wood|德爾維爾森林之戰|The South African Brigade is all but destroyed holding a wood on the Somme.|南非旅在索姆河死守德爾維爾森林，幾乎全軍覆沒。|ct
+1917|2|21|SS Mendi|Loss of the Mendi|「門迪」號沉沒|The troopship Mendi sinks off the Isle of Wight and over 600 black South African labour troops drown.|運兵船「門迪」號在懷特島外沉沒，六百多名南非黑人勞工兵溺斃。|ct
+1918|6|5|Afrikaner Broederbond|The Broederbond|兄弟會成立|A society later known as the Afrikaner Broederbond is formed in Johannesburg.|日後稱為「南非白人兄弟會」的組織在約翰尼斯堡成立。|jb
+1919|1||Industrial and Commercial Workers' Union|A union for black workers|黑人工會|Clements Kadalie founds the Industrial and Commercial Workers’ Union in Cape Town.|克萊門茨‧卡達利在開普敦創立工商業工人聯盟。|ct
+1920|12|17|South West Africa|A League mandate|國際聯盟託管|The League of Nations hands South Africa the mandate over former German South West Africa.|國際聯盟把前德屬西南非交給南非託管。|wh
+1921|5|24|Bulhoek massacre|Bulhoek massacre|布爾胡克屠殺|Police shoot dead some 160 or more members of an African church that refuses to leave its holy village.|一個非洲教派拒絕離開聖村，警察開槍打死一百六十多人。|ct
+1923|9|12|Southern Rhodesia|Southern Rhodesia|南羅德西亞|Company rule ends and Britain annexes Southern Rhodesia as a self-governing colony of settlers.|公司統治結束，英國兼併南羅德西亞，由白人移民自治。|ha
+1924|11|28|Raymond Dart|The Taung Child|湯恩幼兒|A fossil skull from Taung reaches Raymond Dart, who names it Australopithecus africanus the next year.|湯恩出土的頭骨化石送到達特手中，次年他命名為非洲南方古猿。|ki
+1925|5||Afrikaans|Afrikaans made official|南非語成為官方語言|Parliament recognises Afrikaans as an official language alongside English and Dutch.|國會承認南非語與英語、荷蘭語同為官方語言。|ct
+1926|5|31|Kruger National Park|Kruger National Park|克魯格國家公園|South Africa’s first national park is proclaimed.|南非第一座國家公園成立。|pt
+1927|||Immorality Act|The Immorality Act|《不道德法》|Sex outside marriage between whites and blacks becomes a crime.|白人與黑人間的婚外性關係成為犯罪。|ct
+1928|5|31|Flag of South Africa (1928–1994)|A new flag|新國旗|The orange, white and blue Union flag is flown for the first time.|橙白藍三色的聯邦國旗首次升起。|pt
+1930|||Land Apportionment Act of 1930|Land divided by race|按種族分配土地|Southern Rhodesia reserves about half its land for its small white population.|南羅德西亞把約一半土地保留給少數白人。|ha
+1931|12|11|Statute of Westminster 1931|Statute of Westminster|《西敏法令》|South Africa and the other dominions gain full law-making independence from London.|南非與其他自治領在立法上完全脫離倫敦。|ct
+1932|12||Tielman Roos|Off gold|脫離金本位|South Africa leaves the gold standard under political pressure stirred up by Tielman Roos.|在蒂爾曼‧魯斯掀起的政治壓力下，南非放棄金本位。|pt
+1934|||United Party (South Africa)|The United Party|統一黨成立|Hertzog and Smuts merge their parties; hardline nationalists under D. F. Malan break away.|赫佐格與史末資合併兩黨，馬蘭率強硬派民族主義者另立門戶。|ct
+1935|5||Copperbelt strike of 1935|Copperbelt strike|銅帶大罷工|African miners in Northern Rhodesia strike over a tax rise and police kill six at Luanshya.|北羅德西亞的非洲礦工因加稅罷工，警察在盧安夏打死六人。|nd
+1936|||Representation of Natives Act, 1936|Black voters struck off|黑人選民除名|Black voters in the Cape are taken off the common roll.|開普的黑人選民被移出共同選舉名冊。|ct
+1937|||Aliens Act, 1937|Barring Jewish refugees|阻擋猶太難民|The Aliens Act sets up a board to screen immigrants, aimed at Jews fleeing Germany.|《外僑法》設委員會審查移民，目標是逃離德國的猶太人。|ct
+1938|12|22|Coelacanth|A living fossil|活化石腔棘魚|Marjorie Courtenay-Latimer spots a coelacanth, thought long extinct, in a fishing boat’s catch at East London.|考特尼-拉蒂默在東倫敦的漁獲中，認出以為早已滅絕的腔棘魚。|ct
+1939|9||Jan Smuts|South Africa enters the war|南非參戰|Parliament rejects neutrality; Hertzog resigns and Smuts takes the country into the Second World War.|國會否決中立案，赫佐格辭職，史末資帶領南非加入二戰。|ct
+1940|||Northern Rhodesia|A second Copperbelt strike|銅帶再度罷工|Troops fire on striking African miners at Nkana; 17 are killed.|軍隊在恩卡納向罷工的非洲礦工開槍，十七人死亡。|nd
+1941|11|23|5th Infantry Brigade (South Africa)|Sidi Rezegh|西迪雷澤格之戰|The 5th South African Brigade is overrun by German tanks in Libya.|南非第五旅在利比亞遭德軍戰車擊潰。|pt
+1942|5|5|Battle of Madagascar|British landing in Madagascar|英軍登陸馬達加斯加|British forces land at Diego Suarez to keep Vichy Madagascar out of Japanese hands.|英軍在迪耶果蘇瓦雷斯登陸，以免維琪政府治下的馬達加斯加落入日本之手。|ta
+1944|||African National Congress Youth League|ANC Youth League|非國大青年團|Anton Lembede, Mandela, Sisulu and Tambo found the ANC Youth League.|倫貝德、曼德拉、西蘇魯與坦波創立非國大青年團。|jb
+1945|||History of South Africa|A founder of the UN|聯合國創始國|South Africa is one of the founding members of the United Nations; Smuts helps write the preamble to its Charter.|南非是聯合國創始會員國，史末資參與起草憲章序言。|pt
+1946|8|12|African Mine Workers' Strike|The miners’ strike|礦工大罷工|Tens of thousands of black gold miners strike for ten shillings a day; police kill at least nine.|數萬名黑人金礦工人罷工，要求日薪十先令，警察打死至少九人。|jb
+1947|3|29|Malagasy Uprising|Uprising in Madagascar|馬達加斯加起義|Nationalists attack French posts; tens of thousands of Malagasy are thought to have died in the repression.|民族主義者攻擊法軍據點，隨後的鎮壓估計造成數萬馬達加斯加人死亡。|ta
+1949|||Prohibition of Mixed Marriages Act, 1949|Mixed marriages banned|禁止異族通婚|One of the first apartheid laws forbids whites to marry people of other races.|最早的種族隔離法之一，禁止白人與其他種族結婚。|ct
+1950|||Group Areas Act|Group Areas Act|《集團區域法》|Towns are divided into zones by race; the Population Registration Act classifies every person.|城市按種族劃區，《人口登記法》替每個人歸類種族。|ct
+1951|6|11|Portuguese Angola|“Overseas provinces”|改稱「海外省」|Portugal renames Angola and Mozambique overseas provinces to avoid calling them colonies.|葡萄牙把安哥拉、莫三比克改稱海外省，不再叫殖民地。|lu
+1952|6|26|Defiance Campaign|Defiance Campaign|蔑視運動|Volunteers break apartheid laws on purpose; over 8,000 are arrested in the following months.|志願者故意違反種族隔離法，幾個月內八千多人被捕。|jb
+1954|||Bantu Education Act, 1953|Schools under apartheid|種族隔離進入學校|The state starts taking over mission schools for black children under the Bantu Education Act.|政府依《班圖教育法》開始接管教會辦的黑人學校。|jb
+1956|8|9|Women's March (South Africa)|Women march on Pretoria|婦女進軍普利托利亞|About 20,000 women bring petitions against the pass laws to the Union Buildings.|約兩萬名婦女到聯合大廈遞交反對通行證法的請願書。|pt
+1957|1|7|1957 Alexandra bus boycott|Alexandra bus boycott|亞歷山德拉公車抵制|Thousands walk miles to work for months until a fare rise is withdrawn in effect.|數千人連續數月步行上班，直到漲價實際上被取消。|jb
+1958|10|14|Malagasy Republic|The Malagasy Republic|馬拉加西共和國|Madagascar becomes a self-governing republic within the French Community.|馬達加斯加成為法蘭西共同體內的自治共和國。|ta
+1959|3|3|Nyasaland|Emergency in Nyasaland|尼亞薩蘭緊急狀態|Hastings Banda and hundreds of others are detained after protests against the Federation.|反對聯邦的抗議升高，班達與數百人被拘押。|bl
+1962|12||Rhodesian Front|Rhodesian Front wins|羅德西亞陣線勝選|A party opposed to majority rule wins the Southern Rhodesian election.|反對多數統治的政黨贏得南羅德西亞選舉。|ha
+1963|12|31|Federation of Rhodesia and Nyasaland|The Federation dissolves|聯邦解散|The Federation of Rhodesia and Nyasaland is wound up at the end of the year.|羅德西亞與尼亞薩蘭聯邦在年底解散。|ha
+1967|12|3|Christiaan Barnard|The first heart transplant|首例心臟移植|Christiaan Barnard transplants a human heart at Groote Schuur Hospital in Cape Town.|巴納德在開普敦格羅特舒爾醫院完成人類首例心臟移植。|ct
+1968|9|6|Eswatini|Swaziland independent|史瓦濟蘭獨立|Swaziland becomes independent under King Sobhuza II; Mauritius did so in March.|史瓦濟蘭在國王索布扎二世治下獨立；模里西斯已在三月獨立。|mb
+1969|2|3|Eduardo Mondlane|Mondlane killed by a bomb|蒙德拉內遭炸死|The leader of FRELIMO is killed by a parcel bomb in Dar es Salaam.|莫三比克解放陣線領袖在三蘭港被包裹炸彈炸死。|da
+1970|3|2|Rhodesia|Rhodesia becomes a republic|羅德西亞改制共和|The white government in Salisbury cuts its last tie with the British crown.|索爾茲伯里的白人政府切斷與英國王室最後的關係。|ha
+1971|6|21|South West Africa|The World Court on Namibia|國際法院論納米比亞|The International Court of Justice finds South Africa’s presence in Namibia illegal.|國際法院認定南非繼續占據納米比亞違法。|wh
+1972|5||History of Madagascar|Protest topples Tsiranana|抗議推翻齊拉納納|Student and worker protests in Antananarivo force President Tsiranana to hand power to the army.|塔那那利佛的學生與工人抗議，迫使總統齊拉納納把權力交給軍方。|ta
+1973|1||1973 Durban strikes|The Durban strikes|德本大罷工|A wave of strikes by tens of thousands of black workers revives the trade unions.|數萬名黑人工人接連罷工，工會運動重新活躍。|dn
+1974|4|25|Carnation Revolution|Lisbon’s coup frees the colonies|里斯本政變與殖民地|The Carnation Revolution in Portugal opens the way to independence for Angola and Mozambique.|葡萄牙康乃馨革命，為安哥拉與莫三比克獨立打開大門。|lu
+1979|12|21|Lancaster House Agreement|Lancaster House Agreement|蘭開斯特宮協議|The parties to the Rhodesian war agree in London on a cease-fire and elections.|羅德西亞戰爭各方在倫敦同意停火並舉行選舉。|ha
+1981|||African National Congress|Raid on Maputo|突襲馬布多|South African forces cross into Mozambique to attack ANC bases in Maputo.|南非軍越境進入莫三比克，攻擊非國大在馬布多的據點。|mp
+1982|8||Sobhuza II|Death of Sobhuza II|索布扎二世去世|Swaziland’s king dies after a reign of more than 82 years counting from infancy.|史瓦濟蘭國王去世，從襁褓即位算起在位八十二年多。|mb
+1984|3|16|Nkomati Accord|Nkomati Accord|恩科馬蒂協定|Mozambique and South Africa promise not to back each other’s rebels.|莫三比克與南非約定不支持對方的叛軍。|mp
+1987|10||Battle of Cuito Cuanavale|Fighting in Cuando Cubango|寬多庫邦戈激戰|South African troops stop an Angolan offensive on the Lomba and then push towards Cuito Cuanavale.|南非軍在隆巴河擋下安哥拉攻勢，再推向奎托夸納瓦萊。|cu
+1989|9|20|F. W. de Klerk|De Klerk becomes president|戴克拉克就任總統|F. W. de Klerk takes office and frees Walter Sisulu and other ANC leaders the next month.|戴克拉克就任總統，次月釋放西蘇魯等非國大領袖。|pt
+1991|6|17|Population Registration Act, 1950|Racial classification repealed|廢除種族登記|Parliament repeals the Population Registration Act, the base of the apartheid laws.|國會廢除種族隔離制度的根基《人口登記法》。|ct
+1995|6|24|1995 Rugby World Cup final|Rugby World Cup|世界盃橄欖球賽|South Africa beats New Zealand 15–12, and Mandela hands over the cup in a Springbok jersey.|南非以 15 比 12 擊敗紐西蘭，曼德拉身穿跳羚球衣頒獎。|jb
+1996|12|10|Constitution of South Africa|A new constitution|新憲法|President Mandela signs the constitution at Sharpeville.|曼德拉總統在沙佩維爾簽署新憲法。|jb
+1997|12|9|History of Zimbabwe|Zimbabwe on strike|辛巴威全國罷工|A national strike paralyses the country as the government pays war veterans money it does not have.|全國罷工癱瘓國家，政府卻還承諾發給老兵根本沒有的錢。|ha
+1998|9|22|South African intervention in Lesotho|Troops enter Lesotho|軍隊開進賴索托|South African and Botswanan troops enter Lesotho after election protests; much of central Maseru burns.|選後抗議不斷，南非與波札那軍隊開進賴索托，馬塞魯市中心大半被燒。|ls
+1999|6||Thabo Mbeki|Mbeki succeeds Mandela|姆貝基接任|Thabo Mbeki becomes president of South Africa after Mandela steps down.|曼德拉卸任，塔博‧姆貝基接任南非總統。|pt
+2000|2||2000 Mozambique flood|Floods in Mozambique|莫三比克大水災|Weeks of rain and Cyclone Eline flood southern Mozambique, killing about 700 people.|連週大雨加上伊琳氣旋，莫三比克南部成汪洋，約七百人死亡。|mp
+2001|||Marc Ravalomanana|A disputed vote|爭議選舉|Both Marc Ravalomanana and Didier Ratsiraka claim victory in Madagascar’s December election.|馬達加斯加十二月大選後，拉瓦盧馬納納與拉齊拉卡都稱自己勝選。|ta
+2003|||HIV/AIDS in South Africa|Treatment for AIDS|愛滋治療計畫|South Africa’s government approves a public programme of antiretroviral drugs after years of delay.|南非政府拖延多年後，核准公費抗反轉錄病毒治療計畫。|pt
+2004|12||Armando Guebuza|Guebuza elected|格布扎當選|Armando Guebuza wins the election to follow Joaquim Chissano as president of Mozambique.|格布扎當選莫三比克總統，接替希薩諾。|mp
+2006|||Festus Mogae|San win a court case|桑人勝訴|Botswana’s High Court rules that the San were wrongly evicted from the Central Kalahari reserve.|波札那高等法院判定，把桑人逐出中喀拉哈里保護區是違法的。|ga
+2007|12|18|52nd National Conference of the African National Congress|Zuma defeats Mbeki|祖馬擊敗姆貝基|Jacob Zuma beats Thabo Mbeki for the leadership of the ANC at Polokwane.|祖馬在波洛夸內擊敗姆貝基，當選非國大主席。|pt
+2009|3|17|2009 Malagasy political crisis|Power changes hands in Madagascar|馬達加斯加政權易手|President Ravalomanana resigns under army pressure and Andry Rajoelina takes over.|總統拉瓦盧馬納納在軍方壓力下辭職，拉喬利納接掌政權。|ta
+2010|6|11|2010 FIFA World Cup|World Cup in South Africa|南非世界盃|The first football World Cup in Africa opens in Johannesburg.|非洲首次主辦的世界盃足球賽在約翰尼斯堡開幕。|jb
+2011|9||Michael Sata|Sata wins in Zambia|薩塔贏得尚比亞大選|Opposition leader Michael Sata defeats President Rupiah Banda.|反對派領袖薩塔擊敗總統班達。|lk
+2013|12|5|Nelson Mandela|Death of Mandela|曼德拉辭世|Nelson Mandela dies in Johannesburg at the age of 95.|曼德拉在約翰尼斯堡辭世，享壽九十五歲。|jb
+2014|8|30|2014 Lesotho political crisis|Lesotho’s premier flees|賴索托總理出逃|Prime Minister Tom Thabane flees to South Africa, saying the army has attempted a coup.|總理塔巴內逃往南非，指軍方企圖政變。|ls
+2015|3|9|Rhodes Must Fall|Rhodes Must Fall|羅德茲必須倒下|A student protest at the University of Cape Town leads to the removal of Cecil Rhodes’s statue in April.|開普敦大學學生發起抗議，羅德茲雕像在四月拆除。|ct
+2016|3|31|Economic Freedom Fighters v Speaker of the National Assembly|The Nkandla ruling|恩坎德拉判決|South Africa’s Constitutional Court finds that President Zuma broke the constitution over public money spent on his home.|南非憲法法院裁定，總統祖馬在公款修私宅一事上違憲。|jb
+2017|11|21|2017 Zimbabwean coup d'état|Mugabe resigns|穆加比下台|After an army takeover and the start of impeachment, Robert Mugabe resigns after 37 years.|軍方接管、國會啟動彈劾後，執政三十七年的穆加比辭職。|ha
+2018|2|14|Jacob Zuma|Zuma resigns|祖馬辭職|Jacob Zuma steps down under pressure from the ANC and Cyril Ramaphosa takes over.|祖馬在非國大壓力下辭職，由拉馬佛沙接任。|pt
+2019|3|14|Cyclone Idai|Cyclone Idai|伊代氣旋|Cyclone Idai strikes Beira; more than 1,000 people die in Mozambique, Zimbabwe and Malawi.|伊代氣旋侵襲貝拉，莫三比克、辛巴威與馬拉威共一千多人死亡。|be
+2020|6|23|2020 Malawian presidential election|A rerun changes the winner|重選換人當選|After a court annuls the 2019 vote, Lazarus Chakwera wins Malawi’s fresh presidential election.|法院宣告 2019 年選舉無效，查克維拉贏得馬拉威總統重選。|ll
+2022|4|11|2022 KwaZulu-Natal floods|Floods in Durban|德本水災|Record rain in KwaZulu-Natal kills more than 400 people.|夸祖魯-納塔爾省降下破紀錄大雨，四百多人死亡。|dn
+2023|2||Cyclone Freddy|Cyclone Freddy|佛瑞迪氣旋|A cyclone lasting more than five weeks strikes Madagascar and Mozambique and then kills over a thousand in Malawi.|一個持續五週多的氣旋先後侵襲馬達加斯加與莫三比克，又在馬拉威奪走上千人命。|bl
+2025|1|15|Daniel Chapo|Chapo sworn in|查波就職|Daniel Chapo becomes president of Mozambique after an election followed by months of deadly protest.|選後歷經數月死傷抗議，查波就任莫三比克總統。|mp
+1929|6||1929 South African general election|The “Black Peril” election|「黑禍」選舉|Hertzog’s National Party wins a majority after a campaign built on fear of the black majority.|赫佐格的國民黨靠煽動對黑人多數的恐懼，贏得過半席次。|pt
+1933|5||1933 South African general election|Hertzog and Smuts join forces|赫佐格與史末資聯手|The two old rivals win the election together, and their parties merge the next year.|兩名宿敵聯手勝選，隔年兩黨合併。|pt
+1845|||1845 in South Africa|Natal joined to the Cape|納塔爾歸開普管轄|Natal becomes a self-governing district of the Cape Colony, and Voortrekkers found Ohrigstad in the north.|納塔爾成為開普殖民地的自治區，移民先驅則在北方建立奧里斯塔德。|dn
+1943|||1943 in South Africa|Polish orphans in Oudtshoorn|波蘭孤兒到南非|Five hundred Polish orphans arrive in Oudtshoorn from the Soviet Union.|五百名波蘭孤兒從蘇聯抵達奧茨胡恩。|ct

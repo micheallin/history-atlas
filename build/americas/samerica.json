@@ -1,0 +1,12 @@
+{"v_ccs":{"a":["VEN"]},
+"tacna":{"a":["PER/Tacna"]},"arica":{"a":["CHL/Arica y Parinacota"]},"tarap":{"a":["CHL/Tarapacá"]},"b_lit":{"a":["CHL/Antofagasta"]},
+"let":{"a":["COL/Amazonas"]},"n_ama":{"a":["COL/Caquetá|Guainía|Guaviare|Vaupés|Vichada|Putumayo"]},"n_col":{"a":["COL"]},"panama":{"a":["PAN"]},
+"e_oro":{"a":["ECU/El Oro"]},"e_ori":{"a":["ECU/Sucumbios|Orellana|Pastaza|Napo|Morona Santiago|Zamora Chinchipe"]},"ecu":{"a":["ECU"],"clip":[-82,-6,-74,2]},
+"mayn":{"a":["PER/Loreto|Amazonas"],"poly":[[1,-78.7],[1,-70],[-3.6,-72.2],[-4.4,-73.6],[-4.7,-75.5],[-4.6,-77.4],[-5.3,-78.7]]},
+"p_lim":{"a":["PER/Lima|Lima Province|Callao|Ica"]},"p_n":{"a":["PER/Tumbes|Piura|Lambayeque|La Libertad|Cajamarca|Áncash"]},"p_sel":{"a":["PER/Amazonas|San Martín|Loreto|Ucayali|Madre de Dios"]},"p_and":{"a":["PER"]},
+"acre":{"a":["BRA/Acre"]},"b_lla":{"a":["BOL/Santa Cruz|El Beni|Pando"]},"b_alt":{"a":["BOL"]},
+"c_ara":{"a":["CHL/La Araucanía"]},"c_mag":{"a":["CHL/Magallanes y Antártica Chilena|Aisén del General Carlos Ibáñez del Campo"]},"c_cen":{"a":["CHL"]},
+"a_ba":{"a":["ARG/Buenos Aires|Ciudad de Buenos Aires"],"poly":[[-33,-64],[-34.6,-64],[-36.2,-61.5],[-38.2,-61.5],[-39,-57],[-37,-56],[-33,-56]]},"a_cor":{"a":["ARG/Corrientes"]},"a_mis":{"a":["ARG/Misiones"]},"a_lit":{"a":["ARG/Santa Fe|Entre Ríos"]},"a_int":{"a":["ARG/Córdoba|San Luis|Santiago del Estero|La Rioja|Catamarca|Salta|Jujuy|Tucumán"],"clip":[-70,-34.8,-60,-20]},"a_men":{"a":["ARG/Mendoza|San Juan"],"clip":[-71,-35,-66,-28]},"a_cha":{"a":["ARG/Chaco|Formosa"]},"a_tdf":{"a":["ARG/Tierra del Fuego"]},"a_pat":{"a":["ARG/Santa Cruz|Chubut"]},"a_pam":{"a":["ARG"]},
+"falk":{"a":["FLK"]},"monte":{"disk":[-34.8,-56.15,0.3]},"uru":{"a":["URY"]},"py_hay":{"a":["PRY/Presidente Hayes"]},"py_bor":{"a":["PRY/Alto Paraguay|Boquerón"]},"para":{"a":["PRY"]},
+"canud":{"disk":[-9.95,-39.1,0.55]},"br_sp":{"a":["BRA/São Paulo"]},"br_se":{"a":["BRA/Rio de Janeiro|Minas Gerais|Espírito Santo|Goiás|Distrito Federal"]},"br_rs":{"a":["BRA/Rio Grande do Sul"]},"br_s":{"a":["BRA/Santa Catarina|Paraná"]},"br_ba":{"a":["BRA/Bahia|Sergipe"]},"br_ne":{"a":["BRA/Pernambuco|Alagoas|Paraíba|Rio Grande do Norte|Ceará"]},"br_pa":{"a":["BRA/Pará|Amapá"]},"br_nn":{"a":["BRA/Maranhão|Piauí|Tocantins"]},"br_ms":{"a":["BRA/Mato Grosso do Sul"]},"br_mt":{"a":["BRA/Mato Grosso|Rondônia"]},"br_am":{"a":["BRA/Amazonas|Roraima"]},
+"g_ess":{"a":["GUY/Barima-Waini|Cuyuni-Mazaruni|Potaro-Siparuni|Upper Takutu-Upper Essequibo|Pomeroon-Supenaam"]},"gui":{"a":["GUY","SUR","GUF"]}}

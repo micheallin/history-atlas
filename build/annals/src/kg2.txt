@@ -1,0 +1,235 @@
+1146|King Injong dies after breaking a dam on a shaman's advice. Uijong succeeds.|高麗仁宗聽信巫言掘開碧骨池堰；同年去世，毅宗繼位。|碧骨池堰|Q:GS
+1147|A plot by men of Pyongyang is found out in Goryeo.|高麗西京人謀叛，事覺伏誅。|事覺誅之|Q:GS
+1148|Yi Sim and Ji Jiyong plot with a Song man against Goryeo and die.|高麗李深、智之用與宋人張喆同謀，事敗被處置。|同謀|Q:GS
+1149|The statesman Yun Eoni of Goryeo dies.|高麗政堂文學尹彥頤去世。|尹彦頤卒|Q:GS
+1150|The king of Goryeo builds a polo ground in the north garden.|高麗毅宗在北園修築毬場。|築毬場于北園|Q:GS
+1151|The king of Goryeo has a Guanyin image carved in aloes wood.|高麗毅宗命工匠以沈香木刻觀音像。|觀音像|Q:GS
+1152|Goryeo feeds the hungry and sick at Gaeguksa.|高麗在開國寺賑濟饑民與疫病者。|饗飢饉疾疫人|Q:GS
+1153|Goryeo's censors kneel at the palace gate to press the king.|高麗御史臺伏閤論事。|御史臺伏閤|Q:GS
+1154|The king of Goryeo feasts his favourites night after night and reviews troops.|高麗毅宗常與近臣宴飲至深夜，並在東郊閱兵。|閱兵于東郊|Q:GS
+1155|Goryeo strips the noble Jang of his rank.|高麗削奪司空璋的爵位。|削司空璋爵|Q:GS
+1156|The king of Goryeo has two copies of a sutra made in thanks for his son.|高麗毅宗得子，還願抄寫佛經二部。|寫成二部|Q:GS
+1157|The king of Goryeo builds a detached palace and exiles his brother.|高麗闕東離宮落成；毅宗流放其弟大寧侯暻。|闕東離宮成|Q:GS
+1158|Favourites and eunuchs build temples at the people's cost in Goryeo.|高麗寵臣依附宦官，侵擾百姓，競造寺塔。|競造寺塔|Q:GS
+1159|An earthquake strikes Goryeo with a sound like thunder.|高麗地震，聲如雷。|地震，聲如雷|Q:GS
+1160|A soldier of Goryeo is beheaded for killing his mother.|高麗軍卒張彥弒母，斬首示眾。|弑其母|Q:GS
+1161|Goryeo hears that the Jin emperor has been killed.|高麗得報金主遇弒。|金主被弑|Q:GS
+1162|Drought and epidemic leave bodies on the roads of Goryeo.|高麗旱荒疫病，路上可見餓死者。|旱荒疫癘|Q:GS
+1163|Song merchants bring Goryeo a peacock.|宋商徐德榮等到高麗獻孔雀與珍玩。|獻孔雀|Q:GS
+1164|Goryeo's astronomers fail to report a solar eclipse.|高麗日食，太史未奏報。|太史不奏|Q:GS
+1165|Jin troops seize islands on Goryeo's border.|金兵七十餘人攻高麗麟、靜二州島嶼。|麟靜二州|Q:GS
+1166|The king of Goryeo travels often and out of public sight.|高麗毅宗頻繁出遊，沿途設帳微行。|設帳微行|Q:GS
+1167|A poor labourer's wife sells her hair to feed him while he builds the king's pavilion.|高麗役卒自備糧食建亭，有妻子賣髮供食。|役卒私齎糧|Q:GS
+1168|A rising on Tamna ends when a trusted official returns.|高麗耽羅民亂，趙冬曦前往安撫後歸降。|耽羅安撫使|Q:GS
+1169|The king of Goryeo spends his days in boating and feasts.|高麗毅宗乘舟宴飲，寺院設齋祝聖。|乘舟置酒|Q:GS
+1171|Jin questions the change of king in Goryeo after the generals' coup.|金質疑高麗廢立，庾應圭赴金說明。|庾應圭還自金|Q:GS
+1172|Goryeo sends supervisors to 53 counties.|高麗在五十三縣設置監務。|五十三縣|Q:GS
+1173|Kim Bodang rises for the old king and fails; the generals kill many officials and Uijong.|高麗金甫當起兵討武臣失敗，文臣多遭殺害，前王毅宗遇害。|金甫當起兵|Q:GS
+1174|Jo Wichong rises at Pyongyang against the generals.|高麗西京留守趙位寵起兵討鄭仲夫、李義方。|趙位寵起兵|Q:GS
+1175|Goryeo buries King Uijong. War with Jo Wichong goes on.|高麗為毅宗舉行葬禮，與趙位寵的戰事持續。|故奉葬禧陵|Q:GS
+1176|Mangi and Mangsoi lead a peasant revolt at Gongju. Goryeo retakes Pyongyang.|高麗公州亡伊、亡所伊起事；官軍攻破西京，擒殺趙位寵。|公州鳴鶴所民亡伊|Q:GS
+1177|Followers of Jo Wichong rise again in Goryeo.|高麗趙位寵餘眾再起，殺西京留守判官。|趙位寵餘衆|Q:GS
+1178|Rebels in Goryeo's northwest raid Gokju and Suan.|高麗西賊攻陷谷州、遂安。|西賊陷谷州|Q:GS
+1179|The young general Gyeong Daeseung kills the dictator Jeong Jungbu.|高麗將軍慶大升誅殺鄭仲夫、宋有仁。|誅鄭仲夫|Q:GS
+1180|Goryeo begins to rebuild its burnt palace.|高麗開始重建宮闕。|始營宮闕|Q:GS
+1181|A gang breaks into Goryeo's state granary.|高麗群盜闖入大倉。|群盜入大倉|Q:GS
+1182|Slaves and labourers led by Jukdong seize Jeonju.|高麗全州旗頭竹同等率官奴起事，占據州城。|旗頭竹同|Q:GS
+1183|Gyeong Daeseung dies, and his guard is broken up.|高麗慶大升去世，其都房遭流放。|慶大升卒|Q:GS
+1184|Goryeo exiles several of its critics.|高麗流放諫議大夫宋貯等多人。|宋貯|Q:GS
+1185|Goryeo gets five hundred bundles of Khitan silk.|高麗西北面兵馬使獻契丹絲五百束。|契丹絲五百束|Q:GS
+1186|Two governors of Goryeo are so greedy that people plan revolt.|高麗晉州、安東守令貪殘，百姓謀叛。|皆貪殘屠剝|Q:GS
+1187|Jo Wonjeong rebels in Goryeo and is executed.|高麗曹元正等謀亂伏誅。|曹元正等謀亂|Q:GS
+1188|The slave Pyeongnyang, grown rich, kills his wife's masters and is exiled.|高麗私奴平亮滅主家，被流放遠島。|私奴平亮|Q:GS
+1189|Mun Geukgyeom, a minister who kept the scholars safe, dies in Goryeo.|高麗平章事文克謙去世。|文克謙卒|Q:GS
+1190|Rebels rise at Gyeongju in Goryeo.|高麗東京（慶州）盜起，官軍出兵失利。|盜起東京|Q:GS
+1191|Yi Uimin takes charge of Goryeo's war ministry.|高麗以李義旼判兵部事。|李義旼判兵部事|Q:GS
+1192|Goryeo edits and prints the Zizhi Tongjian.|高麗校勘並雕印《資治通鑑》。|增續資治通鑑|Q:GS
+1193|Kim Sami and Hyosim lead great revolts in the south of Goryeo.|高麗南部金沙彌、孝心聚眾起事。|金沙彌據雲門|Q:GS
+1194|Goryeo beats the southern rebels after losing a general.|高麗將軍史良柱戰死，其後右道兵馬使連敗南賊。|史良柱擊南敵|Q:GS
+1195|Goryeo prays for rain and spares fourteen from death.|高麗雩祭祈雨，減死囚十四人。|減死囚十四人|Q:GS
+1196|Choe Chungheon kills Yi Uimin and takes power in Goryeo.|高麗崔忠獻誅李義旼，掌握大權。|誅李義旼|Q:GS
+1197|Choe Chungheon removes King Myeongjong and sets up Sinjong.|高麗崔忠獻兄弟廢明宗，立神宗。|以廢立事|Q:GS
+1198|Goryeo sends eunuchs to look into unjust trials.|高麗派中使審察州縣冤獄。|省州縣寃獄|Q:GS
+1199|Rebels from Myeongju and Gyeongju join forces in Goryeo.|高麗溟州盜起，與東京賊合流侵掠州郡。|盜起溟州|Q:GS
+1200|Slaves of Miryang rob the office and join rebels. Low-born people rise at Gimhae.|高麗密城官奴投奔雲門賊；金州雜族人起事。|密城官奴|Q:GS
+1201|A Goryeo official is exiled for cheating the state granary.|高麗盧彥叔詐取庫米，被流放海島。|盧彦叔|Q:GS
+1202|Tamna rebels. Gyeongju soldiers attack Yeongju in Goryeo.|高麗耽羅叛；慶州別抄軍攻永州。|耽羅叛|Q:GS
+1203|Goryeo prays at five hundred arhats for victory over rebels.|高麗設五百羅漢齋，祈求滅賊。|以祈滅賊|Q:GS
+1204|King Sinjong of Goryeo hands over the throne and dies. Huijong succeeds.|高麗神宗內禪後去世，熙宗繼位。|王語以內禪|Q:GS
+1205|Goryeo removes an inspector for searching a Song ship.|高麗監檢御史搜查宋商船，被崔忠獻罷職。|宋商船將發|Q:GS
+1206|The king of Goryeo visits the royal tombs and rebuilds a temple.|高麗熙宗謁諸陵，重建彰信寺改名孝信。|改額曰孝信|Q:GS
+1207|Choe Chungheon frees nearly three hundred exiles in Goryeo.|高麗崔忠獻奏請放還流配者近三百人。|幾三百人|Q:GS
+1208|Goryeo rebuilds its great market.|高麗改營開京大市。|改營大市|Q:GS
+1209|Goryeo sends envoys on the death of the Jin emperor.|高麗得知金主去世，遣使致祭。|王聞金主崩|Q:GS
+1210|The king of Goryeo stays at Choe Chungheon's house.|高麗熙宗到崔忠獻宅，住了三日。|幸崔忠獻|Q:GS
+1211|A plot to kill Choe Chungheon fails, and he removes King Huijong.|高麗王濬明等謀誅崔忠獻失敗，熙宗被廢遷江華。|謀誅崔忠獻|Q:GS
+1212|Jin gives King Gangjong of Goryeo his title.|金遣使冊封高麗康宗。|金封冊使|Q:GS
+1213|King Gangjong of Goryeo dies and Gojong succeeds.|高麗康宗去世，高宗繼位。|薨于壽昌宮和平殿|Q:GS
+1214|Goryeo records a solar eclipse.|高麗記錄日食。|日食|Q:GS
+1215|Choe Chungheon moves the old king to Gyodong.|高麗崔忠獻把前王遷到喬桐縣。|崔忠獻遷前王|Q:GS
+1216|Khitan refugees fleeing the Mongols invade Goryeo.|契丹餘眾金山、金始二王子的軍隊入侵高麗。|金山、金始二王子|Q:GS
+1217|Goryeo fights the Khitan bands; Jo Chung beats raiders at Inju.|高麗與契丹兵交戰；趙冲在麟州大敗黃旗子軍。|大敗之|Q:GS
+1218|A Mongol army enters Goryeo to attack the Khitans at Gangdong.|蒙古哈真、札剌領兵一萬入高麗，攻江東城契丹。|哈眞及札刺|Q:GS
+1219|Goryeo and the Mongols take Gangdong together and swear peace. Choe Chungheon dies.|高麗與蒙古軍合攻江東城；崔忠獻去世。|崔忠獻死|Q:GS
+1220|Rebels rise at Namwon in Goryeo and scatter.|高麗南原盜起，不久自潰。|盜起南原|Q:GS
+1221|The Mongol envoy Chogoyeo comes to Goryeo to demand goods.|蒙古使者著古與等到高麗。|著古與等十三人|Q:GS
+1222|Thirty-one Mongol envoys come to Goryeo.|蒙古使者三十一人到高麗。|蒙古使三十一人|Q:GS
+1223|Raiders from Wa attack Gimhae, the first in a long series.|倭寇侵高麗金州。|倭寇金州|Q:GS
+1224|Eastern Xia writes to Goryeo about breaking with the Mongols.|東真國送書到高麗，談與蒙古的關係。|東眞國遣使|Q:GS
+1225|The Mongol envoy is killed on his way home, and the Mongols break with Goryeo.|蒙古使者歸途遇害，蒙古懷疑高麗並與之斷絕。|反疑我，遂與之絶|Q:GS
+1226|Goryeo's ships fight Japanese raiders off Geoje.|高麗巨濟縣令以舟師擊倭寇於沙島。|戰于沙島|Q:GS
+1227|Goryeo asks Japan to stop the raiders, and Japan punishes them.|高麗遣使日本請禁倭寇，日本查捕誅殺，侵掠稍息。|推檢賊倭|Q:GS
+1228|People from Eastern Xia take refuge in Goryeo. An earthquake strikes.|東真國人投奔高麗；十一月地震。|矛克王奴卑|Q:GS
+1229|Goryeo demotes an official for sending a man to Eastern Xia without leave.|高麗崔宗梓擅自遣人赴東真，遭貶職。|擅遣銳爵|Q:GS
+1230|Great famine kills many in Goryeo.|高麗大饑，路上餓死者相望。|大饑，道殣相望|Q:GS
+1232|A monk sheltering at Cheoin fort shoots dead the Mongol general Sartaq.|蒙古元帥撒禮塔攻高麗處仁城，被避兵城中的僧人射殺。|有一僧避兵|Q:GS
+1233|Hong Bogwon revolts at Pyongyang and flees to the Mongols.|高麗西京洪福源等叛，後逃入蒙古。|福源逃入蒙古|Q:GS
+1234|Goryeo builds its new island capital at Ganghwa on the plan of Gaegyeong.|高麗在江華營建新都，宮殿名稱都仿開京。|皆擬松都|Q:GS
+1235|Mongol and Eastern Xia troops take towns in Goryeo.|蒙古兵引東真兵攻陷高麗龍津鎮等地。|攻陷龍津鎭|Q:GS
+1237|Goryeo builds the outer wall of Ganghwa and puts down Yi Yeonnyeon.|高麗修築江華外城，平定李延年。|築江華外城|Q:GS
+1238|The Mongols burn the great pagoda of Hwangnyongsa.|蒙古兵到東京，焚燒皇龍寺塔。|燒黃龍寺塔|Q:GS
+1239|Goryeo sends a royal prince to the Mongols.|高麗遣新安公佺到蒙古。|新安公佺|Q:GS
+1240|Goryeo and the Mongols exchange envoys several times.|高麗與蒙古多次互派使者。|盧演等與蒙古使|Q:GS
+1241|Goryeo sends Wang Jun and ten noble sons to the Mongols as hostages.|高麗派永寧公綧率貴族子弟十人入蒙古為質。|永寧公綧|Q:GS
+1242|Thirty Mongol envoys come to Goryeo.|蒙古使者三十人到高麗。|蒙古使三十人|Q:GS
+1243|Goryeo sends envoys to the Mongols twice.|高麗兩度遣使到蒙古。|柳卿老|Q:GS
+1244|Goryeo rebuilds a palace hall at Ganghwa.|高麗改建康安殿。|改創康安殿|Q:GS
+1245|Goryeo sends the Prince of Sinan to the Mongols again.|高麗再遣新安公佺到蒙古。|大將軍皇甫琦|Q:GS
+1246|Goryeo sends officials to Ulleungdo.|高麗派安撫使到蔚陵島。|蔚陵島安撫使|Q:GS
+1247|A Mongol army under Amukan camps in Goryeo.|蒙古元帥阿毋侃領兵入高麗，屯駐鹽州。|阿毋侃領兵|Q:GS
+1248|Goryeo sends envoys to the Mongols.|高麗遣孫抃等到蒙古。|孫抃|Q:GS
+1249|Choe U dies and his son Choe Hang takes power in Goryeo.|高麗崔怡去世，其子崔沆掌權。|崔怡死|Q:GS
+1250|Goryeo builds the middle wall of Ganghwa.|高麗修築江都中城。|築江都中城|Q:GS
+1251|Goryeo completes a new set of woodblocks for the Buddhist canon.|高麗重刻大藏經板完成，高宗行香慶讚。|大藏經板堂|Q:GS
+1252|The Mongols demand that the king of Goryeo leave his island.|蒙古使者到高麗，要求國王出陸。|多可、阿土|Q:GS
+1253|The Mongol prince Yeku invades and takes mountain forts.|蒙古也窟大王攻高麗，陷西海道掠山城等。|陷西海道掠山城|Q:GS
+1254|Jalairtai's Mongols carry off over 206,800 people from Goryeo.|蒙古車羅大攻高麗，擄走男女二十萬六千八百餘人。|無慮二十萬六千八百餘人|Q:GS
+1255|The Mongols build ships to attack Goryeo's islands.|蒙古兵造船攻高麗槽島，不克。|攻槽島，不克|Q:GS
+1256|Goryeo's fleet goes to defend its southern islands. Famine and disease follow.|高麗派舟師三百南下防蒙古兵；冬季饑疫。|領舟師三百|Q:GS
+1257|The dictator Choe Hang dies in Goryeo. Rebels are beaten at Wonju.|高麗崔沆去世；官軍在興元倉擊敗亂民。|崔沆死|Q:GS
+1259|Goryeo sends its crown prince to the Mongols for peace. King Gojong dies.|高麗派太子朝蒙古議和；高宗去世。|薨于柳璥第|Q:GS
+1260|Goryeo's king Wonjong takes the throne and sends envoys to the Mongols.|高麗元宗在位，遣使蒙古祝賀改元。|賀改元|Q:GS
+1261|Goryeo sends its crown prince to congratulate Kublai.|高麗派太子諶到蒙古，祝賀平定阿里不哥。|太子諶如蒙古|Q:GS
+1262|Goryeo honours its founding heroes again with portraits.|高麗重新圖繪功臣像。|圖形壁上|Q:GS
+1263|Japanese raiders seize Goryeo's tax ships, and Goryeo complains to Japan.|倭寇掠高麗金州貢船；高麗遣洪泞赴日請禁賊。|倭寇金州管內|Q:GS
+1264|King Wonjong hears of Kublai's new era name from envoys.|高麗使者自蒙古帶回改元至元詔書。|申思佺賫詔書|Q:GS
+1265|Goryeo exiles several officials for bribery.|高麗崔資慶等官員因貪贓流放。|坐贓|Q:GS
+1266|Kublai orders Goryeo to guide his envoys to Japan.|忽必烈遣黑的、殷弘到高麗，命引導通使日本。|蒙古遣黑的|Q:GS
+1267|Goryeo sends Ban Bu to Japan with a letter from Kublai.|高麗派潘阜攜蒙古書與國書赴日本。|潘阜|Q:GS
+1268|Mongol envoys count Goryeo's ships and soldiers. Kim Jun is killed.|蒙古使者到高麗檢閱戰艦與軍額。|課戰艦之數|Q:GS
+1269|Im Yeon removes King Wonjong, and the Mongols force his return.|高麗使者向蒙古奏報誅金俊；林衍一度廢立元宗。|奏誅金俊|Q:GS
+1271|The Three Patrols keep fighting. The Mongols name their state Great Yuan.|三別抄續與高麗、蒙古軍作戰；蒙古告知建國號大元。|建國號曰大元|Q:GS
+1272|The Three Patrols burn twenty warships at Happo.|三別抄寇合浦，焚戰艦二十艘。|焚戰艦二十艘|Q:GS
+1273|Goryeo and Yuan troops take Tamna and end the Three Patrols' revolt.|高麗與元軍攻下耽羅，三別抄之亂平定。|討耽羅|Q:GS
+1275|Goryeo cuts its office names to lower ranks under Yuan pressure.|高麗在元朝壓力下改定官制。|改定官制|Q:GS
+1276|Kublai lets Goryeo stop making warships and arrows.|元世祖下令停造戰船與箭鏃。|除造戰船|Q:GS
+1277|Famine in Gyeongsang brings tax cuts in Goryeo.|高麗慶尚道饑荒，減免租稅。|慶尙道饑|Q:GS
+1278|The king of Goryeo pleads with Yuan and has the ships' troops sent home.|高麗忠烈王上書中書省；元命罷船兵。|故命罷船兵|Q:GS
+1279|Yuan orders Goryeo to build nine hundred ships against Japan.|元命高麗造戰艦九百艘，準備征日。|造戰艦九百艘|Q:GS
+1280|The king of Goryeo is made a head of the office for conquering Japan.|高麗忠烈王請管征東行省事。|管征東省事|Q:GS
+1281|A storm destroys the Yuan and Goryeo fleet off Japan.|元與高麗聯軍征日，遇大風，蠻軍多溺死。|會値大風|Q:GS
+1282|Yuan closes its office for the conquest of Japan.|元罷征東行中書省。|元罷征東行中書省|Q:GS
+1283|Yuan sends men to Goryeo to repair warships.|元遣塔納等到高麗督修戰艦。|督修戰艦|Q:GS
+1284|Yuan sends its calendar to Goryeo.|元遣使到高麗頒曆。|來頒曆|Q:GS
+1285|A Goryeo governor uses forced labour for his own timber and is dismissed.|高麗忠清道按廉使私用民力伐木，被罷。|私伐屋材|Q:GS
+1286|Yuan taxes merchants in Goryeo.|元遣使到高麗清算商人稅錢。|筭商人稅錢|Q:GS
+1287|The king of Goryeo offers troops against Nayan's revolt.|高麗忠烈王聞乃顏叛，遣使請出兵助討。|請擧兵助討|Q:GS
+1288|Goryeo closes and reopens its falconry offices.|高麗廢除又恢復鷹坊。|復置鷹坊|Q:GS
+1289|Yuan sets up an office for Confucian schools in Goryeo.|元在高麗設儒學提舉司。|儒學提擧司|Q:GS
+1291|Goryeo and Yuan destroy Qadan's invading army at Yeongi.|哈丹賊攻入高麗，在燕歧被高麗與元軍擊潰。|賊屯燕歧|Q:GS
+1292|Goryeo moves its capital back to Gaegyeong for good.|高麗還都開京，移置先代實錄。|復都開京|Q:GS
+1293|Two earthquakes strike Goryeo, and its king changes his name.|高麗兩度地震；忠烈王改名昛。|王改名昛|Q:GS
+1294|Kublai dies, and Goryeo stops building warships.|元世祖去世，高麗停造戰艦。|罷造戰艦|Q:GS
+1295|Goryeo asks Yuan for a bride for the crown prince.|高麗遣印侯到元，為世子請婚。|請世子婚|Q:GS
+1296|The king and queen of Goryeo are feasted at the Yuan court.|高麗王與公主在元朝受太后宴請。|詣隆福宮|Q:GS
+1297|The king's Mongol queen dies in Goryeo.|高麗忠烈王的元朝公主去世。|薨于賢聖寺|Q:GS
+1298|King Chungnyeol gives way to his son Chungseon, but Yuan soon restores him.|高麗世子即位為忠宣王，同年又由忠烈王復位。|是爲忠宣|Q:GS
+1299|Han Huiyu is accused of treason and exiled in Goryeo.|高麗韓希愈等被誣謀叛，流放海島。|流韓希愈|Q:GS
+1300|King Chungnyeol writes to Yuan to keep Goryeo's customs.|高麗忠烈王向元上表陳情。|王上表曰|Q:GS
+1301|Yuan sets up a military office on Tamna.|元設耽羅軍民萬戶府。|元置耽羅軍民萬戶府|Q:GS
+1302|A Goryeo officer accuses an official of robbing the people and is demoted.|高麗金英佐彈劾官員侵漁百姓，反遭貶職。|侵漁百姓|Q:GS
+1303|King Chungnyeol sets off to stop his son's return from Yuan.|高麗忠烈王赴元，想阻止前王返國。|沮前王還國|Q:GS
+1304|An Hyang starts a fund for the Goryeo National Academy.|高麗安珦建議設國學贍學錢；大成殿落成。|國學贍學錢|Q:GS
+1305|A Goryeo secretary is dismissed for taking silver.|高麗右承旨崔崇因受賄罷職。|崔崇罷|Q:GS
+1306|King Chungnyeol tries to marry his son's wife to another prince.|高麗忠烈王想把前王妃改嫁瑞興侯琠。|瑞興侯琠|Q:GS
+1307|A new Yuan emperor takes the throne, and Goryeo is told.|元成宗去世，新帝即位，遣使到高麗頒赦。|元成宗崩|Q:GS
+1308|King Chungnyeol of Goryeo dies and Chungseon returns to the throne.|高麗忠烈王去世，忠宣王復位。|薨于神孝寺|Q:GS
+1309|Yuan asks Goryeo for paper to copy sutras. Gaegyeong's houses are roofed in tile.|元向高麗求佛經紙；開京五部民家改蓋瓦頂。|求佛經紙|Q:GS
+1310|Yuan honours three generations of Goryeo's kings.|元追贈高麗王三代。|追贈王三代|Q:GS
+1311|Yuan tells Goryeo of its new era name.|元武宗去世，新帝改元，遣使告知高麗。|改元皇慶|Q:GS
+1312|Yuan agrees not to make Goryeo a province.|元下令不在高麗設行省。|高麗毋置行省|Q:GS
+1313|Goryeo calls up five hundred men for the Yeongyeong Palace.|高麗徵三道丁夫五百人修延慶宮。|徵楊廣、全羅、西海三道|Q:GS
+1314|Goryeo sends scholars to buy books in South China.|高麗派柳衍等到江南購書。|購書籍|Q:GS
+1315|A son is born to King Chungsuk of Goryeo, the later Chunghye.|高麗王子禎（後來的忠惠王）出生。|王子禎生|Q:GS
+1316|Goryeo bans alcohol and prays for rain.|高麗禁酒，並因旱禱雨。|以旱禱雨|Q:GS
+1317|Yuan exiles a prince to Tamna.|元流放魏王阿木哥到耽羅。|魏王阿木哥|Q:GS
+1318|People of Tamna rise against greedy officials.|高麗濟州民使用、金成聚眾起事。|濟州民使用|Q:GS
+1319|King Chungsuk's Mongol queen dies in Goryeo.|高麗忠肅王的元朝公主去世。|公主薨|Q:GS
+1320|Yuan exiles the old king Chungseon to Tibet.|元把高麗上王忠宣王流放吐蕃。|流上王于吐蕃|Q:GS
+1321|Goryeo revives an office for correcting abuses.|高麗復置拶理辨違都監。|察理辨違都監|Q:GS
+1322|Goryeo nobles write to Yuan in support of the Prince of Shen.|高麗有人連署上書元朝，支持瀋王。|付瀋王者多|Q:GS
+1323|Goryeo kills over a hundred Japanese raiders in Jeolla.|高麗在全羅道與倭寇作戰，斬百餘級。|斬百餘級|Q:GS
+1324|Goryeo congratulates Yuan on a new era name.|高麗遣權準到元，祝賀改元。|權準如元|Q:GS
+1325|The old king Chungseon dies in Yuan's capital.|高麗上王忠宣王在燕京去世。|上王薨于燕邸|Q:GS
+1326|The king of Goryeo rewards those who saved the kingdom in Yuan.|高麗褒獎在元朝保全國家的諸臣。|再造邦家|Q:GS
+1327|The minister Kim I of Goryeo dies.|高麗僉議中贊金怡去世。|金怡卒|Q:GS
+1328|An earthquake strikes Goryeo, and Yuan reports a new era name.|高麗地震；元遣使告知改元天曆。|改元天曆|Q:GS
+1329|Goryeo bans alcohol in a drought.|高麗因旱禁酒。|以旱，禁酒|Q:GS
+1330|King Chungsuk hands Goryeo to his son Chunghye.|元冊封高麗世子禎為王（忠惠王）。|世子禎爲王|Q:GS
+1332|Yuan restores King Chungsuk in Goryeo.|高麗忠肅王復位；元帝去世。|秋八月帝崩|Q:GS
+1333|King Chungsuk returns to Goryeo and bans costly welcomes.|高麗忠肅王返國，禁止迎駕鋪張。|禁迎駕|Q:GS
+1335|Yuan sends word of a new era name to Goryeo, and alcohol is banned.|元遣使到高麗告知改元至元；高麗禁酒。|改元至元|Q:GS
+1336|Goryeo sets up a household for the king's Mongol wife.|高麗立慶華公主府，設置官屬。|慶華|Q:GS
+1337|A comet is seen for forty days in Goryeo.|高麗記錄彗星四十日才消失。|彗見|Q:GS
+1338|Yuan asks Goryeo for more sutra paper.|元再向高麗求佛經紙。|求佛經紙|Q:GS
+1339|King Chungsuk of Goryeo dies.|高麗忠肅王去世。|薨于寢|Q:GS
+1340|Yuan jails King Chunghye and then lets him rule Goryeo again.|元囚高麗忠惠王於刑部，後放還復位。|元囚王于刑部|Q:GS
+1341|A man who planned to poison the king of Goryeo is executed.|高麗玄孝道想毒害忠惠王，事覺伏誅。|欲鴆王|Q:GS
+1342|Goryeo records strange sounds from Mount Songak.|高麗記錄松岳鳴響。|松岳鳴|Q:GS
+1343|King Chunghye pulls down a hundred houses for his stables.|高麗忠惠王拆毀民家百餘戶建內廄。|破人家百餘區|Q:GS
+1344|King Chunghye, exiled by Yuan, dies at Yueyang.|高麗忠惠王被元流放，死於岳陽縣。|薨于岳陽縣|Q:GS
+1345|The Prince of Shen, long a rival for Goryeo's throne, dies.|高麗瀋王暠去世。|瀋王暠薨|Q:GS
+1346|Goryeo bans alcohol and prays for rain.|高麗因旱禁酒祈雨。|以旱，禁酒|Q:GS
+1347|Goryeo sets up an office to return stolen land and people.|高麗設整治都監，清理弊政。|整治都監|Q:GS
+1348|Famine and disease strike Goryeo's capital.|高麗京城大饑疫。|京城大飢疫|Q:GS
+1349|Goryeo's young king Chungjeong takes the throne and closes the reform office.|高麗忠定王即位，罷整治都監。|罷整治都監|Q:GS
+1350|Japanese raids on Goryeo turn into large attacks.|倭寇侵高麗固城、竹林、巨濟。|倭寇固城|Q:GS
+1351|Japanese raiders attack near the capital. Yuan makes Gongmin king of Goryeo.|倭寇南陽府雙阜縣；高麗派兵入海捕倭，同年恭愍王繼位。|倭又寇南陽府|Q:GS
+1352|Goryeo sends a fleet against Japanese raiders, but its commander hangs back.|高麗派印璫率軍捕倭，因逗留被罰。|禦倭，以逗遛|Q:GS
+1353|An earthquake strikes Goryeo.|高麗地震。|地震|Q:GS
+1354|Yuan asks Goryeo for troops against Chinese rebels.|元丞相脫脫要高麗出兵助討。|丞相脫脫|Q:GS
+1355|Japanese raiders attack Jeolla.|倭寇侵高麗全羅道。|倭寇全羅道|Q:GS
+1357|Goryeo's officers refuse to fight raiders at Gyodong and are jailed.|倭侵喬桐，李云牧等怯戰，被下獄。|㤼懦不戰|Q:GS
+1358|Great drought strikes Goryeo, and raiders burn its tax ships.|高麗大旱；倭寇焚燒全羅道漕船。|焚全羅道漕船|Q:GS
+1359|The Red Turbans invade Goryeo, and famine follows.|紅巾軍侵入高麗，安祐等與之交戰；同年大饑。|安祐|Q:GS
+1360|Goryeo drives the Red Turbans off its coast.|高麗擊退沿海侵擾的紅巾軍。|紅賊侵黃州|Q:GS
+1361|A Red Turban army breaks through to Gaegyeong, and the king flees south.|紅巾軍攻破岊嶺柵，高麗恭愍王南逃。|攻岊嶺柵|Q:GS
+1362|Goryeo retakes its capital. Yi Seonggye beats Naghachu.|高麗收復京城；李成桂大敗納哈出。|納哈出|Q:GS
+1363|Kim Yong's plot against King Gongmin is crushed in Goryeo.|高麗誅殺金鏞及其黨羽。|盡誅金鏞黨|Q:GS
+1364|Goryeo defeats three thousand raiders at Jinhae.|高麗金續命在鎮海縣大破倭寇三千人。|擊倭三千|Q:GS
+1365|Goryeo sets up an office to review unjust sentences.|高麗因久旱設刑人推整都監，查雪冤抑。|刑人推整都監|Q:GS
+1366|Goryeo sends an envoy to the Yuan commander Köke Temür.|高麗派田祿生聘問廓擴帖木兒。|廓擴帖木兒|Q:GS
+1367|Mongol herders on Tamna keep killing Goryeo's officials.|耽羅牧胡屢殺高麗派去的官員。|牧胡|Q:GS
+1368|Goryeo sends an envoy to Zhu Yuanzhang, founder of the Ming.|高麗派張子溫聘問吳王朱元璋。|聘于吳王|Q:GS
+1369|Settled Japanese on Geoje turn on Goryeo and go home.|高麗巨濟投化倭人叛歸，隨後入寇。|投化倭|Q:GS
+1370|Ming's decree on examinations reaches Goryeo.|明朝的科舉詔書傳到高麗。|科擧程式|Q:GS
+1371|Sin Don, the reforming monk, is executed in Goryeo.|高麗辛旽伏誅。|辛旽伏誅|Q:GS
+1372|Japanese raiders reach the Han River and beat Goryeo's troops.|倭船二十七艘入陽川，高麗諸將戰敗。|倭船二十七艘|Q:GS
+1373|Japanese raiders take Gyodong and kill the governor of Haeju.|倭寇攻陷高麗喬桐，並殺海州牧使。|倭陷喬桐|Q:GS
+1374|King Gongmin of Goryeo dies suddenly and U succeeds.|高麗恭愍王暴薨，辛禑（禑王）繼位。|王暴薨|Q:GS
+1375|Goryeo loses a battle with Japanese raiders at Gyeongyang.|倭寇慶陽縣，高麗韓邦彥戰敗。|韓邦彦|Q:GS
+1376|Japanese raiders take Gongju and burn ships at Ganghwa.|倭寇攻陷高麗公州，又在江華焚戰艦。|賊遂陷公州|Q:GS
+1377|Goryeo repairs its coastal walls. Yi Seonggye beats raiders with his bow.|高麗修築沿海山城；李成桂以弓箭擊敗倭寇。|修築沿海州郡山城|Q:GS
+1378|Goryeo wins against raiders at Hadong and Jinju.|倭寇河東、晉州，高麗裴克廉等夾攻得勝。|裴克廉|Q:GS
+1379|Japanese raiders beat Goryeo's troops in several southern towns.|倭寇順天、兆陽等地，高麗鄭地戰敗。|鄭地與戰敗績|Q:GS
+1381|Gwon Hyeonnyong beats raiders at Uljin though wounded.|倭寇蔚珍縣，高麗權玄龍負傷仍奮戰獲勝。|權玄龍|Q:GS
+1382|Outcast butchers in Goryeo pose as Japanese raiders and burn Yeonghae.|高麗禾尺假扮倭賊，侵寧海郡焚公廨。|禾尺群聚|Q:GS
+1383|Japanese raiders push inland and take several towns of Goryeo.|倭寇深入內陸，攻陷高麗居寧、長水等縣。|倭陷居寧|Q:GS
+1384|Goryeo lets exiles win pardon by fighting raiders at sea.|高麗令流放者乘船捕倭贖罪。|騎船捕倭|Q:GS
+1385|Goryeo's warships search the islands for raiders.|高麗海道萬戶率戰艦入海島搜捕倭賊。|搜捕倭賊|Q:GS
+1386|A horse inspector robs the people of Jeju in Goryeo.|高麗畜馬別監到濟州貪取人馬。|畜馬別監|Q:GS
+1387|Japanese raiders attack western Goryeo.|倭寇高麗林、韓、西三州，都巡問使戰敗。|倭寇林、韓、西三州|Q:GS
+1389|Goryeo raids the raiders' base on Tsushima, sets up relief granaries and makes Gongyang king.|高麗首設義倉；廢昌王，立恭讓王。|始置義倉|Q:GS
+1390|Goryeo sends Jeong Dojeon to the Ming court.|高麗遣鄭道傳到明朝賀聖節。|鄭道傳如京師|Q:GS
+1391|Goryeo stops costly temple repairs at Yeonboksa.|高麗停止修演福寺塔。|演福寺塔|Q:GS
+1331|Yuan calls home the prince Toghon Temür, its future emperor, from exile on Daecheong Island.|元召還流放在高麗大青島的妥懽帖睦爾太子（後來的元順帝）。|召還妥懽|Q:GS

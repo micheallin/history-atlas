@@ -1,0 +1,128 @@
+1292|11|30|John Balliol||Edward I of England chooses John Balliol as king of Scotland.|英格蘭的愛德華一世裁定約翰‧巴利奧爾為蘇格蘭國王。|John Balliol, king of Scots|巴利奧爾成為蘇格蘭國王
+1293|||Ordinances of Justice||Florence’s guilds shut the old noble families out of government.|佛羅倫斯行會把舊貴族逐出政府。|Florence shuts out its nobles|佛羅倫斯排除貴族
+1294|12|24|Pope Boniface VIII||Boniface VIII is elected pope after his predecessor Celestine V resigns.|策肋定五世辭職後，博義八世當選教宗。|Boniface VIII elected|博義八世當選教宗
+1295|10|23|Auld Alliance||Scotland and France ally against England.|蘇格蘭與法國結盟對抗英格蘭。|The Auld Alliance|蘇法「老同盟」
+1296|4|27|Battle of Dunbar (1296)||Edward I beats the Scots at Dunbar and takes over their kingdom.|愛德華一世在鄧巴擊敗蘇格蘭人，接管其王國。|Edward I conquers Scotland|愛德華一世征服蘇格蘭
+1297|9|11|Battle of Stirling Bridge||William Wallace and Andrew Moray beat an English army at Stirling Bridge.|威廉‧華勒斯與安德魯‧莫瑞在史特靈橋擊敗英軍。|Battle of Stirling Bridge|史特靈橋之戰
+1298|7|22|Battle of Falkirk||Edward I’s archers defeat Wallace at Falkirk.|愛德華一世的弓箭手在福爾柯克擊敗華勒斯。|Battle of Falkirk|福爾柯克之戰
+1299|7|4|Battle of Cape Orlando||The Angevin and Aragonese fleets beat the Sicilians off Cape Orlando.|安茹與亞拉岡艦隊在奧蘭多角外海擊敗西西里人。|Battle of Cape Orlando|奧蘭多角海戰
+1300|2|22|Jubilee in the Catholic Church||Pope Boniface VIII proclaims the first Jubilee, and pilgrims crowd into Rome.|教宗博義八世宣布首次大赦年，朝聖者湧入羅馬。|The first Jubilee|首次大赦年
+1301|1|14|Andrew III of Hungary||Andrew III dies, and with him the Árpád dynasty that had ruled Hungary for three centuries.|安德烈三世去世，統治匈牙利三百年的阿爾帕德王朝絕嗣。|End of the Árpáds|阿爾帕德王朝終結
+1302|7|11|Battle of the Golden Spurs||Flemish townsmen on foot defeat an army of French knights at Courtrai.|法蘭德斯市民步兵在科特賴克擊敗法國騎士大軍。|Battle of the Golden Spurs|金馬刺之戰
+1303|9|7|Pope Boniface VIII||Agents of Philip IV of France seize Boniface VIII at Anagni; he dies a month later.|法王腓力四世的人馬在阿納尼劫持博義八世，教宗一個月後去世。|Outrage at Anagni|阿納尼事件
+1304|7|20|Petrarch||The poet Petrarch is born in Arezzo.|詩人佩脫拉克生於阿雷佐。|Birth of Petrarch|佩脫拉克誕生
+1305|8|23|William Wallace||William Wallace is executed in London.|威廉‧華勒斯在倫敦遭處決。|William Wallace executed|威廉‧華勒斯遭處決
+1306|3|25|Robert the Bruce||Robert the Bruce is crowned king of Scots at Scone.|羅伯特‧布魯斯在斯昆加冕為蘇格蘭國王。|Robert the Bruce crowned|羅伯特‧布魯斯加冕
+1307|10|13|Knights Templar||Philip IV of France has the Templars arrested on a single day.|法王腓力四世下令在同一天逮捕聖殿騎士。|Arrest of the Templars|聖殿騎士遭逮捕
+1308|11|13|Teutonic takeover of Danzig (Gdańsk)||The Teutonic Knights seize Danzig from Poland.|條頓騎士團從波蘭手中奪取但澤。|The Teutonic Knights take Danzig|條頓騎士團奪取但澤
+1309|3||Avignon Papacy||Pope Clement V settles in Avignon; the popes stay there for almost seventy years.|教宗克勉五世遷居亞維儂，教廷留駐當地近七十年。|The popes move to Avignon|教廷遷往亞維儂
+1310|8|15|Hospitaller conquest of Rhodes||The Knights Hospitaller complete their conquest of Rhodes from the Byzantines.|醫院騎士團從拜占庭手中取得羅得島。|The Hospitallers win Rhodes|醫院騎士團取得羅得島
+1311|3|15|Battle of Halmyros||The Catalan Company kills the duke of Athens in battle and takes over his duchy.|加泰隆尼亞傭兵團擊殺雅典公爵，接管公國。|The Catalans take Athens|加泰隆尼亞傭兵奪取雅典
+1312|3|22|Vox in excelso||Pope Clement V dissolves the order of the Templars.|教宗克勉五世解散聖殿騎士團。|The Templars dissolved|聖殿騎士團解散
+1313|8|24|Henry VII, Holy Roman Emperor||Emperor Henry VII, on whom Dante had set his hopes, dies in Italy.|但丁寄予厚望的皇帝亨利七世在義大利去世。|Death of Henry VII|皇帝亨利七世去世
+1314|6|24|Battle of Bannockburn||Robert the Bruce beats Edward II of England at Bannockburn.|羅伯特‧布魯斯在班諾克本擊敗英格蘭的愛德華二世。|Battle of Bannockburn|班諾克本之戰
+1315|11|15|Battle of Morgarten||The Swiss ambush and beat a Habsburg army at Morgarten.|瑞士人在莫爾加滕伏擊，擊敗哈布斯堡軍。|Battle of Morgarten|莫爾加滕之戰
+1316|||Great Famine of 1315–1317||Rain ruins the harvest again across northern Europe, and famine kills great numbers.|北歐連年多雨歉收，饑荒奪走大量人命。|The Great Famine|大饑荒
+1318|10|14|Edward Bruce||Edward Bruce, brother of the Scottish king and claimant to Ireland, is killed at Faughart.|蘇格蘭國王之弟愛德華‧布魯斯爭奪愛爾蘭王位，在福爾特戰死。|Edward Bruce killed in Ireland|愛德華‧布魯斯戰死愛爾蘭
+1319|7|8|Magnus IV of Sweden||The child Magnus becomes king of both Norway and Sweden.|年幼的馬格努斯兼任挪威與瑞典國王。|One king for Norway and Sweden|挪威與瑞典共戴一王
+1320|4|6|Declaration of Arbroath||Scottish nobles write to the pope that they will never submit to England.|蘇格蘭貴族致函教宗，宣示絕不臣服英格蘭。|Declaration of Arbroath|《阿布羅斯宣言》
+1321|9|14|Dante Alighieri||Dante dies in Ravenna, not long after finishing the Divine Comedy.|但丁在拉文納去世，當時《神曲》完成未久。|Death of Dante|但丁去世
+1322|9|28|Battle of Mühldorf||Louis of Bavaria captures his Habsburg rival for the German crown at Mühldorf.|巴伐利亞的路易在米爾多夫俘虜爭奪德意志王位的哈布斯堡對手。|Battle of Mühldorf|米爾多夫之戰
+1323|8|12|Treaty of Nöteborg||Sweden and Novgorod draw their border through Karelia and Finland.|瑞典與諾夫哥羅德劃定穿越卡累利阿與芬蘭的邊界。|Treaty of Nöteborg|諾特堡條約
+1324|||Louis IV, Holy Roman Emperor||Pope John XXII excommunicates Louis of Bavaria.|教宗若望二十二世將巴伐利亞的路易逐出教會。|Louis of Bavaria excommunicated|巴伐利亞的路易遭逐出教會
+1325|11|15|Battle of Zappolino||Modena beats Bologna at Zappolino.|摩德納在扎波利諾擊敗波隆那。|Battle of Zappolino|扎波利諾之戰
+1326|4|6|Siege of Bursa||The Ottomans take Bursa from the Byzantines and make it their capital.|鄂圖曼從拜占庭手中取得布爾薩，定為首都。|The Ottomans take Bursa|鄂圖曼攻下布爾薩
+1327|1||Edward II of England||Edward II of England is deposed in favour of his son, Edward III.|英格蘭的愛德華二世遭廢黜，由其子愛德華三世繼位。|Edward II deposed|愛德華二世遭廢黜
+1329|6|10|Battle of Pelekanon||The Ottomans beat the Byzantine emperor Andronikos III at Pelekanon.|鄂圖曼在佩萊卡農擊敗拜占庭皇帝安德洛尼卡三世。|Battle of Pelekanon|佩萊卡農之戰
+1330|7|28|Battle of Velbazhd||The Serbs beat the Bulgarians, whose tsar dies; the balance of power in the Balkans shifts to Serbia.|塞爾維亞擊敗保加利亞，後者沙皇身亡，巴爾幹的均勢倒向塞爾維亞。|Battle of Velbazhd|韋爾布日德之戰
+1331|9|8|Stefan Dušan||Stefan Dušan is crowned king of Serbia after overthrowing his father.|斯特凡‧杜尚推翻父親後，加冕為塞爾維亞國王。|Stefan Dušan, king of Serbia|杜尚成為塞爾維亞國王
+1332|8|11|Battle of Dupplin Moor||A small force backing Edward Balliol beats the army of the young Scottish king.|支持愛德華‧巴利奧爾的小股軍隊，擊敗蘇格蘭幼王的大軍。|Battle of Dupplin Moor|杜普林荒原之戰
+1333|7|19|Battle of Halidon Hill||Edward III of England beats the Scots at Halidon Hill and takes Berwick.|英格蘭的愛德華三世在哈利頓山擊敗蘇格蘭人，取得貝里克。|Battle of Halidon Hill|哈利頓山之戰
+1334|7|19|Giotto's Campanile||The first stone is laid for the bell tower of Florence cathedral, designed by Giotto.|喬托設計的佛羅倫斯主教座堂鐘樓奠基。|Giotto’s bell tower|喬托鐘樓動工
+1335|||Congress of Visegrád (1335)||The kings of Hungary, Bohemia and Poland meet at Visegrád and agree to work together.|匈牙利、波希米亞與波蘭三王在維謝格拉德會面，議定合作。|Three kings at Visegrád|維謝格拉德三王會議
+1336|4|26|Ascent of Mont Ventoux||Petrarch climbs Mont Ventoux, by his own account, just for the view.|佩脫拉克自述登上旺圖山，只為欣賞風景。|Petrarch climbs Mont Ventoux|佩脫拉克登旺圖山
+1338|7|16|Declaration of Rhense||The German electors declare that the king they choose needs no approval from the pope.|德意志選帝侯宣布，他們選出的國王無須教宗認可。|The electors defy the pope|選帝侯不需教宗認可
+1339|6|21|Battle of Laupen||Bern and its allies beat Fribourg and the nobles at Laupen.|伯恩及其盟友在勞彭擊敗弗里堡與貴族聯軍。|Battle of Laupen|勞彭之戰
+1342|9||Walter VI, Count of Brienne||Florence, in economic crisis, makes Walter of Brienne its ruler; he is driven out in July of the next year.|陷入經濟危機的佛羅倫斯請布里耶納的瓦爾特主政，次年七月便將他逐出。|Florence takes a lord|佛羅倫斯迎來領主
+1343|4|23|St. George's Night Uprising||Estonians rise against their Danish and German lords.|愛沙尼亞人起而反抗丹麥與德意志領主。|St George’s Night uprising|聖喬治之夜起義
+1344|3||Siege of Algeciras (1342–1344)||Alfonso XI of Castile takes Algeciras after a siege of almost two years.|卡斯提爾的阿方索十一世圍城近兩年後，攻下阿爾赫西拉斯。|Castile takes Algeciras|卡斯提爾攻下阿爾赫西拉斯
+1345|9|18|Andrew, Duke of Calabria||Andrew of Hungary, husband of Queen Joanna I of Naples, is murdered; his brother will invade.|那不勒斯女王喬萬娜一世的丈夫、匈牙利的安德烈遭謀殺，其兄日後率軍入侵。|Murder at the court of Naples|那不勒斯宮廷謀殺案
+1349|2|14|Strasbourg massacre||The Jews of Strasbourg, blamed for the plague, are burned alive.|史特拉斯堡的猶太人被指散播鼠疫，遭活活燒死。|Massacre of the Jews of Strasbourg|史特拉斯堡屠殺猶太人
+1350|8|29|Battle of Winchelsea||Edward III beats a Castilian fleet off Winchelsea.|愛德華三世在溫切爾西外海擊敗卡斯提爾艦隊。|Battle of Winchelsea|溫切爾西海戰
+1352|2|13|Battle of the Bosporus||Genoa fights Venice, Aragon and the Byzantines in the Bosporus.|熱那亞在博斯普魯斯海峽與威尼斯、亞拉岡及拜占庭交戰。|Battle of the Bosporus|博斯普魯斯海戰
+1353|||The Decameron||Boccaccio finishes the Decameron, tales told by young people sheltering from the plague.|薄伽丘完成《十日談》，敘述躲避鼠疫的年輕人輪流說故事。|The Decameron|《十日談》完成
+1354|3|2|Fall of Gallipoli||After an earthquake the Ottomans occupy Gallipoli, their first firm base in Europe.|地震後鄂圖曼人占領加里波利，取得在歐洲的第一個穩固據點。|The Ottomans settle in Europe|鄂圖曼立足歐洲
+1355|12|20|Stefan Dušan||Stefan Dušan, emperor of the Serbs, dies, and his empire falls apart.|塞爾維亞皇帝斯特凡‧杜尚去世，帝國瓦解。|Death of Stefan Dušan|杜尚去世
+1357|||Charles Bridge||Charles IV lays the first stone of the great bridge in Prague that bears his name.|查理四世為布拉格的大橋奠基，此橋日後以他為名。|Charles Bridge in Prague|布拉格查理大橋奠基
+1359|||Berdi Beg||Berdi Beg, khan of the Golden Horde, dies, murdered by most accounts, and a long run of civil wars follows.|金帳汗國可汗別兒迪別去世，多數記載說是遇害；此後內戰連年。|The Golden Horde falls into civil war|金帳汗國陷入內亂
+1361|7|27|Battle of Visby||Valdemar IV of Denmark takes Gotland after slaughtering its farmers outside Visby.|丹麥的瓦爾德馬四世在維斯比城外屠殺農民軍，奪取哥特蘭島。|Battle of Visby|維斯比之戰
+1362|1||Saint Marcellus's flood||A storm tide drowns thousands along the North Sea coast.|北海沿岸暴潮成災，數千人溺斃。|The Great Drowning|聖馬策路斯洪水
+1363|||Philip the Bold||John II of France gives the duchy of Burgundy to his youngest son, Philip the Bold.|法王約翰二世把勃艮第公國封給么子勇敢者腓力。|Philip the Bold gets Burgundy|勇敢者腓力受封勃艮第
+1365|3|12|University of Vienna||Duke Rudolf IV founds the University of Vienna.|魯道夫四世公爵創立維也納大學。|University of Vienna|維也納大學創立
+1366|||Statutes of Kilkenny||The English in Ireland are forbidden to marry the Irish or live like them.|愛爾蘭的英格蘭人被禁止與愛爾蘭人通婚或採用其習俗。|Statutes of Kilkenny|《基爾肯尼法令》
+1368|||Algirdas||Algirdas, grand duke of Lithuania, besieges Moscow during his war with its prince.|立陶宛大公阿爾吉爾達斯在與莫斯科大公的戰爭中圍攻莫斯科。|Lithuania besieges Moscow|立陶宛圍攻莫斯科
+1370|5|24|Treaty of Stralsund (1370)||The Hanseatic towns force Denmark to accept their trading rights at Stralsund.|漢薩城市在施特拉爾松德迫使丹麥承認其貿易特權。|The Hanse beats Denmark|漢薩同盟擊敗丹麥
+1371|9|26|Battle of Maritsa||The Ottomans destroy a Serbian army on the river Maritsa.|鄂圖曼在馬里查河畔殲滅塞爾維亞軍。|Battle of Maritsa|馬里查河之戰
+1373|6|16|Anglo-Portuguese Treaty of 1373||England and Portugal sign an alliance that is still in force.|英格蘭與葡萄牙簽訂至今有效的同盟條約。|Anglo-Portuguese alliance|英葡同盟
+1374|||Dancing mania||Crowds dance uncontrollably in Aachen and other towns on the Rhine.|亞琛與萊茵河一帶城鎮，成群民眾不由自主地狂舞。|Dancing mania on the Rhine|萊茵河畔狂舞症
+1375|||War of the Eight Saints||Florence and other cities go to war against the pope.|佛羅倫斯與其他城市向教宗開戰。|Florence fights the pope|佛羅倫斯對抗教宗
+1377|1|17|Pope Gregory XI||Pope Gregory XI brings the papacy back from Avignon to Rome.|教宗額我略十一世把教廷從亞維儂遷回羅馬。|The pope returns to Rome|教廷遷回羅馬
+1378|9|20|Western Schism||Cardinals choose a second pope, and the Western Church is split for almost forty years.|樞機團另選一位教宗，西方教會分裂近四十年。|The Great Schism begins|教會大分裂開始
+1379|||War of Chioggia||Genoa takes Chioggia and threatens Venice itself.|熱那亞攻下基奧賈，直接威脅威尼斯。|Genoa at the gates of Venice|熱那亞兵臨威尼斯
+1380|9|8|Battle of Kulikovo||Dmitry of Moscow beats a Mongol army at Kulikovo.|莫斯科的德米特里在庫利科沃擊敗蒙古軍。|Battle of Kulikovo|庫利科沃之戰
+1382|||Tokhtamysh||Tokhtamysh, khan of the Golden Horde, burns Moscow.|金帳汗國的脫脫迷失焚毀莫斯科。|Moscow burned by the Golden Horde|金帳汗國焚毀莫斯科
+1383|||1383–1385 Portuguese interregnum||King Ferdinand of Portugal dies without a son, and Castile claims his crown.|葡萄牙國王費爾南多去世無子，卡斯提爾要求其王位。|Portugal without a king|葡萄牙王位虛懸
+1385|8|14|Battle of Aljubarrota||João I beats Castile at Aljubarrota and keeps Portugal independent.|若昂一世在阿爾儒巴羅塔擊敗卡斯提爾，保住葡萄牙獨立。|Battle of Aljubarrota|阿爾儒巴羅塔之戰
+1386|7|9|Battle of Sempach||The Swiss beat the Habsburgs at Sempach and kill Duke Leopold III.|瑞士人在森帕赫擊敗哈布斯堡軍，公爵利奧波德三世陣亡。|Battle of Sempach|森帕赫之戰
+1387|||Christianization of Lithuania||Jogaila, now king of Poland, has the Lithuanians baptised.|已成為波蘭國王的約蓋拉讓立陶宛人受洗。|Lithuania becomes Christian|立陶宛接受基督教
+1388|4|9|Battle of Näfels||The men of Glarus beat a Habsburg army at Näfels.|格拉魯斯人在內費爾斯擊敗哈布斯堡軍。|Battle of Näfels|內費爾斯之戰
+1389|6|15|Battle of Kosovo||Serbs and Ottomans fight at Kosovo; both Prince Lazar and Sultan Murad I are killed.|塞爾維亞與鄂圖曼在科索沃交戰，拉札爾大公與蘇丹穆拉德一世雙雙喪命。|Battle of Kosovo|科索沃之戰
+1390|||Fall of Philadelphia||The Ottomans take Philadelphia, the last Byzantine city in the interior of Asia Minor.|鄂圖曼攻下費拉德爾菲亞，拜占庭失去小亞細亞內陸最後一城。|Fall of Philadelphia|費拉德爾菲亞陷落
+1391|||Massacre of 1391||Mobs attack the Jews of Seville and other Spanish cities; many are killed or forced to convert.|暴民攻擊塞維亞等西班牙城市的猶太人，許多人遇害或被迫改宗。|Attacks on Spain’s Jews|西班牙攻擊猶太人
+1393|7|17|Siege of Tarnovo||The Ottomans take Tarnovo, capital of Bulgaria.|鄂圖曼攻下保加利亞首都特爾諾沃。|Fall of Tarnovo|特爾諾沃陷落
+1394|9||Charles VI of France||Charles VI orders the Jews out of France.|查理六世下令把猶太人逐出法國。|Jews expelled from France|法國驅逐猶太人
+1395|5|17|Battle of Rovine||Mircea of Wallachia fights the Ottoman sultan Bayezid I at Rovine.|瓦拉幾亞的米爾恰在羅維內迎戰鄂圖曼蘇丹巴耶濟德一世。|Battle of Rovine|羅維內之戰
+1396|9|25|Battle of Nicopolis||The Ottomans destroy a crusading army on the Danube at Nicopolis.|鄂圖曼在多瑙河畔的尼科波利斯殲滅十字軍。|Battle of Nicopolis|尼科波利斯之戰
+1397|6|17|Kalmar Union||Denmark, Norway and Sweden are united under one crown at Kalmar.|丹麥、挪威與瑞典在卡爾馬共戴一王。|Kalmar Union|卡爾馬聯盟
+1398|||Victual Brothers||The Teutonic Knights drive the pirates called the Victual Brothers from Gotland.|條頓騎士團把海盜「糧食兄弟會」逐出哥特蘭島。|Pirates driven from Gotland|海盜被逐出哥特蘭
+1399|9|30|Henry IV of England||Henry Bolingbroke deposes Richard II and becomes Henry IV of England.|亨利‧博林布魯克廢黜理查二世，成為英格蘭的亨利四世。|Henry IV takes the English throne|亨利四世奪取英格蘭王位
+1400|||Geoffrey Chaucer||The poet Geoffrey Chaucer dies in London, the Canterbury Tales unfinished.|詩人喬叟在倫敦去世，《坎特伯里故事集》未完成。|Death of Chaucer|喬叟去世
+1401|10||Klaus Störtebeker||The pirate Klaus Störtebeker is executed in Hamburg.|海盜克勞斯‧施特貝克爾在漢堡遭處決。|The pirate Störtebeker executed|海盜施特貝克爾遭處決
+1402|6|26|Battle of Casalecchio||Gian Galeazzo Visconti of Milan beats Bologna and Florence at Casalecchio, but dies in September.|米蘭的吉安‧加萊亞佐‧維斯孔蒂在卡薩萊基奧獲勝，9 月卻病逝。|Milan at its height|米蘭勢力達到頂點
+1403|7|21|Battle of Shrewsbury||Henry IV beats the rebel Percys at Shrewsbury.|亨利四世在什魯斯伯里擊敗叛亂的珀西家族。|Battle of Shrewsbury|什魯斯伯里之戰
+1404|4|27|Philip the Bold||Philip the Bold dies; his son John the Fearless becomes duke of Burgundy.|勇敢者腓力去世，其子無畏者約翰繼任勃艮第公爵。|John the Fearless, duke of Burgundy|無畏者約翰繼任勃艮第公爵
+1405|||Republic of Venice||Venice conquers Padua, after Verona, and becomes a power on the mainland.|威尼斯繼維洛納後又征服帕多瓦，成為大陸強權。|Venice takes Padua|威尼斯征服帕多瓦
+1406|||Republic of Pisa||Florence conquers Pisa and gains a way to the sea.|佛羅倫斯征服比薩，取得出海口。|Florence conquers Pisa|佛羅倫斯征服比薩
+1408|12||Order of the Dragon||Sigismund of Hungary founds the Order of the Dragon.|匈牙利的西吉斯蒙德創立龍騎士團。|Order of the Dragon|龍騎士團成立
+1409|||Council of Pisa||A council at Pisa tries to end the schism and instead leaves the Church with three popes.|比薩會議想結束分裂，結果教會反而有了三位教宗。|Three popes|三位教宗並立
+1410|7|15|Battle of Grunwald||Poland and Lithuania crush the Teutonic Knights at Grunwald.|波蘭與立陶宛在格倫瓦德大敗條頓騎士團。|Battle of Grunwald|格倫瓦德之戰
+1411|2|1|Peace of Thorn (1411)||The Teutonic Knights keep most of their land by the peace of Thorn, but owe heavy payments.|條頓騎士團依托倫和約保有大部分土地，但須付出鉅款。|First Peace of Thorn|第一次托倫和約
+1412|6||Compromise of Caspe||Delegates choose a Castilian prince, Ferdinand, as king of Aragon.|代表們在卡斯佩選出卡斯提爾王子斐迪南為亞拉岡國王。|Compromise of Caspe|卡斯佩協議
+1413|10|2|Union of Horodło||Polish and Lithuanian nobles tie their countries closer together at Horodło.|波蘭與立陶宛貴族在霍羅德沃使兩國關係更緊密。|Union of Horodło|霍羅德沃聯合
+1414|11||Council of Constance||A great council opens at Constance to end the schism.|大公會議在康斯坦茨開幕，要結束教會分裂。|Council of Constance opens|康斯坦茨大公會議開幕
+1416|||Très Riches Heures du Duc de Berry||John, duke of Berry, dies; his famous prayer book, the Très Riches Heures, is left unfinished.|貝里公爵約翰去世，著名的《豪華時禱書》未能完成。|The Très Riches Heures|《豪華時禱書》
+1418|4|22|Council of Constance||The Council of Constance ends; the Church again has a single pope, Martin V.|康斯坦茨大公會議閉幕，教會重新只有一位教宗馬丁五世。|The schism healed|教會分裂結束
+1421|11|19|St. Elizabeth's flood (1421)||A North Sea flood drowns many villages in Holland and Zeeland.|北海洪水淹沒荷蘭與澤蘭許多村莊。|St Elizabeth’s flood|聖伊莉莎白洪水
+1423|||Francesco Foscari||Francesco Foscari becomes doge of Venice and leads it into wars against Milan.|弗朗切斯科‧福斯卡里就任威尼斯總督，帶領共和國與米蘭交戰。|Foscari, doge of Venice|福斯卡里就任威尼斯總督
+1425|||Old University of Leuven||A university is founded at Leuven in Brabant.|布拉班特的魯汶創立大學。|University of Leuven|魯汶大學創立
+1426|6|16|Battle of Aussig||The Hussites beat a Saxon army at Aussig.|胡斯派在奧西格擊敗薩克森軍。|Battle of Aussig|奧西格之戰
+1427|10||Battle of Maclodio||Carmagnola, fighting for Venice, beats the army of Milan at Maclodio.|卡爾馬尼奧拉率威尼斯軍在馬克洛迪奧擊敗米蘭軍。|Battle of Maclodio|馬克洛迪奧之戰
+1432|5||Francesco Bussone da Carmagnola||Venice beheads its own general, Carmagnola, for treason.|威尼斯以叛國罪處決自己的將領卡爾馬尼奧拉。|Venice executes Carmagnola|威尼斯處決卡爾馬尼奧拉
+1433|5|31|Sigismund, Holy Roman Emperor||Sigismund of Luxembourg is crowned emperor in Rome.|盧森堡的西吉斯蒙德在羅馬加冕為皇帝。|Sigismund crowned emperor|西吉斯蒙德加冕為皇帝
+1434|5|30|Battle of Lipany||Moderate Hussites and Catholics destroy the radical Hussites at Lipany.|溫和胡斯派與天主教徒聯手，在利帕尼殲滅激進胡斯派。|Battle of Lipany|利帕尼之戰
+1436|3|25|Florence Cathedral||Pope Eugene IV consecrates Florence cathedral; Brunelleschi’s dome is finished the same year.|教宗恩仁四世祝聖佛羅倫斯主教座堂，布魯內萊斯基的圓頂同年完工。|Florence’s dome|佛羅倫斯圓頂完工
+1437|12|9|Sigismund, Holy Roman Emperor||Emperor Sigismund dies, last of the male line of Luxembourg.|皇帝西吉斯蒙德去世，盧森堡家族男系絕嗣。|Death of Sigismund|西吉斯蒙德去世
+1438|3|17|Albert II of Germany||Albert II of Habsburg is elected king of the Germans.|哈布斯堡的阿爾布雷希特二世當選德意志國王。|A Habsburg on the German throne|哈布斯堡登上德意志王位
+1439|7|6|Council of Florence||Greeks and Latins sign a union of their churches in Florence, but it does not last.|希臘與拉丁教會在佛羅倫斯簽署合一，但未能持久。|Union of the churches|東西教會合一協議
+1440|6|29|Battle of Anghiari||Florence, the pope and Venice beat Milan at Anghiari.|佛羅倫斯、教宗與威尼斯聯軍在安吉亞里擊敗米蘭。|Battle of Anghiari|安吉亞里之戰
+1441|10||Francesco I Sforza||Francesco Sforza marries Bianca Maria Visconti, which will bring him Milan.|弗朗切斯科‧斯福爾扎迎娶比安卡‧瑪麗亞‧維斯孔蒂，日後因此取得米蘭。|Sforza marries a Visconti|斯福爾扎迎娶維斯孔蒂之女
+1442|6||Alfonso V of Aragon||Alfonso V of Aragon takes Naples.|亞拉岡的阿方索五世攻下那不勒斯。|Aragon wins Naples|亞拉岡取得那不勒斯
+1443|11||Skanderbeg||Skanderbeg leaves the Ottoman army, takes Krujë and leads the Albanians in revolt.|斯坎德培脫離鄂圖曼軍，奪取克魯亞，率阿爾巴尼亞人起事。|Skanderbeg’s revolt|斯坎德培起事
+1445|10|10|Battle of Mokra (1445)||Skanderbeg’s Albanians beat an Ottoman force at Mokra.|斯坎德培率阿爾巴尼亞人在莫克拉擊敗鄂圖曼軍。|Battle of Mokra|莫克拉之戰
+1446|||Hexamilion wall||Sultan Murad II breaks through the Hexamilion wall across the Isthmus of Corinth with cannon.|蘇丹穆拉德二世以大砲攻破橫越科林斯地峽的六哩長城。|The Ottomans break into the Morea|鄂圖曼攻入摩里亞
+1447|3|6|Pope Nicholas V||Nicholas V is elected pope; he will collect the books that become the Vatican Library.|尼閣五世當選教宗，他蒐集的藏書日後成為梵蒂岡圖書館。|Nicholas V, founder of a library|尼閣五世當選教宗
+1448|10||Battle of Kosovo (1448)||Sultan Murad II beats John Hunyadi’s Hungarians at Kosovo.|蘇丹穆拉德二世在科索沃擊敗匈雅提率領的匈牙利軍。|Second Battle of Kosovo|第二次科索沃之戰
+1449|1|6|Constantine XI Palaiologos||Constantine XI, the last Byzantine emperor, is proclaimed at Mystras.|拜占庭末代皇帝君士坦丁十一世在米斯特拉即位。|The last Byzantine emperor|拜占庭末代皇帝即位
+1451|2||Mehmed II||Mehmed II, aged 18, becomes sultan of the Ottomans.|十八歲的穆罕默德二世繼任鄂圖曼蘇丹。|Mehmed II becomes sultan|穆罕默德二世即位
+1452|3|19|Frederick III, Holy Roman Emperor||Frederick III is the last emperor to be crowned in Rome.|腓特烈三世在羅馬加冕，是最後一位在當地加冕的皇帝。|Last imperial coronation in Rome|最後一次在羅馬加冕的皇帝
+1317|1|9|Philip V of France||Philip V is crowned at Reims, passing over his niece Joan; women are shut out of the French succession.|腓力五世在漢斯加冕，姪女珍妮被排除在外，此後女性不得繼承法國王位。|Philip V crowned|腓力五世加冕

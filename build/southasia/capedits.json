@@ -1,0 +1,18 @@
+[
+ {
+  "old_text": "\"ghazni\":[33.55,68.42,\"Ghazni\",\"加茲尼\"],",
+  "new_text": "\"ghazni\":[33.55,68.42,\"Ghazni\",\"加茲尼\"],\n\"dhar\":[22.6,75.3,\"Dhar\",\"達爾\"],\n\"patan\":[23.85,72.13,\"Anhilwara (Patan)\",\"安希瓦拉（帕坦）\"],\n\"kalyanib\":[17.87,76.95,\"Kalyani\",\"卡利亞尼\"],\n\"halebidu\":[13.21,75.99,\"Dwarasamudra (Halebidu)\",\"多羅娑摩陀羅（哈勒比德）\"],\n\"warangal\":[17.97,79.6,\"Warangal\",\"瓦朗加爾\"],\n\"devagiri\":[19.94,75.21,\"Devagiri\",\"德瓦吉里\"],\n\"ajmer\":[26.45,74.64,\"Ajmer\",\"阿傑梅爾\"],\n\"polonnaruwa\":[7.94,81,\"Polonnaruwa\",\"波隆納魯沃\"],\n\"padmanabha\":[8.25,77.33,\"Padmanabhapuram\",\"帕德馬納巴普拉姆\"],"
+ },
+ {
+  "old_text": "[\"ghz\",\"ghazni\",977,1163,\"i_afk\"]],\n\"mughal\"",
+  "new_text": "[\"ghz\",\"ghazni\",977,1162,\"i_afk\"],[\"ghz\",\"lahore\",1163,1186,\"i_pw\"],[\"cha\",\"kalyanib\",1042,1161,\"i_kan\"],[\"kac\",\"kalyanib\",1162,1183,\"i_kan\"],[\"par\",\"dhar\",1010,1134,\"i_mp\"],[\"sol\",\"patan\",941,1191,\"i_guj\"],[\"gah\",\"kannauj\",1090,1191,\"i_doab\"],[\"sen\",\"gauda\",1170,1204,\"i_wb\"],[\"hoy\",\"halebidu\",1117,1191,\"i_mys\"],[\"kak\",\"warangal\",1163,1191,\"i_tel\"],[\"yad\",\"devagiri\",1187,1191,\"i_mth\"],[\"chau\",\"ajmer\",1113,1191,\"i_raj\"],[\"polo\",\"polonnaruwa\",1070,1191,\"i_lkn\"],[\"ghu\",\"ghazni\",1173,1191,\"i_afk\"]],\n\"mughal\""
+ },
+ {
+  "old_text": "[\"mar\",\"satara\",1708,1739,\"i_bom\"]",
+  "new_text": "[\"mar\",\"satara\",1708,1748,\"i_bom\"]"
+ },
+ {
+  "old_text": "[\"lk\",\"kandy\",1592,1739,\"i_lkk\"]",
+  "new_text": "[\"lk\",\"kandy\",1592,1745,\"i_lkk\"],[\"trav\",\"padmanabha\",1741,1745,\"i_ker\"]"
+ }
+]

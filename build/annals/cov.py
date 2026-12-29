@@ -1,0 +1,1 @@
+import tj;Y=tj.load();print(min(Y),max(Y),[y for y in range(min(Y),max(Y)) if y and y not in Y],[ (y,[v for v,h,x in Y[y]],sum(len(x) for v,h,x in Y[y])) for y in Y if sum(len(x) for v,h,x in Y[y])<60 or len(Y[y])>1])
