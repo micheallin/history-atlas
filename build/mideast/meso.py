@@ -413,7 +413,7 @@ bib("Daniel 5","《但以理書》第 5 章",'Daniel+5',("The writing on the wal
 # ---- why each region changes hands ----
 handover(S.EV,sid=S.src,more={
 'urnammu':("Lagash comes under Ur as well.","拉格什也併入烏爾的版圖。"),
-'shulgi':("His campaigns in the east also bring Susa and the lands along the Tigris as far as Assur under Ur.","他多次向東用兵，蘇薩與底格里斯河沿岸直到亞述城一帶也歸入烏爾。"),
+'shulgi':("His campaigns in the east also bring Susa and the lands along the Tigris, perhaps as far as Assur, under Ur.","他多次向東用兵，蘇薩與底格里斯河沿岸也歸入烏爾，範圍可能遠達亞述城。"),
 'urfall':("Other former provinces, such as Assur and Eshnunna, go their own way.","亞述城、埃什努納等舊行省也各自獨立。"),
 'shamshi':("Meanwhile another Amorite family has been ruling the still modest city of Babylon since about 1894 BC.","另一支亞摩利人家族則從約前 1894 年起統治巴比倫，當時還只是個不大的城邦。"),
 'mari':("Late in his reign Hammurabi also counts Assur and Nineveh among his cities.","漢摩拉比晚年也把亞述城與尼尼微列為自己的城市。"),
@@ -422,7 +422,7 @@ handover(S.EV,sid=S.src,more={
 'ashuruballit':("Mitanni had already been broken by the Hittite king Suppiluliuma I, who put his own sons in charge of Aleppo and Carchemish.","米坦尼先前已被西臺王蘇庇路里烏瑪一世擊垮，他派自己的兒子鎮守阿勒坡與卡爾凱美什。"),
 'tukulti':("By now Assyria has also swallowed what was left of Mitanni.","此前亞述也已併吞米坦尼的殘餘領土。"),
 'shutruk':("A new line of kings, thought to come from the city of Isin, takes over Babylonia.","巴比倫尼亞改由新王朝統治，一般認為出身伊辛城。"),
-'damascus732':("Phoenician ports submit too.","腓尼基各港也臣服。"),
+'damascus732':("Most Phoenician ports were already under Assyria by 738; Tyre and Byblos pay tribute.","腓尼基多數港口在前 738 年前已歸亞述，推羅與比布魯斯則納貢。"),
 'sargondeath':("With his death Assyria's hold on Tabal is lost.","他一死，亞述也失去對塔巴爾的掌控。"),
 'ulai':("Around this time Egypt under Psamtik slips out of Assyrian control without a recorded war.","約在此時，普薩美提克治下的埃及脫離亞述，史料沒有留下雙方交戰的紀錄。"),
 'nabopolassar':("As Assyria weakens in the west, Egypt moves up the coast, and the Bible has King Josiah of Judah acting as far north as Samaria. Nabopolassar returns captured statues of gods to Elam, which is shown as independent again.","亞述無力顧及西方，埃及沿海岸北進，聖經也記載猶大王約西亞的勢力北達撒馬利亞。那波帕拉薩爾把被奪的神像送還埃蘭，圖上因此標為恢復自立。"),
@@ -430,7 +430,7 @@ handover(S.EV,sid=S.src,more={
 'harran':("Egyptian troops, there as his allies, hold Syria for the moment.","以盟友身分前來的埃及軍，暫時控制了敘利亞。"),
 'nabonidus':("In the north the Medes have by now taken over Urartu. Since a peace with Lydia in the 580s, sealed after a battle broken off by an eclipse, the River Halys has been their western border.","北方的米底人此時已取得烏拉爾圖故地。前 580 年代，他們與呂底亞因日食中斷交戰而議和，此後以哈里斯河為西界。"),
 },unset={'nabonidus':''},put={'elamwar':{'khabur':'locals'}},
-src={'mitanni':['Thutmose III|圖特摩斯三世'],'ashuruballit':['Šuppiluliuma I|蘇庇路里烏瑪一世'],'shamshi':['First dynasty of Babylon|巴比倫第一王朝'],'shutruk':['List of kings of Babylon|巴比倫君主列表'],'ulai':['Psamtik I|普薩美提克一世'],'nabopolassar':['Josiah|約西亞'],'assur614':['Arrapḫa|阿拉普哈'],'nabonidus':['Eclipse of Thales|泰利斯日食','Urartu|烏拉爾圖']})
+src={'urnammu':['Ur-Nammu|烏爾納姆'],'shulgi':['Shulgi|舒爾吉'],'urfall':['Assur|亞述城', 'Eshnunna|埃什努納'],'mari':['Hammurabi|漢摩拉比'],'samsu':['Old Assyrian period|古亞述時期'],'tukulti':['Mitanni|米坦尼'],'damascus732':['Phoenicia|腓尼基'],'sargondeath':['Tabal (state)|塔巴爾'],'harran':['Medo-Babylonian conquest of the Assyrian Empire|米底與巴比倫滅亞述', 'Necho II|尼科二世'],'mitanni':['Thutmose III|圖特摩斯三世'],'ashuruballit':['Šuppiluliuma I|蘇庇路里烏瑪一世'],'shamshi':['First dynasty of Babylon|巴比倫第一王朝'],'shutruk':['List of kings of Babylon|巴比倫君主列表'],'ulai':['Psamtik I|普薩美提克一世'],'nabopolassar':['Josiah|約西亞'],'assur614':['Arrapḫa|阿拉普哈'],'nabonidus':['Eclipse of Thales|泰利斯日食','Urartu|烏拉爾圖']})
 next(e for e in S.EV if e['id']=='elamwar')['d'][0]+=" After Shamshi-Adad's kingdom broke up, small local kings share the Khabur plain."
 next(e for e in S.EV if e['id']=='elamwar')['d'][1]+="沙姆希阿達德的王國瓦解後，哈布爾平原由各地小王分據。"
 if __name__=='__main__':

@@ -1,0 +1,78 @@
+1432|The Hall of Worthies presents the Samgang haengsil. A new geography of the eight provinces is finished.|集賢殿進呈新撰《三綱行實》。《新撰八道地理志》完成。|集賢殿新撰三綱行實&八道地理志|Q:SL
+1440|Border walls go up in Pyeongan. Kim Jongseo writes from the northern frontier.|築平安道行城。金宗瑞自咸吉道上言邊事。|築平安道行城&都節制使金宗瑞|Q:SL
+1443|King Sejong creates the 28 letters of the Korean alphabet.|世宗親制諺文二十八字，稱為訓民正音。|上親制諺文二十八字|Q:SL
+1447|The rhyme dictionary Dongguk jeongun is finished. Seoul's south gate, Sungnyemun, is rebuilt.|《東國正韻》編成。重修崇禮門。|《東國正韻》成&新作崇禮門|Q:SL
+1448|The Dongguk jeongun is sent to schools in all provinces.|《東國正韻》頒給諸道與學堂。|頒《東國正韻》|Q:SL
+1495|Censors attack Buddhist rites held for the late king.|臣下批評為先王辦佛教水陸齋。|水陸|Q:SL
+1496|The king orders attention to the ruined tomb of his deposed mother.|燕山君關心生母廢妃尹氏失修的墳墓。|見廢妃之墓|Q:SL
+1497|Four Japanese ships attack Nokdo and kill its commander.|倭船四艘襲擊鹿島，殺死萬戶金世俊。|猝入鹿島|Q:SL
+1498|Kim Jongjik's essay on the murdered King of Chu leads to the first literati purge.|金宗直〈弔義帝文〉引發戊午士禍。|《弔義帝文》|Q:SL
+1499|Jurchen horsemen raid Samsu and carry off captives.|女真騎兵侵擾三水郡，殺人擄掠。|寇三水郡|Q:SL
+1500|The bandit Hong Gildong is captured.|強盜洪吉同落網。|捕得强盜洪吉同|Q:SL
+1501|The king watches the harvest east of the capital.|燕山君到東郊觀稼。|王觀稼于東郊|Q:SL
+1502|Famine: a ban on alcohol is urged. Water-wheels are to be tried near the capital.|中外飢困，臣下請禁酒。擬在京畿等地試用水車。|中外飢困&水車|Q:SL
+1503|Two men show a way to refine silver from lead ore.|金甘佛、金儉同進獻從鉛礦煉銀的方法。|鉛鐵錬銀|Q:SL
+1504|The king honours his deposed mother and purges officials. Korean-script writing is kept out of the palace.|燕山君追崇生母並整肅群臣。禁止諺文出入宮門。|追崇廢妃&諺文毋得出入|Q:SL
+1505|The king kills the eunuch Kim Cheoseon.|燕山君殺死宦官金處善。|殺宦官金處善|Q:SL
+1607|Envoys to the new Tokugawa shogunate return from Japan.|呂祐吉等回答使自日本返國。|回自日本|Q:SL
+1609|The Japanese envoy Genso arrives for talks on a trade agreement.|日本使者玄蘇來朝鮮，商議約條。|客使玄蘇|Q:SL
+1610|The medical encyclopedia Dongui bogam is finished. Scholars ask to enshrine the Five Worthies.|《東醫寶鑑》成書。儒生請五賢從祀文廟。|書名《東醫寶鑑》&從祀五賢於文廟|Q:SL
+1611|The senior minister Jeong Inhong offers to resign.|右贊成鄭仁弘上箚辭職。|鄭仁弘，上箚辭職|Q:SL
+1612|Kim Jikjae is arrested for treason. Identity tags are issued.|金直哉以謀逆被捕。施行號牌法。|金直哉&號牌已始爲之|Q:SL
+1613|A robbery by Bak Eungseo and others grows into a treason case against Prince Yeongchang.|朴應犀等人的劫案擴大成牽連永昌大君的逆獄。|朴應犀|Q:SL
+1614|Prince Yeongchang is killed on Ganghwa.|永昌大君在江華被殺。|殺永昌大君|Q:SL
+1615|The king plans his move to Changdeokgung palace.|光海君擇日移御昌德宮。|昌德宮移御|Q:SL
+1616|The young scholar Yun Seondo attacks the ruling faction in a memorial.|進士尹善道上疏抨擊權臣。|進士尹善道上疏|Q:SL
+1617|Oh Yungyeom goes as envoy to Japan. New palaces are built.|吳允謙任赴日回答使。興建仁慶宮、慶德宮。|吳允謙爲回答使&繼作慶德宮|Q:SL
+1618|Officials press to depose the queen dowager. The writer Heo Gyun is executed.|群臣要求廢黜西宮大妃。許筠伏誅。|直廢西宮&許筠|Q:SL
+1619|A Joseon army sent to help Ming is beaten by the Later Jin; Kim Eungha dies.|援明的朝鮮軍敗於後金，金應河陣亡。|左營將金應河|Q:SL
+1620|The king receives notice of the Wanli Emperor's posthumous title.|光海君迎接明神宗的冊諡。|神宗顯皇帝|Q:SL
+1621|The Ming general Mao Wenlong stirs trouble at Zhenjiang. News comes that Liaoyang has fallen.|明將毛文龍在鎮江生事。傳來遼陽失陷的消息。|以毛文龍&遼陽城陷|Q:SL
+1622|Mao Wenlong occupies Gado island.|毛文龍進占椵島。|入據椵島|Q:SL
+1864|The Donghak founder Choe Jeu (Choe Boksul) is executed.|東學創始人崔濟愚（崔福述）被處死。|東學罪人崔福述&名之曰『東學』|Q:SL
+1865|The rebuilding of Gyeongbokgung palace is ordered. The code Daejeon hoetong is named.|下令重建景福宮。法典定名《大典會通》。|景福宮，卽我朝定鼎&《大典會通》|Q:SL
+1866|French ships attack Ganghwa.|法國艦隊進犯江華。|洋船汔此逗遛|Q:SL
+1867|Minting of the inflationary 100-mun coin is stopped.|停鑄當百錢。|當百鼓鑄|Q:SL
+1868|The court moves into the rebuilt Gyeongbokgung.|王室移居重建的景福宮。|移御于景福宮|Q:SL
+1869|Joseon asks Japan to rewrite its diplomatic letter.|朝鮮要求日本改寫國書。|改修書契|Q:SL
+1870|A German trading ship with Japanese on board anchors off Busan's Japanese quarter.|載有日本人的德國商船停泊釜山倭館外海。|獨逸國行商|Q:SL
+1871|American ships attack Ganghwa and Eo Jaeyeon dies defending it. Most private academies are closed.|美國艦隊進攻江華，魚在淵守城戰死。裁撤多數書院。|魚在淵&書院|Q:SL
+1872|The king visits Kaesong and its royal tombs.|高宗行幸開城。|開城行宮|Q:SL
+1873|Choe Ikhyeon's memorial helps end the Daewongun's rule.|崔益鉉上疏，大院君隨後失勢。|同副承旨崔益鉉|Q:SL
+1874|The future Emperor Sunjong is born. Qing coins are banned.|元子（後來的純宗）誕生。禁用清錢。|元子誕生&淸錢之|Q:SL
+1875|The Japanese warship Unyo attacks Ganghwa and Yeongjong.|日本軍艦雲揚號攻擊江華、永宗。|永宗僉使李敏德|Q:SL
+1876|The Treaty of Ganghwa opens Korea to Japan. An envoy is sent to Tokyo.|江華島條約使朝鮮對日開港。派修信使赴日。|判府事申櫶&修信使|Q:SL
+1877|Japan's envoy Hanabusa comes to survey ports.|日本花房義質來商議開港地。|花房義質|Q:SL
+1878|The queen dowager dies. Tariffs at Busan are discussed.|大妃殿去世。討論釜山開港後的稅則。|大妃殿昇遐&釜山開港|Q:SL
+1879|Japan asks to open Incheon and Wonsan.|日本指定仁川、元山為開港地。|仁川、元山二處|Q:SL
+1880|Kim Hongjip goes to Japan. A new office for foreign affairs and reform is set up.|金弘集出使日本。設統理機務衙門。|修信使金弘集&統理機務衙門|Q:SL
+1881|Students are sent to China to learn arms-making.|派領選使率工徒赴中國學造器械。|領選使|Q:SL
+1882|A treaty is signed with the United States. Soldiers mutiny in Seoul and the Daewongun briefly returns.|與美國締約。漢城發生壬午軍亂，大院君短暫復出。|與美國使臣&大院君|Q:SL
+1883|The national flag is announced. Min Yeongik leads a mission to America.|頒行國旗。閔泳翊率團訪美。|國旗今旣製造&閔泳翊爲全權大臣|Q:SL
+1884|A post office is founded. The Gapsin coup lasts three days.|設立郵征總局。甲申政變三日而敗。|郵征總局&金玉均、洪英植|Q:SL
+1885|A Western-style hospital opens in Seoul. Britain occupies Geomundo.|濟眾院（廣惠院）設立。英國占領巨文島。|廣惠院改稱濟衆院&巨文島事|Q:SL
+1886|Hereditary slavery is ended. An English-language school opens.|廢除奴婢世役。開辦育英公院。|奴婢&育英公院|Q:SL
+1887|The British leave Geomundo. A telegraph line to the south is planned.|英軍撤出巨文島。籌設南路電線。|巨文島&南路電線|Q:SL
+1888|An overland trade agreement is made with Russia.|朝俄陸路通商章程訂立。|陸路通商章程成|Q:SL
+1889|A riot in Yeongheung is investigated.|查辦永興府民亂。|永興府按覈使|Q:SL
+1890|The grand queen dowager Jo dies.|大王大妃趙氏去世。|大王大妃昇遐|Q:SL
+1891|Armed bands in Jeongui on Jeju are crushed.|濟州旌義縣亂民聚眾劫掠，首領李完平等被處死。|旌義縣無賴輩|Q:SL
+1892|A treaty is made with Austria-Hungary.|與奧匈帝國訂約。|大奧國大皇帝|Q:SL
+1893|Donghak believers gather at Boeun and are persuaded to leave.|東學教徒聚集報恩，經勸諭後散去。|曉諭退散|Q:SL
+1894|Peasants rise at Gobu and the Donghak war spreads. A reform council is set up.|古阜民亂擴大為東學農民戰爭。設軍國機務處推動改革。|古阜前郡守&軍國機務處|Q:SL
+1895|Queen Min is murdered. The solar calendar and short hair are ordered.|王后閔氏遇害。下令改用太陽曆、斷髮。|王后崩逝&太陽曆&今此斷髮|Q:SL
+1896|The king takes refuge in the Russian legation.|高宗移居俄國公使館。|俄國公使館|Q:SL
+1897|King Gojong declares the Korean Empire.|高宗稱帝，定國號「大韓」。|天下之號曰『大韓』|Q:SL
+1898|The Independence Club demands reform.|獨立協會要求改革。|獨立協會|Q:SL
+1899|Trams begin to run in Seoul. A constitution of the Korean Empire is issued.|漢城電車通車。頒布《大韓國國制》。|電車運行&大韓國國制|Q:SL
+1900|Ulleungdo becomes a county, Uldo.|鬱陵島改稱鬱島郡。|鬱島郡改稱|Q:SL
+1901|A revolt over taxes and religion breaks out on Jeju.|濟州因稅捐與教案發生民亂。|捧稅官姜鳳憲|Q:SL
+1902|The emperor orders a national anthem.|高宗下詔制定國歌。|國歌之節奏|Q:SL
+1903|Border officials are fined for not reporting foreigners near Yongcheon.|龍川、義州官員未上報外國人入境，受罰俸處分。|龍川署理|Q:SL
+1904|The Russo-Japanese War starts. Japan imposes a protocol on Korea.|日俄戰爭爆發。訂立《韓日議定書》。|韓、日議定書成|Q:SL
+1905|Japan makes Korea a protectorate. Min Yeonghwan kills himself in protest.|日本強迫韓國簽訂保護條約。閔泳煥自盡抗議。|本協約&閔泳煥|Q:SL
+1906|Japan opens its Residency-General under Ito Hirobumi.|日本設統監府，伊藤博文任統監。|設統監府于京城|Q:SL
+1907|Gojong is made to hand power to his son. The Korean army is disbanded.|高宗被迫由太子代理朝政。韓國軍隊解散。|令皇太子&軍隊解散|Q:SL
+1908|A law puts private schools under state control.|頒布私立學校令。|私立學校令|Q:SL
+1909|An Jung-geun shoots Ito Hirobumi at Harbin.|安重根在哈爾濱擊斃伊藤博文。|犯人安重根|Q:SL
+1910|Japan annexes Korea.|日韓合併，大韓帝國滅亡。|倂合條約|Q:SL

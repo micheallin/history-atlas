@@ -1,0 +1,209 @@
+Afghanistan|阿富汗|1946|Kabul|喀布爾|34.53,69.17
+Albania|阿爾巴尼亞|1946|Tirana|地拉那|41.33,19.82
+Algeria|阿爾及利亞|1962|Algiers|阿爾及爾|36.75,3.06
+Andorra|安道爾|1946|Andorra la Vella|安道爾城|42.51,1.52
+Angola|安哥拉|1975|Luanda|羅安達|-8.84,13.23
+Antigua and Barb.|安地卡及巴布達|1981|St. John's|聖約翰|17.12,-61.85
+Argentina|阿根廷|1946|Buenos Aires|布宜諾斯艾利斯|-34.6,-58.38
+Armenia|亞美尼亞|1946|Yerevan|葉里溫|40.18,44.51|1992
+Australia|澳洲|1946|Canberra|坎培拉|-35.28,149.13
+Austria|奧地利|1955|Vienna|維也納|48.21,16.37
+Azerbaijan|亞塞拜然|1946|Baku|巴庫|40.41,49.87|1992
+Bahamas|巴哈馬|1973|Nassau|拿索|25.05,-77.35
+Bahrain|巴林|1946|Manama|麥納瑪|26.22,50.58
+Bangladesh|孟加拉|1948|Dhaka|達卡|23.81,90.41|1972
+Barbados|巴貝多|1966|Bridgetown|橋鎮|13.1,-59.62
+Belarus|白俄羅斯|1946|Minsk|明斯克|53.9,27.56|1992
+Belgium|比利時|1946|Brussels|布魯塞爾|50.85,4.35
+Belize|貝里斯|1981|Belmopan|貝爾墨潘|17.25,-88.77
+Benin|貝南|1960|Porto-Novo|波多諾伏|6.5,2.6
+Bhutan|不丹|1949|Thimphu|辛布|27.47,89.64
+Bolivia|玻利維亞|1946|Sucre|蘇克雷|-19.03,-65.26
+Bosnia and Herz.|波士尼亞與赫塞哥維納|1992|Sarajevo|塞拉耶佛|43.86,18.41
+Botswana|波札那|1966|Gaborone|嘉柏隆里|-24.65,25.91
+Brazil|巴西|1946|Brasilia|巴西利亞|-15.79,-47.88|1960
+Brunei|汶萊|1984|Bandar Seri Begawan|斯里巴卡旺市|4.9,114.94
+Bulgaria|保加利亞|1946|Sofia|索菲亞|42.7,23.32
+Burkina Faso|布吉納法索|1960|Ouagadougou|瓦加杜古|12.37,-1.52
+Burundi|蒲隆地|1962|Gitega|基特加|-3.43,29.93|2019
+Cabo Verde|維德角|1975|Praia|培亞|14.93,-23.51
+Cambodia|柬埔寨|1954|Phnom Penh|金邊|11.56,104.92
+Cameroon|喀麥隆|1961|Yaounde|雅溫德|3.87,11.52
+Canada|加拿大|1949|Ottawa|渥太華|45.42,-75.7
+Central African Rep.|中非|1960|Bangui|班基|4.36,18.56
+Chad|查德|1960|N'Djamena|恩加美納|12.13,15.06
+Chile|智利|1946|Santiago|聖地牙哥|-33.45,-70.67
+China|中國|1951|Beijing|北京|39.9,116.4
+Colombia|哥倫比亞|1946|Bogota|波哥大|4.71,-74.07
+Comoros|葛摩|1975|Moroni|莫洛尼|-11.7,43.26
+Congo|剛果共和國|1960|Brazzaville|布拉薩維爾|-4.27,15.28
+Costa Rica|哥斯大黎加|1946|San Jose|聖荷西|9.93,-84.08
+Croatia|克羅埃西亞|1992|Zagreb|札格瑞布|45.81,15.98
+Cuba|古巴|1946|Havana|哈瓦那|23.13,-82.36
+Cyprus|賽普勒斯|1960|Nicosia|尼古西亞|35.17,33.36
+Czechia|捷克|1993|Prague|布拉格|50.08,14.43
+Côte d'Ivoire|象牙海岸|1960|Yamoussoukro|雅穆索戈|6.82,-5.28|1983
+Dem. Rep. Congo|剛果民主共和國|1960|Kinshasa|金夏沙|-4.33,15.31
+Denmark|丹麥|1946|Copenhagen|哥本哈根|55.68,12.57
+Djibouti|吉布地|1977|Djibouti|吉布地市|11.59,43.15
+Dominica|多米尼克|1978|Roseau|羅梭|15.3,-61.39
+Dominican Rep.|多明尼加|1946|Santo Domingo|聖多明哥|18.49,-69.93
+Ecuador|厄瓜多|1946|Quito|基多|-0.18,-78.47
+Egypt|埃及|1946|Cairo|開羅|30.04,31.24
+El Salvador|薩爾瓦多|1946|San Salvador|聖薩爾瓦多|13.69,-89.22
+Eq. Guinea|赤道幾內亞|1968|Malabo|馬拉博|3.75,8.78
+Eritrea|厄利垂亞|1993|Asmara|阿斯馬拉|15.32,38.93
+Estonia|愛沙尼亞|1946|Tallinn|塔林|59.44,24.75|1992
+eSwatini|史瓦帝尼|1968|Mbabane|姆巴巴內|-26.31,31.14
+Ethiopia|衣索比亞|1993|Addis Ababa|阿迪斯阿貝巴|9.03,38.74
+Fiji|斐濟|1970|Suva|蘇瓦|-18.14,178.44
+Finland|芬蘭|1947|Helsinki|赫爾辛基|60.17,24.94
+France|法國|1946|Paris|巴黎|48.86,2.35
+Gabon|加彭|1960|Libreville|自由市|0.42,9.47
+Gambia|甘比亞|1965|Banjul|班竹|13.45,-16.58
+Georgia|喬治亞|1946|Tbilisi|提比里斯|41.72,44.79|1992
+Germany|德國|1990|Berlin|柏林|52.52,13.4
+Ghana|迦納|1957|Accra|阿克拉|5.6,-0.19
+Greece|希臘|1947|Athens|雅典|37.98,23.73
+Grenada|格瑞那達|1974|St. George's|聖喬治|12.05,-61.75
+Guatemala|瓜地馬拉|1946|Guatemala City|瓜地馬拉市|14.63,-90.51
+Guinea|幾內亞|1958|Conakry|柯那克里|9.64,-13.58
+Guinea-Bissau|幾內亞比索|1974|Bissau|比索|11.86,-15.6
+Guyana|蓋亞那|1966|Georgetown|喬治城|6.8,-58.16
+Haiti|海地|1946|Port-au-Prince|太子港|18.54,-72.34
+Honduras|宏都拉斯|1946|Tegucigalpa|德古西加巴|14.07,-87.19
+Hungary|匈牙利|1947|Budapest|布達佩斯|47.5,19.04
+Iceland|冰島|1946|Reykjavik|雷克雅維克|64.15,-21.94
+India|印度|1950|New Delhi|新德里|28.61,77.21
+Indonesia|印尼|1963|Jakarta|雅加達|-6.21,106.85
+Iran|伊朗|1947|Tehran|德黑蘭|35.69,51.39
+Iraq|伊拉克|1946|Baghdad|巴格達|33.31,44.37
+Ireland|愛爾蘭|1946|Dublin|都柏林|53.35,-6.26
+Israel|以色列|1949|Jerusalem (status disputed)|耶路撒冷（地位有爭議）|31.78,35.22
+Italy|義大利|1954|Rome|羅馬|41.9,12.5
+Jamaica|牙買加|1962|Kingston|京斯敦|17.97,-76.79
+Japan|日本|1972|Tokyo|東京|35.68,139.69
+Jordan|約旦|1947|Amman|安曼|31.95,35.93
+Kazakhstan|哈薩克|1946|Astana|阿斯塔納|51.17,71.43|1997
+Kenya|肯亞|1963|Nairobi|奈洛比|-1.29,36.82
+Kiribati|吉里巴斯|1979|Tarawa|塔拉瓦|1.45,173
+Kosovo|科索沃|2008|Pristina|普里斯提納|42.66,21.17
+Kuwait|科威特|1946|Kuwait City|科威特市|29.38,47.98
+Kyrgyzstan|吉爾吉斯|1946|Bishkek|比斯凱克|42.87,74.59|1992
+Laos|寮國|1954|Vientiane|永珍|17.97,102.6
+Latvia|拉脫維亞|1946|Riga|里加|56.95,24.11|1992
+Lebanon|黎巴嫩|1946|Beirut|貝魯特|33.89,35.5
+Lesotho|賴索托|1966|Maseru|馬塞魯|-29.31,27.48
+Liberia|賴比瑞亞|1946|Monrovia|蒙羅維亞|6.3,-10.8
+Libya|利比亞|1951|Tripoli|的黎波里|32.89,13.19
+Liechtenstein|列支敦斯登|1946|Vaduz|瓦都茲|47.14,9.52
+Lithuania|立陶宛|1946|Vilnius|維爾紐斯|54.69,25.28|1992
+Luxembourg|盧森堡|1946|Luxembourg|盧森堡市|49.61,6.13
+Macedonia|北馬其頓|1992|Skopje|史高比耶|42,21.43
+Madagascar|馬達加斯加|1960|Antananarivo|安塔那那利佛|-18.88,47.51
+Malawi|馬拉威|1964|Lilongwe|里朗威|-13.96,33.79|1975
+Malaysia|馬來西亞|1965|Kuala Lumpur|吉隆坡|3.14,101.69
+Maldives|馬爾地夫|1965|Male|馬律|4.18,73.51
+Mali|馬利|1960|Bamako|巴馬科|12.64,-8
+Malta|馬爾他|1964|Valletta|法勒他|35.9,14.51
+Marshall Is.|馬紹爾群島|1986|Majuro|馬久羅|7.1,171.38
+Mauritania|茅利塔尼亞|1979|Nouakchott|諾克少|18.08,-15.98
+Mauritius|模里西斯|1968|Port Louis|路易港|-20.16,57.5
+Mexico|墨西哥|1946|Mexico City|墨西哥城|19.43,-99.13
+Micronesia|密克羅尼西亞|1986|Palikir|帕利基爾|6.92,158.16
+Moldova|摩爾多瓦|1946|Chisinau|基希涅夫|47.01,28.86|1992
+Monaco|摩納哥|1946|Monaco|摩納哥|43.73,7.42
+Mongolia|蒙古|1946|Ulaanbaatar|烏蘭巴托|47.89,106.91
+Montenegro|蒙特內哥羅|2006|Podgorica|波德里查|42.44,19.26
+Morocco|摩洛哥|1958|Rabat|拉巴特|34.02,-6.84
+Mozambique|莫三比克|1975|Maputo|馬布多|-25.97,32.57
+Myanmar|緬甸|1948|Naypyidaw|奈比多|19.76,96.08|2006
+Namibia|納米比亞|1994|Windhoek|溫荷克|-22.56,17.08
+Nauru|諾魯|1968|Yaren|雅連|-0.55,166.92
+Nepal|尼泊爾|1946|Kathmandu|加德滿都|27.72,85.32
+Netherlands|荷蘭|1946|Amsterdam|阿姆斯特丹|52.37,4.9
+New Zealand|紐西蘭|1946|Wellington|威靈頓|-41.29,174.78
+Nicaragua|尼加拉瓜|1946|Managua|馬納瓜|12.11,-86.24
+Niger|尼日|1960|Niamey|尼阿美|13.51,2.11
+Nigeria|奈及利亞|1961|Abuja|阿布加|9.08,7.4|1991
+North Korea|北韓|1953|Pyongyang|平壤|39.04,125.76
+Norway|挪威|1946|Oslo|奧斯陸|59.91,10.75
+Oman|阿曼|1946|Muscat|馬斯喀特|23.59,58.41
+Pakistan|巴基斯坦|1948|Islamabad|伊斯蘭馬巴德|33.68,73.05|1967
+Palau|帛琉|1994|Ngerulmud|恩吉魯穆德|7.5,134.62|2006
+Palestine|巴勒斯坦|1994|Ramallah (seat of government)|拉姆安拉（政府所在地）|31.9,35.2
+Panama|巴拿馬|1999|Panama City|巴拿馬市|8.98,-79.52
+Papua New Guinea|巴布亞紐幾內亞|1975|Port Moresby|莫士比港|-9.44,147.18
+Paraguay|巴拉圭|1946|Asuncion|亞松森|-25.26,-57.58
+Peru|祕魯|1946|Lima|利馬|-12.05,-77.04
+Philippines|菲律賓|1946|Manila|馬尼拉|14.6,120.98|1976
+Poland|波蘭|1946|Warsaw|華沙|52.23,21.01
+Portugal|葡萄牙|1946|Lisbon|里斯本|38.72,-9.14
+Qatar|卡達|1946|Doha|杜哈|25.29,51.53
+Romania|羅馬尼亞|1947|Bucharest|布加勒斯特|44.43,26.1
+Russia|俄羅斯|1946|Moscow|莫斯科|55.76,37.62
+Rwanda|盧安達|1962|Kigali|吉佳利|-1.94,30.06
+S. Sudan|南蘇丹|2011|Juba|朱巴|4.85,31.58
+Saint Lucia|聖露西亞|1979|Castries|卡斯翠|14.01,-60.99
+Samoa|薩摩亞|1962|Apia|阿庇亞|-13.83,-171.76
+San Marino|聖馬利諾|1946|San Marino|聖馬利諾|43.94,12.45
+Saudi Arabia|沙烏地阿拉伯|1946|Riyadh|利雅德|24.71,46.68
+Senegal|塞內加爾|1960|Dakar|達喀爾|14.72,-17.47
+Serbia|塞爾維亞|2008|Belgrade|貝爾格勒|44.79,20.45
+Seychelles|塞席爾|1976|Victoria|維多利亞|-4.62,55.45
+Sierra Leone|獅子山|1961|Freetown|自由城|8.47,-13.23
+Singapore|新加坡|1965|Singapore|新加坡|1.29,103.85
+Slovakia|斯洛伐克|1993|Bratislava|布拉提斯拉瓦|48.15,17.11
+Slovenia|斯洛維尼亞|1992|Ljubljana|盧比安納|46.06,14.51
+Solomon Is.|索羅門群島|1978|Honiara|荷尼阿拉|-9.43,159.95
+Somalia|索馬利亞|1960|Mogadishu|摩加迪休|2.05,45.32
+South Africa|南非|1946|Pretoria|普利托利亞|-25.75,28.19
+South Korea|南韓|1953|Seoul|首爾|37.57,126.98
+Spain|西班牙|1946|Madrid|馬德里|40.42,-3.7
+Sri Lanka|斯里蘭卡|1948|Sri Jayawardenepura Kotte|斯里賈亞瓦德納普拉科特|6.89,79.92|1982
+St. Kitts and Nevis|聖克里斯多福及尼維斯|1983|Basseterre|巴士地|17.3,-62.72
+St. Vin. and Gren.|聖文森及格瑞那丁|1979|Kingstown|金石城|13.16,-61.22
+Sudan|蘇丹|2011|Khartoum|喀土穆|15.5,32.56
+Suriname|蘇利南|1975|Paramaribo|巴拉馬利波|5.85,-55.2
+Sweden|瑞典|1946|Stockholm|斯德哥爾摩|59.33,18.07
+Switzerland|瑞士|1946|Bern|伯恩|46.95,7.45
+Syria|敘利亞|1946|Damascus|大馬士革|33.51,36.29
+São Tomé and Principe|聖多美普林西比|1975|Sao Tome|聖多美|0.34,6.73
+Taiwan|臺灣（中華民國）|1955|Taipei|臺北|25.03,121.57
+Tajikistan|塔吉克|1946|Dushanbe|杜尚貝|38.56,68.77|1992
+Tanzania|坦尚尼亞|1964|Dodoma|杜篤瑪|-6.16,35.75|1996
+Thailand|泰國|1946|Bangkok|曼谷|13.76,100.5
+Timor-Leste|東帝汶|2002|Dili|狄力|-8.56,125.57
+Togo|多哥|1960|Lome|洛美|6.13,1.22
+Tonga|東加|1970|Nuku'alofa|努瓜婁發|-21.14,-175.2
+Trinidad and Tobago|千里達及托巴哥|1962|Port of Spain|西班牙港|10.65,-61.52
+Tunisia|突尼西亞|1956|Tunis|突尼斯|36.81,10.18
+Turkey|土耳其|1946|Ankara|安卡拉|39.93,32.86
+Turkmenistan|土庫曼|1946|Ashgabat|阿什哈巴特|37.96,58.33|1992
+Uganda|烏干達|1962|Kampala|康培拉|0.35,32.58
+Ukraine|烏克蘭|1946|Kyiv|基輔|50.45,30.52|1992
+United Arab Emirates|阿拉伯聯合大公國|1946|Abu Dhabi|阿布達比|24.45,54.38
+United Kingdom|英國|1946|London|倫敦|51.51,-0.13
+United States of America|美國|1946|Washington, D.C.|華盛頓|38.9,-77.04
+Uruguay|烏拉圭|1946|Montevideo|蒙特維多|-34.9,-56.16
+Uzbekistan|烏茲別克|1946|Tashkent|塔什干|41.3,69.24|1992
+Vanuatu|萬那杜|1980|Port Vila|維拉港|-17.73,168.32
+Vatican|梵蒂岡|1946|Vatican City|梵蒂岡|41.9,12.45
+Venezuela|委內瑞拉|1946|Caracas|卡拉卡斯|10.48,-66.9
+Vietnam|越南|1976|Hanoi|河內|21.03,105.85
+W. Sahara|西撒哈拉（主權未定）|1976|-|-|0,0
+Yemen|葉門|1990|Sanaa|沙那|15.37,44.19
+Zambia|尚比亞|1964|Lusaka|路沙卡|-15.39,28.32
+Zimbabwe|辛巴威|1980|Harare|哈拉雷|-17.83,31.05
+Greenland|格陵蘭（丹麥）|1946|Nuuk|努克|64.18,-51.72
+New Caledonia|新喀里多尼亞（法國）|1946|Noumea|努美阿|-22.27,166.46
+Fr. Polynesia|法屬玻里尼西亞|1946|Papeete|巴比提|-17.55,-149.56
+Puerto Rico|波多黎各（美國）|1946|San Juan|聖胡安|18.47,-66.11
+Falkland Is.|福克蘭群島（英國管轄，阿根廷主張主權）|1946|Stanley|史坦利|-51.7,-57.85
+Hong Kong|=China
+Macao|=China
+Siachen Glacier|=India
+N. Cyprus|=Cyprus
+Somaliland|=Somalia
+Åland|=Finland
+Faeroe Is.|法羅群島（丹麥）|1948|Torshavn|托爾斯港|62.01,-6.77

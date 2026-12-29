@@ -1,0 +1,92 @@
+1878-02-10|21.38,-77.92|Zanjón, Cuba|古巴桑洪|Pact of Zanjón|《桑洪協定》|Most Cuban rebels accept peace, ending the Ten Years’ War without independence.|多數古巴起義軍接受議和，十年戰爭結束，未能取得獨立。|Ten_Years'_War
+1879-04|-23.65,-70.4|Atacama coast|阿塔卡馬海岸|War of the Pacific|太平洋戰爭（南美）|Chile goes to war with Bolivia and Peru over the nitrate-rich desert.|智利為爭奪盛產硝石的沙漠，與玻利維亞、秘魯開戰。|War_of_the_Pacific
+1879-10-08|-23.02,-70.55|Angamos, Chile|智利安加莫斯|Battle of Angamos|安加莫斯海戰|Chile captures the Peruvian ironclad Huáscar and wins control of the sea.|智利俘獲秘魯鐵甲艦「瓦斯卡爾號」，取得制海權。|Battle_of_Angamos
+1880-05-26|-17.98,-70.28|Tacna, Peru|秘魯塔克納|Battle of Tacna|塔克納之戰|Chile defeats the allied army, and Bolivia drops out of the fighting.|智利擊敗盟軍，玻利維亞自此退出戰鬥。|Battle_of_Tacna
+1881-01-15|-12.12,-77.03|Lima|利馬|Chile takes Lima|智利攻占利馬|After the Battle of Miraflores, Chilean troops occupy the Peruvian capital.|米拉弗洛雷斯之戰後，智利軍占領秘魯首都。|Battle_of_Miraflores
+1881-07-02|38.9,-77.04|Washington, D.C.|華盛頓特區|President Garfield shot|加菲爾總統遇刺|Garfield is shot and dies in September. His murder spurs reform of the civil service.|加菲爾遭槍擊，9 月不治；此案推動文官制度改革。|Assassination_of_James_A._Garfield
+1882-05|38.9,-77.04|Washington, D.C.|華盛頓特區|Chinese Exclusion Act|《排華法案》|The United States bars Chinese labourers from entering.|美國禁止華工入境。|Chinese_Exclusion_Act
+1883-10-20|-11.77,-77.15|Ancón, Peru|秘魯安孔|Treaty of Ancón|《安孔條約》|Peru gives up Tarapacá to Chile. Tacna and Arica stay under Chilean control.|秘魯把塔拉帕卡割讓給智利，塔克納與阿里卡暫由智利管轄。|Treaty_of_Ancón
+1884-04-04|-33.05,-71.62|Valparaíso, Chile|智利瓦爾帕萊索|Bolivia loses its coast|玻利維亞失去海岸|A truce with Chile leaves Antofagasta in Chilean hands and Bolivia without a coast.|與智利停戰後，安托法加斯塔歸智利管轄，玻利維亞成為內陸國。|War_of_the_Pacific
+1885-11-07|50.97,-118.72|Craigellachie, British Columbia|卑詩克雷格拉奇|Canadian Pacific Railway finished|加拿大太平洋鐵路接通|The last spike joins Canada from east to west. Thousands of Chinese labourers built the hardest stretch.|最後一根道釘落下，鐵路貫通東西；最艱險的路段由數千名華工修築。|Canadian_Pacific_Railway
+1885-11-16|50.45,-104.61|Regina, Saskatchewan|薩克其萬里賈納|Louis Riel hanged|里埃爾遭絞刑|The Métis leader is executed for treason after the North-West Rebellion fails.|西北起事失敗後，梅蒂領袖里埃爾以叛國罪處死。|North-West_Rebellion
+1886-05-04|41.88,-87.64|Chicago|芝加哥|Haymarket affair|乾草市場事件|A bomb goes off at a labour rally for the eight-hour day. Four anarchists are later hanged.|爭取八小時工時的集會中有人投擲炸彈，四名無政府主義者後遭絞刑。|Haymarket_affair
+1886-09|31.3,-109|Skeleton Canyon, Arizona|亞利桑那骷髏峽谷|Geronimo surrenders|傑羅尼莫投降|The Apache leader gives himself up for the last time and is held as a prisoner of war until his death.|阿帕契領袖傑羅尼莫最後一次投降，此後以戰俘身分終老。|Geronimo
+1887-02-08|38.9,-77.04|Washington, D.C.|華盛頓特區|Dawes Act|《道斯法案》|The law splits tribal land into private plots. Native nations lose most of it over the next decades.|法案把部落土地切割為私人地塊，原住民各族此後數十年失去大半土地。|Dawes_Act
+1888-05-13|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Brazil abolishes slavery|巴西廢除奴隸制|Princess Isabel signs the Golden Law. Brazil is the last country in the Americas to end slavery.|伊莎貝爾公主簽署《黃金法》，巴西成為美洲最後廢奴的國家。|Lei_Áurea
+1889-11-15|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Brazil becomes a republic|巴西改行共和|An army coup removes Emperor Pedro II.|軍方政變，皇帝佩德羅二世退位。|Proclamation_of_the_Republic_(Brazil)
+1890-12-29|43.14,-102.37|Wounded Knee, South Dakota|南達科他傷膝溪|Wounded Knee massacre|傷膝溪大屠殺|US cavalry kill about 300 Lakota, many of them women and children.|美國騎兵殺害約三百名拉科塔人，許多是婦孺。|Wounded_Knee_Massacre
+1891-08|-33.05,-71.62|Valparaíso, Chile|智利瓦爾帕萊索|Chilean Civil War ends|智利內戰結束|The forces of Congress defeat President Balmaceda, who then kills himself.|國會軍擊敗總統巴爾馬塞達，巴爾馬塞達隨後自盡。|1891_Chilean_Civil_War
+1892-07-06|40.41,-79.9|Homestead, Pennsylvania|賓夕法尼亞霍姆斯特德|Homestead strike|霍姆斯特德罷工|Steelworkers fight Carnegie’s hired Pinkerton guards. The strike is broken in the end.|鋼鐵工人與卡內基公司雇用的平克頓警衛交戰，罷工最終失敗。|Homestead_strike
+1893-01-17|21.31,-157.86|Honolulu|檀香山|Hawaiian kingdom overthrown|夏威夷王國遭推翻|Settlers backed by US marines depose Queen Liliʻuokalani.|白人移民在美國海軍陸戰隊撐腰下，罷黜女王利留卡拉尼。|Overthrow_of_the_Hawaiian_Kingdom
+1893-05-01|41.79,-87.58|Chicago|芝加哥|World’s Columbian Exposition|哥倫布紀念博覽會|A world’s fair opens in Chicago for the 400th anniversary of Columbus.|芝加哥舉辦世界博覽會，紀念哥倫布抵美 400 週年。|World's_Columbian_Exposition
+1894-05|41.69,-87.61|Chicago|芝加哥|Pullman Strike|普爾曼大罷工|A railway strike spreads across the country until the army is sent in.|鐵路罷工擴及全國，政府出動軍隊鎮壓。|Pullman_Strike
+1895-05-19|20.6,-76.4|Dos Ríos, Cuba|古巴多斯里奧斯|José Martí killed|何塞‧馬蒂陣亡|The poet and leader of Cuba’s new war of independence dies in battle.|詩人、古巴新一輪獨立戰爭的領袖馬蒂戰死。|Battle_of_Dos_Ríos
+1896-05-18|38.9,-77.04|Washington, D.C.|華盛頓特區|Plessy v. Ferguson|普萊西案|The US Supreme Court allows racial segregation under the phrase “separate but equal”.|美國最高法院以「隔離但平等」為由，准許種族隔離。|Plessy_v._Ferguson
+1896-08-16|63.95,-139.33|Bonanza Creek, Yukon|育空博南薩溪|Klondike gold|克朗代克黃金|A gold find in the Yukon draws about 100,000 people north.|育空發現黃金，吸引約十萬人北上。|Klondike_Gold_Rush
+1897-10|-9.9,-39.1|Canudos, Brazil|巴西卡努杜斯|Canudos destroyed|卡努杜斯覆滅|The Brazilian army destroys the religious community of Antônio Conselheiro after a year of war.|巴西軍隊歷經約一年戰爭，摧毀孔塞萊羅的宗教社群。|War_of_Canudos
+1898-02-15|23.14,-82.35|Havana|哈瓦那|USS Maine explodes|緬因號爆炸|The US battleship blows up in Havana harbour, which helps push the country into war with Spain.|美國軍艦在哈瓦那港爆炸，促使美國對西班牙開戰。|USS_Maine_(1889)
+1898-12-10|48.86,2.35|Paris|巴黎|Spain loses its last American colonies|西班牙失去美洲最後殖民地|Spain gives up Cuba and hands Puerto Rico, Guam and the Philippines to the United States.|西班牙放棄古巴，並把波多黎各、關島與菲律賓交給美國。|Treaty_of_Paris_(1898)
+1899-10-17|4.71,-74.07|Colombia|哥倫比亞|Thousand Days’ War|千日戰爭|Liberals and Conservatives fight a civil war that devastates Colombia until 1902.|自由黨與保守黨爆發內戰，重創哥倫比亞，直到 1902 年。|Thousand_Days'_War
+1900-09|29.3,-94.8|Galveston, Texas|德州加爾維斯敦|Galveston hurricane|加爾維斯敦颶風|The deadliest natural disaster in US history kills 6,000 to 12,000 people.|美國史上死亡最多的天災，估計六千至一萬二千人喪生。|1900_Galveston_hurricane
+1901-03|38.9,-77.04|Washington, D.C.|華盛頓特區|Platt Amendment|《普拉特修正案》|The United States claims the right to intervene in Cuba as the price of ending its occupation.|美國以保留干涉古巴之權，作為結束占領的條件。|Platt_Amendment
+1901-09-06|42.94,-78.87|Buffalo, New York|紐約水牛城|McKinley shot|麥金利遇刺|President McKinley is shot by an anarchist and dies. Theodore Roosevelt succeeds him.|麥金利總統遭無政府主義者槍擊身亡，老羅斯福繼任。|Assassination_of_William_McKinley
+1902-05-08|14.81,-61.17|Saint-Pierre, Martinique|馬丁尼克聖皮耶|Mount Pelée erupts|培雷火山爆發|The volcano destroys Saint-Pierre and kills about 30,000 people.|火山摧毀聖皮耶，約三萬人喪生。|1902_eruption_of_Mount_Pelée
+1903-11-03|8.95,-79.53|Panama City|巴拿馬城|Panama leaves Colombia|巴拿馬脫離哥倫比亞|With US warships at hand, Panama declares independence and grants the canal zone.|在美國軍艦支持下，巴拿馬宣布獨立，隨後讓出運河區。|Separation_of_Panama_from_Colombia
+1903-12-17|36.02,-75.67|Kill Devil Hills, North Carolina|北卡羅來納屠魔崗|First aeroplane flights|首次動力飛行|The Wright brothers fly a powered aeroplane.|萊特兄弟駕駛動力飛機升空。|Wright_Flyer
+1904-11|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Vaccine Revolt|疫苗暴動|People in Rio riot against forced smallpox vaccination and slum clearance.|里約民眾暴動，抗議強制接種天花疫苗與拆除貧民住所。|Vaccine_Revolt
+1905-06-27|41.88,-87.63|Chicago|芝加哥|IWW founded|世界產業工人聯盟成立|Labour radicals form the Industrial Workers of the World.|激進勞工人士組成世界產業工人聯盟。|Industrial_Workers_of_the_World
+1906-04-18|37.77,-122.42|San Francisco|舊金山|San Francisco earthquake|舊金山大地震|The earthquake and fires destroy most of the city and kill over 3,000 people.|地震與大火摧毀大半城市，逾三千人喪生。|1906_San_Francisco_earthquake
+1907-12-21|-20.21,-70.15|Iquique, Chile|智利伊基克|Santa María school massacre|聖瑪麗亞學校屠殺|The army shoots striking nitrate miners and their families.|智利軍隊槍殺罷工的硝石礦工及其家屬。|Santa_María_School_massacre
+1908-10|42.33,-83.05|Detroit|底特律|Ford Model T|福特 T 型車|Ford starts making a car that ordinary families can afford.|福特開始生產一般家庭買得起的汽車。|Ford_Model_T
+1909-02-12|40.71,-74.01|New York|紐約|NAACP founded|全國有色人種協進會成立|Black and white activists form a group to fight for equal rights.|黑白人權人士共組團體，爭取平等權利。|NAACP
+1910-11-20|28.6,-106.1|Northern Mexico|墨西哥北部|Mexican Revolution begins|墨西哥革命爆發|Francisco Madero calls for a rising against Porfirio Díaz, who falls in May 1911.|馬德羅號召起義反抗迪亞斯，迪亞斯於 1911 年 5 月下台。|Mexican_Revolution
+1912-04-15|41.73,-49.95|North Atlantic|北大西洋|Titanic sinks|鐵達尼號沉沒|The liner sinks on its way to New York, with about 1,500 dead.|郵輪在駛往紐約途中沉沒，約 1,500 人喪生。|Sinking_of_the_Titanic
+1912-05-20|20.2,-75.8|Oriente, Cuba|古巴東部|Black revolt in Cuba crushed|古巴黑人起事遭鎮壓|The army kills thousands after the Independent Party of Color takes up arms.|「有色人種獨立黨」起事後，軍隊殺害數千人。|Negro_Rebellion
+1913-02|19.43,-99.13|Mexico City|墨西哥城|Madero overthrown|馬德羅遭推翻|General Huerta seizes power, and President Madero is murdered.|韋爾塔將軍奪權，馬德羅總統遇害。|Ten_Tragic_Days
+1914-04-21|19.2,-96.13|Veracruz, Mexico|墨西哥維拉克魯斯|US troops land at Veracruz|美軍登陸維拉克魯斯|The United States occupies the port for seven months.|美國占領這座港口七個月。|United_States_occupation_of_Veracruz
+1914-08-15|9.1,-79.7|Panama|巴拿馬|Panama Canal opens|巴拿馬運河通航|Ships can now pass between the Atlantic and the Pacific without rounding South America.|船隻從此不必繞行南美，即可往來兩大洋。|Panama_Canal
+1915-07-28|18.54,-72.34|Port-au-Prince, Haiti|海地太子港|United States occupies Haiti|美國占領海地|Marines land after Haiti’s president is killed and stay until 1934.|海地總統遇害後，美國海軍陸戰隊登陸，直到 1934 年才撤離。|United_States_occupation_of_Haiti
+1916-03-09|31.83,-107.64|Columbus, New Mexico|新墨西哥哥倫布鎮|Villa raids Columbus|比利亞突襲哥倫布鎮|Pancho Villa’s men attack a US town. General Pershing is sent into Mexico after him.|比利亞部隊襲擊美國小鎮，潘興將軍隨後率軍入墨追捕。|Battle_of_Columbus_(1916)
+1917-02-05|20.59,-100.39|Querétaro, Mexico|墨西哥克雷塔羅|Constitution of Mexico|墨西哥憲法|A new constitution promises land reform and rights for workers.|新憲法承諾土地改革並保障勞工權利。|Constitution_of_Mexico
+1917-04-06|38.9,-77.04|Washington, D.C.|華盛頓特區|United States enters the World War|美國參戰|Congress declares war on Germany after submarine attacks and the Zimmermann telegram.|因潛艇攻擊與齊默曼電報，美國國會對德宣戰。|American_entry_into_World_War_I
+1918-03|37.56,-100.86|Haskell County, Kansas|堪薩斯哈斯克爾郡|Influenza pandemic|流感大流行|The earliest probable cases of the great influenza are recorded in Kansas. Where it began is still debated.|大流感最早的疑似病例見於堪薩斯；真正起源仍有爭論。|Spanish_flu
+1919-01|-34.6,-58.38|Buenos Aires|布宜諾斯艾利斯|Tragic Week|悲劇週|A metalworkers’ strike ends in riots and killings by police, army and vigilantes.|金屬工人罷工演變成暴動，軍警與民團殺害多人。|Tragic_Week_(Argentina)
+1919-04-10|18.7,-98.78|Chinameca, Mexico|墨西哥奇納梅卡|Zapata assassinated|薩帕塔遇刺|The peasant leader is lured into an ambush and shot.|農民領袖薩帕塔遭誘騙伏擊，中彈身亡。|Emiliano_Zapata
+1919-06-21|49.9,-97.14|Winnipeg|溫尼伯|Winnipeg general strike|溫尼伯大罷工|Mounted police charge the strikers, and the city-wide strike ends days later.|騎警衝擊罷工群眾，全市大罷工數日後結束。|Winnipeg_general_strike
+1920-08-18|36.16,-86.78|United States|美國|Votes for women|婦女取得投票權|The Nineteenth Amendment is ratified.|美國憲法第十九條修正案獲批准。|Nineteenth_Amendment_to_the_United_States_Constitution
+1921-05-31|36.16,-95.99|Tulsa, Oklahoma|奧克拉荷馬土爾沙|Tulsa race massacre|土爾沙種族屠殺|White mobs burn the prosperous black district of Greenwood.|白人暴民焚毀富裕的黑人社區格林伍德。|Tulsa_race_massacre
+1921|-50.34,-72.26|Santa Cruz, Argentina|阿根廷聖克魯斯|Patagonia rebellion|巴塔哥尼亞工潮|The army shoots hundreds of striking ranch workers over the winter of 1921–22.|1921 至 1922 年間，軍隊槍決數百名罷工的牧場工人。|Patagonia_Rebelde
+1922-02|-23.55,-46.64|São Paulo|聖保羅|Modern Art Week|現代藝術週|A festival launches Brazilian modernism.|一場藝文盛會揭開巴西現代主義運動。|Modern_Art_Week
+1923-07-20|26.93,-105.67|Parral, Mexico|墨西哥帕拉爾|Pancho Villa assassinated|比利亞遇刺|Gunmen kill the retired general in his car.|退隱的比利亞將軍在車中遭槍手射殺。|Pancho_Villa
+1924-06-02|38.9,-77.04|Washington, D.C.|華盛頓特區|Indian Citizenship Act|《印第安人公民權法》|All Native Americans born in the United States become citizens, though some states still deny them the vote.|所有在美國出生的原住民成為公民，但部分州仍不准其投票。|Indian_Citizenship_Act
+1925-07-21|35.49,-85.01|Dayton, Tennessee|田納西戴頓|Scopes trial|斯科普斯案|A teacher is convicted for teaching evolution.|教師斯科普斯因講授演化論被判有罪。|Scopes_trial
+1925|-15,-52|Interior of Brazil|巴西內陸|Prestes Column|普雷斯特斯縱隊|Rebel soldiers begin a march through the interior that lasts until 1927.|起義軍人開始縱貫內陸的長征，直到 1927 年。|Coluna_Prestes
+1926-08-03|20.67,-103.35|Western Mexico|墨西哥西部|Cristero War|基督戰爭|Catholics rise against the government’s laws limiting the church.|天主教徒起事，反抗政府限制教會的法律。|Cristero_War
+1927-04|33.1,-91.1|Lower Mississippi|密西西比河下游|Great Mississippi Flood|密西西比河大洪水|The river breaks its levees and drives hundreds of thousands of people from their homes.|河水衝破堤防，數十萬人流離失所。|Great_Mississippi_Flood_of_1927
+1927-05-20|40.74,-73.61|Long Island, New York|紐約長島|Lindbergh flies the Atlantic|林白飛越大西洋|Charles Lindbergh flies alone and non-stop from New York to Paris.|林白獨自駕機，由紐約不著陸飛抵巴黎。|Charles_Lindbergh
+1928-12|11,-74.25|Ciénaga, Colombia|哥倫比亞謝納加|Banana Massacre|香蕉大屠殺|Troops fire on striking United Fruit workers. García Márquez later wrote of it in One Hundred Years of Solitude.|軍隊向聯合果品公司的罷工工人開槍；馬奎斯後來將此事寫入《百年孤寂》。|Banana_Massacre
+1929-10|40.71,-74.01|New York|紐約|Wall Street crash|華爾街股災|Share prices collapse, and the Great Depression follows.|股價崩盤，經濟大蕭條隨之而來。|Wall_Street_crash_of_1929
+1930-10|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Vargas takes power in Brazil|瓦爾加斯在巴西掌權|A revolt ends the Old Republic and brings Getúlio Vargas to power.|起事終結「舊共和」，瓦爾加斯掌權。|Brazilian_Revolution_of_1930
+1931-12-11|51.5,-0.13|London|倫敦|Statute of Westminster|《西敏法令》|Canada and the other dominions gain almost full power to make their own laws.|加拿大等自治領取得近乎完整的立法權。|Statute_of_Westminster_1931
+1932-01|13.72,-89.72|Western El Salvador|薩爾瓦多西部|La Matanza|薩爾瓦多大屠殺|The army crushes a peasant rising and kills at least 10,000 people, most of them Indigenous Pipil.|軍隊鎮壓農民起事，殺害至少一萬人，多為皮皮爾原住民。|1932_Salvadoran_peasant_uprising
+1932-09-09|-20.5,-60.5|Gran Chaco|大查科|Chaco War begins|查科戰爭爆發|Bolivia and Paraguay fight over the Chaco until 1935.|玻利維亞與巴拉圭爭奪查科地區，戰至 1935 年。|Chaco_War
+1933-03-04|38.9,-77.04|Washington, D.C.|華盛頓特區|Roosevelt’s New Deal|羅斯福新政|Franklin D. Roosevelt takes office in the depth of the Depression and starts the New Deal.|小羅斯福在大蕭條谷底就任總統，推動新政。|Franklin_D._Roosevelt
+1933-12|-34.9,-56.17|Montevideo|蒙特維多|Good Neighbor policy|睦鄰政策|At a conference in Montevideo the United States accepts that no state may intervene in another.|美國在蒙特維多會議上接受不干涉他國的原則。|Good_Neighbor_policy
+1934-02-21|12.14,-86.25|Managua, Nicaragua|尼加拉瓜馬拿瓜|Sandino murdered|桑定諾遇害|Somoza’s National Guard kills the guerrilla leader after peace talks.|和談之後，索摩薩的國民警衛隊殺害游擊領袖桑定諾。|Augusto_César_Sandino
+1935-06-12|-20.5,-60.5|Gran Chaco|大查科|Chaco War ends|查科戰爭結束|A ceasefire leaves Paraguay with most of the disputed land.|停火後，巴拉圭保有大部分爭議土地。|Chaco_War
+1935-08-14|38.9,-77.04|Washington, D.C.|華盛頓特區|Social Security Act|《社會安全法》|The United States sets up old-age pensions and unemployment insurance.|美國建立老年年金與失業保險制度。|Social_Security_Act
+1936-06|12.14,-86.25|Managua, Nicaragua|尼加拉瓜馬拿瓜|Somoza seizes power|索摩薩奪權|The head of the National Guard forces out the president. His family rules until 1979.|國民警衛隊司令索摩薩逼退總統，其家族統治到 1979 年。|Anastasio_Somoza_García
+1937-10-02|19.55,-71.7|Dominican–Haitian border|多明尼加與海地邊境|Parsley massacre|歐芹大屠殺|Trujillo’s troops kill thousands of Haitians in the Dominican borderlands.|楚希佑的軍隊在邊境地區殺害數以千計的海地人。|Parsley_massacre
+1937-11-10|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Vargas becomes dictator|瓦爾加斯獨裁|Vargas cancels elections and proclaims the authoritarian Estado Novo.|瓦爾加斯取消選舉，宣布建立威權的「新國家」體制。|Vargas_Era
+1938-03-18|19.43,-99.13|Mexico City|墨西哥城|Mexico nationalizes oil|墨西哥石油國有化|President Cárdenas takes over the foreign oil companies.|卡德納斯總統接收外國石油公司。|Mexican_oil_expropriation
+1939-12-13|-34.6,-50|Off Uruguay|烏拉圭外海|Battle of the River Plate|拉普拉塔河口海戰|British cruisers damage the German ship Graf Spee, which is scuttled off Montevideo.|英國巡洋艦重創德艦「施佩伯爵號」，該艦其後在蒙特維多外海自沉。|Battle_of_the_River_Plate
+1940-08|19.36,-99.16|Mexico City|墨西哥城|Trotsky assassinated|托洛斯基遇刺|A Soviet agent attacks the exiled Leon Trotsky, who dies the next day.|蘇聯特務襲擊流亡的托洛斯基，隔日不治。|Leon_Trotsky
+1941-07-05|-3.5,-80.2|Ecuador–Peru border|厄瓜多與秘魯邊境|Ecuador–Peru war|厄瓜多與秘魯戰爭|Peru defeats Ecuador in a short border war.|秘魯在短暫的邊境戰爭中擊敗厄瓜多。|Ecuadorian–Peruvian_War
+1941-12-07|21.36,-157.95|Pearl Harbor, Hawaii|夏威夷珍珠港|Attack on Pearl Harbor|珍珠港事變|Japan bombs the US fleet, and the United States enters the Second World War.|日本轟炸美國艦隊，美國加入第二次世界大戰。|Attack_on_Pearl_Harbor
+1942-02-19|36.73,-118.15|Western United States|美國西部|Japanese Americans interned|日裔美國人遭拘禁|Roosevelt’s order leads to the confinement of about 120,000 people of Japanese descent.|羅斯福下令後，約十二萬名日裔遭強制遷移拘禁。|Internment_of_Japanese_Americans
+1942-08-22|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Brazil declares war|巴西宣戰|After U-boats sink its ships, Brazil declares war on Germany and Italy.|因船隻遭德國潛艇擊沉，巴西對德、義宣戰。|Brazil_in_World_War_II
+1943-06-04|-34.6,-58.38|Buenos Aires|布宜諾斯艾利斯|Coup in Argentina|阿根廷政變|Officers overthrow President Castillo. Colonel Juan Perón rises in the new regime.|軍官推翻卡斯蒂略總統，裴隆上校在新政權中崛起。|1943_Argentine_coup_d'état
+1944-10-20|14.63,-90.51|Guatemala City|瓜地馬拉市|Guatemalan Revolution|瓜地馬拉革命|Soldiers, students and workers bring down the military regime and open ten years of reform.|軍人、學生與工人推翻軍政府，開啟十年改革。|Guatemalan_Revolution
+1945-06-26|37.78,-122.42|San Francisco|舊金山|United Nations Charter signed|簽署《聯合國憲章》|Fifty nations sign the UN Charter at San Francisco.|五十國在舊金山簽署《聯合國憲章》。|United_Nations_Conference_on_International_Organization
+1945-07-16|33.68,-106.48|Alamogordo, New Mexico|新墨西哥阿拉莫戈多|First atomic bomb test|首次原子彈試爆|The United States explodes the first nuclear weapon.|美國引爆首枚核武器。|Trinity_(nuclear_test)
+1945-10-17|-34.61,-58.37|Buenos Aires|布宜諾斯艾利斯|Workers free Perón|工人聲援裴隆獲釋|Huge crowds in the Plaza de Mayo demand and win the release of Juan Perón.|大批群眾聚集五月廣場，要求並促成裴隆獲釋。|Loyalty_Day_(Argentina)

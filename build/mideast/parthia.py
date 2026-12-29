@@ -199,12 +199,12 @@ handover(S.EV,sid=S.src,more={
 'pompeyE':("He had first beaten Mithridates VI of Pontus in 66 BC and made Tigranes give up his conquests.","他先在前 66 年擊敗本都王米特里達梯六世，並迫使提格蘭交出征服來的土地。"),
 'antonyE':("The Romans had already driven the Parthians out of Syria and Judea by 37 BC.","在此之前，羅馬人已於前 37 年把安息人逐出敘利亞與猶太。"),
 'ganyingE':("In the same century the Kushans, whose base is Bactria, expand into the Indus region.","同一世紀，以大夏為根據地的貴霜也擴張到印度河流域。"),
-'verus':("From this war on, Rome keeps a foothold in Upper Mesopotamia.","從這場戰爭起，羅馬在兩河上游站穩了腳跟。"),
+'verus':("As a result of this war Osroene, in Upper Mesopotamia, comes under Roman control.","經此一戰，兩河上游的奧斯若恩轉入羅馬控制。"),
 'valerianE':("Shapur has also taken Armenia, and the Sasanians have replaced the Kushans in Bactria.","沙普爾還奪得亞美尼亞；在大夏，薩珊人也取代了貴霜。"),
 'armenia301':("The peace that followed also put Iberia, in today's Georgia, under Roman overlordship.","戰後的和約也讓今喬治亞境內的伊比利亞改奉羅馬為宗主。"),
 'partition':("Iberia had already gone over to Persia after Julian's defeat in 363.","伊比利亞則早在 363 年尤利安兵敗後，就已轉歸波斯。"),
 },unset={'antonyE':'egypt'},
-src={'ipsusE':['Atropatene|阿特羅帕特尼'],'magnesiaE':['Artaxias I|阿爾塔什斯一世'],'mith1E':['Maurya Empire|孔雀王朝'],'zhangqian':['Mithridates II of Parthia|米特里達梯二世'],'pompeyE':['Mithridates VI Eupator|米特里達梯六世'],'ganyingE':['Kushan Empire|貴霜帝國'],'valerianE':['Kushano-Sasanian Kingdom|貴霜薩珊王國','Shapur I|沙普爾一世'],'armenia301':['Peace of Nisibis (299)|尼西比斯和約（299 年）'],'partition':['Kingdom of Iberia|伊比利亞王國','Peace of Acilisene|阿基利塞納和約']})
+src={'sel312':['Seleucus I Nicator|塞琉古一世'],'maurya':['Seleucus I Nicator|塞琉古一世'],'antonyE':['Pacorus I|帕科羅斯一世', 'Antigonus II Mattathias|安提哥那二世'],'verus':['Harran|哈蘭'],'ipsusE':['Atropatene|阿特羅帕特尼'],'magnesiaE':['Artaxias I|阿爾塔什斯一世'],'mith1E':['Maurya Empire|孔雀王朝'],'zhangqian':['Mithridates II of Parthia|米特里達梯二世'],'pompeyE':['Mithridates VI Eupator|米特里達梯六世'],'ganyingE':['Kushan Empire|貴霜帝國'],'valerianE':['Kushano-Sasanian Kingdom|貴霜薩珊王國','Shapur I|沙普爾一世'],'armenia301':['Peace of Nisibis (299)|尼西比斯和約（299 年）'],'partition':['Kingdom of Iberia|伊比利亞王國','Peace of Acilisene|阿基利塞納和約']})
 if __name__=='__main__':
     S.EV.sort(key=lambda e:e['date']['y'])
     S.write(sys.argv[1],{'id':'parthia','title':["Seleucids, Parthians and Sasanians","塞琉古、安息與薩珊地圖"],'short':["Parthia & Sasanians","安息與薩珊"],'sub':["The nine centuries between Alexander and Islam (323 BC – AD 602)","亞歷山大與伊斯蘭之間的九百年（前 323 年–602 年）"],'accent':'#9a3f2f'},

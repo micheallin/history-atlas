@@ -1,0 +1,173 @@
+1|Wang Mang takes the title Duke Giving Peace to Han.|王莽受封安漢公。|安漢公
+3|Wang Mang's daughter is chosen as empress. He kills his own son Yu in a plot case.|王莽之女被選為皇后。王莽因呂寬案逼死長子王宇。|呂寬
+4|Wang Mang's daughter becomes empress, and he takes the title Superior Duke.|王莽之女立為皇后，王莽加號宰衡。|宰衡
+5|Emperor Ping dies. Wang Mang rules as acting emperor.|漢平帝去世，王莽居攝踐祚。|攝
+6|Liu Chong rises against Wang Mang and fails.|劉崇起兵反王莽失敗。|劉崇
+7|Zhai Yi raises an army against Wang Mang in the east.|翟義在東郡起兵反王莽。|翟義
+8|Wang Mang prepares to take the throne from the Han.|王莽接受符命，準備代漢。|符命
+10|Wang Mang breaks with the Xiongnu and changes the coinage again.|王莽與匈奴決裂，並再次改革幣制。|匈奴
+11|The Yellow River breaks its banks in Wei commandery and shifts its course.|黃河在魏郡決口改道。|河決魏郡
+12|Wang Mang has the ruler of Goguryeo's marquis killed and renames the state. He gives up his land reform.|王莽誘殺高句驪侯騶，並放寬王田與奴婢禁令。|句驪
+13|Karashahr kills Wang Mang's protector-general in the Western Regions.|焉耆殺害西域都護但欽。|焉耆
+14|Wang Mang makes peace with the Xiongnu and renames offices and places.|王莽與匈奴講和，並大改官名與地名。|改
+15|People on the borders suffer from garrisons and turn to banditry.|邊地百姓苦於軍隊屯駐，相聚為盜。|盜
+16|Wang Mang's force is ambushed near Karashahr, and China loses the Western Regions.|王莽派往西域的軍隊在焉耆遇襲，西域從此斷絕。|焉耆
+18|Fan Chong's Red Eyebrows rise in Shandong.|樊崇在莒起兵，是為赤眉軍。|樊崇
+19|Wang Mang drafts men and money for another war with the Xiongnu.|王莽大募丁男與死囚，準備再征匈奴。|匈奴
+20|Wang Mang builds nine great ancestral temples in Chang'an.|王莽在長安興建九廟。|九廟
+21|Hungry people join the Lülin rebels in Jing province.|荊州饑民加入綠林軍。|綠林
+22|The Liu brothers rise at Chongling, and the Red Eyebrows beat Wang Mang's army.|劉縯、劉秀在舂陵起兵。赤眉擊敗王莽軍。|赤眉
+24|Liu Xiu defeats Wang Lang and takes Handan.|劉秀攻破邯鄲，消滅王郎。|王郎
+26|Liu Xiu's general Deng Yu loses Chang'an to hunger and the Red Eyebrows.|赤眉在長安缺糧，與鄧禹相攻。|鄧禹
+28|Ma Yuan visits Liu Xiu for Wei Ao.|馬援代表隗囂出使洛陽見劉秀。|馬援
+29|Guangwu's generals defeat Zhang Bu and win Shandong. The imperial academy is founded in Luoyang.|耿弇擊敗張步，平定齊地。洛陽興建太學。|張步
+30|Wei Ao turns against Emperor Guangwu. The land tax returns to one thirtieth.|隗囂背叛光武帝。田租恢復三十稅一。|隗囂
+31|Gongsun Shu names Wei Ao a king.|公孫述封隗囂為王。|隗囂
+33|Wei Ao dies, and his son holds out in Longyou.|隗囂去世，其子隗純繼續據守隴右。|病且餓
+34|Lai Xi and others defeat Wei Chun and end the Wei regime in Longyou.|來歙等攻破落門，隗純投降，隴右平定。|落門
+35|Assassins sent by Gongsun Shu kill Lai Xi and Cen Peng.|公孫述派人刺殺來歙、岑彭。|岑彭
+36|Wu Han takes Chengdu and destroys Gongsun Shu.|吳漢攻下成都，公孫述敗亡。|公孫述
+37|Dou Rong comes to court, and Emperor Guangwu rewards his generals and retires them from power.|竇融入朝。光武帝封賞功臣，讓他們退出權位。|功臣
+38|Yarkand and Shanshan ask Han for a protector-general and are refused.|莎車、鄯善請求漢朝派都護，光武帝沒有答應。|莎車
+39|Emperor Guangwu orders a survey of land and people and jails officials who cheat.|光武帝下令度田，並懲處舞弊官吏。|度田不實，贓罪千餘萬，下獄
+41|Empress Guo is deposed, and Yin Lihua takes her place.|光武帝廢郭皇后，改立陰麗華。|陰氏
+42|Ma Yuan marches against the Trung sisters in Jiaozhi.|馬援南征交趾徵側、徵貳。|馬援
+43|Ma Yuan defeats and kills the Trung sisters.|馬援擊敗並斬殺徵側、徵貳。|徵側
+44|Ma Yuan returns from the south.|馬援自交趾班師。|馬援
+45|Eighteen states of the Western Regions send princes and ask again for a protector-general.|西域十八國遣子入侍，再請都護，仍遭婉拒。|十八國
+46|The Xiongnu are struck by drought and locusts, and the Wuhuan drive them north.|匈奴遭遇旱蝗，又被烏桓擊敗北遷。|烏桓
+47|Bi, a southern Xiongnu prince, plans to break away.|匈奴日逐王比準備自立，向漢示好。|比
+49|Ma Yuan dies on campaign against the hill peoples of Wuling.|馬援征武陵蠻，病死軍中。|及援討武陵蠻，軍次下雋
+50|The southern Xiongnu settle inside the frontier under Han protection.|南匈奴入居塞內，漢設使匈奴中郎將。|南單于
+51|The northern Xiongnu ask for a marriage treaty.|北匈奴遣使求和親。|北匈奴
+52|The Han court arrests followers of the princes.|漢廷大捕諸王賓客。|賓客
+53|A solar eclipse is the only event the chronicle records this year.|《資治通鑑》這一年只記了日食。|日有食之
+54|Emperor Guangwu refuses to sacrifice on Mount Tai.|光武帝拒絕群臣封禪泰山的建議。|泰山
+55|Floods and locusts are recorded. Diwu Lun wins respect as an honest market officer in Chang'an.|記有大水與蝗災。第五倫管理長安市場，以公平清廉聞名。|第五倫
+56|Emperor Guangwu sacrifices on Mount Tai after all.|光武帝封禪泰山。|封
+58|Ma Wu defeats the Shaodang Qiang. The founding general Deng Yu dies.|馬武大破燒當羌。開國功臣鄧禹去世。|擊燒當羌，大破之
+59|Emperor Ming performs rites for the aged at the academy.|漢明帝在辟雍行養老禮。|辟雍
+60|Emperor Ming honours twenty-eight founding generals with portraits on the Cloud Terrace.|漢明帝在雲臺繪製二十八將畫像。|雲臺
+61|King Xian of Yarkand is captured and killed by Khotan.|于闐擒殺莎車王賢。|莎車
+62|The northern Xiongnu raid Wuyuan and Yunzhong.|北匈奴入侵五原、雲中。|北匈奴
+63|A bronze tripod is found and presented to the court. Two rulers of the southern Xiongnu die within months.|王雒山出土寶鼎獻給朝廷。南匈奴單于接連去世。|出寶鼎
+64|Emperor Ming agrees to open trade with the northern Xiongnu.|北匈奴求互市，漢明帝答應。|合市
+65|The Han court has heard of Buddhism, and the king of Chu is known to honour it.|楚王英信奉浮屠，佛教首次見於朝廷詔書。|浮屠
+66|Emperor Ming founds schools for the sons of noble families.|漢明帝為外戚子弟開設學校。|又為外戚樊氏、郭氏、陰氏、馬氏諸子立學於南宮
+67|Liu Jing, king of Guangling, kills himself.|廣陵王劉荊自殺，封國廢除。|廣陵思王荊自殺
+68|Liu Cang, king of Dongping, and other princes visit the emperor.|東平王劉蒼與諸王入朝。|東平王蒼
+69|Wang Jing leads hundreds of thousands of men to tame the Yellow River and the Bian canal.|王景率數十萬人治理黃河與汴渠。|王景
+70|The case against the king of Chu, Liu Ying, drags in thousands.|楚王劉英謀反案爆發，牽連數千人。|楚王英
+71|The king of Chu kills himself, and the investigation goes on.|楚王英自殺，案件繼續株連。|楚王英
+72|Emperor Ming visits the home of Confucius.|漢明帝巡幸魯地，拜訪孔子故宅。|孔子
+74|Han restores the office of Protector-General of the Western Regions.|漢朝恢復設置西域都護。|都護
+75|Geng Gong holds a besieged fort at Jushi. Emperor Ming dies.|耿恭在車師堅守孤城。漢明帝去世。|耿恭
+76|Han rescues the last of Geng Gong's men and gives up the Western Regions office. Ban Chao stays at Kashgar.|漢軍救回耿恭殘部，罷西域都護，班超留在疏勒。|班超
+77|The Qiang chief Miwu rebels, and Ma Fang is sent against him.|羌人迷吾等反叛，馬防率軍征討。|於是燒當羌豪滇吾之子迷吾率諸種俱反
+78|Ban Chao attacks Gumo with troops of Kashgar and Khotan. Lady Dou becomes empress.|班超率疏勒、于闐兵攻姑墨。竇氏立為皇后。|姑墨
+79|Scholars debate the classics at the White Tiger Hall.|諸儒在白虎觀討論五經異同。|白虎觀
+80|Ban Chao asks the court for troops to open the west.|班超上書請兵，朝廷派徐幹援助。|徐幹
+81|Lian Fan becomes governor of Shu and lifts the ban on working at night.|廉范任蜀郡太守，解除百姓夜間做工的禁令。|廉范
+82|The crown prince is deposed and Liu Zhao takes his place through the Dou clan.|太子劉慶被廢，改立劉肇。|太子慶
+83|Dou Xian forces a princess to sell him an estate and is scolded by the emperor.|竇憲以低價強買公主園田，遭漢章帝斥責。|憲以賤直
+84|Ban Chao wins over the king of Kashgar's rival. The court forbids torture.|漢章帝下詔禁止酷刑逼供。班超攻莎車。|班超
+85|Han adopts a new calendar, the Sifen.|漢朝改用四分曆。|四分
+86|Ban Chao kills Zhong, the disloyal king of Kashgar.|班超誘殺反覆的疏勒王忠。|疏勒王忠
+87|The Xianbei kill the ruler of the northern Xiongnu. Ban Chao takes Yarkand.|鮮卑攻殺北匈奴單于。班超攻降莎車。|鮮卑入左地，擊北匈奴，大破之，斬優留單于而還
+88|Emperor Zhang dies, and the Dou family takes power.|漢章帝去世，竇太后臨朝，竇憲掌權。|竇憲
+90|Ban Chao beats off a Kushan army by cutting its supplies.|班超以堅守斷糧擊退月氏大軍。|月氏
+92|Emperor He crushes the Dou family with the help of the eunuch Zheng Zhong. Ban Gu dies in prison.|漢和帝與宦官鄭眾誅除竇氏。班固死於獄中。|班固奴嘗醉罵洛陽令種兢，兢因逮考竇氏賓客，收捕固，死獄中
+93|The Xianbei move into the old northern Xiongnu lands and grow strong.|鮮卑進占北匈奴故地，勢力漸盛。|鮮卑
+94|Ban Chao takes Karashahr, and more than fifty states submit to Han.|班超攻破焉耆，西域五十餘國歸附。|焉耆
+95|An earthquake shakes the capital. General Deng Hong dies in prison for delays against the Xiongnu.|京師地震。鄧鴻因追擊匈奴延誤下獄而死。|京師地震
+96|A king of Rear Jushi attacks his rival. Locusts strike the capital.|車師後部王涿鞮攻擊前王。京師發生蝗災。|涿鞮
+97|Ban Chao sends Gan Ying west toward Rome. He reaches the sea and turns back.|班超派甘英出使大秦，到達西海後折返。|甘英
+98|Han fights the Qiang chief Mitang.|漢軍征討燒當羌迷唐。|迷唐
+99|Emperor He has scholars debate the classics at court.|漢和帝召集諸儒在朝廷辯論經義。|召見諸儒
+100|Mitang of the Qiang comes to court. Xu Shen finishes his great dictionary around this time.|羌人首領迷唐入朝。|迷唐
+101|Mitang rebels again and is beaten.|迷唐再叛，被漢軍擊敗。|迷唐
+102|Ban Chao comes home after thirty-one years and dies. Empress Yin falls, and Deng Sui becomes empress.|班超返回洛陽後去世。陰皇后被廢，鄧綏為后。|超至洛陽，拜為射聲校尉
+103|Emperor He tours the south. Tang Qiang persuades him to stop the relays of fresh lychees from Lingnan.|漢和帝南巡。唐羌上書請停嶺南進貢龍眼、荔枝。|龍眼、荔枝
+104|The northern Xiongnu ask for a marriage treaty and are put off.|北匈奴遣使請求和親，漢朝沒有答應。|北匈奴遣使稱臣
+106|Emperor He's infant heir dies, and Dowager Deng sets up Emperor An. The Western Regions rebel.|殤帝夭折，鄧太后立安帝。西域諸國反叛。|西域
+108|The Qiang beat Han armies and their leader Dianling calls himself emperor.|羌人大敗漢軍，滇零自稱天子。|滇零
+109|Famine strikes the capital. The Wuhuan, Xianbei and southern Xiongnu rebel.|京師大饑。南匈奴與烏桓、鮮卑反漢。|京師大饑
+110|Liang Jin defeats the southern Xiongnu, who submit again. The Qiang still hold the west.|梁慬擊敗南匈奴，單于請降。羌人仍在西方作亂。|梁慬
+111|The Qiang raid Hedong, and frontier governments pull back inland.|羌人入寇河東，邊郡內遷。|河東
+112|Dianling of the Qiang dies, and his young son succeeds him.|羌人首領滇零去世，子零昌繼位。|零昌
+113|Hou Ba and Ma Xian beat a Qiang tribe at Anding. Eighteen commanderies have earthquakes.|侯霸、馬賢在安定擊破羌人。十八郡國地震。|擊先零別部牢羌
+114|The Qiang block the road through Longxi.|羌人截斷隴道，入寇漢中。|羌
+115|Yu Xu becomes governor of Wudu and outwits the Qiang.|虞詡任武都太守，以增灶之計擊敗羌人。|虞詡
+116|Ren Shang attacks the Qiang base at Dingxi.|任尚等進攻丁奚城的羌人。|丁奚城
+117|Han has Lingchang, the Qiang leader, assassinated.|漢朝募人刺殺羌人首領零昌。|零昌
+118|The great Qiang war ends after more than ten years and vast expense.|歷時十餘年、耗費巨大的羌亂暫告平息。|自羌叛十餘年間，軍旅之費
+119|Suo Ban leads a thousand men to Hami and wins back some states.|敦煌長史索班率千餘人進駐伊吾。|索班
+120|The northern Xiongnu and Jushi kill Suo Ban. Ban Yong urges Han to keep a post in the west.|北匈奴與車師攻殺索班。班勇主張恢復西域駐軍。|北匈奴率車師後王軍就共殺後部司馬及敦煌長史索班等
+121|Dowager Deng dies, and her clan is ruined.|鄧太后去世，鄧氏家族遭清算。|皇太后鄧氏崩
+122|Goguryeo sends back captives to Han.|高句麗歸還所俘漢人。|句驪
+123|Ban Yong is sent to the Western Regions with five hundred men.|班勇率五百人出屯柳中。|柳中
+124|The minister Yang Zhen is slandered and kills himself. Shanshan and Kucha submit to Ban Yong.|太尉楊震遭誣陷自殺。龜茲等歸附班勇。|班勇至樓蘭，以鄯善歸附，特加三綬，而龜茲王白英猶自疑未下
+125|Emperor An dies. Nineteen eunuchs put Emperor Shun on the throne.|漢安帝去世，宦官孫程等十九人擁立順帝。|孫程
+126|Ban Yong defeats the northern Xiongnu and settles Jushi.|班勇擊敗北匈奴，平定車師六國。|班勇
+127|Ban Yong and Zhang Lang attack Karashahr, and Ban Yong is blamed for arriving late.|張朗、班勇攻焉耆，班勇因後到獲罪。|焉耆
+128|The Xianbei raid Yuyang.|鮮卑入侵漁陽。|鮮卑
+129|Yu Xu gets the northern commanderies moved back to their old seats.|虞詡建議恢復安定、北地、上郡。|虞詡
+130|Ban Chao's grandson Ban Shi kills his wife, an imperial princess, and is executed.|班超之孫班始殺死驕縱的公主妻子，被處腰斬。|伏刃殺主
+131|The imperial academy is rebuilt with many new halls.|洛陽太學重修擴建。|太學
+133|Zhang Heng and other scholars criticise prophecy texts and politics. An earthquake prompts calls for reform.|京師地震，李固等對策批評外戚宦官。|李固
+134|Jushi troops defeat the northern Xiongnu.|車師後部擊破北匈奴。|車師
+135|Liang Shang becomes supreme commander. Eunuchs win the right to pass titles to adopted sons.|梁商任大將軍。宦官獲准由養子繼承爵位。|梁商
+136|Quarrels at court continue, and Wang Gong attacks the eunuchs.|太尉王龔彈劾宦官。|王龔
+137|Rebels led by Ou Lian rise in Xianglin, in today's central Vietnam.|象林人區憐等起兵，殺死長吏，地在今越南中部。|林蠻區憐
+138|Zhu Liang and Zhang Qiao calm Jiaozhi without a war.|祝良、張喬到任，不用兵而平定交趾。|祝良
+139|The Shaodang Qiang rebel again and are beaten by Ma Xian.|燒當羌再度反叛，被馬賢擊敗。|燒當羌
+140|The southern Xiongnu, Qiang and Wuhuan rebel in the north.|南匈奴句龍吾斯等反叛，羌人也起兵。|吾斯
+141|Ma Xian dies fighting the Qiang. Liang Ji becomes supreme commander.|馬賢征羌戰死。梁冀接任大將軍。|馬賢
+142|Zhang Gang buries his carriage wheels and denounces Liang Ji.|張綱埋輪都亭，彈劾梁冀。|張綱
+143|Han sets up a loyal ruler over the southern Xiongnu.|漢朝冊立兜樓儲為南匈奴單于。|兜樓儲
+144|Emperor Shun dies, and Dowager Liang rules for a two-year-old heir. Bandits spread in the south-east.|漢順帝去世，太子年僅二歲，梁太后臨朝。揚、徐一帶盜賊群起。|太后臨朝
+145|The infant emperor dies, and Liang Ji chooses another child.|沖帝去世，梁冀立質帝。|而梁冀深忌疾之
+147|Li Gu, who opposed Liang Ji, dies in prison.|反對梁冀的李固死於獄中。|李固
+148|The White Horse Qiang raid Guanghan, and the capital is flooded.|白馬羌入寇廣漢屬國，京師發生大水。|白馬羌
+149|The respected scholar Xun Shu dies. Mountains collapse in five places.|名士荀淑去世。郡國有五處山崩。|荀淑卒
+150|Dowager Liang dies.|梁太后去世。|梁氏
+151|Cui Shi writes on politics. Liang Ji is rebuked for wearing his sword at court.|崔寔著《政論》。張陵彈劾梁冀帶劍入朝。|崔寔
+152|A Han officer in Khotan is killed in a local quarrel.|于闐殺害西域長史王敬。|于窴
+153|The Yellow River floods, and many people wander homeless. Zhu Mu takes on the eunuchs.|黃河氾濫，流民數十萬。朱穆在冀州懲治宦官。|百姓饑窮流冗者數十萬戶，冀州尤甚
+154|Bandits kill officials in Shandong.|泰山、琅邪公孫舉等起事。|公孫舉
+155|Zhang Huan defeats the southern Xiongnu and wins over the Qiang.|張奐擊敗南匈奴叛眾，安撫羌人。|南匈奴左薁鞬台耆、且渠伯德等反
+157|Rebels rise in Jiuzhen, in northern Vietnam.|九真朱達等起兵。|縣人朱達等與蠻夷同反
+158|Tanshihuai unites the Xianbei around this time. Zhang Huan settles the southern Xiongnu.|張奐平定南匈奴叛亂。|張奐
+159|Emperor Huan destroys Liang Ji with the help of five eunuchs.|漢桓帝與單超等五宦官誅滅梁冀。|單超
+160|Eunuchs and their relatives abuse power, while the Qiang rise again.|宦官親屬橫行地方；段熲擊羌。|段熲
+161|The Qiang rise again, and Huangfu Gui wins them over.|皇甫規招撫羌人。|皇甫規
+162|Huangfu Gui is jailed after refusing to bribe eunuchs.|皇甫規拒絕賄賂宦官而獲罪。|皇甫規
+163|Yang Bing gets many eunuch followers dismissed.|楊秉奏免宦官黨羽五十餘人。|楊秉
+164|Du Shang puts down rebels in Jing province.|度尚平定荊州叛軍。|度尚
+165|Li Ying punishes the brother of a powerful eunuch.|李膺捕殺宦官張讓之弟張朔。|弟朔
+167|Those arrested as partisans are freed but barred from office. Duan Jiong fights the eastern Qiang.|黨人獲釋但終身禁錮。段熲征討先零羌。|黨人二百餘人皆歸田裡，書名三府，禁錮終身
+168|The eunuchs kill Chen Fan and Dou Wu.|宦官殺害陳蕃、竇武。|陳蕃
+169|A second purge of partisans kills Li Ying and a hundred others. Duan Jiong crushes the eastern Qiang.|第二次黨錮，李膺等百餘人被殺。段熲平定東羌。|李膺
+170|Meng You settles a dispute in Kashgar by force without success.|涼州刺史孟佗出兵疏勒，無功而返。|涼州刺史扶風孟佗遣從事任涉將敦煌兵五百人
+171|Emperor Ling comes of age and marries Empress Song.|漢靈帝行冠禮，立宋皇后。|宋氏
+172|More than a thousand academy students are arrested. Xu Chang calls himself emperor in Kuaiji.|太學生千餘人被捕。許生在會稽起兵稱帝。|會稽
+173|An epidemic strikes, and Duan Jiong takes high office.|發生大疫。|大疫
+174|Sun Jian helps defeat the rebels in Kuaiji.|孫堅參與平定會稽許生之亂。|臧旻、陳寅大破生於會稽，斬之
+175|The Confucian classics are carved on stone outside the academy.|熹平石經立於太學門外。|石
+176|The ban on partisans is widened to their relatives.|黨錮擴大到黨人的親屬門生。|黨人
+177|Three Han armies are routed by the Xianbei under Tanshihuai.|漢軍三路出擊鮮卑檀石槐，大敗。|檀石槐
+178|Emperor Ling opens the Hongdu Gate school and sells offices.|漢靈帝設鴻都門學，並公開賣官。|鴻都門
+179|Yang Qiu kills the eunuch Wang Fu, then falls to the eunuchs himself.|陽球誅殺宦官王甫，後來自己也遇害。|陽球
+180|Lady He becomes empress.|何氏立為皇后。|何氏
+181|Tanshihuai dies, and the Xianbei weaken. Emperor Ling plays shopkeeper in the palace.|鮮卑檀石槐去世，勢力漸衰。漢靈帝在後宮開市取樂。|檀石槐
+182|An epidemic strikes. Eunuchs shield corrupt officials.|發生大疫。|大疫
+183|Zhang Jue's following grows to several hundred thousand.|張角的太平道信徒達數十萬人。|徒眾數十萬
+185|Emperor Ling raises a tax on land to rebuild palaces. Rebels in Liang province threaten the west.|漢靈帝加收田賦修宮室。涼州邊章、韓遂等作亂。|中常侍張讓、趙忠說帝斂天下田，畝十錢，以修宮室、鑄銅人
+186|Soldiers in Jiangxia rebel under Zhao Ci and are put down. The court casts bronze figures and bells.|江夏兵趙慈反叛，後被平定。漢靈帝鑄銅人、銅鐘修整宮殿。|江夏兵趙慈反
+187|Ma Teng joins the Liang rebels. Zhang Chun rebels in the north-east.|馬騰加入涼州叛軍。張純在幽州反叛。|馬騰
+188|The court appoints powerful regional governors and forms the Army of the Western Garden.|朝廷設州牧，並置西園八校尉。|西園
+198|Cao Cao attacks Zhang Xiu and then besieges Lü Bu at Xiapi.|曹操攻張繡，隨後圍呂布於下邳。|呂布
+203|Cao Cao presses Yuan Shao's sons at Ye, and they turn on each other.|曹操攻鄴，袁譚、袁尚兄弟相爭。|袁譚
+206|Cao Cao takes Bing province from Gao Gan.|曹操平定高幹，取得并州。|高幹
+216|Cao Cao becomes king of Wei and keeps the southern Xiongnu ruler at Ye.|曹操進封魏王，並把南匈奴單于留在鄴城。|魏王
+218|Rebels led by Ji Miao attack Cao Cao's officer in Xu at night and fail. Liu Bei fights for Hanzhong.|吉邈等人在許都夜襲曹操部屬王必，事敗。劉備與曹軍爭奪漢中。|吉邈等率其黨

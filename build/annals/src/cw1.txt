@@ -1,0 +1,33 @@
+1913|The Second Revolution of the southern provinces against Yuan Shikai fails, and Yuan becomes formal president.|國民黨發動二次革命討伐袁世凱失敗。袁世凱就任正式大總統。|1913&Yuan Shikai&Jiangxi|en:Second Revolution (Republic of China)
+1914|Japan takes the German base at Qingdao in the First World War.|第一次世界大戰中，日本攻占德國在青島的基地。|7 November 1914|en:Siege of Tsingtao
+1915|Japan presses its Twenty-One Demands on China. Yuan Shikai prepares to make himself emperor.|日本向中國提出《二十一條》要求。袁世凱籌備稱帝。|18 January 1915|en:Twenty-One Demands
+1916|Yuan Shikai gives up his imperial title and dies in June. China breaks up among rival warlords.|袁世凱取消帝制，6月去世。此後軍閥割據。|6 June 1916|en:Yuan Shikai
+1917|Zhang Xun restores the child emperor Puyi for twelve days in July. China declares war on Germany.|7月張勳擁溥儀復辟，十二天即失敗。中國對德國宣戰。|1917&Zhang Xun&Puyi&&14 August 1917|en:Manchu Restoration&&en:China during World War I
+1918|Lu Xun publishes "Diary of a Madman" in the magazine New Youth.|魯迅在《新青年》發表〈狂人日記〉。|Diary of a Madman&1918|en:Lu Xun
+1919|Students in Beijing protest against the Paris peace terms on 4 May, the start of the May Fourth Movement.|北京學生5月4日上街抗議巴黎和會的山東決議，五四運動爆發。|May 4, 1919&Shandong|en:May Fourth Movement
+1920|The Zhili clique defeats the Anhui clique and takes control of the Beijing government.|直皖戰爭，直系擊敗皖系，控制北京政府。|1920&Zhili&Anhui|en:Zhili–Anhui War
+1921|The Chinese Communist Party holds its first congress in Shanghai and Jiaxing.|中國共產黨在上海和嘉興召開第一次全國代表大會。|1921&Jiaxing|en:1st National Congress of the Chinese Communist Party
+1922|The Zhili clique beats Zhang Zuolin's Fengtian forces in the first Zhili–Fengtian War.|第一次直奉戰爭，直系擊敗張作霖的奉系。|1922&Zhili&Fengtian|en:First Zhili–Fengtian War
+1923|Sun Yat-sen and the Soviet envoy Adolph Joffe issue a joint statement on cooperation.|孫中山與蘇俄代表越飛發表聯合宣言，展開合作。|Joffe&1923|en:Sun–Joffe Manifesto
+1924|The Nationalists and Communists form the First United Front, and the Whampoa Military Academy opens. Feng Yuxiang expels Puyi from the Forbidden City.|國共第一次合作，黃埔軍校成立。馮玉祥把溥儀逐出紫禁城。|1924&Whampoa&&1924&Feng Yuxiang&Puyi|en:Whampoa Military Academy&&en:1924 Beijing Coup
+1925|Sun Yat-sen dies in Beijing. Police in Shanghai shoot protesters on 30 May, which sets off strikes across China.|孫中山在北京去世。上海五卅慘案引發全國罷工罷市。|30 May 1925&Shanghai&&12 March 1925|en:May Thirtieth Movement&&en:Sun Yat-sen
+1926|Chiang Kai-shek's National Revolutionary Army sets out from Guangdong on the Northern Expedition.|蔣介石率國民革命軍從廣東出師北伐。|July 1926&Northern Expedition|en:Northern Expedition
+1927|Chiang Kai-shek turns on the Communists in Shanghai on 12 April. The Communists rise at Nanchang on 1 August.|蔣介石4月12日在上海清黨。共產黨8月1日發動南昌起義。|12 April 1927|en:Shanghai massacre
+1928|The Northern Expedition reaches Beijing. Zhang Xueliang accepts the Nanjing government at the end of the year.|北伐軍進入北京。年底張學良宣布東北易幟，歸順南京政府。|1928&Zhang Xueliang&Flag&&1928&Beijing|en:Northeast Flag Replacement&&en:Northern Expedition
+1929|Chinese and Soviet forces clash over the Chinese Eastern Railway in Manchuria.|中蘇因中東鐵路在東北爆發軍事衝突。|1929&Chinese Eastern Railway|en:Sino-Soviet conflict (1929)
+1930|Chiang Kai-shek defeats Yan Xishan and Feng Yuxiang in the Central Plains War.|中原大戰，蔣介石擊敗閻錫山、馮玉祥等人。|1930&Yan Xishan&Feng Yuxiang|en:Central Plains War
+1931|Japanese troops stage the Mukden incident on 18 September and overrun Manchuria. The Yangzi and Huai flood on a vast scale.|日軍9月18日製造九一八事變，占領東北。同年長江、淮河大洪水。|18&September 1931&Mukden&&1931&Huai|en:Mukden incident&&en:1931 China floods
+1932|Chinese and Japanese troops fight in Shanghai from 28 January. Japan sets up the state of Manchukuo.|1月28日起中日軍隊在上海交戰。日本扶植成立滿洲國。|28&1932&Shanghai&&1932&Puyi|en:January 28 incident&&en:Manchukuo
+1933|Japan takes Rehe and fights along the Great Wall. The Tanggu Truce ends the fighting in May.|日軍攻占熱河並進攻長城各口，5月簽訂《塘沽協定》停戰。|Tanggu&1933&&1933&Rehe|en:Tanggu Truce&&en:Defense of the Great Wall
+1934|The Red Army breaks out of Jiangxi in October and begins the Long March.|紅軍10月從江西突圍，開始長征。|October 1934&Jiangxi|en:Long March
+1935|The Red Army holds the Zunyi Conference in January and reaches northern Shaanxi in October.|紅軍1月召開遵義會議，10月抵達陝北。|January 1935&Zunyi&&October 1935&Shaanxi|en:Zunyi Conference&&en:Long March
+1936|Zhang Xueliang and Yang Hucheng detain Chiang Kai-shek at Xi'an in December and demand resistance to Japan.|12月張學良、楊虎城在西安扣留蔣介石，要求抗日。|December 1936&Yang Hucheng|en:Xi'an Incident
+1937|The Marco Polo Bridge incident on 7 July opens full-scale war with Japan. Nanjing falls in December and Japanese troops massacre its people.|7月7日盧溝橋事變，中日全面戰爭爆發。12月南京失守，日軍屠殺軍民。|July 1937&Marco Polo Bridge&&December&1937&Nanjing|en:Marco Polo Bridge incident&&en:Nanjing Massacre
+1938|Chinese troops win at Taierzhuang. The Yellow River dykes are cut in June to slow the Japanese. Wuhan falls in October.|台兒莊戰役中國獲勝。6月掘開黃河花園口堤防阻擋日軍。10月武漢失守。|June 1938&&1938&Chinese victory&&October 1938|en:1938 Yellow River flood&&en:Battle of Taierzhuang&&en:Battle of Wuhan
+1939|Chinese forces hold Changsha against a Japanese attack in the autumn.|秋季第一次長沙會戰，中國軍隊守住長沙。|1939&Changsha|en:Battle of Changsha (1939)
+1940|Wang Jingwei sets up a Japanese-backed government in Nanjing. The Communist armies launch the Hundred Regiments Offensive.|汪精衛在南京成立日本扶植的政府。八路軍發動百團大戰。|1940&Wang Jingwei&&1940&Eighth Route Army|en:Wang Jingwei regime&&en:Hundred Regiments Offensive
+1941|Nationalist troops destroy the headquarters of the Communist New Fourth Army in January. China formally declares war on Japan in December.|1月皖南事變，新四軍軍部被國民黨軍殲滅。12月中國正式對日宣戰。|January 1941&New Fourth Army&&December 1941&declar|en:New Fourth Army incident&&en:Second Sino-Japanese War
+1942|A Chinese expeditionary force fights in Burma. Famine strikes Henan.|中國遠征軍入緬作戰。河南發生大饑荒。|1942&Henan&&1942&Burma|en:Chinese famine of 1942–1943&&en:Chinese Expeditionary Force
+1943|Chiang Kai-shek meets Roosevelt and Churchill at Cairo, where they state that Taiwan should return to China.|蔣介石與羅斯福、邱吉爾舉行開羅會議，宣言主張臺灣歸還中國。|1943&Formosa&Chiang|en:1943 Cairo Declaration
+1944|Japan's Ichi-Go offensive drives through Henan, Hunan and Guangxi.|日軍發動一號作戰，打通河南、湖南、廣西。|1944&Henan&Guangxi|en:Operation Ichi-Go
+1945|Japan surrenders and the war ends. Mao Zedong and Chiang Kai-shek hold talks in Chongqing.|日本投降，抗戰結束。毛澤東與蔣介石在重慶談判。|1945&Chongqing&Mao&&2 September 1945|en:Chongqing Negotiations&&en:Surrender of Japan

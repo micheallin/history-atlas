@@ -1,0 +1,279 @@
+1454|Peace of Lodi|洛迪和約
+1457|Skanderbeg wins at Albulena|斯坎德培在阿爾布萊納獲勝
+1458|A Hussite king of Bohemia|胡斯派國王統治波希米亞
+1459|Battle of Blore Heath|布洛爾希思之戰
+1460|Richard of York falls at Wakefield|約克公爵理查戰死韋克菲爾德
+1461|Battle of Towton|陶頓之戰
+1462|Vlad’s night attack|弗拉德夜襲鄂圖曼大營
+1463|The Ottomans conquer Bosnia|鄂圖曼征服波士尼亞
+1464|Battle of Hexham|赫克瑟姆之戰
+1465|French nobles against Louis XI|法國貴族反抗路易十一
+1467|Charles the Bold inherits Burgundy|大膽查理繼承勃艮第
+1468|Death of Skanderbeg|斯坎德培去世
+1469|Isabella marries Ferdinand|伊莎貝拉與斐迪南成婚
+1470|The Ottomans take Negroponte|鄂圖曼攻下內格羅蓬特
+1471|Battle of Tewkesbury|圖克斯伯里之戰
+1472|Ivan III marries a Byzantine princess|伊凡三世迎娶拜占庭公主
+1473|Birth of Copernicus|哥白尼誕生
+1474|Isabella, queen of Castile|伊莎貝拉成為卡斯提爾女王
+1476|Battle of Morat|穆爾滕之戰
+1478|Pazzi conspiracy|帕齊陰謀
+1479|Treaty of Alcáçovas|阿爾卡蘇瓦什條約
+1480|The Ottomans at Otranto|鄂圖曼軍占領奧特朗托
+1481|Death of Mehmed II|穆罕默德二世去世
+1482|Treaty of Arras|阿拉斯條約
+1483|Richard III takes the crown|理查三世奪位
+1484|A papal bull on witches|教宗的獵巫詔書
+1486|York and Lancaster joined by marriage|約克與蘭開斯特聯姻
+1487|Battle of Stoke Field|斯托克菲爾德之戰
+1488|Dias rounds southern Africa|迪亞士繞過非洲南端
+1489|Venice gains Cyprus|威尼斯取得賽普勒斯
+1490|Death of Matthias Corvinus|馬加什一世去世
+1491|Brittany tied to France|布列塔尼與法國聯姻
+1493|The pope divides the ocean|教宗劃分大洋
+1495|Battle of Fornovo|福爾諾沃之戰
+1496|A Spanish-Habsburg marriage|西班牙與哈布斯堡聯姻
+1498|Savonarola executed|薩佛納羅拉遭處決
+1499|Peace of Basel|巴塞爾和約
+1500|Battle of Vedrosha|韋德羅沙之戰
+1501|Catherine of Aragon goes to England|亞拉岡的凱瑟琳嫁到英格蘭
+1502|Castile’s Muslims must convert or leave|卡斯提爾穆斯林被迫改宗或離境
+1504|Michelangelo’s David|米開朗基羅的《大衛》
+1505|Poland limits its kings|波蘭限制王權
+1506|The new St Peter’s begun|新聖彼得大教堂動工
+1507|“America” on a map|「亞美利加」首見於地圖
+1509|Battle of Agnadello|阿尼亞德洛之戰
+1510|The pope changes sides|教宗轉換陣營
+1511|Holy League against France|對抗法國的神聖同盟
+1512|Battle of Ravenna|拉文納之戰
+1514|Battle of Orsha|奧爾沙之戰
+1515|Battle of Marignano|馬里尼亞諾之戰
+1516|Charles inherits Spain|查理繼承西班牙
+1518|Luther questioned at Augsburg|路德在奧格斯堡受審問
+1519|Charles V elected emperor|查理五世當選皇帝
+1520|Field of the Cloth of Gold|金帛盛會
+1524|Peasants’ War begins|德意志農民戰爭爆發
+1528|Genoa changes sides|熱那亞轉換陣營
+1530|Augsburg Confession|《奧格斯堡信條》
+1531|Zwingli killed at Kappel|慈運理戰死卡佩爾
+1532|Siege of Kőszeg|克塞格圍城
+1533|Henry VIII marries Anne Boleyn|亨利八世迎娶安妮‧博林
+1535|Charles V takes Tunis|查理五世攻取突尼斯
+1536|England closes its monasteries|英格蘭關閉修道院
+1537|Siege of Corfu|科孚島圍城
+1538|Battle of Preveza|普雷韋扎海戰
+1539|French becomes the language of law|法語成為法律用語
+1540|The Jesuits approved|耶穌會獲准成立
+1541|The Ottomans take Buda|鄂圖曼取得布達
+1542|Roman Inquisition|羅馬宗教裁判所成立
+1544|Battle of Ceresole|切雷索萊之戰
+1545|Council of Trent opens|特倫托大公會議開幕
+1546|Death of Luther|路德去世
+1547|Ivan the Terrible crowned tsar|伊凡雷帝加冕為沙皇
+1548|Augsburg Interim|《奧格斯堡臨時協定》
+1549|Prayer Book Rebellion|公禱書叛亂
+1550|Valladolid debate|巴利亞多利德辯論
+1551|The Ottomans take Tripoli|鄂圖曼奪取的黎波里
+1553|Mary I, queen of England|瑪麗一世登基
+1554|Mary I marries Philip of Spain|瑪麗一世與西班牙的腓力成婚
+1556|Philip II, king of Spain|腓力二世繼任西班牙國王
+1557|Battle of Saint-Quentin|聖康坦之戰
+1558|France retakes Calais|法國奪回加萊
+1559|Peace of Cateau-Cambrésis|卡托—康布雷西和約
+1560|Scottish Reformation|蘇格蘭宗教改革
+1561|End of the Livonian Order|立窩尼亞騎士團終結
+1562|Massacre of Vassy|瓦西屠殺
+1563|Council of Trent closes|特倫托大公會議閉幕
+1564|Birth of Shakespeare|莎士比亞誕生
+1567|Mary, Queen of Scots, gives up her throne|蘇格蘭女王瑪麗退位
+1568|Battle of Heiligerlee|海利赫萊之戰
+1569|Union of Lublin|盧布林聯合
+1570|Elizabeth I excommunicated|伊莉莎白一世遭逐出教會
+1573|Fall of Haarlem|哈倫陷落
+1574|Relief of Leiden|萊頓解圍
+1575|Leiden University founded|萊頓大學創立
+1576|Sack of Antwerp|安特衛普之劫
+1577|Drake sets out round the world|德瑞克展開環球航行
+1578|Battle of Alcácer Quibir|阿爾卡塞爾—吉比爾之戰
+1579|Union of Utrecht|烏特勒支同盟
+1581|Act of Abjuration|《誓絕法令》
+1582|Gregorian calendar|格里曆施行
+1583|The French Fury in Antwerp|安茹公爵襲擊安特衛普
+1584|William of Orange murdered|奧蘭治的威廉遇刺
+1585|Fall of Antwerp|安特衛普陷落
+1586|Battle of Zutphen|聚特芬之戰
+1587|Mary, Queen of Scots, executed|蘇格蘭女王瑪麗被處決
+1589|Henry III of France murdered|法王亨利三世遇刺
+1590|Battle of Ivry|伊夫里之戰
+1591|Death of Dmitry of Uglich|烏格利奇的季米特里之死
+1592|Poland’s king inherits Sweden|波蘭國王繼承瑞典
+1593|Henry IV becomes a Catholic|亨利四世改信天主教
+1594|Henry IV crowned|亨利四世加冕
+1595|Battle of Călugăreni|克盧格雷尼之戰
+1596|Battle of Mezőkeresztes|邁澤凱賴斯泰什之戰
+1597|Battle of Turnhout|蒂倫豪特之戰
+1598|Edict of Nantes|《南特敕令》
+1599|The Globe Theatre|環球劇場落成
+1600|Battle of Nieuwpoort|尼烏波特之戰
+1601|Siege of Ostend begins|奧斯坦德圍城開始
+1602|Dutch East India Company|荷蘭東印度公司成立
+1604|England and Spain make peace|英格蘭與西班牙議和
+1606|Peace of Zsitvatorok|日特瓦托羅克和約
+1607|Battle of Gibraltar|直布羅陀海戰
+1608|Protestant Union|新教同盟
+1609|Twelve Years’ Truce|十二年停戰
+1610|Henry IV of France murdered|法王亨利四世遇刺
+1611|King James Bible|詹姆斯王欽定本《聖經》
+1612|Matthias, emperor|馬蒂亞斯繼任皇帝
+1613|The first Romanov tsar|羅曼諾夫王朝開始
+1614|Last Estates General before 1789|1789 年前最後一次三級會議
+1615|Don Quixote, part two|《唐吉訶德》第二部
+1616|Rome suspends Copernicus’s book|羅馬查禁哥白尼著作
+1617|Peace of Stolbovo|斯托爾博沃和約
+1619|Frederick of the Palatinate, king of Bohemia|普法爾茨的腓特烈當選波希米亞國王
+1621|The Dutch war resumes|荷西戰爭再起
+1622|Battle of Wimpfen|溫普芬之戰
+1623|Battle of Stadtlohn|施塔特洛恩之戰
+1624|Richelieu in power|黎塞留掌權
+1625|Surrender of Breda|布雷達投降
+1626|Battle of Lutter|盧特之戰
+1627|Siege of La Rochelle begins|拉羅謝爾圍城開始
+1628|Petition of Right|《權利請願書》
+1629|Edict of Restitution|《歸還教產敕令》
+1630|Gustavus Adolphus lands in Germany|古斯塔夫‧阿道夫登陸德意志
+1634|Battle of Nördlingen|內德林根之戰
+1635|Peace of Prague|《布拉格和約》
+1636|Battle of Wittstock|維特施托克之戰
+1637|Tulip crash|鬱金香崩盤
+1638|Scottish National Covenant|蘇格蘭《國民誓約》
+1639|Battle of the Downs|唐斯海戰
+1641|Irish rebellion|愛爾蘭起事
+1642|English Civil War begins|英格蘭內戰爆發
+1643|Battle of Rocroi|羅克魯瓦之戰
+1644|Battle of Marston Moor|馬斯頓荒原之戰
+1645|Battle of Naseby|內茲比之戰
+1646|Charles I gives himself up|查理一世投降
+1647|Revolt in Naples|那不勒斯起事
+1650|Battle of Dunbar|鄧巴之戰
+1651|Battle of Worcester|伍斯特之戰
+1652|First Anglo-Dutch War|第一次英荷戰爭
+1653|Cromwell, Lord Protector|克倫威爾就任護國公
+1654|The Cossacks turn to the tsar|哥薩克效忠沙皇
+1655|Sweden invades Poland|瑞典入侵波蘭
+1656|Battle of Warsaw|華沙之戰
+1657|Treaty of Wehlau|韋勞條約
+1658|Peace of Roskilde|羅斯基勒和約
+1659|Peace of the Pyrenees|庇里牛斯和約
+1660|Charles II restored|查理二世復辟
+1661|Louis XIV rules alone|路易十四親政
+1662|The Royal Society|英國皇家學會獲頒特許狀
+1663|Ottoman attack on Hungary|鄂圖曼進攻匈牙利
+1664|Battle of Saint Gotthard|聖哥達之戰
+1665|Battle of Montes Claros|蒙特斯克拉羅斯之戰
+1668|Peace of Aix-la-Chapelle|亞琛和約
+1670|Secret treaty of Dover|多佛密約
+1671|Stenka Razin executed|斯捷潘‧拉辛遭處決
+1672|The Dutch Disaster Year|荷蘭「災難年」
+1673|Battle of Khotyn|霍丁之戰
+1674|England leaves the Dutch war|英格蘭退出對荷戰爭
+1675|Battle of Fehrbellin|費爾貝林之戰
+1676|Battle of Lund|隆德之戰
+1677|William of Orange marries Mary|奧蘭治的威廉迎娶瑪麗
+1678|Peace of Nijmegen|奈梅亨和約
+1679|Habeas Corpus Act|《人身保護法》
+1680|Louis XIV’s “reunions”|路易十四的「重併」
+1681|France takes Strasbourg|法國占領史特拉斯堡
+1684|Holy League against the Ottomans|對抗鄂圖曼的神聖同盟
+1685|Edict of Nantes revoked|《南特敕令》廢除
+1686|Buda retaken|收復布達
+1689|William and Mary, king and queen|威廉與瑪麗登基
+1690|Battle of the Boyne|博因河之戰
+1691|Battle of Slankamen|斯蘭卡門之戰
+1692|Battle of La Hogue|拉烏格海戰
+1693|Sicily earthquake|西西里大地震
+1694|Bank of England|英格蘭銀行成立
+1695|William III retakes Namur|威廉三世奪回那慕爾
+1696|Russia takes Azov|俄羅斯攻下亞速
+1697|Battle of Zenta|森塔之戰
+1698|Peter the Great and the streltsy|彼得大帝鎮壓射擊軍
+1700|Battle of Narva|納爾瓦之戰
+1701|A king in Prussia|普魯士稱王
+1702|Battle of Vigo Bay|維哥灣海戰
+1703|Saint Petersburg founded|聖彼得堡建城
+1705|The allies take Barcelona|聯軍攻下巴塞隆納
+1706|Battle of Ramillies|拉米伊之戰
+1707|Great Britain|大不列顛王國成立
+1708|Battle of Oudenarde|奧德納爾德之戰
+1710|Battle of Villaviciosa|比利亞維西奧薩之戰
+1711|Peter the Great trapped on the Pruth|彼得大帝受困普魯特河
+1712|Battle of Denain|德南之戰
+1714|Fall of Barcelona|巴塞隆納陷落
+1715|Death of Louis XIV|路易十四去世
+1716|Battle of Petrovaradin|彼得羅瓦拉丁之戰
+1717|Eugene takes Belgrade|歐根親王攻下貝爾格勒
+1718|Death of Charles XII|卡爾十二世之死
+1719|Liechtenstein becomes a principality|列支敦斯登成為親王國
+1720|Plague in Marseille|馬賽鼠疫
+1721|Peace of Nystad|尼斯塔德和約
+1722|Peter’s Table of Ranks|彼得大帝的《官秩表》
+1723|Bach comes to Leipzig|巴哈到萊比錫
+1724|Birth of Kant|康德誕生
+1725|Death of Peter the Great|彼得大帝去世
+1726|Gulliver’s Travels|《格列佛遊記》
+1727|Death of Newton|牛頓去世
+1728|Fire of Copenhagen|哥本哈根大火
+1729|Treaty of Seville|塞維亞條約
+1730|Revolt in Constantinople|君士坦丁堡暴動
+1731|Britain accepts Maria Theresa’s rights|英國承認瑪麗亞‧特蕾莎的繼承權
+1732|Salzburg Protestants go to Prussia|薩爾茲堡新教徒移居普魯士
+1733|War over the Polish throne|波蘭王位戰爭
+1735|Preliminary peace over Poland|波蘭王位戰爭初步議和
+1736|Maria Theresa marries|瑪麗亞‧特蕾莎成婚
+1737|End of the Medici|梅迪奇家族終結
+1738|Treaty of Vienna|維也納條約
+1739|Belgrade returned to the Ottomans|貝爾格勒歸還鄂圖曼
+1741|Elizabeth takes the Russian throne|伊莉莎白奪取俄國皇位
+1742|Prussia gains Silesia|普魯士取得西利西亞
+1743|Battle of Dettingen|代廷根之戰
+1744|Second Silesian War|第二次西利西亞戰爭
+1745|Battle of Fontenoy|豐特努瓦之戰
+1746|Battle of Culloden|卡洛登之戰
+1747|Battle of Lauffeld|勞費爾德之戰
+1748|Peace of Aix-la-Chapelle|亞琛和約
+1749|Birth of Goethe|歌德誕生
+1750|Death of Bach|巴哈去世
+1751|The Encyclopédie|《百科全書》問世
+1752|Britain changes its calendar|英國改曆
+1753|British Museum|大英博物館成立
+1754|Birth of Louis XVI|路易十六誕生
+1756|Seven Years’ War begins|七年戰爭爆發
+1758|Battle of Zorndorf|措恩多夫之戰
+1760|George III becomes king|喬治三世即位
+1761|Bourbon Family Compact|波旁家族盟約
+1762|Elizabeth of Russia dies|俄羅斯女皇伊莉莎白去世
+1763|Peace of Hubertusburg|胡貝圖斯堡和約
+1764|Poland’s last king elected|波蘭末代國王當選
+1765|Joseph II, emperor|約瑟夫二世成為皇帝
+1766|Madrid riots|馬德里暴動
+1767|Spain expels the Jesuits|西班牙驅逐耶穌會
+1768|Bar Confederation|巴爾聯盟
+1770|Battle of Chesma|切什梅海戰
+1771|Plague in Moscow|莫斯科鼠疫
+1773|Pugachev’s rebellion|普加喬夫起事
+1774|Treaty of Küçük Kaynarca|庫楚克—凱納爾吉條約
+1775|Flour War in France|法國「麵粉戰爭」
+1777|Necker runs France’s finances|內克爾主掌法國財政
+1778|France allies with the Americans|法國與美洲人結盟
+1779|Peace of Teschen|特申和約
+1780|Death of Maria Theresa|瑪麗亞‧特蕾莎去世
+1781|Serfdom ended in Bohemia|波希米亞廢除農奴制
+1782|Great attack on Gibraltar|直布羅陀大攻擊
+1784|The Marriage of Figaro|《費加洛的婚禮》首演
+1785|The diamond necklace affair|鑽石項鍊事件
+1786|Death of Frederick the Great|腓特烈大帝去世
+1787|Prussia invades Holland|普魯士出兵荷蘭
+1788|Day of the Tiles|瓦片之日
+1790|Festival of the Federation|聯盟節
+1791|Flight to Varennes|瓦雷訥出逃
+1794|Fall of Robespierre|羅伯斯比垮臺
+1811|Birth of Napoleon’s son|拿破崙之子誕生

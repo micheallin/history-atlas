@@ -1,0 +1,132 @@
+1479|The Zen temple Daitoku-ji rises again from war damage with money from a Sakai merchant.|堺的富商尾和宗臨出資，重建毀於戰火的大德寺佛殿。|x|en:Daitoku-ji
+1481|The Zen monk and poet Ikkyū dies at 87.|禪僧、詩人一休宗純去世，享年八十七歲。|x|en:Ikkyū
+1482|Yoshimasa begins building the Silver Pavilion.|足利義政開始興建銀閣（東山山莊）。|x|en:Bunmei
+1485|Peasants and local warriors rise in Yamashiro; Yoshimasa takes Buddhist vows.|山城國爆發一揆，農民與地方武士起事；足利義政出家。|x|en:Ōnin War&&en:Ginkaku-ji
+1486|The Tōgu-dō hall is built at the Silver Pavilion, a model for later tea rooms.|銀閣寺東求堂落成，其書齋成為後世茶室的典範。|x|en:Ginkaku-ji
+1488|Ikkō sect followers overthrow the lord of Kaga and rule the province.|加賀一向一揆推翻守護富樫政親，掌控全國。|x|en:Kaga Rebellion
+1498|A great Nankai earthquake and tsunami sweep away the hall of the Kamakura Buddha.|明應大地震引發海嘯，沖毀鎌倉大佛殿。|x|en:Kōtoku-in
+1499|The exiled shogun Yoshitane finds refuge with the Ōuchi at Yamaguchi.|流亡的將軍足利義稙投奔山口的大內氏。|x|en:Ōnin War
+1525|Court ceremonies are suspended for lack of money.|朝廷經費短缺，元旦儀式全部停辦。|x|en:Daiei (era)
+1531|Rival factions of the Ikkō leagues fight a civil war in Kaga.|加賀一向一揆分裂，爆發內戰。|x|en:Kaga Rebellion
+1538|Hōjō Ujitsuna wins the battle of Kōnodai, killing Ashikaga Yoshiaki of Oyumi.|北條氏綱在國府台之戰獲勝，小弓公方足利義明戰死。|x|en:Battle of Kōnodai (1538)
+1602|Ieyasu splits the powerful Hongan-ji sect in two by founding Higashi Hongan-ji.|德川家康扶植東本願寺，將本願寺一分為二。|x|en:Higashi Hongan-ji
+1612|Miyamoto Musashi's famous duel at Ganryū Island is traditionally dated to this year.|相傳宮本武藏在這一年於巖流島決鬥獲勝。|x|en:Miyamoto Musashi
+1619|Fukushima Masanori loses Hiroshima for repairing his castle without permission.|福島正則擅自修城，被沒收廣島領地。|x|en:Fukushima Masanori
+1632|A Confucian academy, the later Yushima Seidō, is founded in Edo.|江戶設立儒學講堂，即日後的湯島聖堂。|x|en:Yushima Seidō
+1635|A Korean ambassador is received in Kyoto.|朝鮮使者抵京都。|x|en:Kan'ei
+1649|A strong earthquake shakes Edo.|江戶發生強烈地震。|x|en:Keian
+1653|Fire destroys much of the Kyoto palace and nearby temples.|京都大火，皇宮大半與附近寺院焚毀。|x|en:Jōō (Edo period)
+1654|The Chinese Zen master Ingen arrives at Nagasaki with some thirty monks and artisans.|明朝禪師隱元率約三十名僧人與工匠抵達長崎。|x|en:Ingen
+1657|The Great Fire of Meireki destroys most of Edo.|明曆大火燒毀江戶大半。|x|en:Meireki
+1660|Former chief minister Sakai Tadakatsu becomes a monk.|前大老酒井忠勝出家。|x|en:Manji (era)
+1663|The shogunate forbids retainers to kill themselves on their lord's death.|幕府禁止家臣為主君殉死。|x|en:Junshi
+1666|Hendrick Hamel and other Dutch castaways escape from Korea to Japan.|荷蘭人哈梅爾等漂流者逃離朝鮮，抵達日本。|x|en:Timeline of Korean history
+1672|Kawamura Zuiken opens the western sea route carrying northern rice to Edo.|河村瑞賢開闢西迴航線，把北方稻米運往江戶。|x|en:Kawamura Zuiken
+1674|Ingen, founder of Ōbaku Zen, dies at Manpuku-ji in Uji.|黃檗宗開祖隱元在宇治萬福寺圓寂。|x|en:Enpō
+1680|Shogun Ietsuna dies and is succeeded by his brother Tsunayoshi.|將軍德川家綱去世，由弟弟綱吉繼任。|x|en:Enpō
+1685|Retired Emperor Go-Sai dies.|後西上皇去世。|x|en:Jōkyō
+1687|The great enthronement rite Daijō-sai is revived after nine reigns.|中斷九代的大嘗祭恢復舉行。|x|en:Jōkyō
+1691|Tsunayoshi moves the Confucian shrine to its present site at Yushima.|德川綱吉將孔廟遷到湯島現址。|x|en:Yushima Seidō
+1701|Lord Asano of Akō attacks Kira Yoshinaka in Edo castle and is made to kill himself.|赤穗藩主淺野長矩在江戶城內砍傷吉良義央，奉命切腹。|x|en:Forty-seven rōnin
+1702|Ōishi and the rōnin of Akō kill Kira to avenge their lord.|大石良雄率赤穗浪士夜襲，殺死吉良義央為主君報仇。|x|en:Asano Naganori
+1704|The painter Ogata Kōrin moves to Edo.|畫家尾形光琳移居江戶。|x|en:Ogata Kōrin
+1707|A giant earthquake strikes; weeks later Mount Fuji erupts and ash falls on Edo.|寶永大地震後數週，富士山大爆發，火山灰落到江戶。|x|en:Hōei
+1708|Fire sweeps Kyoto; new copper coins are issued.|京都大火；幕府發行新銅錢。|x|en:Hōei
+1710|The largest Ryukyu embassy of the age, 168 people, sets out for Edo.|琉球派出一百六十八人的使節團前往江戶，為江戶時代最大規模。|x|en:Hōei
+1712|The illustrated encyclopedia Wakan Sansai Zue appears; Shogun Ienobu dies.|圖解百科《和漢三才圖會》問世；將軍德川家宣去世。|x|en:Wakan Sansai Zue&&en:Shōtoku (era)
+1716|The child shogun Ietsugu dies and Yoshimune takes over; the painter Ogata Kōrin dies.|幼年將軍德川家繼去世，由吉宗繼任；畫家尾形光琳去世。|x|en:Kyōhō&&en:Ogata Kōrin
+1719|The mathematician Takebe Katahiro corrects the map of Japan.|數學家建部賢弘修訂日本全國地圖。|x|en:Genroku
+1720|Yoshimune loosens the ban on imported Western books.|德川吉宗開始放寬西洋書籍輸入禁令。|x|en:Rangaku
+1740|Great floods strike Kyoto.|京都大水災。|x|en:Genbun
+1741|The era becomes Kanpō.|改元寬保。|x|en:Kanpō
+1751|The former shogun Yoshimune dies.|前將軍德川吉宗去世。|x|en:Hōreki
+1773|The court gives the medieval monk Ryōnin the title Great Teacher Shōō.|朝廷追贈平安時代僧人良忍「聖應大師」諡號。|x|en:Ryōnin
+1774|Kaitai Shinsho, the first full translation of a Western anatomy book, is published.|《解體新書》出版，是日本首部完整翻譯的西洋解剖書。|x|en:Rangaku
+1776|Ueda Akinari publishes his ghost tales Ugetsu Monogatari.|上田秋成出版怪談集《雨月物語》。|x|en:Ueda Akinari
+1781|The era becomes Tenmei for the new emperor, Kōkaku.|光格天皇即位，改元天明。|x|en:Tenmei
+1786|Shogun Ieharu dies.|將軍德川家治去世。|x|en:Tenmei
+1789|After the great palace fire the era becomes Kansei.|因皇宮大火等災變，改元寬政。|x|en:Kansei
+1792|Shiba Kōkan publishes a world map based on Dutch sources.|司馬江漢出版根據荷蘭資料繪製的世界地圖。|x|en:Rangaku
+1799|The Confucian hall at Yushima in Edo is rebuilt.|江戶湯島聖堂大成殿重建。|x|en:Yushima Seidō
+1800|Inō Tadataka begins surveying Japan with modern methods.|伊能忠敬開始以近代方法測繪全國。|x|en:Rangaku
+1801|The era becomes Kyōwa.|改元享和。|x|en:Kyōwa (era)
+1802|Earthquakes damage Sado Island.|佐渡島接連發生地震。|x|en:Kyōwa (era)
+1809|The writer Ueda Akinari dies in Kyoto.|作家上田秋成在京都去世。|x|en:Ueda Akinari
+1810|Hoashi Banri writes a manual of physics from Dutch books.|帆足萬里參考多種荷蘭書籍，寫成物理學著作。|x|en:Rangaku
+1815|Tenryū-ji in Kyoto burns again.|京都天龍寺再度失火。|x|en:Tenryū-ji
+1818|The era becomes Bunsei for the new emperor, Ninkō.|仁孝天皇即位，改元文政。|x|en:Bunsei
+1823|The German physician Siebold arrives at Dejima.|德國醫師西博德抵達長崎出島。|x|en:Bunsei
+1824|Siebold opens a medical school outside Nagasaki.|西博德在長崎郊外開設醫學塾。|x|en:Rangaku
+1830|Earthquake at Kyoto and fire at Edo lead to the new era Tenpō.|京都地震、江戶大火，改元天保。|x|en:Tenpō
+1840|Udagawa Yōan's book introduces Western chemistry to Japan.|宇田川榕菴的著作把西洋化學介紹到日本。|x|en:Rangaku
+1841|Itō Hirobumi, Japan's first prime minister, is born.|日後首任內閣總理大臣伊藤博文出生。|x|en:Itō Hirobumi
+1842|The order to fire on foreign ships is repealed.|幕府廢除見外國船即砲擊的命令。|x|en:Rangaku
+1843|Edo castle suffers a second fire in four years.|江戶城四年內第二度失火。|x|en:Tenpō
+1845|Kawamoto Kōmin completes a book explaining steam engines, telegraph and photography.|川本幸民寫成介紹西洋器械的《遠西奇器述》。|x|en:Rangaku
+1850|Takano Chōei writes on Prussian army tactics while in hiding.|逃亡中的高野長英撰寫普魯士戰術著作。|x|en:Rangaku
+1851|Tanaka Hisashige builds his myriad-year clock; Shimazu Nariakira takes over Satsuma.|田中久重製成「萬年自鳴鐘」；島津齊彬繼任薩摩藩主。|x|en:Rangaku&&en:Ōkubo Toshimichi
+1855|Satsuma builds Japan's first steamship; the burnt Kyoto palace is rebuilt.|薩摩藩造出日本第一艘蒸汽船；京都皇宮重建完成。|x|en:Rangaku&&en:Ansei
+1857|The Nagasaki Medical School opens under Dutch teachers.|長崎開設由荷蘭醫師授課的醫學校。|x|en:Ansei
+1859|Yoshida Shōin is executed in the Ansei Purge.|吉田松陰在安政大獄中遭處死。|x|en:Itō Hirobumi
+1831|The gunsmith Kunitomo Ikkansai builds Japan's first reflecting telescope.|鐵砲匠國友一貫齋製成日本第一架反射式望遠鏡。|x|en:Rangaku
+1832|The historian Rai San'yō, author of Nihon Gaishi, dies in Kyoto.|《日本外史》作者、史家賴山陽在京都去世。|x|en:Rai San'yō
+1833|Harvests fail and the Great Tenpō Famine begins.|作物歉收，天保大饑荒開始。|x|en:Tenpō
+1835|A strong earthquake hits the Sanriku coast; Higashi Hongan-ji is rebuilt.|三陸發生強烈地震；東本願寺重建完成。|x|en:Tenpō&&en:Higashi Hongan-ji
+1836|Ogata Kōan studies under a Dutch physician at Nagasaki.|緒方洪庵到長崎向荷蘭醫師學習。|x|en:Ogata Kōan
+1838|Ogata Kōan opens the Tekijuku school of Western learning in Osaka.|緒方洪庵在大坂開設蘭學塾「適塾」。|x|en:Tekijuku
+1839|The shogunate arrests scholars of Western learning who criticised its foreign policy.|蠻社之獄：幕府逮捕批評對外政策的蘭學者。|x|en:Rangaku
+1522|Miyoshi Nagayoshi, later master of the Kyoto region, is born.|日後掌控京畿的武將三好長慶出生。|x|en:Miyoshi Nagayoshi
+1625|A pilgrimage craze sends 3.62 million people to the Ise shrine in fifty days, records say.|據文獻記載，五十天內有三百六十二萬人參拜伊勢神宮。|x|en:Edo period
+1633|Iemitsu issues the first of the edicts that close Japan to most foreign contact.|德川家光頒布第一道鎖國令。|x|en:Sakoku
+1639|The last seclusion edict bars Portuguese ships.|最後一道鎖國令禁止葡萄牙船來航。|x|en:Sakoku
+1641|The Dutch are moved from Hirado to the island of Dejima at Nagasaki.|荷蘭商館由平戶遷到長崎出島。|x|en:Rangaku
+1646|Kites are banned in Edo after a burning one falls on the castle.|燃燒的風箏落在江戶城，幕府下令禁放風箏。|x|en:Fires in Edo
+1656|An Edo draper is the first to use a fireproof cellar.|江戶日本橋的布商首次使用防火地窖。|x|en:Fires in Edo
+1667|Young Matsuo Bashō's verses appear in a poetry anthology.|年輕的松尾芭蕉有詩句收入俳諧選集。|x|en:Matsuo Bashō
+1671|A haiku by the young Chikamatsu Monzaemon is his first known work.|近松門左衛門發表俳句，是他已知最早的作品。|x|en:Chikamatsu Monzaemon
+1677|Ihara Saikaku composes 1,600 linked verses in a single day and night.|井原西鶴一晝夜獨吟一千六百句俳諧。|x|en:Ihara Saikaku
+1678|A stone bridge replaces the wooden one linking Dejima to Nagasaki.|連接出島與長崎的木橋改建為石橋。|x|en:Dejima
+1682|Fire burns through Edo; a Ryukyu embassy congratulates Shogun Tsunayoshi.|江戶大火；琉球使節祝賀德川綱吉繼任將軍。|x|en:Fires in Edo&&en:Ryukyuan missions to Edo
+1694|The poet Matsuo Bashō leaves Edo for the last time and dies in Osaka.|俳人松尾芭蕉最後一次離開江戶，在大坂去世。|x|en:Matsuo Bashō
+1696|New warehouses are finished on Dejima.|出島的新倉庫落成。|x|en:Dejima
+1705|Chikamatsu becomes staff playwright of an Osaka puppet theatre.|近松門左衛門出任大坂人形淨瑠璃劇場的專屬作者。|x|en:Chikamatsu Monzaemon
+1706|Chikamatsu writes a puppet play on the forty-seven rōnin.|近松門左衛門以四十七浪士故事寫成人偶劇。|x|en:Chikamatsu Monzaemon
+1722|Edo buildings are ordered to use tiled roofs and earthen walls against fire.|幕府要求江戶建築改用瓦頂土牆以防火。|x|en:Fires in Edo
+1723|Yoshimune consults the scholar Kada no Azumamaro on Japan's ancient learning.|將軍德川吉宗向學者荷田春滿諮詢國學。|x|en:Kada no Azumamaro
+1725|The playwright Chikamatsu Monzaemon dies in January.|劇作家近松門左衛門於一月去世。|x|en:Chikamatsu Monzaemon
+1728|Two elephants from Vietnam land at Nagasaki for Shogun Yoshimune.|兩頭越南大象運抵長崎，獻給將軍德川吉宗。|x|en:Itō Jakuchū
+1750|Lightning burns down the keep of Nijō castle in Kyoto.|京都二條城天守遭雷擊焚毀。|x|en:Nijō Castle
+1753|The philosopher Miura Baien begins his life work, Gengo (Deep Words).|哲學家三浦梅園開始撰寫代表作《玄語》。|x|en:Miura Baien
+1756|The painter Itō Jakuchū leaves his grocery business to paint full time.|畫家伊藤若冲放下家業，專心作畫。|x|en:Itō Jakuchū
+1757|Itō Jakuchū begins his great series of bird and flower scrolls.|伊藤若冲開始創作《動植綵繪》。|x|en:Itō Jakuchū
+1761|Peasants of the Ueda domain rise in protest.|信濃上田藩爆發農民抗爭。|x|en:List of Japanese battles
+1767|Tanuma Okitsugu rises to power and tries new ways to raise revenue.|田沼意次掌權，推行重商的財政改革。|x|en:Edo period
+1769|The scholar of ancient poetry Kamo no Mabuchi dies in Edo.|國學者賀茂真淵在江戶去世。|x|en:Kamo no Mabuchi
+1794|The mysterious artist Sharaku issues his actor portraits.|神祕畫師東洲齋寫樂推出歌舞伎演員版畫。|x|en:Sharaku
+1795|Hirata Atsutane, later a leader of Shinto revival, sets out for Edo.|日後的復古神道思想家平田篤胤離家前往江戶。|x|en:Hirata Atsutane
+1803|Hendrik Doeff becomes head of the Dutch post at Nagasaki.|杜夫出任長崎荷蘭商館館長。|x|en:Dejima
+1806|The print master Utamaro dies.|浮世繪名家喜多川歌麿去世。|x|en:Utamaro
+1814|The interpreter Motoki Shōzaemon compiles the first English-Japanese dictionary.|荷蘭語通詞本木庄左衛門編成第一部英日辭典。|x|en:Hendrik Doeff
+1820|Hokusai takes the name Iitsu and enters his most famous years.|葛飾北齋改號「為一」，進入創作盛期。|x|en:Hokusai
+1826|Ogata Kōan begins studying Dutch medicine in Osaka.|緒方洪庵在大坂開始學習蘭學與醫學。|x|en:Ogata Kōan
+1827|Rai San'yō completes his history Nihon Gaishi.|賴山陽完成史書《日本外史》。|x|en:Rai San'yō
+1828|Siebold is found with forbidden maps; his school is closed.|西博德事件：因持有禁止外流的地圖被查，學塾關閉。|x&&x|en:Takano Chōei&&en:Philipp Franz von Siebold
+1834|Hiroshige publishes views of Osaka and Lake Biwa.|歌川廣重出版大坂名勝與《近江八景》版畫。|x|en:Hiroshige
+1846|American Commodore Biddle asks for relations and is refused.|美國海軍准將貝特爾到江戶灣要求建交，遭拒。|x|en:Edo period
+1856|Hiroshige begins One Hundred Famous Views of Edo.|歌川廣重開始創作《名所江戶百景》。|x|en:Hiroshige
+1514|Shimazu Takahisa, later lord of Satsuma and host to Francis Xavier, is born.|日後統一薩摩、接待沙勿略的島津貴久出生。|x|en:Shimazu Takahisa
+1515|Hōjō Ujiyasu, third lord of Odawara, is born.|小田原北條氏第三代當主北條氏康出生。|x|en:Hōjō Ujiyasu
+1516|Hōjō Sōun besieges the Miura at Arai castle and masters Sagami.|北條早雲圍攻三浦氏的新井城，掌控相模。|x|en:Hōjō Sōun
+1534|Oda Nobunaga is born in Owari.|織田信長出生於尾張。|x|en:Oda Nobunaga
+1645|Miyamoto Musashi finishes The Book of Five Rings and dies.|宮本武藏寫完《五輪書》後去世。|x|en:Miyamoto Musashi
+1679|The Matsumae set up a post in southern Sakhalin.|松前藩在樺太南部設立據點，經營漁場。|x|en:Matsumae Domain
+1724|Osaka merchants open the Kaitokudō academy.|大坂商人出資開辦學塾「懷德堂」。|x|en:Kaitokudō
+1726|The Kaitokudō merchant academy wins official approval.|大坂懷德堂獲幕府正式認可。|x|en:Kaitokudō
+1796|Utagawa Kunimasa's prints of kabuki stars are in fashion.|歌川國政的歌舞伎演員版畫風行。|x|en:Edo period
+1650|A five-storey pagoda is given to the Nikkō Tōshō-gū shrine.|有大名捐建日光東照宮五重塔。|x|en:Nikkō Tōshō-gū
+1676|Maeda Tsunanori begins the garden at Kanazawa that becomes Kenroku-en.|加賀藩主前田綱紀在金澤開始造園，即日後的兼六園。|x|en:Kenroku-en
+1747|Emperor Sakuramachi abdicates; Momozono takes the throne.|櫻町天皇讓位，桃園天皇即位。|x|en:Emperor Sakuramachi
+1759|A great fire in Kanazawa destroys the Kenroku-en garden.|金澤大火，兼六園前身的庭園幾乎全毀。|x|en:Kenroku-en
+1816|Mizuno Tadakuni, later author of the Tenpō reforms, enters shogunal service.|日後主導天保改革的水野忠邦進入幕府任職。|x|en:Mizuno Tadakuni
+1819|The former chief minister Matsudaira Sadanobu hands his domain to his son.|前老中松平定信把家督讓給兒子。|x|en:Matsudaira Sadanobu
+1829|Siebold is expelled from Japan.|西博德被驅逐出日本。|x|en:Philipp Franz von Siebold

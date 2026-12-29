@@ -1,0 +1,160 @@
+1604|8|28|Treaty of London (1604)|1604|England and Spain make peace in London after almost twenty years of war.|英格蘭與西班牙交戰近二十年後，在倫敦議和。
+1606|11|11|Peace of Zsitvatorok|1606|The Habsburgs and the Ottomans end their Long War at Zsitvatorok; the emperor no longer pays yearly tribute.|哈布斯堡與鄂圖曼在日特瓦托羅克結束長期戰爭，皇帝不再每年納貢。
+1607|4|25|Battle of Gibraltar (1607)|1607|A Dutch fleet destroys a Spanish one at anchor in the bay of Gibraltar.|荷蘭艦隊在直布羅陀灣殲滅停泊的西班牙艦隊。
+1608|5|14|Protestant Union|1608|Protestant princes in Germany form a defensive union; a Catholic League answers it the next year.|德意志新教諸侯組成防禦同盟，次年天主教方面也成立聯盟。
+1609|4|9|Twelve Years' Truce|1609|Spain and the Dutch Republic agree on a truce of twelve years.|西班牙與荷蘭共和國簽訂十二年停戰協定。
+1610|5|14|Henry IV of France|1610|Henry IV of France is stabbed to death in Paris by François Ravaillac. His young son becomes Louis XIII.|法王亨利四世在巴黎遭拉瓦亞克刺殺，年幼的兒子路易十三繼位。
+1611|||King James Version|1611|The King James translation of the Bible is printed in England.|英格蘭印行詹姆斯王欽定本《聖經》。
+1613|2|21|Michael of Russia|1613|A national assembly elects Michael Romanov tsar. His dynasty rules Russia until 1917.|俄羅斯全國會議選出米哈伊爾‧羅曼諾夫為沙皇，其王朝統治到 1917 年。
+1614|||Estates General of 1614|1614|France’s Estates General meet in Paris, for the last time before 1789.|法國三級會議在巴黎召開，下一次要到 1789 年。
+1615|||Don Quixote|1615|Cervantes publishes the second part of Don Quixote.|塞萬提斯出版《唐吉訶德》第二部。
+1616|3|5|Nicolaus Copernicus|1616|Rome puts Copernicus’s book on the sun-centred world on the Index until it is corrected.|羅馬把哥白尼論日心說的著作列入禁書，須修正後方可流通。
+1617|3|9|Treaty of Stolbovo|1617|By the peace of Stolbovo, Russia gives Ingria and Kexholm in Karelia to Sweden.|俄羅斯依《斯托爾博沃和約》把英格利亞與卡累利阿的凱克斯霍爾姆割給瑞典。
+1619|8|26|Frederick V of the Palatinate|1619|The rebel Bohemians elect Frederick of the Palatinate as their king.|起事的波希米亞人選普法爾茨的腓特烈為國王。
+1621|4|9|Twelve Years' Truce|1621|The truce between Spain and the Dutch runs out, and their war begins again.|西班牙與荷蘭停戰期滿，戰火再起。
+1622|5|6|Battle of Wimpfen|1622|Tilly and the Spaniards beat the Protestant margrave of Baden at Wimpfen.|蒂利與西班牙軍在溫普芬擊敗新教的巴登藩侯。
+1623|8|6|Battle of Stadtlohn|1623|Tilly destroys Christian of Brunswick’s army at Stadtlohn, near the Dutch border.|蒂利在荷蘭邊界附近的施塔特洛恩殲滅不倫瑞克的克里斯蒂安所部。
+1624|8|12|Cardinal Richelieu|1624|Cardinal Richelieu becomes chief minister of France.|樞機主教黎塞留出任法國首席大臣。
+1625|6||Siege of Breda (1624)|1625|Breda surrenders to the Spaniards under Spinola, a scene later painted by Velázquez.|布雷達向斯皮諾拉率領的西班牙軍投降，維拉斯奎茲日後畫下此景。
+1626|8|27|Battle of Lutter|1626|Tilly beats Christian IV of Denmark at Lutter and opens northern Germany to the emperor.|蒂利在盧特擊敗丹麥的克里斯蒂安四世，德意志北部向皇帝敞開。
+1627|9||Siege of La Rochelle|1627|Richelieu’s army begins the siege of La Rochelle, stronghold of the French Protestants.|黎塞留的軍隊開始圍攻法國新教徒據點拉羅謝爾。
+1628|6|7|Petition of Right|1628|Charles I accepts the Petition of Right: no taxes without parliament, no prison without cause.|查理一世接受《權利請願書》：未經國會不得徵稅，不得無故監禁。
+1629|3|6|Edict of Restitution|1629|Emperor Ferdinand II orders the Protestants to give back church lands they have taken over.|皇帝斐迪南二世下令新教徒歸還所占的教會土地。
+1630|6||Gustavus Adolphus|1630|Gustavus Adolphus of Sweden lands in Pomerania and enters the war in Germany.|瑞典的古斯塔夫‧阿道夫在波美拉尼亞登陸，加入德意志戰局。
+1634|9|6|Battle of Nördlingen (1634)|1634|The emperor’s and Spain’s armies crush the Swedes at Nördlingen.|皇帝與西班牙聯軍在內德林根大敗瑞典軍。
+1635|5|30|Peace of Prague (1635)|1635|The emperor makes peace with Saxony at Prague, and Saxony stops supporting his opponents.|皇帝在布拉格與薩克森議和，薩克森不再支持反皇帝陣營。
+1636|10|4|Battle of Wittstock|1636|The Swedes win at Wittstock and recover their position in Germany.|瑞典軍在維特施托克獲勝，重振在德意志的地位。
+1637|2||Tulip mania|1637|The price of tulip bulbs collapses in the Dutch Republic.|荷蘭鬱金香球根價格崩盤。
+1638|2|28|National Covenant|1638|Scots sign the National Covenant against Charles I’s changes to their church.|蘇格蘭人簽署《國民誓約》，反對查理一世改變教會。
+1639|10|21|Battle of the Downs|1639|The Dutch admiral Tromp destroys a large Spanish fleet off the English coast.|荷蘭將領特龍普在英格蘭外海殲滅龐大的西班牙艦隊。
+1641|10|23|Irish Rebellion of 1641|1641|Catholics in Ireland rise against English rule.|愛爾蘭天主教徒起而反抗英格蘭統治。
+1642|8|22|English Civil War|1642|Charles I raises his standard at Nottingham: the English Civil War begins.|查理一世在諾丁漢豎起王旗，英格蘭內戰開始。
+1643|5|19|Battle of Rocroi|1643|The French beat the Spanish infantry at Rocroi, days after Louis XIV became king aged four.|四歲的路易十四即位才幾天，法軍就在羅克魯瓦擊敗西班牙步兵。
+1644|7|2|Battle of Marston Moor|1644|Parliament and the Scots win at Marston Moor; the king loses northern England.|國會軍與蘇格蘭軍在馬斯頓荒原獲勝，國王失去英格蘭北部。
+1645|6|14|Battle of Naseby|1645|Parliament’s New Model Army destroys the king’s main army at Naseby.|國會的新模範軍在內茲比殲滅國王主力。
+1646|5||English Civil War|1646|Charles I gives himself up to the Scots, and the first civil war ends.|查理一世向蘇格蘭人投降，第一次內戰結束。
+1647|7|7|Masaniello|1647|A fisherman, Masaniello, leads a revolt in Naples against Spanish taxes.|漁夫馬薩涅洛在那不勒斯領導民眾反抗西班牙重稅。
+1650|9|3|Battle of Dunbar (1650)|1650|Cromwell beats the Scots at Dunbar.|克倫威爾在鄧巴擊敗蘇格蘭軍。
+1651|9|3|Battle of Worcester|1651|Cromwell wins at Worcester; Charles II flees to France.|克倫威爾在伍斯特獲勝，查理二世逃往法國。
+1652|5|29|First Anglo-Dutch War|1652|England and the Dutch Republic, rivals in trade, go to war at sea.|英格蘭與荷蘭共和國因貿易競爭在海上開戰。
+1653|12|16|Oliver Cromwell|1653|Oliver Cromwell becomes Lord Protector of England.|克倫威爾就任英格蘭護國公。
+1654|1|18|Pereiaslav Agreement|1654|The Cossacks under Khmelnytsky swear loyalty to the tsar at Pereiaslav.|赫梅利尼茨基率哥薩克在佩列亞斯拉夫宣誓效忠沙皇。
+1655|7||Second Northern War|1655|Charles X of Sweden invades Poland and soon holds Warsaw and Kraków.|瑞典的卡爾十世入侵波蘭，不久占領華沙與克拉科夫。
+1656|7||Battle of Warsaw (1656)|1656|Swedes and Brandenburgers beat the Poles in a three-day battle at Warsaw.|瑞典與布蘭登堡聯軍在華沙歷經三天戰鬥，擊敗波蘭軍。
+1657|9|19|Treaty of Wehlau|1657|Poland gives up its overlordship of ducal Prussia at Wehlau to win over Brandenburg.|波蘭為爭取布蘭登堡，在韋勞放棄對普魯士公國的宗主權。
+1658|3|8|Treaty of Roskilde|1658|After a Swedish march over the frozen sea, Denmark gives up Scania and other lands at Roskilde.|瑞典軍踏過結冰海面進攻後，丹麥在羅斯基勒割讓斯堪尼等地。
+1659|11|7|Treaty of the Pyrenees|1659|France and Spain make peace in the Pyrenees; France gains Roussillon and Artois.|法國與西班牙簽訂庇里牛斯和約，法國取得魯西永與阿圖瓦。
+1660|5|29|Stuart Restoration|1660|Charles II enters London: England is a monarchy again.|查理二世進入倫敦，英格蘭恢復君主制。
+1661|3||Louis XIV|1661|Cardinal Mazarin dies, and Louis XIV decides to rule without a chief minister.|樞機主教馬薩林去世，路易十四決定親政，不再設首席大臣。
+1662|7|15|Royal Society|1662|England’s Royal Society receives its charter from Charles II.|查理二世頒發特許狀給英國皇家學會。
+1663|9||Austro-Turkish War (1663–1664)|1663|The Ottomans invade Habsburg Hungary and take the fortress of Neuhäusel.|鄂圖曼入侵哈布斯堡的匈牙利，攻下諾伊豪塞爾要塞。
+1664|8|1|Battle of Saint Gotthard (1664)|1664|Montecuccoli’s Christian army stops the Ottomans on the river Rába.|蒙特庫科利率基督教聯軍在拉包河擋住鄂圖曼軍。
+1665|6|17|Battle of Montes Claros|1665|The Portuguese beat Spain at Montes Claros and secure their independence.|葡萄牙在蒙特斯克拉羅斯擊敗西班牙，獨立大局底定。
+1668|5|2|Treaty of Aix-la-Chapelle (1668)|1668|Louis XIV ends a short war with Spain and keeps Lille and other towns in Flanders.|路易十四結束與西班牙的短暫戰爭，保有里爾等法蘭德斯城鎮。
+1670|6|1|Secret Treaty of Dover|1670|Charles II of England secretly promises Louis XIV to help him against the Dutch.|英格蘭的查理二世密約路易十四，答應助其對付荷蘭。
+1671|6|16|Stenka Razin|1671|The Cossack rebel Stenka Razin is executed in Moscow.|哥薩克叛軍首領斯捷潘‧拉辛在莫斯科遭處決。
+1672|||Rampjaar|1672|France, England and two German bishops attack the Dutch, who flood their own land to stop the French. They call it the Disaster Year.|法國、英格蘭與兩位德意志主教進攻荷蘭，荷蘭人放水淹地阻擋法軍，稱這年為「災難年」。
+1673|11|11|Battle of Khotyn (1673)|1673|John Sobieski of Poland beats an Ottoman army at Khotyn.|波蘭的揚‧索別斯基在霍丁擊敗鄂圖曼軍。
+1674|2|19|Treaty of Westminster (1674)|1674|England leaves the war against the Dutch; New York becomes English for good.|英格蘭退出對荷戰爭，紐約從此歸英格蘭。
+1675|6|28|Battle of Fehrbellin|1675|Brandenburg beats the Swedes at Fehrbellin.|布蘭登堡在費爾貝林擊敗瑞典軍。
+1676|12||Battle of Lund|1676|Charles XI of Sweden beats the Danes at Lund in one of the bloodiest battles of the north.|瑞典的卡爾十一世在隆德擊敗丹麥軍，是北歐最血腥的戰役之一。
+1677|11|4|Mary II of England|1677|William of Orange marries Mary, niece of Charles II of England.|奧蘭治的威廉迎娶英格蘭查理二世的姪女瑪麗。
+1678|8|10|Treaties of Nijmegen|1678|Peace talks at Nijmegen end Louis XIV’s Dutch war; Spain gives him Franche-Comté.|奈梅亨和議結束路易十四的對荷戰爭，西班牙割讓弗朗什—孔泰。
+1679|||Habeas Corpus Act 1679|1679|England’s parliament passes the Habeas Corpus Act against imprisonment without trial.|英格蘭國會通過《人身保護法》，防止未審先囚。
+1680|||Chambers of Reunion|1680|Louis XIV’s special courts award him border lands that belong to the Empire.|路易十四的特設法庭把帝國的邊境土地判歸法國。
+1681|||Strasbourg|1681|Louis XIV’s troops occupy the free city of Strasbourg.|路易十四的軍隊占領自由城市史特拉斯堡。
+1684|3||Holy League (1684)|1684|The emperor, Poland and Venice form a Holy League against the Ottomans.|皇帝、波蘭與威尼斯組成神聖同盟，對抗鄂圖曼。
+1685|10||Edict of Fontainebleau|1685|Louis XIV revokes the Edict of Nantes; over the next decades at least 200,000 Protestants leave France.|路易十四廢除《南特敕令》，此後數十年間至少二十萬新教徒離開法國。
+1686|9||Siege of Buda (1686)|1686|The emperor’s allies take Buda from the Ottomans after 145 years.|皇帝聯軍從鄂圖曼手中收復布達，距其陷落已一百四十五年。
+1689|2|13|Bill of Rights 1689|1689|William and Mary accept the English crown together with a declaration of rights.|威廉與瑪麗接受英格蘭王位，同時接受權利宣言。
+1690|7|1|Battle of the Boyne|1690|William III beats the exiled James II on the Boyne in Ireland.|威廉三世在愛爾蘭博因河擊敗流亡的詹姆斯二世。
+1691|8|19|Battle of Slankamen|1691|Louis of Baden beats the Ottomans at Slankamen; the grand vizier is killed.|巴登的路易在斯蘭卡門擊敗鄂圖曼軍，大宰相陣亡。
+1692|6||Battles of Barfleur and La Hogue|1692|The English and Dutch destroy a French fleet meant to invade England.|英荷艦隊殲滅準備入侵英格蘭的法國艦隊。
+1693|1|11|1693 Sicily earthquake|1693|An earthquake destroys many towns in eastern Sicily and kills about 60,000 people.|西西里東部地震，許多城鎮全毀，約六萬人死亡。
+1694|7|27|Bank of England|1694|The Bank of England is founded to lend money to the government for war.|英格蘭銀行成立，貸款給政府作戰。
+1695|9||Siege of Namur (1695)|1695|William III retakes Namur from the French.|威廉三世從法國手中奪回那慕爾。
+1696|7||Azov campaigns (1695–1696)|1696|Peter the Great takes Azov from the Ottomans with the help of a new fleet.|彼得大帝憑藉新建艦隊，從鄂圖曼手中奪取亞速。
+1697|9|11|Battle of Zenta|1697|Eugene of Savoy destroys the sultan’s army as it crosses the Tisza at Zenta.|薩伏依的歐根親王趁蘇丹軍在森塔渡蒂薩河時將其殲滅。
+1698|||Streltsy uprising|1698|Peter the Great, back from his journey to western Europe, breaks the rebellious Moscow guards, the streltsy.|彼得大帝自西歐返國，瓦解叛亂的莫斯科射擊軍。
+1700|11|30|Battle of Narva (1700)|1700|Charles XII of Sweden, aged 18, beats a much larger Russian army at Narva.|十八歲的瑞典國王卡爾十二世在納爾瓦擊敗人數多得多的俄軍。
+1701|1|18|Frederick I of Prussia|1701|Frederick of Brandenburg crowns himself king in Prussia at Königsberg.|布蘭登堡的腓特烈在柯尼斯堡自行加冕為「在普魯士的國王」。
+1702|10|23|Battle of Vigo Bay|1702|The English and Dutch destroy a Spanish treasure fleet and its French escort in Vigo bay.|英荷艦隊在維哥灣殲滅西班牙運寶船隊及其法國護航艦隊。
+1703|5|27|Saint Petersburg|1703|Peter the Great founds Saint Petersburg on land taken from Sweden.|彼得大帝在從瑞典奪來的土地上建立聖彼得堡。
+1705|10||Siege of Barcelona (1705)|1705|The allies take Barcelona for the Habsburg claimant to the Spanish throne.|聯軍攻下巴塞隆納，支持哈布斯堡的西班牙王位競爭者。
+1706|5|23|Battle of Ramillies|1706|Marlborough beats the French at Ramillies and overruns the Spanish Netherlands.|馬爾博羅在拉米伊擊敗法軍，席捲西屬尼德蘭。
+1707|5|1|Acts of Union 1707|1707|England and Scotland become one kingdom, Great Britain, with one parliament.|英格蘭與蘇格蘭合併為大不列顛王國，共有一個國會。
+1708|7|11|Battle of Oudenarde|1708|Marlborough and Eugene beat the French at Oudenarde.|馬爾博羅與歐根親王在奧德納爾德擊敗法軍。
+1710|12||Battle of Villaviciosa|1710|A Franco-Spanish army fights the allies at Villaviciosa. Both sides claim victory, but the allies fall back to Barcelona.|法西聯軍與反法同盟軍在比利亞維西奧薩交戰，雙方都自稱獲勝，但同盟軍退往巴塞隆納。
+1711|7||Pruth River Campaign|1711|Peter the Great, surrounded by the Ottomans on the Pruth, has to give back Azov.|彼得大帝在普魯特河遭鄂圖曼軍包圍，被迫歸還亞速。
+1712|7|24|Battle of Denain|1712|Marshal Villars wins at Denain and goes on to retake France’s border fortresses.|維拉爾元帥在德南獲勝，接著收復法國邊境要塞。
+1714|9|11|Siege of Barcelona (1713–1714)|1714|Barcelona, last stronghold of the Habsburg side in Spain, falls to Philip V.|西班牙境內哈布斯堡派最後的據點巴塞隆納，落入腓力五世之手。
+1715|9|1|Louis XIV|1715|Louis XIV dies at Versailles after 72 years as king.|在位七十二年的路易十四在凡爾賽去世。
+1716|8|5|Battle of Petrovaradin|1716|Eugene of Savoy beats the Ottomans at Petrovaradin (Peterwardein).|薩伏依的歐根親王在彼得羅瓦拉丁擊敗鄂圖曼軍。
+1717|8||Siege of Belgrade (1717)|1717|Eugene of Savoy takes Belgrade.|薩伏依的歐根親王攻下貝爾格勒。
+1718|11|30|Charles XII of Sweden|1718|Charles XII of Sweden is shot dead at the siege of Fredriksten in Norway.|瑞典國王卡爾十二世在圍攻挪威弗雷德里克斯滕時中彈身亡。
+1719|1|23|Liechtenstein|1719|The emperor makes Liechtenstein a principality of the Empire.|皇帝將列支敦斯登升為帝國的親王國。
+1720|||Great Plague of Marseille|1720|A ship brings the plague to Marseille; about half of the city’s people die.|一艘船把鼠疫帶進馬賽，全城約半數人死亡。
+1721|9|10|Treaty of Nystad|1721|Russia wins Livonia, Estonia and Ingria from Sweden by the peace of Nystad.|俄羅斯依尼斯塔德和約從瑞典取得立窩尼亞、愛沙尼亞與英格利亞。
+1722|||Table of Ranks|1722|Peter the Great’s Table of Ranks opens noble rank to men who serve the state.|彼得大帝頒布《官秩表》，讓為國服務者也能取得貴族地位。
+1723|||Johann Sebastian Bach|1723|Johann Sebastian Bach becomes cantor of St Thomas’s in Leipzig.|巴哈出任萊比錫聖多馬教堂樂長。
+1724|4|22|Immanuel Kant|1724|The philosopher Immanuel Kant is born in Königsberg.|哲學家康德生於柯尼斯堡。
+1725|2|8|Peter the Great|1725|Peter the Great dies; his wife rules after him as Catherine I.|彼得大帝去世，妻子繼位，即凱薩琳一世。
+1726|10|28|Gulliver's Travels|1726|Jonathan Swift’s Gulliver’s Travels is published in London.|綏夫特的《格列佛遊記》在倫敦出版。
+1727|3|31|Isaac Newton|1727|Isaac Newton dies and is buried in Westminster Abbey.|牛頓去世，葬於西敏寺。
+1728|10||Copenhagen Fire of 1728|1728|Fire destroys more than a quarter of Copenhagen, including its university library.|大火燒毀哥本哈根四分之一以上的城區，包括大學圖書館。
+1729|11|9|Treaty of Seville|1729|Britain, France and Spain make peace in Seville; Britain keeps Gibraltar.|英、法、西三國在塞維亞議和，英國保有直布羅陀。
+1730|||Patrona Halil|1730|A revolt led by Patrona Halil forces Sultan Ahmed III from the throne in Constantinople.|帕特羅納‧哈利勒在君士坦丁堡領導暴動，迫使蘇丹艾哈邁德三世退位。
+1731|3|16|Treaty of Vienna (1731)|1731|Britain accepts that Maria Theresa may inherit all the Habsburg lands.|英國承認瑪麗亞‧特蕾莎可繼承哈布斯堡所有領地。
+1732|||Salzburg Protestants|1732|Prussia takes in thousands of Protestants expelled by the archbishop of Salzburg.|普魯士收容數以千計遭薩爾茲堡大主教驅逐的新教徒。
+1733|10|10|War of the Polish Succession|1733|France goes to war with Austria over who shall be king of Poland.|法國為波蘭王位歸屬與奧地利開戰。
+1735|10||War of the Polish Succession;;Treaty of Vienna (1738)|1735|A preliminary peace settles the Polish war: Augustus III keeps Poland, and Naples goes to Charles of Bourbon.|初步和約解決波蘭王位戰爭：奧古斯特三世保有波蘭，那不勒斯歸波旁的卡洛斯。
+1736|2|12|Maria Theresa|1736|Maria Theresa marries Francis of Lorraine in Vienna.|瑪麗亞‧特蕾莎在維也納與洛林的弗朗茨成婚。
+1737|7|9|Gian Gastone de' Medici|1737|The last Medici grand duke of Tuscany dies; Francis of Lorraine takes his place.|梅迪奇家族末代托斯卡尼大公去世，由洛林的弗朗茨繼任。
+1738|11|18|Treaty of Vienna (1738)|1738|The treaty of Vienna makes the settlement of the Polish war final.|維也納條約正式確定波蘭王位戰爭的解決方案。
+1739|9|18|Treaty of Belgrade|1739|Austria gives Belgrade back to the Ottomans.|奧地利把貝爾格勒歸還鄂圖曼。
+1741|12|6|Elizabeth of Russia|1741|Elizabeth, daughter of Peter the Great, takes the Russian throne in a coup.|彼得大帝之女伊莉莎白發動政變，取得俄羅斯皇位。
+1742|7|28|Treaty of Berlin (1742)|1742|Maria Theresa gives up most of Silesia to Frederick II of Prussia.|瑪麗亞‧特蕾莎把西利西亞大部讓給普魯士的腓特烈二世。
+1743|6|27|Battle of Dettingen|1743|George II is the last British king to lead his troops in battle, at Dettingen.|喬治二世在代廷根親自領軍作戰，是最後一位這樣做的英國國王。
+1744|||Second Silesian War|1744|Frederick II of Prussia attacks Austria again and marches into Bohemia.|普魯士的腓特烈二世再度進攻奧地利，進軍波希米亞。
+1745|5|11|Battle of Fontenoy|1745|The French under Maurice de Saxe beat the British and their allies at Fontenoy.|莫里斯‧德‧薩克斯率法軍在豐特努瓦擊敗英國及其盟軍。
+1746|4|16|Battle of Culloden|1746|The last Jacobite rising ends at Culloden in Scotland.|詹姆斯黨最後一次起事在蘇格蘭卡洛登以失敗告終。
+1747|7|2|Battle of Lauffeld|1747|The French win again at Lauffeld, near Maastricht.|法軍在馬斯垂克附近的勞費爾德再度獲勝。
+1748|10|18|Treaty of Aix-la-Chapelle (1748)|1748|The war over Maria Theresa’s inheritance ends; Prussia keeps Silesia.|瑪麗亞‧特蕾莎的繼承戰爭結束，普魯士保有西利西亞。
+1749|8|28|Johann Wolfgang von Goethe|1749|Johann Wolfgang von Goethe is born in Frankfurt.|歌德生於法蘭克福。
+1750|7|28|Johann Sebastian Bach|1750|Johann Sebastian Bach dies in Leipzig.|巴哈在萊比錫去世。
+1751|||Encyclopédie|1751|The first volume of the Encyclopédie, edited by Diderot and d’Alembert, appears in Paris.|狄德羅與達朗貝爾主編的《百科全書》第一卷在巴黎出版。
+1752|9||Calendar (New Style) Act 1750|1752|Britain changes to the Gregorian calendar: 2 September is followed by 14 September.|英國改用格里曆，9 月 2 日的隔天就是 14 日。
+1753|6|7|British Museum|1753|An Act of Parliament founds the British Museum.|英國國會立法成立大英博物館。
+1754|8|23|Louis XVI|1754|The future Louis XVI is born at Versailles.|日後的路易十六生於凡爾賽。
+1756|8|29|Seven Years' War|1756|Frederick II of Prussia invades Saxony: the Seven Years’ War begins in Europe.|普魯士的腓特烈二世入侵薩克森，七年戰爭在歐洲開打。
+1758|8|25|Battle of Zorndorf|1758|Prussians and Russians fight one of the bloodiest battles of the century at Zorndorf.|普軍與俄軍在措恩多夫打了本世紀最血腥的戰役之一。
+1760|10|25|George III|1760|George III becomes king of Great Britain.|喬治三世繼任大不列顛國王。
+1761|8|15|Pacte de Famille|1761|The Bourbon kings of France and Spain renew their Family Compact against Britain.|法國與西班牙的波旁王室續訂家族盟約，對抗英國。
+1762|1|5|Elizabeth of Russia|1762|Elizabeth of Russia dies just as Frederick II of Prussia, hard pressed by her armies, is thinking of surrender.|俄羅斯女皇伊莉莎白去世，此時普魯士的腓特烈二世正被俄軍逼得考慮投降。
+1763|2|15|Treaty of Hubertusburg|1763|The peace of Hubertusburg ends the Seven Years’ War in Germany, and Prussia keeps Silesia.|胡貝圖斯堡和約結束德意志的七年戰爭，普魯士保有西利西亞。
+1764|9||Stanisław August Poniatowski|1764|Stanisław Poniatowski, backed by Catherine II of Russia, is elected king of Poland.|斯坦尼斯瓦夫‧波尼亞托夫斯基在俄國凱薩琳二世支持下，獲選為波蘭國王。
+1765|8|18|Joseph II, Holy Roman Emperor|1765|Joseph II becomes emperor and rules the Habsburg lands together with his mother, Maria Theresa.|約瑟夫二世成為皇帝，與母親瑪麗亞‧特蕾莎共治哈布斯堡領地。
+1766|3||Esquilache Riots|1766|Riots in Madrid force Charles III of Spain to dismiss his minister Esquilache.|馬德里暴動迫使西班牙國王卡洛斯三世撤換大臣埃斯基拉切。
+1767|||Suppression of the Society of Jesus|1767|Spain expels the Jesuits from all its lands.|西班牙把耶穌會士逐出所有領地。
+1768|2|29|Bar Confederation|1768|Polish nobles form the Bar Confederation against Russian influence; war follows.|波蘭貴族組成巴爾聯盟反對俄國干預，隨後爆發戰爭。
+1770|7||Battle of Chesma|1770|A Russian fleet from the Baltic burns the Ottoman navy at Chesma in the Aegean.|從波羅的海遠航而來的俄國艦隊，在愛琴海切什梅焚毀鄂圖曼海軍。
+1771|9||Plague Riot|1771|An outbreak of plague that kills about 200,000 people in and around Moscow sets off a riot.|莫斯科一帶約二十萬人死於瘟疫，並引發暴動。
+1773|9||Pugachev's Rebellion|1773|Pugachev, at the head of the Yaik Cossacks, claims to be the dead tsar Peter III and leads a great revolt.|普加喬夫率雅伊克哥薩克起事，自稱是已故沙皇彼得三世。
+1774|7|21|Treaty of Küçük Kaynarca|1774|The Ottomans make peace with Russia at Küçük Kaynarca and lose their overlordship of the Crimean khanate.|鄂圖曼在庫楚克—凱納爾吉與俄羅斯議和，失去對克里米亞汗國的宗主權。
+1775|4||Flour War|1775|High bread prices set off riots across northern France, the “Flour War”.|麵包價格高漲，法國北部各地爆發「麵粉戰爭」騷亂。
+1777|||Jacques Necker|1777|The Geneva banker Jacques Necker takes charge of France’s finances.|日內瓦銀行家內克爾主掌法國財政。
+1778|2|6|Treaty of Alliance (1778)|1778|France allies itself with the American rebels against Britain.|法國與反抗英國的美洲人結盟。
+1779|5|13|Treaty of Teschen|1779|The peace of Teschen ends a short war between Prussia and Austria over Bavaria.|特申和約結束普奧為巴伐利亞進行的短暫戰爭。
+1780|11|29|Maria Theresa|1780|Maria Theresa dies in Vienna, and Joseph II rules alone.|瑪麗亞‧特蕾莎在維也納去世，約瑟夫二世開始獨自統治。
+1781|11|1|Serfdom Patent (1781)|1781|Joseph II lifts important parts of serfdom in the Habsburg lands.|約瑟夫二世在哈布斯堡領地廢除農奴制的若干重要束縛。
+1782|9|13|Great Siege of Gibraltar|1782|The British at Gibraltar beat off the great attack by French and Spanish floating batteries.|直布羅陀英軍擊退法西浮動砲臺的大舉進攻。
+1784|4|27|The Marriage of Figaro (play)|1784|Beaumarchais’s comedy The Marriage of Figaro, which the censors had refused to license, opens in Paris.|博馬舍的喜劇《費加洛的婚禮》先前遭審查單位拒發許可，終於在巴黎公演。
+1785|||Affair of the Diamond Necklace|1785|A fraud over a diamond necklace damages the name of Queen Marie Antoinette.|一場鑽石項鍊騙局損害王后瑪麗‧安東妮的名聲。
+1786|8|17|Frederick the Great|1786|Frederick the Great dies at Sanssouci.|腓特烈大帝在無憂宮去世。
+1787|9||Prussian invasion of Holland|1787|Prussian troops put down the Dutch Patriots and restore the stadtholder.|普魯士軍鎮壓荷蘭愛國者派，恢復執政的權力。
+1788|6|7|Day of the Tiles|1788|Citizens of Grenoble throw roof tiles at the king’s soldiers.|格勒諾布爾市民從屋頂向國王的士兵投擲瓦片。
+1790|7|14|Fête de la Fédération|1790|France celebrates the first year of its revolution with a great festival in Paris.|法國在巴黎舉行盛大慶典，紀念革命一週年。
+1791|6||Flight to Varennes|1791|Louis XVI and his family try to flee and are stopped at Varennes.|路易十六一家企圖出逃，在瓦雷訥被攔下。
+1794|7|27|Thermidorian Reaction|1794|Robespierre is overthrown and guillotined the next day; the Terror ends.|羅伯斯比遭推翻，次日上斷頭臺，恐怖統治結束。
+1811|3|20|Napoleon II|1811|Napoleon’s son is born and given the title king of Rome.|拿破崙之子誕生，獲封羅馬王。
+1612|6|13|Matthias, Holy Roman Emperor|1612|Matthias becomes emperor after the death of his brother Rudolf II.|魯道夫二世去世後，其弟馬蒂亞斯繼任皇帝。

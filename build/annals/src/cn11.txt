@@ -1,0 +1,71 @@
+701|Guo Yuanzhen strengthens Liangzhou against Tubo and the Göktürks.|郭元振在涼州拓地置城，防備突厥與吐蕃。|郭元振
+702|Wu Zetian opens military examinations and sets up the Beiting headquarters.|武則天設武舉，並置北庭都護府。|北庭都護府
+703|Zhang Yizhi and his brother slander Wei Yuanzhong, who is banished.|張易之兄弟誣陷魏元忠，元忠被貶。|魏元忠
+704|Zhang Jianzhi becomes chief minister on Di Renjie's old recommendation.|八十歲的張柬之出任宰相。|張柬之
+705|Zhang Jianzhi's coup forces Wu Zetian to abdicate, and Zhongzong restores Tang.|張柬之等發動政變，武則天退位，唐朝復國。|張柬之
+706|The five coup leaders are banished and killed by Wu Sansi.|發動政變的五王遭武三思陷害，貶逐而死。|武三思
+707|Crown Prince Li Chongjun kills Wu Sansi and dies in a failed attack on the palace.|太子李重俊殺武三思，攻宮門失敗被殺。|重俊
+708|Zhang Renyuan builds three fortresses north of the Yellow River against the Göktürks.|張仁願在黃河北岸築三受降城，防備突厥。|受降城
+709|Princess Anle and her circle sell offices and build mansions.|安樂公主等人賣官，競相修築豪宅。|安樂公主
+710|Empress Wei poisons Zhongzong. Li Longji kills her and puts Ruizong on the throne.|韋后毒死唐中宗。李隆基發動政變誅韋后，睿宗復位。|隆基
+711|Ruizong lets his heir run the government. Tang fixes its regional governors.|唐睿宗命太子李隆基監國。|監國
+712|Ruizong hands the throne to Li Longji, Emperor Xuanzong. The Xi destroy a Tang army.|唐睿宗傳位給李隆基，是為唐玄宗。|玄宗即位，尊睿宗為太上皇
+714|Xue Ne beats Tubo at Wujie. Xuanzong defrocks twelve thousand false monks.|薛訥在武街大破吐蕃。玄宗下令淘汰僧尼一萬二千餘人。|薛訥
+715|Locusts plague Shandong, and Yao Chong orders them caught and burned.|山東蝗災，姚崇下令捕殺。|蝗
+716|The Göktürk khan Mochuo is killed, and Bilge Khan succeeds. Song Jing becomes chief minister.|突厥默啜被殺，毗伽可汗繼位。宋璟任宰相。|默啜
+717|Tang rebuilds Yingzhou in the north-east.|唐重設營州，招撫東北流民。|營州
+718|Bilge Khan's Göktürks and Tubo ask for peace.|吐蕃遣使請和。|吐蕃
+719|Tang sets up military governors along its borders. The kings of Central Asia ask for help against the Arabs.|康、安等中亞諸國向唐求援，抵抗大食。|大食
+720|Song Jing falls after harsh steps against bad coins. The Göktürks beat Tang troops.|宋璟因嚴禁惡錢引起民怨而罷相。|惡錢
+721|Yuwen Rong is sent to find unregistered households. Yao Chong dies.|宇文融奉命清查逃亡戶口。名相姚崇去世。|宇文融
+722|Zhang Yue proposes paid guards instead of conscripts at the capital.|張說奏請招募壯士充當宿衛，府兵制逐漸廢弛。|張說
+723|The paid Changcong guards are chosen, later called Kuoji.|選十二萬人為「長從宿衛」，後改稱彍騎。|長從宿衛
+724|Empress Wang is deposed. Yuwen Rong reports eight hundred thousand hidden households.|王皇后被廢。宇文融查出八十餘萬戶。|州縣畏融，多張虛數，凡得客戶八十餘萬
+725|Xuanzong sacrifices at Mount Tai.|唐玄宗封禪泰山。|泰山
+726|Tang attacks on Tubo resume under Wang Junchuo. Heishui Mohe is made a Tang prefecture.|唐在黑水靺鞨設置州府，渤海王大武藝因此不滿。|黑水
+727|Tubo storms Guazhou.|吐蕃攻陷瓜州。|瓜州
+728|Tang beats Tubo in several battles. The monk Yixing's calendar comes into use.|唐開始採用僧一行的《大衍曆》。唐軍連敗吐蕃。|《大衍曆》
+729|Li Yi, prince of Xin'an, captures Stone Fort from Tubo. Xuanzong's birthday becomes a festival.|信安王李禕攻克石堡城。玄宗生日定為千秋節。|石堡城
+730|Tubo makes peace with Tang. Khitan minister Ketuyu kills his king and leaves for the Göktürks.|吐蕃請和。契丹可突干殺其王，歸附突厥。|可突干
+731|Tubo asks for the Chinese classics. Kül Tigin of the Göktürks dies.|吐蕃求取《毛詩》、《春秋》等書，玄宗准予。|《毛詩》
+732|Balhae raids Dengzhou by sea.|渤海靺鞨渡海攻登州，殺刺史。|登州
+733|Han Xiu and Zhang Jiuling rise at court. Tang divides its realm into fifteen circuits.|唐把全國分為十五道，各設採訪使。|十五道
+734|Zhang Shougui kills the Khitan leader Ketuyu. Li Linfu becomes a chief minister.|張守珪斬契丹可突干。李林甫任宰相。|可突干
+735|Two boys avenge their father by killing the officer who destroyed him, and the court executes them.|張琇兄弟為父報仇，手刃仇人，朝廷仍判處死刑。|手殺萬頃
+736|Zhang Jiuling urges that the defeated officer An Lushan be executed, but Xuanzong spares him.|安祿山兵敗，張九齡主張處死，玄宗不聽。|安祿山
+737|Xuanzong executes three of his own sons in one day. Zhang Jiuling is removed.|唐玄宗一日之內賜死太子李瑛等三子。張九齡被貶。|瑛
+738|Tang recognises Piluoge of Nanzhao as king of Yunnan. Li Yu becomes crown prince.|唐封南詔皮邏閣為雲南王。忠王李璵立為太子。|雲南王
+739|Gai Jiayun captures the Turgesh khan.|蓋嘉運攻破碎葉，擒突騎施可汗。|突騎施
+740|Tang retakes Anrong fort from Tubo. The registers show 8.4 million households.|唐軍收復安戎城。全國戶數達八百四十一萬。|戸八百四十一萬二千八百七十一
+741|Tubo storms Stone Fort. An Lushan wins favour by gifts.|吐蕃攻陷石堡城。安祿山以賄賂得寵，任營州都督。|吐蕃屠達化縣，陷石堡城
+742|An Lushan becomes military governor of Pinglu. Tang lists ten frontier commands with 490,000 men.|安祿山任平盧節度使。唐邊境設十節度經略使，兵力四十九萬。|分平盧別為節度，以安祿山為節度使
+743|An Lushan comes to court and charms Xuanzong. Wei Jian opens a harbour at Chang'an.|安祿山入朝得寵。韋堅開鑿廣運潭供漕運。|安祿山入朝
+744|The Uyghurs overthrow the Göktürks and found their khaganate.|回紇骨力裴羅稱可汗，受唐冊封為懷仁可汗。|懷仁可汗
+745|Yang Yuhuan becomes Precious Consort. The Uyghurs kill the last Göktürk khan.|楊太真受封貴妃。回紇殺突厥白眉可汗，突厥亡。|貴妃
+746|Li Linfu destroys Wei Jian's circle. Wang Zhongsi beats Tubo.|李林甫陷害韋堅等人。王忠嗣兼領四鎮節度使。|王忠嗣
+747|Gao Xianzhi crosses the Pamirs and takes Little Balur.|高仙芝翻越蔥嶺，攻下小勃律。|小勃律
+748|Gao Lishi is honoured, and An Lushan receives an iron tally. Yang's sisters become ladies of state.|楊貴妃三位姐姐受封國夫人，楊家權勢極盛。|國夫人
+749|Geshu Han retakes Stone Fort at the cost of tens of thousands of men.|哥舒翰攻下石堡城，唐軍死傷數萬人。|石堡城
+750|An Lushan is made a prince. Nanzhao turns against Tang and captures Yunnan prefecture.|安祿山受封東平郡王。南詔反唐，攻陷雲南。|東平郡王
+752|Li Linfu dies, and Yang Guozhong succeeds him.|李林甫去世，楊國忠任宰相。|楊國忠
+753|Geshu Han takes the nine bends of the Yellow River from Tubo. Yang Guozhong and An Lushan become enemies.|哥舒翰收復黃河九曲。楊國忠與安祿山交惡。|九曲
+754|Li Mi's Tang army of seventy thousand perishes in Nanzhao.|李宓率七萬唐軍攻南詔，全軍覆沒。|李宓
+758|Nine Tang governors besiege An Qingxu at Ye. Shi Siming rebels again.|唐九節度使圍攻鄴城安慶緒。史思明復叛。|史思明
+760|Shi Siming holds Luoyang. The eunuch Li Fuguo moves the retired Xuanzong to a remote palace.|宦官李輔國逼太上皇玄宗遷居西內。|李輔國
+761|Shi Siming is killed by his son Shi Chaoyi.|史思明被其子史朝義所殺。|史朝義
+762|Xuanzong and Suzong die within days. Tang and the Uyghurs retake Luoyang.|唐玄宗、肅宗相繼去世，代宗繼位。唐軍與回紇收復洛陽。|代宗即位
+763|The An Lushan rebellion ends. Tubo captures Chang'an for fifteen days.|史朝義自殺，安史之亂結束。吐蕃攻入長安。|吐蕃
+765|Guo Ziyi rides alone to the Uyghur camp and turns them against Tubo.|郭子儀單騎見回紇，聯手擊退吐蕃。|回紇
+766|Tang fights warlords in Sichuan.|崔旰在蜀地割據，杜鴻漸不敢追究。|崔旰
+767|Guo Ziyi's son quarrels with a princess, and Emperor Daizong laughs it off.|郭曖與昇平公主爭吵，代宗說「不癡不聾，不作家翁」。|不癡不聾
+768|Tubo invades again and is driven back.|吐蕃十萬人入寇靈武、邠州，被擊退。|吐蕃
+769|The eunuch Yu Chaoen dominates the court of Daizong.|唐與回紇和親，封僕固懷恩之女為崇徽公主。|崇徽公主
+770|Daizong and Yuan Zai kill the eunuch Yu Chaoen.|唐代宗與元載合謀，誅殺宦官魚朝恩。|魚朝恩
+771|Tang's court ministers clash with the corrupt Yuan Zai.|元載專權受賄，代宗召李栖筠入朝制衡。|內出制書，以沂西觀察使李棲筠為御史大夫，宰相不知，載由是稍絀
+772|Uyghur envoys riot in Chang'an. Zhu Ci takes over the troops of Youzhou.|回紇使者在長安街市搶掠。朱泚取得幽州兵權。|回紇使者擅出鴻臚寺，掠人子女
+773|Tian Chengsi of Weibo grows bold. Ma Lin and Hun Jian fight Tubo.|渾瑊、馬璘等與吐蕃交戰。|渾瑊
+774|Zhu Ci comes to court in person, the first of the Hebei warlords to do so.|幽州節度使朱泚入朝，為河北藩鎮首例。|朱泚
+775|Tian Chengsi of Weibo seizes neighbouring prefectures, and Tang sends armies against him.|魏博田承嗣攻占鄰鎮州縣，代宗下令討伐。|田承嗣
+776|Li Lingyao's revolt in Bianzhou is put down.|汴州李靈曜叛亂，被李忠臣、馬燧平定。|李靈曜
+777|Daizong executes Yuan Zai.|唐代宗誅殺宰相元載。|元載
+778|Uyghurs raid Taiyuan. A cat nursing a mouse is presented to court, and Cui Youfu refuses to applaud.|回紇入寇太原。朱泚獻貓鼠同乳，崔祐甫不賀。|貓鼠

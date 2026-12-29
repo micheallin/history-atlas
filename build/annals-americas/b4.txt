@@ -1,0 +1,123 @@
+1764-02-14|38.63,-90.2|St. Louis|聖路易|St. Louis is founded|建立聖路易|French fur traders under Laclède and Chouteau found St. Louis on the Mississippi.|拉克萊德與舒托率法國毛皮商人，在密西西比河畔建立聖路易。|St._Louis
+1766-03-18|51.5,-0.13|London|倫敦|Stamp Act repealed|印花稅法廢除|Parliament repeals the Stamp Act but declares its full power over the colonies.|國會廢除《印花稅法》，同時宣告對殖民地有完全立法權。|Declaratory_Act_1766
+1767|19.43,-99.13|Spanish America|西屬美洲|Jesuits expelled|驅逐耶穌會|Spain expels the Jesuits from its American lands.|西班牙把耶穌會士逐出美洲領地。|Suppression_of_the_Society_of_Jesus
+1767-06-29|51.5,-0.13|London|倫敦|Townshend duties|湯森稅法|Parliament taxes goods such as tea, paper and glass imported by the colonies.|國會對殖民地進口的茶、紙張與玻璃等貨物課稅。|Townshend_Acts
+1768-10|29.95,-90.07|New Orleans|紐奧良|Louisiana rebels against Spain|路易斯安那反抗西班牙|French colonists drive out the first Spanish governor, Antonio de Ulloa.|法裔殖民者逐走首任西班牙總督烏略亞。|Rebellion_of_1768
+1769-07-16|32.78,-117.11|San Diego|聖地牙哥|First mission in California|加州第一座傳教站|Junípero Serra founds Mission San Diego, the first Spanish mission in today’s state of California.|塞拉神父建立聖地牙哥傳教站，是今日加州境內第一座西班牙傳教站。|Mission_San_Diego_de_Alcalá
+1771-05-16|36.01,-79.52|Alamance, North Carolina|北卡羅來納阿拉曼斯|Battle of Alamance|阿拉曼斯之戰|Governor Tryon’s militia crushes the Regulators, farmers angry at taxes and corrupt officials.|總督特賴恩率民兵擊潰不滿稅負與貪腐官員的農民「規管者」。|Battle_of_Alamance
+1772-06|41.7,-71.4|Warwick, Rhode Island|羅德島沃里克|Gaspee affair|加斯比號事件|Colonists burn the stranded British customs schooner Gaspee.|殖民者燒毀擱淺的英國緝私船加斯比號。|Gaspee_affair
+1774-09-05|39.95,-75.15|Philadelphia|費城|First Continental Congress|第一次大陸會議|Delegates from twelve colonies meet to answer Britain’s punishment of Massachusetts.|十二個殖民地的代表集會，商議如何回應英國對麻薩諸塞的懲罰。|First_Continental_Congress
+1774-10-10|38.84,-82.14|Point Pleasant, West Virginia|西維吉尼亞普萊森特角|Battle of Point Pleasant|普萊森特角之戰|Virginia militia fight off Cornstalk’s Shawnee and Mingo warriors.|維吉尼亞民兵擊退康斯托克率領的肖尼與明戈戰士。|Battle_of_Point_Pleasant
+1784-10-22|43.21,-75.46|Fort Stanwix, New York|紐約斯坦威克斯堡|Haudenosaunee lose western lands|易洛魁失去西部土地|The United States makes the Six Nations sign away claims to the Ohio country.|美國迫使六族放棄對俄亥俄地區的土地主張。|Treaty_of_Fort_Stanwix_(1784)
+1785-05-20|40.71,-74.01|New York|紐約|Land Ordinance|《土地條例》|Congress sets up the square survey grid by which western land will be sold.|國會訂定方格測量制度，作為出售西部土地的依據。|Land_Ordinance_of_1785
+1788-06-21|43.21,-71.54|New Hampshire|新罕布夏|Constitution ratified|憲法獲批准|New Hampshire is the ninth state to approve the US Constitution, which can now take effect.|新罕布夏成為第九個批准美國憲法的州，憲法得以生效。|United_States_Constitution
+1789-04-30|40.71,-74.01|New York|紐約|Washington becomes president|華盛頓就任總統|George Washington is sworn in as the first president of the United States.|華盛頓宣誓就任美國首任總統。|First_inauguration_of_George_Washington
+1789|-20.39,-43.5|Ouro Preto, Brazil|巴西歐魯普雷圖|Minas conspiracy|米納斯密謀|A plot in Minas Gerais to free Brazil from Portugal is betrayed.|米納斯吉拉斯的反葡獨立密謀遭人告發。|Inconfidência_Mineira
+1790-10|41.08,-85.14|Kekionga, Indiana|印第安納凱基翁加|Harmar’s defeat|哈馬之敗|Miami, Shawnee and allied warriors beat a US army under Josiah Harmar.|邁阿密、肖尼等族戰士擊敗哈馬率領的美軍。|Harmar_campaign
+1791-08-21|19.7,-72.3|Saint-Domingue (Haiti)|聖多明戈（海地）|Haitian Revolution begins|海地革命爆發|Enslaved people rise in the north of the richest French colony.|法國最富庶殖民地北部的奴隸起義。|Haitian_Revolution
+1791-11-04|40.36,-84.76|Fort Recovery, Ohio|俄亥俄利卡弗里堡|St. Clair’s defeat|聖克萊爾之敗|The Northwestern Confederacy destroys a US army, the worst American loss in the Indian wars.|西北聯盟殲滅一支美軍，是美國對原住民戰爭中最慘的敗仗。|St._Clair's_defeat
+1792-04-21|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Tiradentes executed|蒂拉登特斯遭處決|The conspirator known as Tiradentes is hanged. Brazil now honours him as a national hero.|獨立密謀者蒂拉登特斯被絞死，後被巴西奉為民族英雄。|Tiradentes
+1793|32.08,-81.09|Georgia|喬治亞|Cotton gin|軋棉機|Eli Whitney builds a cotton gin. Cotton growing and slavery then spread quickly across the South.|惠特尼製成軋棉機，棉花種植與奴隸制隨後在南方迅速擴張。|Cotton_gin
+1794-02-04|48.86,2.35|Paris|巴黎|France abolishes slavery|法國廢除奴隸制|The Convention ends slavery in the French colonies. Napoleon will restore it in 1802.|國民公會廢除法屬殖民地的奴隸制；1802 年拿破崙又恢復。|Law_of_4_February_1794
+1794-08-20|41.54,-83.7|Maumee, Ohio|俄亥俄莫米|Battle of Fallen Timbers|倒木之戰|Anthony Wayne defeats the Northwestern Confederacy.|韋恩擊敗西北聯盟。|Battle_of_Fallen_Timbers
+1795-08-03|40.1,-84.63|Greenville, Ohio|俄亥俄格林維爾|Treaty of Greenville|《格林維爾條約》|The defeated nations give up most of today’s Ohio to the United States.|戰敗各族把今日俄亥俄大部分土地讓給美國。|Treaty_of_Greenville
+1795-10-27|40.59,-4.15|San Lorenzo, Spain|西班牙聖洛倫索|Pinckney’s Treaty|《平克尼條約》|Spain lets Americans ship goods down the Mississippi and settles the Florida border.|西班牙准許美國人利用密西西比河運貨，並劃定佛羅里達邊界。|Pinckney's_Treaty
+1796|13.25,-61.2|Saint Vincent|聖文森|Black Caribs defeated|黑加勒比人戰敗|British troops under Abercromby defeat the Black Caribs. Most survivors are deported to Central America, where they are known as Garifuna.|阿伯克龍比率英軍擊敗黑加勒比人，多數倖存者被流放中美洲，後稱加利福納人。|Black_Caribs
+1797-02|10.65,-61.5|Trinidad|千里達|Britain takes Trinidad|英國奪取千里達|A British fleet captures Trinidad from Spain.|英國艦隊從西班牙手中奪下千里達。|Invasion_of_Trinidad_(1797)
+1798-08-12|-12.97,-38.5|Salvador, Brazil|巴西薩爾瓦多|Revolt of the Tailors|裁縫起事|Posters in Salvador call for liberty in a plot led by artisans and soldiers, many of them black.|薩爾瓦多街頭出現爭取自由的告示，參與者多為工匠與士兵，不少是黑人。|Revolt_of_the_Tailors
+1799|10.46,-64.17|Cumaná, Venezuela|委內瑞拉庫馬納|Humboldt in the Americas|洪堡抵達美洲|Alexander von Humboldt begins five years of scientific travel in Spanish America.|洪堡展開在西屬美洲為期五年的科學考察。|Alexander_von_Humboldt
+1800-08-30|37.54,-77.43|Richmond, Virginia|維吉尼亞里奇蒙|Gabriel’s Rebellion|加布里埃爾密謀|A planned slave rising near Richmond is stopped by a storm and informers. Gabriel is hanged.|里奇蒙附近的奴隸起義計畫因暴雨與告密而失敗，領袖加布里埃爾被絞死。|Gabriel's_Rebellion
+1801-07-07|19.76,-72.2|Saint-Domingue (Haiti)|聖多明戈（海地）|Louverture’s constitution|盧維杜爾頒布憲法|Toussaint Louverture proclaims a constitution that makes him governor for life.|盧維杜爾頒布憲法，自任終身總督。|Toussaint_Louverture
+1802-02|19.76,-72.2|Saint-Domingue (Haiti)|聖多明戈（海地）|French invasion|法軍入侵|Napoleon’s army under Leclerc invades to retake control. Louverture is seized and sent to France.|拿破崙派勒克萊爾率軍重奪控制權，盧維杜爾被捕送往法國。|Saint-Domingue_expedition
+1803-04-30|38.63,-90.2|Louisiana|路易斯安那|Louisiana Purchase|路易斯安那購地|The United States buys Louisiana from France and nearly doubles in size on paper.|美國向法國購得路易斯安那，名義上的領土幾乎倍增。|Louisiana_Purchase
+1804-01-01|19.45,-72.68|Gonaïves, Haiti|海地戈納伊夫|Haiti independent|海地獨立|Dessalines declares Haiti independent, the first state founded by people who had freed themselves from slavery.|德薩林宣布海地獨立，是第一個由自行掙脫奴役者建立的國家。|Haitian_Declaration_of_Independence
+1804-05-14|38.8,-90.1|Camp Dubois, Illinois|伊利諾杜波伊斯營|Lewis and Clark set out|路易斯與克拉克出發|The Lewis and Clark expedition starts up the Missouri River.|路易斯與克拉克遠征隊溯密蘇里河西行。|Lewis_and_Clark_Expedition
+1805-11|46.25,-123.9|Mouth of the Columbia|哥倫比亞河口|Lewis and Clark reach the Pacific|路易斯與克拉克抵達太平洋|The expedition reaches the Pacific and spends the winter near the coast.|遠征隊抵達太平洋，在海岸附近過冬。|Lewis_and_Clark_Expedition
+1806|-34.6,-58.38|Buenos Aires|布宜諾斯艾利斯|British invasion of Buenos Aires|英軍入侵布宜諾斯艾利斯|A British force takes the city, but local militia under Liniers force it to surrender.|英軍占領城市，但利尼爾斯率當地民兵迫其投降。|British_invasions_of_the_River_Plate
+1807|-34.6,-58.38|Buenos Aires|布宜諾斯艾利斯|Second British invasion fails|英軍二度入侵失敗|Buenos Aires beats back a second British attack, which gives its creoles new confidence.|布宜諾斯艾利斯再度擊退英軍，當地土生白人信心大增。|British_invasions_of_the_River_Plate
+1807-03-02|38.9,-77.04|Washington, D.C.|華盛頓特區|US bans slave imports|美國禁止輸入奴隸|Jefferson signs a law to end the import of slaves from 1808.|傑佛遜簽署法律，自 1808 年起禁止輸入奴隸。|Act_Prohibiting_Importation_of_Slaves
+1808-03|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Portuguese court moves to Rio|葡萄牙王室遷往里約|Fleeing Napoleon, the Portuguese court makes Rio the capital of its empire.|葡萄牙王室為躲避拿破崙而遷至里約，使其成為帝國首都。|Transfer_of_the_Portuguese_court_to_Brazil
+1809-05-25|-19.05,-65.26|Sucre, Bolivia|玻利維亞蘇克雷|Chuquisaca Revolution|丘基薩卡革命|A rising in Chuquisaca removes the Spanish governor, an early step toward independence.|丘基薩卡民眾起事推翻西班牙長官，是獨立運動的先聲。|Chuquisaca_Revolution
+1810-05-25|-34.6,-58.38|Buenos Aires|布宜諾斯艾利斯|May Revolution|五月革命|Buenos Aires removes the viceroy and sets up its own government.|布宜諾斯艾利斯罷黜總督，成立自己的政府。|May_Revolution
+1810-09-16|21.16,-100.93|Dolores, Mexico|墨西哥多洛雷斯|Cry of Dolores|多洛雷斯呼聲|The priest Miguel Hidalgo calls his parish to arms and starts Mexico’s war of independence.|神父伊達爾戈號召教區民眾起義，揭開墨西哥獨立戰爭。|Cry_of_Dolores
+1811-07-05|10.5,-66.92|Caracas|卡拉卡斯|Venezuela declares independence|委內瑞拉宣布獨立|Venezuela’s congress declares independence from Spain.|委內瑞拉國會宣布脫離西班牙獨立。|Venezuelan_Declaration_of_Independence
+1811-11-07|40.51,-86.84|Tippecanoe, Indiana|印第安納蒂珀卡努|Battle of Tippecanoe|蒂珀卡努之戰|William Henry Harrison burns the town of Tecumseh’s confederacy.|哈里森擊敗特庫姆塞聯盟的戰士，焚毀其城鎮。|Battle_of_Tippecanoe
+1812-03-26|10.5,-66.92|Caracas|卡拉卡斯|Caracas earthquake|卡拉卡斯大地震|An earthquake devastates Caracas and weakens the new republic.|大地震重創卡拉卡斯，新生共和國元氣大傷。|1812_Caracas_earthquake
+1812-06-18|38.9,-77.04|Washington, D.C.|華盛頓特區|War of 1812 begins|1812 年戰爭爆發|The United States declares war on Britain. Its invasion of Canada fails.|美國對英國宣戰，進攻加拿大失敗。|War_of_1812
+1813-10-05|42.56,-81.93|Moraviantown, Ontario|安大略摩拉維亞鎮|Death of Tecumseh|特庫姆塞陣亡|Tecumseh is killed at the Battle of the Thames and his confederacy falls apart.|特庫姆塞在泰晤士河之戰陣亡，其聯盟隨之瓦解。|Battle_of_the_Thames
+1813-11-06|17.55,-99.5|Chilpancingo, Mexico|墨西哥奇爾潘辛戈|Congress of Chilpancingo|奇爾潘辛戈會議|The congress called by Morelos declares Mexico independent.|莫雷洛斯召集的會議宣布墨西哥獨立。|Congress_of_Chilpancingo
+1814-08-24|38.9,-77.04|Washington, D.C.|華盛頓特區|British burn Washington|英軍火燒華盛頓|British troops burn the White House and the Capitol.|英軍焚毀白宮與國會大廈。|Burning_of_Washington
+1814-10|-34.17,-70.74|Rancagua, Chile|智利蘭卡瓜|Disaster of Rancagua|蘭卡瓜之敗|Royalists defeat O’Higgins and restore Spanish rule in Chile.|保王軍擊敗奧希金斯，恢復西班牙在智利的統治。|Battle_of_Rancagua
+1815-01-08|29.94,-89.99|New Orleans|紐奧良|Battle of New Orleans|紐奧良之戰|Andrew Jackson defeats the British before news of the peace treaty arrives.|和約消息傳到前，傑克森擊敗英軍。|Battle_of_New_Orleans
+1815-12-22|19.6,-99.05|Ecatepec, Mexico|墨西哥埃卡特佩克|Morelos executed|莫雷洛斯遭處決|The rebel priest Morelos is captured and shot.|起義領袖莫雷洛斯神父被俘後遭槍決。|José_María_Morelos
+1816-07-09|-26.83,-65.2|Tucumán, Argentina|阿根廷圖庫曼|Argentina declares independence|阿根廷宣布獨立|The Congress of Tucumán declares the independence of the United Provinces of South America.|圖庫曼會議宣布南美聯合省獨立。|Congress_of_Tucumán
+1817-02-12|-32.99,-70.68|Chacabuco, Chile|智利查卡布科|San Martín crosses the Andes|聖馬丁翻越安地斯山|After crossing the Andes, San Martín defeats the royalists at Chacabuco.|聖馬丁率軍翻越安地斯山，在查卡布科擊敗保王軍。|Battle_of_Chacabuco
+1818-04-05|-33.5,-70.76|Maipú, Chile|智利邁普|Battle of Maipú|邁普之戰|San Martín’s victory secures the independence of Chile.|聖馬丁獲勝，確保智利獨立。|Battle_of_Maipú
+1819-02-22|38.9,-77.04|Washington, D.C.|華盛頓特區|Spain cedes Florida|西班牙割讓佛羅里達|By the Adams–Onís Treaty, Spain gives Florida to the United States.|西班牙依《亞當斯—奧尼斯條約》把佛羅里達讓給美國。|Adams–Onís_Treaty
+1819-08-07|5.45,-73.43|Boyacá, Colombia|哥倫比亞博亞卡|Battle of Boyacá|博亞卡之戰|Bolívar crosses the Andes and frees New Granada.|玻利瓦爾翻越安地斯山，解放新格拉納達。|Battle_of_Boyacá
+1820-03-06|38.9,-77.04|Washington, D.C.|華盛頓特區|Missouri Compromise|密蘇里妥協案|Missouri enters as a slave state and Maine as a free one, with a line drawn for the rest of the West.|密蘇里以蓄奴州、緬因以自由州加入，並為西部劃出奴隸制界線。|Missouri_Compromise
+1822-09-07|-23.58,-46.61|São Paulo|聖保羅|Brazil independent|巴西獨立|Prince Pedro declares Brazil independent and becomes its emperor.|佩德羅王子宣布巴西獨立，隨後即位為皇帝。|Independence_of_Brazil
+1823-07-01|14.63,-90.51|Guatemala City|瓜地馬拉市|Central American federation|中美洲聯邦|The provinces of Central America leave Mexico and form a federation.|中美洲各省脫離墨西哥，組成聯邦。|Federal_Republic_of_Central_America
+1823-12-02|38.9,-77.04|Washington, D.C.|華盛頓特區|Monroe Doctrine|門羅主義|President Monroe warns European powers not to colonize the Americas further.|門羅總統警告歐洲列強不得再於美洲殖民。|Monroe_Doctrine
+1825-08-06|-19.05,-65.26|Sucre, Bolivia|玻利維亞蘇克雷|Bolivia founded|玻利維亞建國|Upper Peru becomes an independent state named after Bolívar.|上秘魯獨立建國，並以玻利瓦爾命名。|Bolivia
+1825-10-26|43,-76|New York State|紐約州|Erie Canal opens|伊利運河通航|The Erie Canal links the Great Lakes to the Hudson River and New York.|伊利運河通航，連接五大湖、哈德遜河與紐約。|Erie_Canal
+1826-06|8.95,-79.53|Panama City|巴拿馬城|Congress of Panama|巴拿馬會議|Bolívar’s congress tries to unite the new republics, without lasting success.|玻利瓦爾召集會議，試圖團結新興各國，但未能持久。|Congress_of_Panama
+1827-02-20|-30.2,-54.9|Ituzaingó, Brazil|巴西伊圖薩因戈|Battle of Ituzaingó|伊圖薩因戈之戰|Argentine and Uruguayan troops defeat Brazil in the war over the Banda Oriental.|爭奪東岸地區的戰爭中，阿根廷與烏拉圭軍擊敗巴西。|Battle_of_Ituzaingó
+1828-08|-34.9,-56.17|Montevideo|蒙特維多|Uruguay created|烏拉圭誕生|Brazil and Argentina agree, with British mediation, to recognize an independent Uruguay.|經英國調停，巴西與阿根廷同意承認烏拉圭獨立。|Treaty_of_Montevideo_(1828)
+1829-09-15|19.43,-99.13|Mexico City|墨西哥城|Mexico abolishes slavery|墨西哥廢除奴隸制|President Vicente Guerrero, a hero of the war of independence, abolishes slavery.|獨立戰爭名將、總統格雷羅廢除奴隸制。|Vicente_Guerrero
+1830-05|38.9,-77.04|Washington, D.C.|華盛頓特區|Indian Removal Act|《印第安人遷移法》|Andrew Jackson signs a law to move Native nations west of the Mississippi.|傑克森總統簽署法案，把原住民各族遷往密西西比河以西。|Indian_Removal_Act
+1830-12-17|11.24,-74.2|Santa Marta, Colombia|哥倫比亞聖瑪爾塔|Death of Bolívar|玻利瓦爾去世|Bolívar dies as his Gran Colombia breaks apart.|大哥倫比亞解體之際，玻利瓦爾病逝。|Simón_Bolívar
+1831-08-21|36.71,-77.06|Southampton County, Virginia|維吉尼亞南安普敦郡|Nat Turner’s Rebellion|奈特‧杜納起義|Nat Turner leads a slave revolt that kills about 55 white people. Many more black people die in reprisals.|奈特‧杜納率奴隸起義，殺死約 55 名白人；報復行動中更多黑人喪生。|Nat_Turner's_Rebellion
+1831-12-25|18.4,-78|Western Jamaica|牙買加西部|Baptist War|浸信會戰爭|Tens of thousands of enslaved Jamaicans strike and rise under Samuel Sharpe.|山繆‧夏普領導牙買加數萬名奴隸罷工起事。|Baptist_War
+1832-08|43.45,-91.2|Bad Axe, Wisconsin|威斯康辛壞斧河|Black Hawk War ends|黑鷹戰爭結束|Many of Black Hawk’s people are killed while trying to cross the Mississippi.|黑鷹的族人在試圖渡過密西西比河時遭大批殺害。|Black_Hawk_War
+1833-01|-51.69,-57.86|Falkland Islands|福克蘭群島|Britain retakes the Falklands|英國重占福克蘭群島|A British warship asserts control and sends away the Argentine garrison.|英國軍艦宣示主權，令阿根廷駐軍離開。|Reassertion_of_British_sovereignty_over_the_Falkland_Islands_(1833)
+1834-08-01|13.1,-59.6|British Caribbean|英屬加勒比|Slavery ends in British colonies|英屬殖民地廢奴|The Slavery Abolition Act takes effect, though most freed people must serve as “apprentices” first.|《廢奴法》生效，但多數獲釋者仍須先當「學徒」服勞役。|Slavery_Abolition_Act_1833
+1835-01|-12.97,-38.5|Salvador, Brazil|巴西薩爾瓦多|Malê revolt|馬雷起義|Muslim Africans, enslaved and free, rise in Salvador.|薩爾瓦多的非裔穆斯林奴隸與自由人起義。|Malê_revolt
+1835-09-20|-30.03,-51.22|Porto Alegre, Brazil|巴西阿雷格里港|Ragamuffin War begins|法拉波斯戰爭爆發|Rio Grande do Sul rises against the Brazilian empire in a war that lasts ten years.|南里奧格蘭德起兵反抗巴西帝國，戰事持續近十年。|Ragamuffin_War
+1836-03-06|29.43,-98.49|San Antonio, Texas|德州聖安東尼奧|Fall of the Alamo|阿拉莫陷落|Santa Anna’s army storms the Alamo and kills nearly all its defenders.|聖塔安那率軍攻破阿拉莫，守軍幾乎全數陣亡。|Battle_of_the_Alamo
+1836-04-21|29.75,-95.08|San Jacinto, Texas|德州聖哈辛托|Texas wins independence|德州贏得獨立|Sam Houston defeats and captures Santa Anna. Texas becomes a separate republic.|休士頓擊敗並俘虜聖塔安那，德州成為獨立共和國。|Battle_of_San_Jacinto
+1837|45.5,-73.55|Lower and Upper Canada|上、下加拿大|Rebellions in Canada|加拿大起事|Reformers rise against British colonial rule in both Canadas and are defeated.|上、下加拿大的改革派起事反抗英國殖民統治，均告失敗。|Rebellions_of_1837–1838
+1838|35.5,-84.5|Cherokee country|切羅基地區|Trail of Tears|血淚之路|US troops force the Cherokee west to today’s Oklahoma. Thousands die.|美軍強迫切羅基人西遷到今日奧克拉荷馬，數千人喪生。|Trail_of_Tears
+1838-11-27|19.2,-96.13|Veracruz, Mexico|墨西哥維拉克魯斯|Pastry War|糕點戰爭|A French fleet attacks Veracruz to collect damages claimed by French citizens.|法國艦隊攻擊維拉克魯斯，為僑民索討賠償。|Pastry_War
+1839-01-20|-9.14,-77.74|Yungay, Peru|秘魯永蓋|End of the Peru–Bolivian Confederation|秘玻邦聯瓦解|Chilean and allied Peruvian troops defeat Santa Cruz at Yungay.|智利與秘魯盟軍在永蓋擊敗聖克魯斯。|Battle_of_Yungay
+1840-07|45.5,-73.55|Canada|加拿大|Act of Union|《聯合法》|Britain joins Upper and Lower Canada into one province, effective in 1841.|英國把上、下加拿大合併為一省，1841 年生效。|Act_of_Union_1840
+1841-03-09|38.9,-77.04|Washington, D.C.|華盛頓特區|The Amistad case|阿米斯塔德案|The US Supreme Court frees Africans who had seized the slave ship Amistad.|美國最高法院判決奪下販奴船阿米斯塔德號的非洲人自由。|United_States_v._The_Amistad
+1842-08-09|46,-68|Maine and Canada|緬因與加拿大|Webster–Ashburton Treaty|《韋伯斯特—阿什伯頓條約》|The United States and Britain settle the border between Maine and Canada.|美英議定緬因與加拿大的邊界。|Webster–Ashburton_Treaty
+1843-02-16|-34.9,-56.17|Montevideo|蒙特維多|Siege of Montevideo begins|蒙特維多圍城開始|Oribe’s army, backed by Rosas of Argentina, begins a siege that lasts over eight years.|奧里韋在阿根廷羅薩斯支持下圍城，歷時八年多。|Great_Siege_of_Montevideo
+1844-02-27|18.47,-69.88|Santo Domingo|聖多明哥|Dominican independence|多明尼加獨立|The Dominican Republic breaks away from Haiti.|多明尼加共和國脫離海地獨立。|Dominican_War_of_Independence
+1844-05-24|39.29,-76.61|Washington and Baltimore|華盛頓與巴爾的摩|Morse’s telegraph line|摩斯電報線|Samuel Morse officially opens the line between Washington and Baltimore.|摩斯正式啟用華盛頓到巴爾的摩的電報線。|Samuel_Morse
+1845-12-29|30.27,-97.74|Texas|德州|Texas joins the United States|德州併入美國|Texas becomes the 28th US state. Mexico still regards it as its own.|德州成為美國第 28 州，墨西哥仍視其為領土。|Texas_annexation
+1846-05-08|26.02,-97.48|Palo Alto, Texas|德州帕洛阿爾托|Mexican–American War begins|美墨戰爭爆發|Zachary Taylor wins the first big battle of the war, on disputed land.|泰勒在爭議領土上贏得戰爭首場大戰。|Battle_of_Palo_Alto
+1846-06-15|46.2,-123.8|Oregon Country|奧勒岡地區|Oregon Treaty|《奧勒岡條約》|Britain and the United States divide the Pacific Northwest at the 49th parallel.|英美以北緯 49 度線劃分太平洋西北地區。|Oregon_Treaty
+1847-09-13|19.42,-99.18|Mexico City|墨西哥城|Battle of Chapultepec|查普特佩克之戰|US troops storm Chapultepec Castle and enter Mexico City the next day.|美軍攻下查普特佩克城堡，次日進入墨西哥城。|Battle_of_Chapultepec
+1848-02-02|19.48,-99.12|Guadalupe Hidalgo, Mexico|墨西哥瓜達盧佩伊達爾戈|Mexico cedes the north|墨西哥割讓北方|Mexico gives up California, Nevada, Utah and more, about 55 percent of its territory.|墨西哥割讓加州、內華達、猶他等地，約占領土的 55%。|Treaty_of_Guadalupe_Hidalgo
+1848-07-19|42.91,-76.8|Seneca Falls, New York|紐約塞內卡福爾斯|Seneca Falls Convention|塞內卡福爾斯會議|The first women’s rights convention in the United States calls for the vote.|美國首次女權大會提出婦女投票權的要求。|Seneca_Falls_Convention
+1849|38.8,-120.89|California|加州|California gold rush|加州淘金熱|Gold seekers known as “forty-niners” pour into California. Its Native people suffer terribly.|人稱「四九人」的淘金客湧入加州，當地原住民慘遭屠殺與疾病侵襲。|California_gold_rush
+1851-09-17|42.2,-104.5|Fort Laramie, Wyoming|懷俄明拉勒米堡|Treaty of Fort Laramie|《拉勒米堡條約》|Plains nations and the United States agree on tribal lands and safe passage for settlers.|大平原各族與美國議定各族領地及移民通行安全。|Treaty_of_Fort_Laramie_(1851)
+1852-02-03|-34.6,-58.6|Caseros, Argentina|阿根廷卡塞羅斯|Fall of Rosas|羅薩斯垮台|Urquiza, with Brazilian and Uruguayan help, defeats the dictator Rosas.|烏爾基薩在巴西與烏拉圭協助下擊敗獨裁者羅薩斯。|Battle_of_Caseros
+1853-05-01|-31.63,-60.7|Santa Fe, Argentina|阿根廷聖塔菲|Constitution of Argentina|阿根廷憲法|Argentina adopts the federal constitution that, amended, is still in force.|阿根廷通過聯邦憲法，經修訂後沿用至今。|Constitution_of_Argentina
+1853-12|32.2,-110.9|Southern Arizona|亞利桑那南部|Gadsden Purchase|加茲登購地|The United States agrees to buy a last strip of northern Mexico for a railway.|美國為修築鐵路，議定購買墨西哥北部一塊狹長土地。|Gadsden_Purchase
+1855-01-28|9.1,-79.7|Panama|巴拿馬|Panama Railway opens|巴拿馬鐵路通車|The first railway to link the two oceans is finished. Disease killed many who worked on it.|首條連接兩大洋的鐵路完工，許多參與工程的人死於疾病。|Panama_Canal_Railway
+1856-04-11|11.44,-85.83|Rivas, Nicaragua|尼加拉瓜里瓦斯|Costa Rica fights William Walker|哥斯大黎加對抗沃克|Costa Rican militia beat the American adventurer who had taken power in Nicaragua.|哥斯大黎加民兵擊敗在尼加拉瓜奪權的美國冒險家沃克。|Second_Battle_of_Rivas
+1858-01|19.43,-99.13|Mexico|墨西哥|Reform War|改革戰爭|Mexico’s liberals under Juárez and its conservatives go to war over church and army privileges.|胡亞雷斯領導的自由派與保守派，為教會與軍隊特權爆發內戰。|Reform_War
+1858|49.4,-121.4|Fraser Canyon, British Columbia|卑詩弗雷澤峽谷|Fraser Canyon Gold Rush|弗雷澤峽谷淘金熱|Miners rush in from California, and Britain creates the colony of British Columbia.|礦工自加州湧入，英國隨即設立卑詩殖民地。|Fraser_Canyon_Gold_Rush
+1862-05-05|19.05,-98.2|Puebla, Mexico|墨西哥普埃布拉|Battle of Puebla|普埃布拉之戰|Zaragoza’s Mexican army defeats the invading French, a victory marked as Cinco de Mayo.|薩拉戈薩率墨軍擊敗入侵的法軍，即今日「五月五日節」的由來。|Battle_of_Puebla
+1864-12|-19,-57.65|Mato Grosso, Brazil|巴西馬托格羅索|Paraguayan War begins|巴拉圭戰爭爆發|Paraguay invades Brazil. The next year Brazil, Argentina and Uruguay ally against it.|巴拉圭入侵巴西；次年巴西、阿根廷、烏拉圭結盟對抗。|Paraguayan_War
+1865-10-11|17.88,-76.41|Morant Bay, Jamaica|牙買加莫蘭特貝|Morant Bay rebellion|莫蘭特貝起事|Paul Bogle leads a protest against poverty and injustice. Troops kill hundreds in reprisal.|保羅‧博格爾率眾抗議貧困與不公，軍隊報復殺害數百人。|Morant_Bay_rebellion
+1866-05-02|-12.05,-77.15|Callao, Peru|秘魯卡亞俄|Battle of Callao|卡亞俄之戰|Peru’s shore batteries fight off a Spanish fleet.|秘魯岸砲擊退西班牙艦隊。|Battle_of_Callao
+1866-09-22|-27.12,-58.6|Curupayty, Paraguay|巴拉圭庫魯派蒂|Battle of Curupayty|庫魯派蒂之戰|Paraguay’s trenches stop the allies with heavy losses.|巴拉圭軍憑壕溝重創聯軍。|Battle_of_Curupayty
+1867-03-30|57.05,-135.33|Alaska|阿拉斯加|United States buys Alaska|美國購買阿拉斯加|The United States agrees to buy Alaska from Russia for 7.2 million dollars.|美國議定以 720 萬美元向俄國購買阿拉斯加。|Alaska_Purchase
+1867-06-19|20.59,-100.41|Querétaro, Mexico|墨西哥克雷塔羅|Emperor Maximilian shot|馬西米連諾遭槍決|Juárez’s republic wins the war against the French-backed empire and executes its emperor.|胡亞雷斯的共和國擊敗法國扶植的帝國，處決皇帝。|Maximilian_I_of_Mexico
+1867-07-01|45.42,-75.7|Ottawa|渥太華|Canadian Confederation|加拿大聯邦成立|Three British colonies unite as the Dominion of Canada.|三個英國殖民地合組加拿大自治領。|Canadian_Confederation
+1868-04|42.2,-104.5|Fort Laramie, Wyoming|懷俄明拉勒米堡|Second Treaty of Fort Laramie|第二次《拉勒米堡條約》|After Red Cloud’s War, the United States recognizes the Black Hills as Lakota land.|紅雲戰爭後，美國承認黑山屬於拉科塔人。|Treaty_of_Fort_Laramie_(1868)
+1868-10-10|20.38,-76.6|Yara, Cuba|古巴亞拉|Ten Years’ War begins|十年戰爭爆發|Carlos Manuel de Céspedes frees his slaves and starts Cuba’s first war of independence.|塞斯佩德斯釋放自己的奴隸，發動古巴首次獨立戰爭。|Ten_Years'_War
+1869-05-10|41.62,-112.55|Promontory Summit, Utah|猶他普羅蒙特里|Transcontinental railroad|橫貫大陸鐵路|The last spike joins the first railway across North America.|最後一根道釘落下，首條橫貫北美的鐵路接通。|First_transcontinental_railroad
+1869|49.9,-97.14|Red River, Manitoba|曼尼托巴紅河|Red River Rebellion|紅河起事|The Métis under Louis Riel set up a provisional government and win terms for Manitoba.|里埃爾領導梅蒂人成立臨時政府，為曼尼托巴爭得加入聯邦的條件。|Red_River_Rebellion
+1870-03-01|-22.63,-56.03|Cerro Corá, Paraguay|巴拉圭塞羅科拉|End of the Paraguayan War|巴拉圭戰爭結束|President Solano López is killed. Paraguay has lost a huge part of its people.|總統索拉諾‧洛佩斯陣亡，巴拉圭人口損失慘重。|Battle_of_Cerro_Corá
+1871-09-28|-22.9,-43.18|Rio de Janeiro|里約熱內盧|Law of the Free Womb|《自由子宮法》|Brazil frees all children born to enslaved mothers from now on.|巴西規定此後女奴所生子女皆為自由人。|Rio_Branco_Law
+1871-10-08|41.88,-87.63|Chicago|芝加哥|Great Chicago Fire|芝加哥大火|A fire burns for two days, kills about 300 people and leaves 100,000 homeless.|大火延燒兩日，約 300 人喪生，十萬人無家可歸。|Great_Chicago_Fire
+1872-03-01|44.6,-110.5|Yellowstone|黃石|Yellowstone National Park|黃石國家公園|The United States creates Yellowstone, widely held to be the first national park in the world.|美國設立黃石公園，一般視為世界第一座國家公園。|Yellowstone_National_Park
+1874|44,-103.7|Black Hills, South Dakota|南達科他黑山|Gold in the Black Hills|黑山淘金熱|Custer’s expedition finds gold on Lakota land, and miners break the treaty of 1868.|卡斯特遠征隊在拉科塔土地上發現黃金，礦工違約湧入。|Black_Hills_Gold_Rush
+1875-03-03|38.9,-77.04|Washington, D.C.|華盛頓特區|Page Act|《佩吉法》|The first US law to restrict immigration is used mainly to keep out Chinese women.|美國首部限制移民的聯邦法律，主要用來阻擋華人婦女入境。|Page_Act_of_1875
+1876-06-25|45.57,-107.43|Little Bighorn, Montana|蒙大拿小大角河|Battle of the Little Bighorn|小大角戰役|Lakota, Cheyenne and Arapaho warriors wipe out Custer’s command.|拉科塔、夏安與阿拉帕霍戰士殲滅卡斯特部隊。|Battle_of_the_Little_Bighorn
+1876-11-28|19.43,-99.13|Mexico City|墨西哥城|Porfirio Díaz takes power|迪亞斯掌權|Díaz seizes the presidency and will dominate Mexico until 1911.|迪亞斯奪得總統職位，主宰墨西哥直到 1911 年。|Porfirio_Díaz

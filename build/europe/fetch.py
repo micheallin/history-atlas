@@ -19,7 +19,7 @@ for t in open(sys.argv[1]).read().split('\n'):
     u='https://en.wikipedia.org/wiki/'+__import__('urllib.parse').parse.quote(t,safe="(),'!:")
     r=subprocess.run(['curl','-sSL','--compressed','-A','Mozilla/5.0 atlas-check','-w','\n%{http_code}',u],capture_output=True,text=True)
     body,code=r.stdout.rsplit('\n',1)
-    if code!='200': print('BAD',code,t); time.sleep(1); continue
+    if code!='200': print('BAD',code,t); time.sleep(5); continue
     i=body.find('id="mw-content-text"'); j=body.find('id="References"'); 
     p=P(); p.feed(body[i:]); x=re.sub(r'[ \t]+',' ',''.join(p.o)); x=re.sub(r'\n\s*\n+','\n',x)
-    open(f,'w').write(x); time.sleep(.4)
+    open(f,'w').write(x); time.sleep(3)

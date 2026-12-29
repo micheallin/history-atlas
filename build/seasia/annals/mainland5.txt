@@ -1,0 +1,118 @@
+1800|QNH|Fighting over Quy Nhơn|歸仁攻防戰|The Tây Sơn besiege Nguyễn Ánh's garrison in the citadel of Quy Nhơn.|西山軍圍攻歸仁城內的阮映守軍。|Tây_Sơn_wars
+1801-02|QNH|Tây Sơn fleet destroyed|西山水軍大敗|The Tây Sơn suffer a major naval defeat at Quy Nhơn, which opens the way to Huế for Nguyễn Ánh.|西山軍在歸仁水戰中慘敗，阮映進攻順化的路從此打開。|Tây_Sơn_wars
+1803|CNX|Kawila crowned at Chiang Mai|卡維拉受封清邁王|Rama I makes Kawila King of Chiang Mai, as a tributary, for his part in defending Lan Na against the Burmese.|卡維拉抵抗緬甸、守住蘭納有功，拉瑪一世封他為清邁王，仍向暹羅稱臣。|Burmese–Siamese_War_(1802–1805)
+1804|HUE|Schools for the provinces|各省設學|Gia Long orders schools set up in the provinces and lays down rules for their staff and teaching.|嘉隆帝下令各省設立學校，並訂下教職與課程的規範。|Gia_Long
+1805|BKK|Three Seals Law|《三印法典》|The court of Rama I gathers the old and current laws into one code, named after the three seals stamped on it.|拉瑪一世的朝廷把新舊法律彙編成一部法典，因蓋有三枚印章而得名。|Rama_I
+1806|PNH|Ang Chan II crowned|安贊二世加冕|Ang Chan II is crowned King of Cambodia with Siamese backing, but soon turns to Vietnam to balance it.|安贊二世在暹羅扶持下加冕為柬埔寨國王，不久轉向越南，藉以牽制暹羅。|Siamese–Vietnamese_War_(1841–1845)
+1807|HUE|Regional examinations open|阮朝開鄉試|Gia Long holds the first civil service examinations of the Nguyễn dynasty, at regional level.|嘉隆帝舉行阮朝首次科舉，先從地方的鄉試辦起。|Gia_Long
+1808|AMP|Burmese envoys go to Bangkok|緬甸遣使曼谷|King Bodawpaya sends a mission to Bangkok, and Siam sends one in return. War comes again the next year.|波道帕耶王遣使曼谷，暹羅也派使者回訪，但隔年兩國又開戰。|Burmese–Siamese_War_(1809–1812)
+1809-09-07|BKK|Rama I dies|拉瑪一世去世|The founder of the Chakri dynasty dies at 72 and his son succeeds as Rama II. Burmese forces attack Thalang on Phuket in the same reign change.|卻克里王朝的開創者去世，享年七十二歲，其子繼位為拉瑪二世。|Rama_I
+1810-03|PHU|Burmese beaten at Thalang|緬軍在塔朗失利|A Burmese attack on Phuket is driven back, and the officer blamed for the failure is ordered to be executed.|緬甸進攻普吉島失敗，被究責的將領遭下令處死。|Burmese–Siamese_War_(1809–1812)
+1811|PNH|A Cambodian prince turns to Siam|柬埔寨王弟投靠暹羅|Prince Ang Snguon, brother of King Ang Chan II, breaks with him and declares for Rama II of Siam.|國王安贊二世的弟弟安斯農與兄長決裂，宣布投靠暹羅的拉瑪二世。|Lao_rebellion_(1826–1828)
+1812|PNH|Siam marches into Cambodia|暹羅出兵柬埔寨|Siamese troops come in on Ang Snguon's side. King Ang Chan II flees to Saigon and puts himself under Vietnamese protection.|暹羅出兵支持安斯農，國王安贊二世逃到西貢，接受越南保護。|Siamese–Vietnamese_War_(1841–1845)
+1813|PNH|Vietnam restores Ang Chan II|越南送安贊二世復位|Ang Chan II returns to Phnom Penh with Vietnamese help, and the Vietnamese general Lê Văn Duyệt builds him a citadel there.|安贊二世在越南協助下回到金邊，越南將領黎文悅在當地為他築城。|Siamese–Vietnamese_War_(1841–1845)
+1814-02|MNP|Burma puts a vassal on the throne of Manipur|緬甸扶立曼尼普爾國王|A Burmese force invades Manipur and installs Marjit Singh, who had grown up at the Burmese court, as vassal king.|緬軍攻入曼尼普爾，扶立在緬甸宮廷長大的馬吉特‧辛格為藩王。|Bagyidaw
+1815|HUE|Gia Long Code|《嘉隆法典》|A new law code goes into force in Vietnam. Scholars led by Nguyễn Văn Thành had worked on it since 1811.|越南頒行新法典。阮文誠等學者從 1811 年起著手編纂。|Gia_Long
+1816|HUE|An heir is named|冊立太子|Gia Long passes over his eldest son's line and names the future Minh Mạng as heir.|嘉隆帝略過長子一脈，冊立日後的明命帝為太子。|Gia_Long
+1817-01|ASM|Burmese army enters Assam|緬軍進入阿薩姆|The Burmese march into Assam and win the battle of Ghiladhari.|緬軍開進阿薩姆，在吉拉達里擊敗當地軍隊。|Bagyidaw
+1818|VTE|Wat Sisaket begun|西薩格寺動工|King Anouvong starts building Wat Sisaket in Vientiane.|阿努馮王在永珍興建西薩格寺。|Lao_rebellion_(1826–1828)
+1819-06-05|AMP|Bagyidaw becomes king|巴基道即位|Bodawpaya dies after a reign of 37 years and his grandson Bagyidaw takes the Burmese throne unopposed.|波道帕耶去世，孫子巴基道順利繼承緬甸王位。|Bagyidaw
+1820-02-03|HUE|Gia Long dies|嘉隆帝駕崩|Gia Long dies and Minh Mạng succeeds him. In the same year cholera kills more than 100,000 people in the northern provinces.|嘉隆帝駕崩，明命帝繼位。同一年北方各省霍亂流行，奪走十萬多人的性命。|Gia_Long Minh_Mạng
+1821-11|KDH|Siam seizes Kedah|暹羅攻占吉打|Siamese ships from Ligor land at Alor Setar and take Kedah. Its sultan flees to British Penang.|暹羅船隊從洛坤出發，在亞羅士打登陸並占領吉打，蘇丹逃往英屬檳城。|Siamese_invasion_of_Kedah
+1822|BKK|Crawfurd's mission to Siam|克勞福出使暹羅|John Crawfurd comes to Bangkok for the British but wins no change in Siam's trade rules. In July Burma completes its conquest of Assam.|約翰‧克勞福代表英方出使曼谷，但沒能讓暹羅改變貿易規則。同年七月，緬甸平定阿薩姆。|Lao_rebellion_(1826–1828) Bagyidaw
+1823-09|CTG|Clash on a border island|邊境小島衝突|British and Burmese troops fight over Shalpuri island near Chittagong, one of the triggers of the first Anglo-Burmese war.|英軍與緬軍為吉大港附近的沙普里島交戰，成為第一次英緬戰爭的導火線之一。|First_Anglo-Burmese_War
+1825|MRK|The British take Mrauk-U|英軍攻取妙烏|The British attack the old capital of Arakan on 29 March. A Burmese attempt to win back the delta fails in November.|英軍 3 月 29 日進攻若開古都妙烏；十一月，緬軍反攻三角洲失敗。|First_Anglo-Burmese_War Bagyidaw
+1827|VTE|Siam sacks Vientiane|暹羅攻陷永珍|Siamese armies defeat Anouvong's revolt at Nong Bua Lamphu and take Vientiane.|暹羅軍在農磨蘭普擊敗起兵的阿努馮，並攻下永珍。|Lao_rebellion_(1826–1828)
+1829|CHP|Siam tightens its hold on the Lao kingdoms|暹羅收緊對寮國諸王的控制|After Anouvong's defeat the kings of Champasak rule only with Bangkok's approval.|阿努馮失敗後，占巴塞的國王須經曼谷認可才能在位。|List_of_monarchs_of_Laos
+1830|MNP|Border with Manipur redrawn|重劃曼尼普爾邊界|The British redraw the border and give the Kabaw Valley back to Burma.|英國重劃邊界，把卡巴河谷還給緬甸。|Bagyidaw
+1831|KDH|Kedah rises against Siam|吉打起兵反抗暹羅|Tengku Kudin, nephew of the exiled sultan, takes Alor Setar. The Siamese win it back four months later.|流亡蘇丹的姪子東姑古丁奪回亞羅士打，四個月後又被暹羅收復。|Siamese_invasion_of_Kedah
+1832|PHR2|The last of Champa is annexed|占婆最後的領地被併|Minh Mạng abolishes Panduranga, the last remnant of the Cham kingdom.|明命帝廢除占婆最後殘存的賓童龍，占婆王國至此告終。|History_of_Champa
+1833|SGN|Lê Văn Khôi's revolt|黎文𠐤起事|Lê Văn Khôi rises in Saigon, and Siam sends an army into Cambodia and southern Vietnam to support the rebels.|黎文𠐤在西貢起兵反阮，暹羅趁機出兵柬埔寨與越南南部。|Siamese–Vietnamese_War_(1841–1845)
+1834|PNH|Vietnam rules Cambodia as Trấn Tây|越南在柬埔寨設鎮西城|The Siamese are beaten at Vàm Nao and withdraw. Vietnam builds a citadel at Phnom Penh to run the country.|暹羅軍在瓦瑙河口戰敗撤退，越南在金邊修築鎮西城，直接治理柬埔寨。|Siamese–Vietnamese_War_(1841–1845)
+1836|TNI|Tây Ninh province created|設立西寧|Vietnam takes the Khmer district of Roung Damrei and turns it into Tây Ninh.|越南把高棉人居住的地區併入版圖，改設西寧。|Siamese–Vietnamese_War_(1841–1845)
+1837-04-30|AVA|Tharrawaddy seizes the Burmese throne|沙耶瓦底奪位|Prince Tharrawaddy rebels in February and forces his brother Bagyidaw to abdicate two months later.|沙耶瓦底親王二月起兵，兩個月後迫使兄長巴基道退位。|Bagyidaw
+1838-02|KSV|Cambodian officials rebel|柬埔寨官員反越|Snang Ey, a Cambodian official serving the Vietnamese, kills their delegate and raises a revolt.|在越南人手下任職的柬埔寨官員殺死越方代表，起兵反抗。|Siamese–Vietnamese_War_(1841–1845)
+1839-12-24|BAT|Ang Em goes over to Vietnam|安恩投向越南|Prince Ang Em seizes Battambang from Siam's officials, then takes his people over to the Vietnamese side.|王子安恩奪下馬德望，擒住暹羅派任的官員，隨後投向越南。|Siamese–Vietnamese_War_(1841–1845)
+1840|PUR|Cambodia rises against Vietnam|柬埔寨全面反越|A general uprising breaks out. Siamese troops under Bodindecha come in, and the Vietnamese at Pursat sign a truce on 30 December.|柬埔寨各地起事反抗越南，暹羅大將波丁德查率軍介入，菩薩的越南守將於 12 月 30 日簽約罷兵。|Siamese–Vietnamese_War_(1841–1845)
+1841|OUD|Siam escorts Ang Duong to Oudong|暹羅護送安東入烏棟|Siamese troops bring Prince Ang Duong to Oudong in May. Minh Mạng has died, and Vietnam pulls out of Phnom Penh.|暹羅軍五月護送王子安東進入烏棟。同年明命帝駕崩，越軍撤出金邊。|Siamese–Vietnamese_War_(1841–1845)
+1842-04|HTI|Vietnam holds Hà Tiên|越南守住河仙|A Siamese fleet attacks Hà Tiên and is driven off.|暹羅船隊進攻河仙，被越軍擊退。|Siamese–Vietnamese_War_(1841–1845)
+1843|OUD|Ang Duong sends tribute to Bangkok|安東向曼谷進貢|Ang Duong sends tribute to Rama III, while Vietnam still backs a rival court.|安東遣使向拉瑪三世進貢，越南則繼續支持另一方。|Siamese–Vietnamese_War_(1841–1845)
+1844|TNI|Vietnam reorganizes the Tây Ninh border|越南整頓西寧邊防|The emperor Thiệu Trị sets up a new headquarters for Tây Ninh on the Cambodian border.|紹治帝在柬埔寨邊境為西寧另設治所。|Siamese–Vietnamese_War_(1841–1845)
+1845-12|OUD|Siam and Vietnam make peace|暹羅與越南議和|Worn out by years of war in Cambodia, the two sides agree to stop fighting.|兩國在柬埔寨連年交戰，都已精疲力盡，於是停戰議和。|Siamese–Vietnamese_War_(1841–1845)
+1846-11-17|AMP|Pagan Min becomes king|蒲甘明即位|King Tharrawaddy dies and his son Pagan Min succeeds him.|沙耶瓦底王去世，兒子蒲甘明繼位。|Pagan_Min
+1848|OUD|Ang Duong crowned|安東加冕|Ang Duong is crowned King of Cambodia at Oudong, recognized by both Siam and Vietnam.|安東在烏棟加冕為柬埔寨國王，獲暹羅與越南雙方承認。|Siamese–Vietnamese_War_(1841–1845)
+1849-06|BKK|Cholera in Bangkok|曼谷霍亂|An epidemic sweeps Bangkok. General Bodindecha, who had led Siam's wars in Cambodia, is among the dead.|霍亂在曼谷蔓延，曾率軍征戰柬埔寨的大將波丁德查也染病去世。|Siamese–Vietnamese_War_(1841–1845)
+1850-09-23|LPB|A new king in Luang Prabang|龍坡邦新王繼位|King Soukha Seum dies and his brother Chantharath succeeds him under Siamese overlordship.|蘇卡森王去世，弟弟占塔臘繼位，仍臣屬暹羅。|List_of_monarchs_of_Laos
+1851|BKK|Mongkut becomes king|蒙固王即位|Rama III dies. Mongkut leaves the monkhood after 27 years to take the throne, with his brother Pinklao as Second King.|拉瑪三世去世，出家二十七年的蒙固還俗即位，並立弟弟平克勞為副王。|Mongkut
+1852|RGN|Second Anglo-Burmese War|第二次英緬戰爭|The British seize Rangoon and annex Lower Burma, cutting the kingdom off from the sea.|英國攻占仰光並併吞下緬甸，緬甸王國從此失去出海口。|British_rule_in_Burma Second_Anglo-Burmese_War
+1854|HAN|A scholar's revolt in the north|高伯适起事|The poet Cao Bá Quát joins a rising against the Nguyễn court near Hanoi and is killed.|詩人高伯适在河內附近參與起事反抗阮朝，兵敗身死。|Cao_Bá_Quát
+1856-04-05|BKK|Bowring Treaty comes into force|《寶寧條約》生效|Britain and Siam exchange ratifications. Siam now has low fixed duties and British subjects answer to their own consul.|英暹兩國互換批准書。此後暹羅關稅固定在低稅率，英國人則由本國領事審判。|Bowring_Treaty
+1860|DAD|French leave Tourane|法軍撤出土倫|After a long Vietnamese siege the French give up Tourane in March and keep only Saigon. Ang Duong of Cambodia dies the same year.|越軍久圍之下，法軍三月撤出土倫，只保住西貢。同年柬埔寨國王安東去世。|Siege_of_Tourane Norodom_of_Cambodia
+1861-02-25|SGN|French break out of Saigon|法軍突破西貢防線|French and Spanish troops storm the siege lines at Kỳ Hòa and move into the Mekong delta.|法西聯軍攻破越軍在奇和的圍城防線，進而深入湄公河三角洲。|Cochinchina_campaign
+1864|SGN|Colony of French Cochinchina|法屬交趾支那成立|The three southern provinces ceded in 1862 formally become a French colony. In Cambodia, Norodom is crowned.|1862 年割讓的南部三省正式成為法國殖民地。同年諾羅敦在柬埔寨加冕。|French_Indochina Norodom_of_Cambodia
+1865|SGN|First newspaper in romanized Vietnamese|第一份國語字報紙|Gia Định Báo starts in Saigon, printed in the Latin alphabet that would become Vietnam's script.|《嘉定報》在西貢創刊，用拉丁字母拼寫越南語，這套文字日後成為越南的國語字。|Gia_Định_Báo
+1866|MDL|Palace rebellion in Mandalay|曼德勒宮變|Two of King Mindon's sons try to seize power and murder his brother and heir, Prince Kanaung.|敏東王的兩個兒子企圖奪權，殺害敏東的弟弟兼王儲加囊親王。|Mindon_Min
+1869|RGN|The Suez Canal opens the rice trade|蘇伊士運河帶動稻米出口|The new canal brings Burma's rice closer to Europe, and rice becomes British Burma's main export.|運河通航後，緬甸稻米運往歐洲更快，成為英屬緬甸的主要出口。|British_rule_in_Burma
+1870|NKP|Phra Pathommachedi completed|佛統大塔完工|The great stupa at Nakhon Pathom, begun under Mongkut, is finished.|蒙固王時開始重修的佛統大塔完工。|Timeline_of_Thai_history
+1871|MDL|Fifth Buddhist council|第五次佛教結集|Mindon calls a great Buddhist council in Mandalay and sends a jewelled crown for the Shwedagon in British-held Rangoon.|敏東王在曼德勒召集佛教結集，並為英國治下的仰光大金塔獻上鑲寶石的塔冠。|Mindon_Min
+1872|LPB|Siam recognizes Oun Kham|暹羅承認溫坎王|Oun Kham has ruled Luang Prabang since 1870, but Siam recognizes him only now.|溫坎 1870 年起統治龍坡邦，到這一年才獲暹羅承認。|List_of_monarchs_of_Laos
+1875-03|KAY|Mindon gives up the Karenni States|敏東王讓出克倫尼諸邦|To avoid being annexed, Mindon gives up his claim to the Karenni States.|為了避免王國被併吞，敏東王放棄克倫尼諸邦。|Timeline_of_Burmese_history
+1876|SHW|Saya San born|薩耶山出生|Saya San, who will lead Burma's great peasant revolt in 1930, is born in Shwebo on 24 October.|1930 年緬甸農民大起義的領袖薩耶山，10 月 24 日生於瑞波。|Saya_San
+1878-10|MDL|Thibaw succeeds Mindon|錫袍王繼位|Mindon dies. Thibaw becomes king, and a few months later scores of royal princes and princesses are killed.|敏東王去世，錫袍繼位，隨後數十名王子公主遭到殺害。|Thibaw_Min
+1880|MDL|Thibaw's lottery ends|錫袍王停辦彩券|The king had started lotteries to raise money. The experiment ruins many players and is stopped.|國王為了籌錢開辦彩券，許多人因此破產，這一年停辦。|Thibaw_Min
+1881|MNP|Britain draws the Manipur border alone|英國片面劃定曼尼普爾邊界|British India sends a commission to mark the border without Burma's agreement.|英屬印度未經緬甸同意，就派委員會劃定邊界。|Third_Anglo-Burmese_War
+1882-04-25|HAN|Rivière seizes the citadel of Hanoi|李維業攻占河內城|Commandant Henri Rivière storms the citadel, setting off the war for Tonkin. In Bangkok the Chakri Maha Prasat hall is completed.|法國軍官李維業攻下河內城，揭開爭奪東京地區的戰爭。同年曼谷的節基殿落成。|Tonkin_Campaign Chulalongkorn
+1897|PNH|France takes control in Cambodia|法國掌握柬埔寨實權|The French resident-general has Paris give him the powers of King Norodom to issue decrees and collect taxes.|法國駐柬最高官員獲巴黎授權，接掌諾羅敦國王的頒令與徵稅權。|French_protectorate_of_Cambodia
+1898-08-24|HUE|“Only one government” in Annam|安南「只剩一個政府」|The French resident-superior declares that Annam no longer has two administrations, only one, the French.|法國駐安南欽使宣告：安南王國不再有兩個政府，只剩一個，也就是法國的政府。|French_Indochina
+1899-04-19|VTE|Laos joins French Indochina|寮國併入法屬印度支那|Laos is added to the Indochinese Union.|寮國加入印度支那聯邦。|French_Indochina
+1900|NGH|Phan Bội Châu passes his examination|潘佩珠考中鄉試|Phan Bội Châu takes the top honours at the regional examination and then gives himself to anti-French work.|潘佩珠以第一名考中鄉試，此後投身反法運動。|Phan_Bội_Châu
+1901|KOR|Railway from Bangkok to Korat|曼谷至呵叻鐵路通車|Siam opens its first long railway line. In the same year holy men lead a revolt along the Mekong.|暹羅開通曼谷到呵叻的鐵路。同年湄公河沿岸爆發由「聖人」領導的起事。|Chulalongkorn
+1902|PAT|Siam deposes the last raja of Patani|暹羅廢黜最後一任北大年拉惹|The raja refuses Bangkok's reforms and is arrested, which ends Patani as a separate state.|拉惹拒絕曼谷的行政改革而被捕，北大年自此不再是獨立的邦國。|Pattani_Kingdom
+1903|HUE|A prince for the resistance|反法運動找到親王|Phan Bội Châu wins over Prince Cường Để, a descendant of Gia Long, as figurehead of his movement.|潘佩珠找到嘉隆帝的後裔彊㭽，請他擔任反法運動的領袖。|Phan_Bội_Châu
+1904|PNH|Norodom dies|諾羅敦去世|The French pass over Norodom's sons and give the Cambodian crown to his half-brother Sisowath.|法國人略過諾羅敦的兒子，把柬埔寨王位交給他同父異母的弟弟西索瓦。|French_protectorate_of_Cambodia
+1910-10-23|BKK|Chulalongkorn dies|朱拉隆功去世|Chulalongkorn dies in Bangkok and his son Vajiravudh becomes Rama VI.|朱拉隆功在曼谷去世，兒子瓦棲拉兀繼位為拉瑪六世。|Chulalongkorn
+1911|BKK|Siam's first airfield|暹羅第一座機場|An airfield is opened at the Sra Pathum racecourse in Bangkok.|曼谷的沙巴吞賽馬場設立機場，是泰國第一座機場。|Timeline_of_Thai_history
+1912|BKK|Young officers plot a coup|青年軍官密謀政變|A plot against Vajiravudh's absolute rule is found out before it starts.|青年軍官企圖推翻瓦棲拉兀的專制統治，還沒動手就失敗。|Siamese_revolution_of_1932
+1913|HAN|Bomb attacks in Tonkin|北圻炸彈攻擊|Men linked to Phan Bội Châu's league kill a Vietnamese governor and two French officers in April. In the south crowds attack offices and prisons.|四月，與潘佩珠組織有關的人炸死一名越南巡撫與兩名法國軍官；南部也有群眾攻擊官署與監獄。|Phan_Bội_Châu French_Indochina
+1914|LPB|A French-built palace|法國興建王宮|The French build King Sisavang Vong a new palace in Luang Prabang, while real power stays with them.|法國人在龍坡邦為西薩旺馮國王興建新王宮，實權仍握在法國人手中。|French_Indochina
+1915-02-13|MDL|Aung San born|翁山出生|Aung San, later the leader of Burmese independence, is born.|日後領導緬甸獨立的翁山出生。|Aung_San
+1916|HUE|Emperor Duy Tân's plot|維新帝起事失敗|The young emperor joins Trần Cao Vân in planning a revolt. It is found out, and the French send him into exile.|年輕的維新帝與陳高雲密謀起事，事情敗露後遭法國人流放。|French_Indochina Duy_Tân
+1917|TNG|Thái Nguyên uprising|太原起義|Prison guards and political prisoners seize the penitentiary and hold the town for several days.|獄警與政治犯聯手奪下太原監獄，並一度占領城區。|August_Revolution
+1918|PAR|Siam ends the war among the victors|暹羅以戰勝國身分結束大戰|Siam, which had declared war on Germany in 1917, sends an expeditionary force to France.|暹羅 1917 年對德奧宣戰，這一年派遠征軍抵達法國。|Siam_in_World_War_I
+1920-12|PAR|Ho Chi Minh at the Congress of Tours|胡志明出席圖爾大會|Under the name Nguyễn Ái Quốc he votes with the founders of the French Communist Party. In Rangoon, students strike against the new university act.|他以阮愛國之名出席大會，投票支持創立法國共產黨。同年仰光學生罷課，抗議大學法。|Ho_Chi_Minh
+1921|HAN|Workers and students return from France|越南人自法國歸來|Vietnamese who served or studied in France begin to claim the same rights as Frenchmen.|曾在法國服役或求學的越南人，開始爭取與法國人同等的權利。|French_Indochina
+1922|SHN|Federated Shan States|撣邦聯邦成立|The British group the Shan principalities under one council of chiefs.|英國把撣族各土邦組成聯邦，設立土司會議。|Panglong_Conference
+1923|SGN|Constitutionalist Party in Saigon|西貢成立立憲黨|Bùi Quang Chiêu's party asks for reform within French rule.|裴光炤創立立憲黨，主張在法國統治下推動改革。|French_Indochina
+1924|BKK|Palace Law of Succession|王位繼承法|Vajiravudh sets fixed rules for who may inherit the Siamese throne.|瓦棲拉兀頒布《王位繼承法》，明定暹羅王位的繼承順序。|Ananda_Mahidol
+1925|BKK|Siam wins back its legal rights|暹羅收回權利|A new treaty with Britain replaces the Bowring Treaty. In November Vajiravudh dies and Prajadhipok succeeds him.|暹羅與英國另訂新約，取代《寶寧條約》。同年瓦棲拉兀去世，巴差提朴繼位。|Bowring_Treaty Ananda_Mahidol
+1927|HAN|Vietnamese Nationalist Party founded|越南國民黨成立|Nguyễn Thái Học founds the party in Hanoi. In Paris, seven young Siamese meet in February to plan a change of regime.|阮太學在河內創立越南國民黨。同年二月，七名暹羅青年在巴黎密會，計畫改變國內政體。|Việt_Nam_Quốc_Dân_Đảng Siamese_revolution_of_1932
+1928-07|UDO|Ho Chi Minh in Siam|胡志明潛入暹羅|He arrives in July and works among the Vietnamese who live in northeast Siam.|胡志明七月抵達暹羅，在東北部的越僑社群中活動。|Ho_Chi_Minh
+1929-02-09|HAN|Labour recruiter Bazin killed|招工頭子巴贊遇刺|The killing of a hated French labour recruiter leads to mass arrests of nationalists.|人人痛恨的法國招工商人遇刺，法國當局隨即大舉逮捕民族主義者。|Yên_Bái_mutiny
+1933-10|BKK|Boworadet rebellion|波汶拉德叛亂|A royalist army marches on Bangkok to undo the revolution of 1932 and is beaten.|保王派軍隊進逼曼谷，想推翻 1932 年革命的成果，結果失敗。|Boworadet_rebellion
+1934|ANG|Digging under Angkor Wat|吳哥窟中央塔挖掘|The conservator George Trouvé excavates the pit beneath the central shrine.|古蹟保存官特魯韋挖掘中央聖殿下方的深井。|Angkor_Wat
+1935-03-02|BKK|Prajadhipok abdicates|巴差提朴退位|The king abdicates from England. The assembly chooses Ananda Mahidol, aged nine, as his successor.|國王在英國宣布退位，國會選出年僅九歲的阿南塔瑪希敦繼位。|List_of_monarchs_of_Thailand Ananda_Mahidol
+1936|HAN|Hanoi to Saigon by rail|河內到西貢鐵路全通|The Trans-Indochinois line opens. In Rangoon, students strike after Aung San and U Nu are expelled from the university.|縱貫印度支那的鐵路全線通車。同年仰光大學開除翁山與吳努，引發學生罷課。|French_Indochina Aung_San
+1937-04-01|RGN|Burma separated from India|緬甸脫離印度|Burma becomes a separate British colony with its own parliament, and Ba Maw is its first prime minister.|緬甸與印度分治，成為有自己議會的英國殖民地，巴莫出任首任總理。|British_rule_in_Burma
+1951|BKK|Manhattan Rebellion|曼哈頓號叛變|Navy officers seize Prime Minister Phibun aboard a ship. The army and air force crush them, and he swims to safety.|海軍軍官在船上劫持總理鑾披汶，陸軍與空軍出兵鎮壓，他跳水游泳脫身。|Manhattan_Rebellion
+1952-11-13|BKK|Thailand's anti-communist law|泰國通過反共法|After arrests of peace campaigners, parliament passes a law against communism.|當局逮捕和平運動人士後，國會通過反共法。|Communist_insurgency_in_Thailand
+1958|RGN|Ne Win's first government|尼溫首次執政|With his party split, U Nu hands power to General Ne Win as caretaker. In Bangkok, Sarit takes full power in October.|執政黨分裂，吳努把政權交給尼溫將軍的看守政府。同年十月，沙立在曼谷獨攬大權。|Ne_Win Sarit_Thanarat
+1996|BKK|Thailand goes to the polls|泰國大選|The November election brings Chavalit Yongchaiyudh to office, a few months before the baht collapses.|十一月大選後，差瓦立出任總理，幾個月後就爆發泰銖危機。|1996_Thai_general_election
+1998-04-15|BAT|Pol Pot dies|波布去世|The Khmer Rouge leader dies near the Thai border without ever facing an international court.|赤柬領袖波布在泰柬邊境附近去世，始終沒有受到國際法庭審判。|Pol_Pot
+1999-04-30|HAN|Cambodia joins ASEAN|柬埔寨加入東協|With Cambodia's entry, all ten countries of the region belong to the association. The last Khmer Rouge leaders are captured the same year.|柬埔寨入會後，區內十國全數加入東協。同年赤柬最後的領導人被捕。|ASEAN Khmer_Rouge
+2000-11|HAN|Clinton visits Vietnam|柯林頓訪問越南|Bill Clinton is the first US president to visit Vietnam since the war ended.|柯林頓成為越戰結束後首位訪問越南的美國總統。|United_States–Vietnam_relations
+2001-01|BKK|Thaksin wins by a landslide|塔克辛大勝|Thaksin Shinawatra's Thai Rak Thai party sweeps the election and he becomes prime minister.|塔克辛領導的泰愛泰黨大勝，他出任總理。|Thaksin_Shinawatra
+2002|MSA|Shelling on the Thai border|泰緬邊境砲擊|The Burmese army shells the Thai border town of Mae Sai while fighting Shan rebels.|緬甸軍隊與撣族武裝交戰時，砲擊泰國邊境城鎮美賽。|Shan_people
+2003|PNH|Agreement on a Khmer Rouge tribunal|赤柬法庭協議|Cambodia and the United Nations agree to set up a joint court for the crimes of the Khmer Rouge.|柬埔寨與聯合國簽約，同意合設法庭審理赤柬罪行。|Cambodian_genocide
+2005-11|NPT|Burma moves its capital|緬甸遷都|The generals start moving ministries from Rangoon to a new city in the interior, later named Naypyidaw.|軍政府開始把各部會從仰光遷往內陸新城，後來定名為奈比多。|Naypyidaw
+2009|BKK|Protests stop an ASEAN summit|示威中斷東協峰會|In April, supporters of Thaksin storm the summit in Pattaya and riot in Bangkok.|四月，支持塔克辛的紅衫軍闖入芭達雅的東協峰會會場，曼谷也爆發衝突。|2009_Thai_political_unrest
+2011|NPT|Myanmar's junta makes way for Thein Sein|緬甸軍政府改組|A nominally civilian government under Thein Sein takes over in March. In August Yingluck Shinawatra becomes Thailand's first woman prime minister.|三月，登盛領導名義上的文人政府上台。八月，盈拉成為泰國首位女總理。|2011–2015_Myanmar_political_reforms Yingluck_Shinawatra
+2012-04-01|RGN|Aung San Suu Kyi wins a seat|翁山蘇姬當選國會議員|Her party wins nearly all the by-election seats it contests.|她的政黨在國會補選中幾乎囊括所有參選席次。|2012_Myanmar_by-elections
+2013-02|PAT|Peace talks for southern Thailand|泰南和談|The government and a separatist group sign a first agreement to hold peace talks.|政府與分離組織首度簽署和談協議。|Timeline_of_Thai_history
+2016|BKK|Bhumibol dies|蒲美蓬去世|King Bhumibol dies on 13 October after 70 years on the throne, and Vajiralongkorn succeeds him. In Rakhine, Rohingya militants attack border posts on 9 October.|在位七十年的蒲美蓬 10 月 13 日去世，瓦吉拉隆功繼位。同月 9 日，羅興亞武裝攻擊若開邦的邊境哨所。|Bhumibol_Adulyadej Internal_conflict_in_Myanmar
+2018-07|CRI|Boys rescued from Tham Luang cave|睡美人洞救援|Divers bring out twelve boys and their football coach after more than two weeks in a flooded cave.|十二名少年足球隊員與教練受困淹水的洞穴兩個多星期後，由潛水員全數救出。|Tham_Luang_cave_rescue
+2019-02|HAN|Trump and Kim meet in Hanoi|川金河內會|The second summit of Donald Trump and Kim Jong Un ends without an agreement.|川普與金正恩第二次會晤，沒有達成協議就結束。|2019_North_Korea–United_States_Hanoi_Summit
+2020|BKK|Students challenge the Thai order|泰國學生示威|Young protesters demand a new constitution and, breaking a taboo, reform of the monarchy. Myanmar's NLD wins the November election.|年輕示威者要求制定新憲法，並打破禁忌要求改革王室。同年十一月，緬甸全國民主聯盟贏得大選。|2020–2021_Thai_protests 2020_Myanmar_general_election
+2022-07|RGN|Junta executes four opponents|緬甸軍方處決四名異議者|Myanmar carries out its first executions in decades, among them the democracy activist Ko Jimmy.|緬甸數十年來首度執行死刑，受害者包括民運人士哥吉米。|Kyaw_Min_Yu
+2025-03-28|MDL|Earthquake strikes Myanmar|緬甸大地震|A magnitude 7.7 earthquake near Mandalay kills thousands and brings down a tower under construction in Bangkok.|曼德勒附近發生規模 7.7 地震，數千人喪生，曼谷一棟興建中的大樓也倒塌。|2025_Myanmar_earthquake
+1877|SGN|Saigon cathedral begun|西貢聖母大教堂動工|The French lay the first stone of the cathedral of Notre-Dame, with materials shipped from France.|法國人為西貢聖母大教堂奠基，建材由法國運來。|Notre-Dame_Cathedral_Basilica_of_Saigon
+1879-07|SGN|First civilian governor of Cochinchina|交趾支那首任文人總督|Le Myre de Vilers takes over from the admirals who had ruled the colony. In Burma, relations with Britain break down after Thibaw's palace killings.|勒米爾‧德維萊接替歷任海軍將領，成為殖民地首任文人總督。同年錫袍王宮中殺戮之後，英緬關係破裂。|Charles_Le_Myre_de_Vilers Third_Anglo-Burmese_War

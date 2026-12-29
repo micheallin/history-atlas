@@ -1,0 +1,247 @@
+889|The era name becomes Kanpyo under Emperor Uda.|宇多天皇改元寬平。|改元寛平|Q:JX
+891|The regent Fujiwara no Mototsune dies.|攝政藤原基經去世。|摂政基経死|Q:JX
+897|Uda abdicates and thirteen-year-old Daigo takes the throne.|宇多天皇讓位，十三歲的醍醐天皇即位。|於太極澱即位|Q:JX
+898|Retired Emperor Uda goes hunting and visits the falls at Miyataki.|宇多上皇出外鷹狩，遊覽宮瀧。|直指宮瀧|Q:JX
+899|Fujiwara no Tokihira and Sugawara no Michizane become ministers of left and right.|藤原時平任左大臣，菅原道真任右大臣。|任右大臣。年五十六|Q:JX
+900|Two dowager empresses die in one year.|太皇太后藤原明子、皇太后班子相繼去世。|藤原明子崩&皇太后班子，崩|Q:JX
+901|Sugawara no Michizane is sent away to Dazaifu.|菅原道真被貶為大宰權帥。|任太宰權帥|Q:JX
+902|A heron landing on the palace roof is recorded as an omen.|有鷺停在宮中南殿屋上，視為異兆。|有鷺集南殿|Q:JX
+903|Sugawara no Michizane dies at Dazaifu.|菅原道真在大宰府去世。|於太宰府薨|Q:JX
+904|Two-year-old Prince Yasuakira becomes crown prince.|立兩歲的保明親王為皇太子。|保明親王，立皇太子|Q:JX
+905|Retired Emperor Uda takes full Buddhist vows on Mount Hiei.|宇多法皇在比叡山受戒。|法皇於叡山戒壇院|Q:JX
+906|The emperor marks Uda's fortieth year at Suzaku-in.|天皇在朱雀院慶賀法皇四十歲。|奉賀法皇四十筭|Q:JX
+907|A comet appears. Retired Emperor Uda visits Kumano.|彗星出現。宇多法皇參詣熊野。|彗星食太白&參御熊野山|Q:JX
+908|Pei Qiu of Balhae arrives as envoy.|渤海使裴璆抵伯耆國。|渤海入覲大使裴璆|Q:JX
+909|Fujiwara no Tokihira dies at thirty-nine.|左大臣藤原時平去世，年三十九。|左大臣藤原時平，薨|Q:JX
+910|Drought in the sixth and seventh months.|六七月天下旱災。|天下旱魃|Q:JX
+911|Floods in the sixth month.|六月洪水。|六月，有洪水|Q:JX
+912|The scholar Ki no Haseo dies.|漢學者紀長谷雄去世。|紀朝臣長谷雄，薨|Q:JX
+913|Summer drought, then a gale that tears up trees and houses.|夏旱，八月大風拔木毀屋。|拔木發屋|Q:JX
+914|Miyoshi no Kiyoyuki sends the throne his twelve proposals. 617 houses burn.|三善清行上《意見封事》。京中六百餘戶失火。|三善清行意見云&六百十七烟燒亡|Q:JX
+915|A smallpox epidemic.|天花流行，死者甚多。|天下疱瘡|Q:JX
+916|The emperor marks Uda's fiftieth year. The crown prince comes of age.|慶賀宇多法皇五十歲。皇太子元服。|奉賀法皇五十之筭&皇太子加元服|Q:JX
+917|Bandits burn the Fuji district office. Drought.|群盜燒毀駿河富士郡官舍。旱災。|為群盜被燒亡|Q:JX
+918|Floods. The scholar Miyoshi no Kiyoyuki dies.|八月洪水。學者三善清行去世。|八月，洪水&三善朝臣清行，薨|Q:JX
+919|A Balhae mission lands in Wakasa. A Chinese merchant sends a peacock.|渤海使抵若狹國。唐商獻孔雀。|渤海客徒來著&獻孔雀|Q:JX
+920|The Balhae envoy Pei Qiu is received; it is the last such mission.|接見渤海使裴璆，為最後一次渤海使。|渤海使人裴璆|Q:JX
+921|Sufukuji temple in Omi burns.|近江崇福寺火災。|崇福寺火災|Q:JX
+922|The monk Zomyo resigns as head of the Tendai school.|增命辭天台座主。|增命辭天台座主|Q:JX
+923|The crown prince dies suddenly. The era becomes Encho. An epidemic of coughs.|皇太子保明親王驟逝。改元延長。天下咳疫。|無病而薨&天下咳疫|Q:JX
+924|Fujiwara no Tadahira becomes minister of the left.|藤原忠平任左大臣。|右大臣藤原忠平，任左大臣|Q:JX
+925|The five-year-old crown prince dies. Severe drought.|五歲的皇太子慶賴親王去世。大旱。|皇太子慶賴親王&天下大旱|Q:JX
+926|The monk Kanken's party asks leave to go to China on a merchant ship.|僧寬建等奏請搭唐商船入唐求法。|就唐商人船入唐求法|Q:JX
+927|A rebuilt Sufukuji temple is dedicated.|供養重建的崇福寺。|供養崇福寺|Q:JX
+928|Epidemic kills many courtiers. Earthquakes.|疫病流行，多名高官病亡。屢有地震。|疾疫最甚|Q:JX
+929|Plague fills the roads with dead. Kyon Hwon of Later Baekje sends envoys.|疫病死者滿路。後百濟甄萱遣使到對馬。|死者溢路&新羅甄萱使|Q:JX
+930|Lightning strikes the palace, killing officials. Daigo gives way to young Suzaku.|雷擊清涼殿，官員死傷。醍醐天皇讓位給八歲的朱雀天皇。|禪位皇太子寬明&雷震清涼殿|Q:JX
+931|Retired Emperor Uda dies.|宇多法皇去世。|太上法皇崩|Q:JX
+932|The new emperor holds the Great Thanksgiving Rite.|朱雀天皇舉行大嘗會。|大嘗會。近江、丹波|Q:JX
+933|Tokoji temple dedicates a new hall and a full set of scriptures.|東光寺新堂落成，供養一切經。|東光寺內更立一堂|Q:JX
+934|Lightning burns the west pagoda of Todaiji.|東大寺西塔遭雷火燒毀。|雷火燒亡東大寺西塔|Q:JX
+935|A debate at the Yuima assembly in Kofukuji makes the young monk Ryogen known.|興福寺維摩會，青年僧良源以論義揚名。|良源大法師|Q:JX
+936|A thousand pirate ships raid the Inland Sea coast.|南海道海賊船千餘艘劫掠。|賊船千餘艘|Q:JX
+937|Emperor Suzaku comes of age.|朱雀天皇元服。|天皇元服。年十五歲|Q:JX
+938|A great earthquake shakes the capital for months.|京都大地震，餘震數月。|地大震動|Q:JX
+939|Taira no Masakado rebels in the east and calls himself new emperor.|平將門在關東叛亂，自稱新皇。|將門謀叛亂逆|Q:JX
+940|Taira no Masakado is killed.|平將門敗死，首級送京。|將門之頭，進於洛都|Q:JX
+941|Fujiwara no Sumitomo's pirate revolt ends. Fujiwara no Tadahira becomes chancellor.|藤原純友之亂平定。藤原忠平任關白。|以摂政忠平為関白|Q:JX
+942|The emperor gives thanks at Kamo for victory over the rebels.|天皇行幸賀茂社，酬謝平亂。|是并賊亂之間宿賽也|Q:JX
+943|A solar eclipse stops state business.|六月日食，停止政務。|日食。廢務|Q:JX
+944|Hasedera temple burns down.|長谷寺焚毀。|長谷寺燒亡|Q:JX
+945|Epidemic, and the Kamo river floods the capital.|疫病流行，鴨川洪水。|京中洪水|Q:JX
+946|Suzaku abdicates; Emperor Murakami takes the throne.|朱雀天皇讓位，村上天皇即位。|讓位於皇太子成明親王|Q:JX
+947|The era becomes Tenryaku.|改元天曆。|改為天曆元年|Q:JX
+948|A smallpox outbreak.|天花流行。|有皰瘡患|Q:JX
+949|Chancellor Fujiwara no Tadahira and Retired Emperor Yozei die.|關白藤原忠平、陽成上皇去世。|忠平，薨&陽成太上法皇，崩|Q:JX
+950|The infant Prince Norihira becomes crown prince.|立出生三個月的憲平親王為皇太子。|憲平親王，立皇太子|Q:JX
+951|The first court banquet for the last chrysanthemums is held.|宮中首次舉行殘菊宴。|初發殘菊廣宴|Q:JX
+952|Retired Emperor Suzaku dies at thirty.|朱雀上皇去世，年三十。|朱雀太上法皇春秋卅|Q:JX
+953|Fire spreads to the Department of Shrines.|失火延燒神祇官廳舍。|延及神祇官|Q:JX
+954|The dowager empress Fujiwara no Onshi dies.|太皇太后藤原穩子去世。|於昭陽舍，崩|Q:JX
+955|The emperor offers a Lotus Sutra copied in his own hand for his mother.|村上天皇以親筆《法華經》追薦母后。|供養御筆法花經|Q:JX
+956|A nationwide drought.|天下大旱。|天下大以旱魃|Q:JX
+957|The era becomes Tentoku because of floods and drought.|因水旱災改元天德。|是由水旱損也|Q:JX
+958|Fujiwara no Anshi becomes empress.|立女御藤原安子為中宮。|藤原安子，立為中宮|Q:JX
+959|A Chinese poetry contest is held at court.|宮中舉行詩合。|有殿上詩合|Q:JX
+960|The imperial palace burns for the first time since the move to Heian.|平安京內裏失火。|禁中火|Q:JX
+961|A comet is seen. Epidemic. The era becomes Owa.|彗星出現，疫病流行，改元應和。|坤方見彗星&天下患疫疾|Q:JX
+962|The emperor watches the palace guards wrestle.|天皇觀看瀧口武士相撲。|御覧瀧口相撲|Q:JX
+963|The holy man Kuya dedicates the Great Wisdom Sutra by the Kamo. Schools debate at court.|空也在鴨川東岸供養《大般若經》。宮中舉行宗論。|空也聖人&天台南京各十人|Q:JX
+964|Empress Anshi dies. The era becomes Koho.|中宮藤原安子去世。改元康保。|安子，於主殿寮崩&為康保元年|Q:JX
+965|Sufukuji burns again; the state armoury is lost to fire.|崇福寺火災。兵庫武器焚毀。|兵庫累代戎具|Q:JX
+966|Minamoto no Takaakira becomes minister of the right. Floods.|源高明任右大臣。八月洪水。|源朝臣高明任右大臣&有洪水|Q:JX
+967|Murakami dies; Reizei succeeds, and a chancellor governs for him.|村上天皇去世，冷泉天皇即位，藤原實賴任關白。|嗣祚於凝華舍&為関白|Q:JX
+968|The era becomes Anna. Emperor Reizei is ill.|改元安和。冷泉天皇抱病。|改為安和元年|Q:JX
+969|The Anna affair: Minamoto no Takaakira is banished and Reizei gives way to En'yu.|安和之變，源高明被貶。冷泉讓位，圓融天皇即位。|追討謀反之黨類&八月十三日受禪|Q:JX
+970|Fujiwara no Saneyori dies; Koretada becomes regent.|攝政藤原實賴去世，藤原伊尹繼任攝政。|以右大臣伊尹爲攝政|Q:JX
+971|Ryogen dedicates the rebuilt Sojiin hall on Mount Hiei.|良源在比叡山供養重建的惣持院。|良源供養惣持院|Q:JX
+972|Regent Koretada dies; Kanemichi becomes chancellor. A letter comes from Goryeo.|攝政伊尹去世，兼通任關白。高麗送來牒文。|太政大臣伊尹薨&高麗國牒|Q:JX
+973|Yakushiji and the Kitano shrine burn.|藥師寺、北野天神宮焚毀。|藥師寺燒亡&北野天神宮燒亡|Q:JX
+974|Fujiwara no Yoshitaka, a young court poet, dies.|年輕歌人藤原義孝去世。|義孝卒|Q:JX
+975|A comet appears.|彗星出現。|彗星見|Q:JX
+976|A great earthquake hits the capital region. The palace burns.|畿內大地震。內裏失火。|大地震。其響如雷&五月禁中火|Q:JX
+977|A comet appears. Fujiwara no Yoritada becomes chancellor.|彗星出現。藤原賴忠任關白。|彗星見&賴忠爲關白|Q:JX
+978|The era becomes Tengen.|改元天元。|改元天元|Q:JX
+979|The emperor visits Iwashimizu shrine for the first time.|圓融天皇行幸石清水宮。|行幸石清水宮|Q:JX
+980|A gale knocks down the Rajomon gate for good. The palace burns.|大風吹倒羅城門。內裏失火。|羅城門及諸門&内裏燒亡|Q:JX
+981|The emperor moves back into a rebuilt palace.|天皇遷入新建的內裏。|遷幸新造内裏|Q:JX
+982|The palace burns again. The monk Chonen sets out for China.|內裏再度失火。僧奝然準備入宋。|奝然入唐&内裏燒亡|Q:JX
+983|En'yuji temple is dedicated.|圓融寺落成供養。|供養圓融寺|Q:JX
+984|En'yu abdicates; Emperor Kazan succeeds.|圓融天皇讓位，花山天皇即位。|讓位於皇太子|Q:JX
+985|Retired Emperor En'yu holds an outing for the first Day of the Rat.|圓融上皇出遊，行子日之宴。|子日野遊|Q:JX
+986|Kazan secretly takes vows; seven-year-old Ichijo succeeds, with Kaneie as regent.|花山天皇出家退位，七歲的一條天皇即位，藤原兼家攝政。|六月廿三日踐祚&遂出家|Q:JX
+987|Chonen returns from Song China with a famous Buddha image.|奝然自宋歸國，攜回釋迦像與大藏經。|奝然歸朝|Q:JX
+988|A pagoda is dedicated at En'yuji. Regent Kaneie's sixtieth year is feted.|圓融寺塔落成。慶賀攝政兼家六十歲。|圓融寺御塔供養&賀攝政六十筭|Q:JX
+989|A comet appears and the era becomes Eiso.|彗星出現，改元永祚。|彗星見改元永祚|Q:JX
+990|Kaneie retires and dies; his son Michitaka becomes regent.|藤原兼家出家去世，長子道隆繼任關白、攝政。|以内大臣道隆爲關白|Q:JX
+991|Retired Emperor En'yu dies. Drought.|圓融法皇去世。旱災。|圓融院崩&有旱魃|Q:JX
+992|Fujiwara no Yasumitsu dedicates Matsugasaki temple.|藤原保光供養松崎寺。|供養松崎寺|Q:JX
+993|Sugawara no Michizane is given the posts of minister of the left and grand minister.|追贈菅原道真左大臣、太政大臣。|菅丞相贈太政大臣|Q:JX
+994|A deadly plague spreads from Kyushu to the capital.|疫病自九州蔓延到京都，死者極多。|疫死者尤盛|Q:JX
+995|Two chancellors and many nobles die in the plague. Michinaga rises to power.|關白道隆、道兼等多名公卿病亡，藤原道長掌權。|納言已上薨者八人&道長為関白|Q:JX
+996|Fujiwara no Korechika is banished after an attack on a retired emperor.|藤原伊周、隆家因襲擊花山法皇事件被流放。|内大臣。權中納言隆家|Q:JX
+998|Smallpox spreads. Dazaifu strikes back at raiders from the south.|天花流行。大宰府追討入侵的賊人。|斑瘡流行&大宰府追伐|Q:JX
+999|The palace burns. The era becomes Choho.|內裏失火。改元長保。|内裏燒亡&改元長保|Q:JX
+1000|Empress Teishi dies after childbirth. Plague.|皇后藤原定子產後去世。疫病流行。|依産事崩&疫死甚盛|Q:JX
+1001|Plague continues. The palace burns.|疫病持續。內裏失火。|内裏燒亡&天下疫死|Q:JX
+1002|The monk Jakusho asks to go to Song China.|僧寂昭上表請求入宋巡禮五臺山。|向大宋國|Q:JX
+1003|Taira no Korenaga attacks the government office of Shimosa.|平維良焚燒下總國府。|燒亡府舘|Q:JX
+1004|Shrine people of Usa protest in the capital against the Dazaifu governor.|宇佐宮神人入京控訴大宰帥。|訴大宰帥惟仲|Q:JX
+1005|Drought. The Song merchant Zeng Lingwen comes.|天下旱災。宋商曾令文來航。|大宋商客曾令文&炎旱愁|Q:JX
+1006|A brilliant new star is debated at court. Kofukuji monks march on the capital.|朝廷議論客星（超新星）。興福寺僧眾入京抗議。|勘申客星&大衆數千人|Q:JX
+1007|Michinaga holds a winding-stream poetry banquet.|藤原道長舉行曲水宴。|左大臣曲水宴|Q:JX
+1009|The Ichijo palace burns with precious records.|一條院內裏失火，歷代珍物焚毀。|皇居一條院燒亡|Q:JX
+1011|Emperors Ichijo and Reizei die; Sanjo takes the throne.|一條上皇、冷泉上皇去世，三條天皇即位。|太上皇崩&冷泉院崩|Q:JX
+1012|A new epidemic god is carried from Kyushu to the capital. Michinaga falls ill.|設樂神自九州傳入京都。藤原道長重病。|設樂神自鎭西上洛|Q:JX
+1013|Two princes come of age at the palace.|敦儀、敦平兩親王元服。|敦儀敦平兩親王|Q:JX
+1014|The palace burns with its treasures. A comet is seen.|內裏失火，寶物燒失。彗星出現。|彗星見&内裏燒亡|Q:JX
+1015|A shrine is built to calm the plague god. A Song merchant gives a peacock.|疫病流行，建祠祭疫神。宋商獻孔雀。|祠疫神&孔雀|Q:JX
+1016|Sanjo abdicates; Go-Ichijo, Michinaga's grandson, succeeds.|三條天皇讓位，道長的外孫後一條天皇即位。|讓位於皇太子|Q:JX
+1017|Michinaga hands the regency to his son Yorimichi.|藤原道長將攝政讓給兒子賴通。|以内大臣賴通爲攝政|Q:JX
+1018|Go-Ichijo comes of age and moves into a new palace.|後一條天皇元服，遷入新造內裏。|天皇元服&遷幸新造内裏|Q:JX
+1019|Toi pirates raid Tsushima, Iki and Kyushu. Michinaga takes vows.|刀伊入侵對馬、壹岐與北九州。藤原道長出家。|賊侵邊境之狀&出家。五十四|Q:JX
+1020|A gale damages the palace. Smallpox. Michinaga dedicates his Amida hall.|大風毀宮城。天花流行。道長供養無量壽院。|宮城所々&疱瘡流行|Q:JX
+1021|The Usa shrine burns.|宇佐宮失火。|宇佐宮炎上|Q:JX
+1022|Michinaga's Hojoji golden hall is dedicated before the emperor.|道長的法成寺金堂落成，天皇行幸。|法成寺金堂供養|Q:JX
+1023|The sixtieth birthday of Michinaga's wife Rinshi is feted.|慶賀道長之妻源倫子六十歲。|鷹司殿六十御賀|Q:JX
+1024|Michinaga dedicates a healing Buddha hall. The emperor visits Yorimichi's mansion.|道長供養法成寺藥師堂。天皇行幸賴通的高陽院。|法成寺内藥師堂&高陽院第|Q:JX
+1026|The dowager empress Shoshi takes vows as Jotomon-in.|太皇太后彰子出家，稱上東門院。|停宮号爲上東門院|Q:JX
+1027|Fujiwara no Michinaga dies.|藤原道長去世。|道長。薨于無量壽院|Q:JX
+1028|Taira no Tadatsune revolts in the east.|平忠常在關東叛亂，朝廷派兵追討。|追討前上總介忠常|Q:JX
+1029|A white deer is presented and set free at Shinsen'en.|大宰府獻白鹿，放養於神泉苑。|獻白鹿|Q:JX
+1030|Yorimichi dedicates the Hojoji pagoda.|關白賴通供養法成寺塔。|供養法成寺塔|Q:JX
+1031|Minamoto no Yorinobu ends Tadatsune's revolt.|源賴信平定平忠常之亂。|源賴信相具忠常頸入京|Q:JX
+1032|The governor of Izumo is banished over a false report on the great shrine.|出雲守橘俊孝因謊報杵築社神託遭流放。|配流佐渡國|Q:JX
+1033|Enkyoji temple is dedicated.|圓教寺落成供養。|圓教寺供養|Q:JX
+1036|Go-Ichijo dies; his brother Go-Suzaku succeeds.|後一條天皇去世，弟後朱雀天皇即位。|獻劔璽於皇太弟|Q:JX
+1037|Settsu province sends its first copper.|攝津國能勢郡首次獻銅。|初獻銅|Q:JX
+1038|A Kyushu governor is dismissed after a clash with a shrine.|大宰帥藤原實成因與安樂寺衝突遭除名。|實成卿除名|Q:JX
+1039|Three thousand Mount Hiei monks besiege the chancellor's gate.|延曆寺僧三千人包圍關白府第抗議。|天台僧三千許人|Q:JX
+1040|A storm wrecks the Ise Outer Shrine. Fire damages the sacred mirror.|大風吹毀伊勢外宮。皇居失火，神鏡受損。|大風。伊勢豐受&神鏡在灰燼中|Q:JX
+1041|Miidera's plea for its own ordination platform is debated.|朝廷議論三井寺另立戒壇之請。|三井寺申可立戒壇|Q:JX
+1042|The palace burns.|內裏失火。|禁中火|Q:JX
+1043|The emperor sets examination poems for students. The Ichijo palace burns.|舉行文章生詩試。一條院皇居失火。|皇居一條院燒亡&進試詩|Q:JX
+1044|Plague fills the roads with bodies.|疫病大流行，屍骸滿路。|死骸滿道路|Q:JX
+1045|Go-Suzaku abdicates and dies; Go-Reizei succeeds.|後朱雀天皇讓位後去世，後冷泉天皇即位。|禅位于後冷泉|Q:JX
+1046|Kofukuji burns to the ground.|興福寺諸堂燒毀。|興福寺諸堂僧房|Q:JX
+1047|Men who sailed to China without leave, or burned merchants' lodgings, are punished.|私自渡宋者遭流放，焚燒宋商客房者下獄。|渡唐者清原守武&大宋商客宿房|Q:JX
+1048|Kofukuji is rebuilt. The palace burns.|興福寺重建供養。內裏失火。|供養興福寺&内裏燒亡|Q:JX
+1049|The Aso shrine and part of Kofukuji burn.|肥後阿蘇社與興福寺北圓堂失火。|阿蘇社燒亡|Q:JX
+1050|Governor Minamoto no Yorichika is banished after Kofukuji complains.|大和守源賴親因興福寺控訴流放土佐。|源賴親配流|Q:JX
+1051|A letter comes from Goryeo. War with the Abe clan begins in Mutsu.|高麗送來牒文。奧州安倍氏起兵，前九年之役開始。|高麗國牒狀&&x|Q:JX&&en:Former Nine Years' War
+1053|The era becomes Tengi. The Phoenix Hall at Uji dates from this year.|改元天喜。宇治平等院鳳凰堂建於此年。|改元天喜&&x|Q:JX&&en:Byōdō-in
+1056|A comet appears.|彗星出現。|彗星見|Q:JX
+1057|The Great Hall of State burns.|大極殿失火。|大極殿火|Q:JX
+1058|The era becomes Kohei. The palace burns.|改元康平。宮中失火。|改元康平禁中火|Q:JX
+1060|A comet appears.|彗星出現。|彗星見|Q:JX
+1065|The era becomes Jiryaku.|改元治曆。|改元治暦|Q:JX
+1068|Go-Reizei dies; Go-Sanjo, not a son of a Fujiwara mother, takes the throne.|後冷泉天皇去世，後三條天皇即位，其母非藤原氏。|四月歿&頼通同母弟教通為関白|Q:JX
+1069|The era becomes Enkyu.|改元延久。|改元延久|Q:JX
+1072|Go-Sanjo abdicates; Shirakawa takes the throne.|後三條天皇讓位，白河天皇即位。|即位大極殿|Q:JX
+1073|Retired Emperor Go-Sanjo dies.|後三條上皇去世。|太上天皇春秋四十，崩|Q:JX
+1074|Former chancellor Fujiwara no Yorimichi dies.|前關白藤原賴通去世。|宇治前大相府，薨|Q:JX
+1075|Fujiwara no Morozane becomes chancellor.|藤原師實任關白。|師實詔為關白|Q:JX
+1076|A reply to the Song emperor is settled.|朝廷議定致宋朝皇帝的回信。|大宋國皇帝之返信|Q:JX
+1077|A Song merchant brings two sheep.|宋商獻羊兩頭。|羊二頭|Q:JX
+1078|Ishiyamadera burns. The Hosshoji temple starts its great assembly.|石山寺焚毀。法勝寺始行大乘會。|石山寺燒亡&始大乘會|Q:JX
+1079|Fire destroys over sixty buildings of the Ise Inner Shrine.|伊勢內宮六十餘棟焚毀。|大神宮內宮外院|Q:JX
+1080|Fires and floods strike the capital.|京中多處失火，洪水成災。|高陽院燒亡&洪水渺茫|Q:JX
+1081|Kofukuji monks burn houses below Tonomine.|興福寺僧眾焚燒多武峰山下民家。|燒亡山腳人屋|Q:JX
+1082|The palace burns. Prayers for rain are held.|內裏失火。舉行祈雨法會。|內裡燒亡&修請雨經法|Q:JX
+1083|Mount Fuji erupts. The nine-storey pagoda of Hosshoji is dedicated.|富士山噴發。法勝寺九重塔落成。|富士山燒燃&九重塔|Q:JX
+1084|Empress Kenshi dies and Shirakawa grieves for days.|中宮源賢子去世，白河天皇悲泣數日。|中宮源賢子|Q:JX
+1085|Crown Prince Sanehito dies of smallpox.|皇太子實仁親王因天花去世。|皇太子實仁親王，薨|Q:JX
+1086|Shirakawa abdicates to Horikawa but goes on ruling: cloistered rule begins.|白河天皇讓位給堀河天皇，開始院政。|禅位于堀川|Q:JX
+1087|The era becomes Kanji.|改元寬治。|改名寬治元年|Q:JX
+1088|Retired Emperor Shirakawa makes a pilgrimage to Mount Koya.|白河上皇參詣高野山。|為拜高野|Q:JX
+1089|Emperor Horikawa comes of age.|堀河天皇元服。|天皇有御元服|Q:JX
+1090|Retired Emperor Shirakawa visits Kumano.|白河上皇參詣熊野。|太上天皇參詣熊野|Q:JX
+1091|An earthquake damages Hosshoji's pagoda. Kiyomizudera burns.|大地震，法成寺、法勝寺受損。清水寺失火。|有大地震&清水寺燒火|Q:JX
+1092|Storm surge and floods drown countless people.|大風高潮，諸國洪水，死者無數。|百姓死亡，不可稱計|Q:JX
+1093|Earthquake and record floods.|地震，大雨洪水古今無雙。|古今無雙|Q:JX
+1094|Fujiwara no Moromichi becomes chancellor. The era becomes Kaho.|藤原師通任關白。改元嘉保。|師通為関白|Q:JX
+1095|Mount Hiei monks march down in protest.|延曆寺僧眾下山抗議。|x|en:Kahō
+1096|A great earthquake. Dengaku dancing fills the streets.|大地震。田樂舞風靡京城。|永長地震&&x|Q:JX&&en:Eichō
+1097|A comet appears. The era becomes Jotoku.|彗星出現。改元承德。|承徳彗星見|Q:JX
+1099|Chancellor Fujiwara no Moromichi dies.|關白藤原師通去世。|関白師通死|Q:JX
+1100|Fujiwara no Tadazane becomes minister of the right.|藤原忠實任右大臣。|x|en:Kōwa (Heian period)
+1101|Former chancellor Fujiwara no Morozane dies.|前關白藤原師實去世。|師実死|Q:JX
+1104|The era becomes Choji.|改元長治。|改元長治|Q:JX
+1105|Fujiwara no Tadazane becomes chancellor.|藤原忠實任關白。|忠実為関白|Q:JX
+1106|The era becomes Kajo.|改元嘉承。|改元嘉承|Q:JX
+1107|Horikawa dies; five-year-old Toba succeeds.|堀河天皇去世，五歲的鳥羽天皇即位。|元年丁亥年五歳|Q:JX
+1108|Mount Asama erupts. The era becomes Tennin.|淺間山噴發。改元天仁。|改元天仁&&x|Q:JX&&en:Tennin (era)
+1109|A comet appears.|彗星出現。|彗星見|Q:JX
+1110|The era becomes Ten'ei. Miidera burns.|改元天永。三井寺焚毀。|改元天永&&x|Q:JX&&en:Ten'ei
+1113|The era becomes Eikyu. Tadazane is chancellor.|改元永久。藤原忠實任關白。|改元永久&&x|Q:JX&&en:Eikyū
+1118|The era becomes Gen'ei.|改元元永。|改元元永|Q:JX
+1119|A comet appears.|彗星出現。|彗星見|Q:JX
+1120|The era becomes Hoan.|改元保安。|改元保安|Q:JX
+1121|Mount Hiei monks burn Miidera.|延曆寺僧焚燒三井寺。|x|en:Hōan
+1123|Toba abdicates; five-year-old Sutoku succeeds.|鳥羽天皇讓位，五歲的崇德天皇即位。|元年癸卯年五歳|Q:JX
+1124|The era becomes Tenji.|改元天治。|改元天治|Q:JX
+1125|The emperor visits Iwashimizu, Kamo and other shrines.|天皇參詣石清水、賀茂等神社。|x|en:Tenji (era)
+1126|The era becomes Daiji. A comet appears.|改元大治。彗星出現。|大治彗星見|Q:JX
+1128|Empress Taikenmon-in has Enshoji temple built.|待賢門院下令建圓勝寺。|x|en:Daiji (era)
+1131|The era becomes Tensho.|改元天承。|改元天承|Q:JX
+1132|The era becomes Chosho. A comet appears.|改元長承。彗星出現。|長承彗星見|Q:JX
+1134|Emperor Sutoku visits the Kasuga, Hiyoshi and Kamo shrines.|崇德天皇參詣春日、日吉、賀茂等神社。|x|en:Chōshō
+1135|The era becomes Hoen.|改元保延。|改元保延|Q:JX
+1136|Fujiwara no Yorinaga becomes a minister at seventeen.|藤原賴長十七歲任內大臣。|x|en:Hōen
+1138|A comet appears.|彗星出現。|彗星見|Q:JX
+1141|Sutoku is made to abdicate for his infant half-brother Konoe.|崇德天皇被迫讓位給年幼的近衛天皇。|十二月見廃|Q:JX
+1142|The era becomes Koji.|改元康治。|改元康治|Q:JX
+1144|A comet leads to the new era name Ten'yo.|因彗星出現改元天養。|天養彗星見|Q:JX
+1145|The era becomes Kyuan. A comet appears.|改元久安。彗星出現。|久安彗星見|Q:JX
+1147|Japanese traders led by a Huang Zhongwen reach Goryeo.|日本都綱黃仲文等二十一人到高麗。|日本都綱|Q:GS
+1148|The imperial palace burns.|皇宮失火。|x|en:Kyūan
+1150|Emperor Konoe comes of age and takes two consorts from rival Fujiwara brothers.|近衛天皇元服，迎娶藤原賴長、忠通兩家養女。|x|en:Kyūan
+1151|The era becomes Ninpei. Fujiwara no Yorinaga gains new powers at court.|改元仁平。藤原賴長獲授內覽。|改元仁平&&x|Q:JX&&en:Ninpei
+1154|The era becomes Kyuju.|改元久壽。|改元久寿|Q:JX
+1155|Konoe dies at seventeen; Go-Shirakawa succeeds.|近衛天皇十七歲去世，後白河天皇即位。|七月歿|Q:JX
+1156|The Hogen Rebellion: Go-Shirakawa defeats Retired Emperor Sutoku.|保元之亂，後白河天皇擊敗崇德上皇。|宗徳敗績|Q:JX
+1157|Work starts on a new great hall for the palace.|宮中動工重建大殿。|x|en:Hōgen (era)
+1158|Go-Shirakawa abdicates to Nijo and rules from retirement.|後白河天皇讓位給二條天皇，開始院政。|禅位于二条|Q:JX
+1159|The Heiji Rebellion: Taira no Kiyomori destroys Minamoto no Yoshitomo.|平治之亂，平清盛消滅源義朝。|夜焚王宮|Q:JX
+1160|Young Minamoto no Yoritomo is exiled to Izu.|源賴朝流放伊豆。|竄兵衛佐源頼朝|Q:JX
+1161|The era becomes Oho.|改元應保。|改元應保|Q:JX
+1163|The era becomes Chokan.|改元長寬。|改元長寛|Q:JX
+1164|Fujiwara no Tadamichi dies.|藤原忠通去世。|二年甲申死|Q:JX
+1165|Nijo abdicates to the infant Rokujo.|二條天皇讓位給兩歲的六條天皇。|禅位于六条|Q:JX
+1166|Regent Motozane dies; Motofusa follows him.|攝政藤原基實去世，基房繼任。|関白基実死|Q:JX
+1168|Rokujo is replaced by eight-year-old Takakura.|六條天皇讓位，八歲的高倉天皇即位。|禅位于高倉|Q:JX
+1169|Fire breaks out at Ise. The Yokawa hall on Mount Hiei burns.|伊勢神宮失火。比叡山橫川中堂焚毀。|橫河中堂燒亡|Q:JX
+1170|Go-Shirakawa and Kiyomori take vows together at Todaiji.|後白河法皇與平清盛同在東大寺受戒。|於東大寺受戒|Q:JX
+1171|Emperor Takakura comes of age; Kiyomori's daughter Tokuko enters the palace.|高倉天皇元服。平清盛之女德子入宮。|主上御元服&&x|Q:JX&&en:Jōan (era)
+1172|Go-Shirakawa joins a thousand-monk service at Kiyomori's Fukuhara villa.|後白河法皇在平清盛福原別墅辦千僧供養。|入道大相國福原亭|Q:JX
+1173|Kiyomori answers gifts from Song China. Kofukuji monks burn Tonomine.|平清盛回覆宋朝贈禮。興福寺僧眾燒毀多武峰。|大宋國有貢物&發向多武峯|Q:JX
+1174|Drought. Tonomine is rebuilt.|旱災。多武峰重建。|炎旱之愁&多武峯御影|Q:JX
+1175|A gale tears down houses in the capital.|大風毀壞京城房屋。|丑刻大風|Q:JX
+1176|Two dowager empresses die. Lightning strikes the Hosshoji pagoda.|高松院、九條院去世。雷擊法勝寺九重塔。|雷落法勝寺&九條院崩御|Q:JX
+1177|Fire destroys a third of the capital and the Great Hall of State.|安元大火燒毀京都大片與大極殿。|自朱雀門至大極殿|Q:JX
+1178|Prince Tokihito, Kiyomori's grandson, is born; a great fire strikes Kyoto.|平清盛外孫言仁親王誕生。京中大火。|子刻炎上&&x|Q:JX&&en:Jishō
+1179|Kiyomori's son Shigemori dies; Kiyomori removes the chancellor by force.|平重盛去世。平清盛罷黜關白基房。|重盛公薨&以事左遷|Q:JX
+1180|Yoritomo rises against the Taira. The Taira burn the temples of Nara.|源賴朝起兵反平氏。平重衡攻打南都（奈良）。|頼朝起兵&追討南都|Q:JX
+1181|Taira no Kiyomori dies.|平清盛去世。|入道太政大臣清盛公|Q:JX
+1182|Famine and war lead to the new era name Juei.|因饑饉與兵亂改元壽永。|改元寿永|Q:JX
+1183|Yoshinaka drives the Taira from Kyoto; they carry off the child emperor.|木曾義仲攻入京都，平氏挾安德天皇西走。|平氏挟天皇奔西海|Q:JX

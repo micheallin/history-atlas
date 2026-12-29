@@ -1,0 +1,218 @@
+BKK|13.75,100.49|Bangkok|曼谷
+AYU|14.36,100.57|Ayutthaya|阿育陀耶
+CNX|18.79,98.99|Chiang Mai|清邁
+SUK|17.02,99.7|Sukhothai|素可泰
+PLK|16.82,100.26|Phitsanulok|彭世洛
+LOP|14.8,100.61|Lopburi|華富里
+KOR|14.97,102.1|Nakhon Ratchasima|呵叻
+PAT|6.87,101.25|Pattani|北大年
+NST|8.43,99.96|Nakhon Si Thammarat|洛坤
+PHU|7.98,98.33|Phuket (Thalang)|普吉（塔朗）
+PHR|18.14,100.14|Phrae|帕府
+HUE|16.47,107.58|Huế|順化
+HAN|21.03,105.85|Hanoi|河內
+SGN|10.78,106.7|Saigon|西貢
+HCM|10.78,106.7|Ho Chi Minh City|胡志明市
+DAD|16.07,108.22|Tourane (Đà Nẵng)|土倫（峴港）
+QNH|13.78,109.22|Quy Nhơn|歸仁
+TNI|11.31,106.1|Tây Ninh|西寧
+HTI|10.38,104.49|Hà Tiên|河仙
+THA|19.8,105.78|Thanh Hóa|清化
+QBI|17.48,106.6|Quảng Bình|廣平
+HOI|15.88,108.33|Hội An|會安
+CBA|22.67,106.26|Cao Bằng|高平
+LSN|21.85,106.76|Lạng Sơn|諒山
+PHR2|11.56,108.99|Panduranga (Phan Rang)|賓童龍（藩朗）
+VIJ|13.93,109.07|Vijaya|闍槃
+PNH|11.56,104.92|Phnom Penh|金邊
+OUD|11.82,104.74|Oudong|烏棟
+LVK|12.35,104.68|Longvek|洛韋
+PUR|12.53,103.92|Pursat|菩薩
+BAT|13.1,103.2|Battambang|馬德望
+ANG|13.41,103.87|Angkor|吳哥
+SRE|13.36,103.86|Siem Reap|暹粒
+KSV|12.71,104.89|Kampong Svay|磅斯外
+LPB|19.89,102.13|Luang Prabang|龍坡邦
+VTE|17.96,102.61|Vientiane|永珍（今稱萬象）
+CHP|14.89,105.87|Champasak|占巴塞
+MDL|21.97,96.08|Mandalay|曼德勒
+AVA|21.86,95.98|Ava|阿瓦
+AMP|21.9,96.05|Amarapura|阿瑪拉布拉
+SAG|21.88,95.98|Sagaing|實皆
+PGU|17.33,96.48|Pegu (Bago)|勃固
+RGN|16.8,96.15|Rangoon (Yangon)|仰光
+NPT|19.75,96.1|Naypyidaw|奈比多
+TGO|18.94,96.43|Toungoo|東吁
+PRM|18.82,95.22|Prome (Pyay)|卑謬
+MTB|16.53,97.61|Martaban|馬達班
+SYR|16.75,96.25|Syriam (Thanlyin)|沙廉
+MRK|20.6,93.19|Mrauk-U|妙烏
+PGN|21.17,94.86|Pagan|蒲甘
+SHW|22.57,95.7|Shwebo|瑞波
+SHN|21.5,98|Shan States|撣邦
+KEN|21.29,99.6|Kengtung|景棟
+TVY|14.08,98.19|Tavoy (Dawei)|土瓦
+TNS|12.09,99.01|Tenasserim|丹那沙林
+RAK|20.3,93|Arakan (Rakhine)|若開
+KAY|19.67,97.2|Karenni States|克倫尼諸邦
+MNP|24.8,93.94|Manipur|曼尼普爾
+ASM|26.98,94.65|Assam|阿薩姆
+CTG|21,92.3|Naf River, near Chittagong|吉大港附近的納夫河
+KDH|6.12,100.37|Kedah|吉打
+PEK|39.9,116.4|Beijing|北京
+CAN|23.13,113.26|Guangzhou|廣州
+PAR|48.86,2.35|Paris|巴黎
+LON|51.5,-0.13|London|倫敦
+PHI|18.29,98.5|Lan Na|蘭納
+TUY|21.8,105.2|Tuyên Quang|宣光
+TNG|21.59,105.85|Thái Nguyên|太原
+BNI|21.18,106.07|Bắc Ninh|北寧
+NGH|18.67,105.69|Nghệ An|乂安
+HAP|20.86,106.68|Haiphong|海防
+MEK|10.03,105.78|Mekong Delta|湄公河三角洲
+MSA|20.43,99.88|Mae Sai|美賽
+YAL|6.54,101.28|Yala|惹拉
+NKP|13.82,100.06|Nakhon Pathom|佛統
+CRI|19.91,99.83|Chiang Rai|清萊
+UDO|15.24,104.85|Ubon Ratchathani|烏汶
+MNL|14.59,120.97|Manila|馬尼拉
+CAV|14.48,120.9|Cavite|甲米地
+VIG|17.57,120.39|Ilocos|伊羅戈斯
+PNG|16.02,120.23|Pangasinan|邦阿西楠
+PAM|15.07,120.62|Pampanga|邦板牙
+CAG|17.62,121.73|Cagayan|卡加延
+CEB|10.3,123.9|Cebu|宿霧
+BOH|9.85,124.15|Bohol|薄荷島
+LEY|11.0,124.9|Leyte|雷伊泰
+SAM|12.0,125.0|Samar|薩馬
+PAN|11.2,122.5|Panay|班乃
+JOL|6.05,121.0|Jolo|霍洛
+ZAM|6.91,122.07|Zamboanga|三寶顏
+MIN|7.4,124.3|Maguindanao|馬京達瑙
+LAN|8.0,124.3|Lanao|拉瑙
+DAV|7.07,125.61|Davao|納卯
+BIC|13.25,123.69|Albay (Mayon)|阿爾拜（馬榮火山）
+TAL|14.01,120.99|Taal|塔阿爾
+BAG|16.41,120.6|Baguio|碧瑤
+SUB|15.14,120.35|Pinatubo|皮納圖博
+BAL|11.11,125.39|Balangiga|巴蘭吉加
+CLK|15.19,120.55|Clark Field|克拉克基地
+PLW|9.8,118.74|Palawan|巴拉望
+MDR|13.0,121.0|Mindoro|民都洛
+BLR|15.76,121.56|Baler|巴萊爾
+BTV|-6.13,106.81|Batavia|巴達維亞
+JKT|-6.18,106.83|Jakarta|雅加達
+BTN|-6.03,106.15|Banten|萬丹
+MTR|-7.8,110.37|Mataram|馬打蘭
+YOG|-7.8,110.37|Yogyakarta|日惹
+SOL|-7.57,110.82|Surakarta|梭羅
+SMG|-6.97,110.42|Semarang|三寶瓏
+DMK|-6.89,110.64|Demak|淡目
+SBY|-7.25,112.75|Surabaya|泗水
+BDG|-6.91,107.61|Bandung|萬隆
+JPR|-6.59,110.67|Jepara|哲帕拉
+MRP|-7.54,110.45|Merapi|默拉皮火山
+KRK|-6.1,105.42|Krakatoa|喀拉喀托
+GRE|-7.16,112.65|Gresik|錦石
+BLB|-8.4,114.2|Blambangan|布蘭邦安
+BLI|-8.5,115.2|Bali|峇里島
+LOM|-8.6,116.3|Lombok|龍目島
+FLO|-8.6,122.2|Flores|弗洛勒斯島
+TIM|-8.56,125.57|Dili|帝利
+LIF|-9.2,124.37|Lifau, Timor|帝汶利福
+ACE|5.55,95.32|Aceh|亞齊
+PDG|-0.95,100.35|Padang|巴東
+MNK|-0.45,100.6|Minangkabau highlands|米南佳保高地
+PLB|-2.99,104.76|Palembang|巨港
+BCL|-3.79,102.25|Bencoolen (Bengkulu)|明古連
+DEL|3.59,98.68|Deli (Medan)|日里（棉蘭）
+SIK|0.8,102.05|Siak|錫亞克
+RIA|0.93,104.45|Riau|廖內
+MKS|-5.14,119.41|Makassar|望加錫
+MAN|1.49,124.84|Manado|萬鴉老
+TER|0.79,127.38|Ternate|德那第
+TID|0.68,127.4|Tidore|蒂多雷
+AMB|-3.7,128.18|Ambon|安汶
+BAN|-4.53,129.9|Banda Islands|班達群島
+BJM|-3.32,114.59|Banjarmasin|馬辰
+KTP|-0.02,109.33|Pontianak|坤甸
+PAP|-2.53,140.7|New Guinea|新幾內亞
+PLU|-0.9,119.87|Palu|帕盧
+MLK|2.19,102.25|Malacca|麻六甲
+JHR|1.73,103.9|Johor|柔佛
+SGP|1.29,103.85|Singapore|新加坡
+PEN|5.42,100.33|Penang|檳城
+KDH|6.12,100.37|Kedah|吉打
+PRK|4.77,100.94|Perak|霹靂
+SLG|3.34,101.25|Selangor|雪蘭莪
+KUL|3.14,101.69|Kuala Lumpur|吉隆坡
+NSB|2.73,102.25|Negeri Sembilan|森美蘭
+PHG|3.8,103.33|Pahang|彭亨
+TRG|5.33,103.14|Terengganu|登嘉樓
+KEL|6.13,102.24|Kelantan|吉蘭丹
+BRU|4.89,114.94|Brunei|汶萊
+KCH|1.56,110.35|Sarawak (Kuching)|砂拉越（古晉）
+SBH|5.98,116.07|North Borneo (Sabah)|北婆羅洲（沙巴）
+BLM|7.2,116.85|Balambangan|巴蘭邦岸島
+MAD|40.42,-3.7|Madrid|馬德里
+AMS|52.37,4.9|Amsterdam|阿姆斯特丹
+LON|51.5,-0.13|London|倫敦
+WAS|38.9,-77.04|Washington|華盛頓
+HEL|60.17,24.94|Helsinki|赫爾辛基
+SPN|40.42,-3.70|Spain|西班牙
+LIS|38.72,-9.14|Lisbon|里斯本
+NIB|20.28,105.91|Hoa Lư|華閭
+THN|16.92,97.37|Thaton|直通
+HAR|18.57,99.01|Lamphun|南奔
+TGN|21.59,105.84|Thái Nguyên|太原
+KYA|21.61,96.13|Kyaukse|皎克西
+SPB|14.47,100.12|Suphanburi|素攀武里
+BHA|24.25,97.23|Bhamo|八莫
+MRK2|39.90,116.40|Khanbaliq (Beijing)|大都（北京）
+TGO2|23.49,96.05|Tagaung|太公
+PNY|21.77,96.03|Pinya|邦牙
+YTU|21.16,106.71|Mount Yên Tử|安子山
+TAK|16.88,99.13|Tak|達府
+CSN|20.27,100.08|Chiang Saen|清盛
+NDI|20.25,106.05|Nam Định|南定
+BTH|16.78,94.73|Irrawaddy delta|伊洛瓦底江三角洲
+DLA|16.76,96.16|Dala|達拉
+MLM|16.38,97.75|Near Moulmein|毛淡棉附近
+PYO|19.17,99.90|Phayao|帕堯
+SWK|17.43,99.79|Sawankhalok|宋加洛
+SRK|18.81,95.29|Sri Ksetra|室利差呾羅
+FUN|10.98,104.98|Angkor Borei, Funan|扶南（吳哥波雷）
+SAM2|13.55,105.97|Stung Treng|上丁
+SBK|12.87,105.04|Sambor Prei Kuk|三波坡雷古
+HTN|18.35,105.90|Hà Tĩnh|河靜
+KRT|12.49,106.02|Kratié|桔井
+HLN|22.45,95.82|Halin|漢林
+ANG2|13.78,104.53|Koh Ker|貢開
+DALI|25.69,100.16|Dali|大理
+NTR|12.27,109.20|Nha Trang|芽莊
+JMB|-1.59,103.61|Jambi|占碑
+BGK|-2.85,106.12|Bangka|邦加島
+MGL|-7.61,110.20|Borobudur|婆羅浮屠
+PRB|-7.75,110.49|Prambanan|普蘭巴南
+MGG|-7.63,110.30|Magelang|馬格朗
+BGR|-6.6,106.8|Bogor|茂物
+LGN|14.27,121.41|Laguna|內湖省
+SNR|-8.68,115.26|Sanur|沙努爾
+MLG|-7.98,112.63|Malang|瑪琅
+NGJ|-7.6,111.9|Nganjuk|岸朱
+KDR|-7.82,112.01|Kediri|諫義里
+MJP|-7.56,112.38|Trowulan, Majapahit|特洛武蘭（滿者伯夷）
+KHR|-7.47,112.43|Kahuripan|卡胡里班
+PSI|5.13,97.21|Samudera Pasai|蘇木都剌（巴賽）
+TNJ|10.78,79.13|Thanjavur|坦賈武爾
+NLD|25.14,85.44|Nalanda|那爛陀
+GZH|23.13,113.26|Guangzhou|廣州
+LSM|-6.7,111.45|Lasem|拉森
+BTU|8.95,125.54|Butuan|武端
+MND|14.6,120.97|Tondo|東都
+WSM|0.45,100.6|Pagaruyung|帕加魯永
+KTE|-0.42,116.98|Kutai|古戴
+DHZ|37.45,116.36|Dezhou|德州
+NJG|32.06,118.80|Nanjing|南京
+SMN|4.9,119.82|Simunul|錫穆努爾
+KWL|-7.19,108.36|Kawali|卡瓦利

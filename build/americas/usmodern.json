@@ -1,0 +1,8 @@
+{"canal":{"disk":[9.12,-79.75,0.45]},
+"u48":{"a":["USA"],"minus":["USA/Alaska|Hawaii"]},"alaska":{"a":["USA/Alaska"]},"hawaii":{"a":["USA/Hawaii"]},"prico":{"a":["PRI"]},
+"canada":{"a":["CAN"]},"green":{"a":["GRL"]},"mexico":{"a":["MEX"]},"cuba":{"a":["CUB"]},"guat":{"a":["GTM"]},"nica":{"a":["NIC"]},"panama":{"a":["PAN"]},"venez":{"a":["VEN"]},"chile":{"a":["CHL"]},
+"oki":{"a":["JPN/Okinawa"]},"japan":{"a":["JPN"]},"k_n":{"a":["PRK"]},"k_b":{"a":["KOR/South Gyeongsang|Busan|Ulsan|Daegu"]},"k_s":{"a":["KOR"]},"taiwan":{"a":["TWN"]},"china":{"a":["CHN"]},"phil":{"a":["PHL"]},
+"vn_n":{"a":["VNM"],"clip":[-262,17,-249,24]},"vn_s":{"a":["VNM"]},"laos":{"a":["LAO"]},"camb":{"a":["KHM"]},"thai":{"a":["THA"]},"austr":{"a":["AUS","NZL"]},
+"ukr":{"a":["UKR"]},"balt":{"a":["EST","LVA","LTU"]},"russia":{"a":["RUS"]},"sovr":{"a":["BLR","MDA","GEO","ARM","AZE","KAZ","UZB","TKM","KGZ","TJK"]},
+"e_east":{"a":["POL","CZE","SVK","HUN","ROU","BGR"]},"e_dd":{"a":["DEU/Brandenburg|Mecklenburg-Vorpommern|Sachsen|Sachsen-Anhalt|Thüringen|Berlin"]},"e_dw":{"a":["DEU"]},"e_west":{"a":["GBR","FRA","ITA","NLD","BEL","LUX","NOR","DNK","ISL","PRT"]},"e_gt":{"a":["GRC","TUR"]},"e_esp":{"a":["ESP"]},"e_yug":{"a":["SVN","HRV","BIH","SRB","MNE","MKD","KOS"]},"e_neu":{"a":["SWE","FIN","CHE","AUT","IRL"]},
+"iran":{"a":["IRN"]},"irq_n":{"a":["IRQ/Ninawa|Al-Anbar|Sala ad-Din"]},"iraq":{"a":["IRQ"]},"kuwait":{"a":["KWT"]},"gulf":{"a":["SAU","QAT","ARE","BHR","OMN"]},"israel":{"a":["ISR"]},"egypt":{"a":["EGY"]},"afgh":{"a":["AFG"]}}

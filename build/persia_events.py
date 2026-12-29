@@ -427,13 +427,13 @@ alexdeath|Death of Alexander the Great|亞歷山大之死
 partition|Partition of Babylon|巴比倫分封""".split('\n')]}
 
 # ---- why each region changes hands ----
-SRC.update({'cilicia':("Cilicia","奇里乞亞"),'cariah':("Caria","卡里亞"),'philip2':("Philip II of Macedon","腓力二世"),'cypanc':("Ancient history of Cyprus","賽普勒斯古代史"),'cyrenec':("Cyrene, Libya","昔蘭尼"),'ariar1':("Ariarathes I of Cappadocia","卡帕多奇亞的阿里阿拉特一世"),'ionrevw':("Ionian Revolt","愛奧尼亞起義")})
+SRC.update({'elamc':("Elam","埃蘭"),'thebesgr':("Thebes, Greece","底比斯"),'achmac':("Achaemenid Macedonia","波斯統治下的馬其頓"),'cilicia':("Cilicia","奇里乞亞"),'cariah':("Caria","卡里亞"),'philip2':("Philip II of Macedon","腓力二世"),'cypanc':("Ancient history of Cyprus","賽普勒斯古代史"),'cyrenec':("Cyrene, Libya","昔蘭尼"),'ariar1':("Ariarathes I of Cappadocia","卡帕多奇亞的阿里阿拉特一世"),'ionrevw':("Ionian Revolt","愛奧尼亞起義")})
 _M={
 'ionia545':("Cilicia, further east along the coast, submits at about the same time and keeps its own kings.","更東邊的奇里乞亞約在同時臣服，保留了自己的國王。",'cilicia'),
-'east540':("The old land of Elam is shown changing hands here too, though the exact year is not recorded.","埃蘭舊地也在此一併標為波斯，確切年份沒有記載。",None),
+'east540':("The old land of Elam is shown changing hands here too; Persian rule in Susa is usually dated from about 540 BC.","埃蘭舊地也在此一併標為波斯；波斯統治蘇薩，一般定在約前 540 年起。",'elamc'),
 'sardis498':("The news brings Caria and most of Cyprus into the revolt.","消息傳開後，卡里亞與賽普勒斯大部分城邦也加入起義。",'ionrevw'),
-'thermopylae':("Thessaly had already gone over to Xerxes, and Thebes now does the same.","色薩利先前已倒向薛西斯，底比斯此時也跟進。",None),
-'plataea':("Persia's hold on northern Greece, Macedonia and Thrace falls away with it.","波斯對希臘北部、馬其頓與色雷斯的控制也隨之瓦解。",None),
+'thermopylae':("Thessaly had already gone over to Xerxes, and Thebes now does the same.","色薩利先前已倒向薛西斯，底比斯此時也跟進。",'thebesgr'),
+'plataea':("Persia's hold on northern Greece, Macedonia and Thrace falls away with it.","波斯對希臘北部、馬其頓與色雷斯的控制也隨之瓦解。",'achmac'),
 'eurymedon':("The cities of Caria and Lycia join the Athenian alliance.","卡里亞與呂基亞各城加入以雅典為首的同盟。",'cariah'),
 'poison338':("Philip had already made himself leader of Thessaly and conquered Thrace.","在此之前，腓力已成為色薩利的領袖，並征服了色雷斯。",'philip2'),
 'tyre':("The kings of Cyprus had come over to him and brought 120 ships.","賽普勒斯諸王也倒向他，帶來一百二十艘船。",'cypanc'),

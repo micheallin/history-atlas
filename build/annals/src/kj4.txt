@@ -1,0 +1,35 @@
+1911|Japan arrests over 700 Koreans over an alleged plot to kill the governor-general.|日本以謀刺總督為由逮捕七百多名韓國人，即「105人事件」。|x|en:Timeline of Korean history
+1912|The colonial government issues its first spelling rules for Korean.|朝鮮總督府頒布第一部諺文綴字法。|x|en:Hangul orthography
+1913|The Honam railway reaches Naju and Songjeong-ri.|湖南線鐵路通到羅州、松汀里。|x|en:Honam Line
+1914|The Honam and Gyeongwon railways are completed.|湖南線、京元線鐵路全線通車。|x&&x|en:Honam Line&&en:Gyeongwon Line
+1915|An industrial exhibition is held in Gyeongbokgung palace.|日本在景福宮舉辦朝鮮物產共進會。|x|en:Timeline of Korean history
+1916|Work starts on the Government-General Building inside Gyeongbokgung.|朝鮮總督府廳舍在景福宮動工。|x|en:Government-General of Chōsen Building
+1917|A footbridge over the Han River opens in Seoul.|漢江人道橋通行。|x|en:Hangang Bridge
+1918|Rice shortage in Japan puts heavy strain on Korean farmers.|日本米荒，加重朝鮮農民的負擔。|x|en:Korea under Japanese rule
+1919|The March First Movement demands independence. A provisional government forms in Shanghai.|三一運動爆發，要求獨立。大韓民國臨時政府在上海成立。|x|en:Timeline of Korean history
+1920|The Dong-A Ilbo and Chosun Ilbo are founded. Korean fighters battle Japan at Fengwudong and Qingshanli.|《東亞日報》《朝鮮日報》創刊。獨立軍在鳳梧洞、青山里與日軍交戰。|x|en:Timeline of Korean history
+1921|Soviet forces kill Korean fighters who refuse to disarm at Free City.|自由市事變，蘇俄軍隊攻擊拒絕繳械的韓國獨立軍。|x|en:Timeline of Korean history
+1922|An Chang-nam makes the first flight in Korea by a Korean pilot.|安昌男成為首位在朝鮮上空飛行的韓國人。|x|en:Timeline of Korean history
+1923|Thousands of Koreans are killed in Japan after the Kanto earthquake.|關東大地震後，數千名在日韓國人遭屠殺。|x|en:Timeline of Korean history
+1924|A museum of Korean folk art opens in Gyeongbokgung.|朝鮮民族美術館在景福宮設立。|x|en:Timeline of Korean history
+1925|Kwon Ki-ok becomes the first Korean woman pilot.|權基玉成為韓國首位女飛行員。|x|en:Timeline of Korean history
+1926|Independence protests break out on 10 June. The Government-General Building is completed.|六一〇萬歲運動爆發。朝鮮總督府廳舍落成。|x|en:Timeline of Korean history
+1927|Nationalists and socialists unite in the Singanhoe.|民族主義與社會主義者合組新幹會。|x|en:Singanhoe
+1928|Hangul Day is first marked on 9 October.|朝鮮語學會將紀念日定名為「韓文節」。|x|en:Korea under Japanese rule
+1929|Student protests spread from Gwangju.|光州學生獨立運動爆發。|x|en:Timeline of Korean history
+1930|New official spelling rules for Korean are issued.|朝鮮總督府頒布新的《諺文綴字法》。|x|en:Hangul orthography
+1931|Kim Ku founds the Korean Patriotic Organization. The Wanpaoshan clash sets off anti-Chinese riots.|金九組織韓人愛國團。萬寶山事件引發朝鮮排華暴動。|x&&x|en:Timeline of Korean history&&en:Korea under Japanese rule
+1932|Lee Bong-chang fails to kill Emperor Hirohito. Yun Bong-gil bombs Japanese leaders in Shanghai.|李奉昌行刺昭和天皇未遂。尹奉吉在上海虹口公園投彈。|x|en:Timeline of Korean history
+1933|The Korean Language Society publishes a unified Hangul spelling.|朝鮮語學會發表《韓文綴字法統一案》。|x|en:Unified Hangul Orthography
+1934|Figures show about 561,000 Japanese living among 21 million people in Korea.|統計顯示，朝鮮兩千一百多萬人口中約有五十六萬日本人。|x|en:Korea under Japanese rule
+1935|Sohn Kee-chung sets a world marathon record in Tokyo.|孫基禎在東京創下馬拉松世界紀錄。|x|en:Sohn Kee-chung
+1936|Sohn Kee-chung wins Olympic marathon gold in Berlin.|孫基禎在柏林奧運獲馬拉松金牌。|x|en:Sohn Kee-chung
+1937|The Soviet Union deports about 172,000 Koreans to Central Asia.|蘇聯將約十七萬名遠東韓國人強制遷往中亞。|x|en:Timeline of Korean history
+1938|Samsung is founded in Daegu.|三星在大邱創立。|x|en:Timeline of Korean history
+1939|Large numbers of Koreans are conscripted to work for Japan's war effort.|大批韓國人被徵用為日本戰時勞工。|x|en:Timeline of Korean history
+1940|The provisional government forms the Korean Liberation Army.|臨時政府組成韓國光復軍。|x|en:Timeline of Korean history
+1941|The provisional government declares war on Japan. The Sup'ung Dam starts to make power.|臨時政府對日宣戰。鴨綠江水豐水壩開始發電。|x&&x|en:Provisional Government of the Republic of Korea&&en:Sup'ung Dam
+1942|Members of the Korean Language Society are arrested and tortured.|朝鮮語學會事件，多名會員被捕並遭刑求。|x|en:Timeline of Korean history
+1943|The Cairo Declaration promises Korea future independence.|《開羅宣言》承諾韓國未來獨立。|x|en:Timeline of Korean history
+1944|Japan starts to conscript Koreans into its army.|日本開始在朝鮮徵兵。|x|en:Timeline of Korean history
+1945|Japan surrenders and Korea is freed, then divided at the 38th parallel.|日本投降，韓國光復，隨後以北緯三十八度線分占。|x|en:Timeline of Korean history

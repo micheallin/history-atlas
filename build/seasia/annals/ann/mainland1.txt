@@ -1,0 +1,202 @@
+40|HAN|The Trưng sisters rebel|徵氏姊妹起義|Trưng Trắc and Trưng Nhị drive out the Han governor and rule from Mê Linh.|徵側、徵貳逐走漢朝太守，於麊泠自立。|Vietnam_under_Chinese_rule Trưng_sisters
+42|HAN|Ma Yuan marches south|馬援南征|A Han army of twenty thousand comes to crush the Trưng sisters.|漢將馬援率兩萬大軍平定徵氏姊妹。|Vietnam_under_Chinese_rule
+43|HAN|The Trưng sisters fall|徵氏姊妹敗亡|Their kingdom ends, and the Han rule the Red River more tightly.|徵氏政權滅亡，漢朝加強對紅河流域的統治。|Second_Era_of_Northern_Domination
+100|HUE|Revolt at Xianglin|象林民變|People near today's Huế rise against heavy taxes and forced labour.|今日順化一帶居民不堪賦役，起而反漢。|Second_Era_of_Northern_Domination
+120|SRK|The Pyu road to China|驃國通道往來中國|An embassy going to China passes through the Pyu cities of central Burma.|前往中國的使團經過緬甸中部的驃人城邦。|Pyu_city-states
+136|HAN|A request turned down|交趾請升州未准|Governor Zhou Chang asks the Han emperor to raise the rank of Jiaozhi and is refused.|太守周敞請求提升交趾的行政地位，未獲准許。|Second_Era_of_Northern_Domination
+138|HUE|The far south calms down|日南亂事平息|Governor Zhang Qiao talks the rebels into giving up.|張喬出任交趾刺史，以招撫平息動亂。|Second_Era_of_Northern_Domination
+144|HUE|Revolts spread north|日南再度反漢|Risings in the far south set off mutinies in the garrisons of Jiaozhi and Jiuzhen.|南方起事，連帶引發交趾與九真駐軍兵變。|Second_Era_of_Northern_Domination
+157|THA|Chu Đạt's revolt|朱達起事|People of Jiuzhen kill a hated magistrate.|九真民眾殺死貪虐的縣令。|Second_Era_of_Northern_Domination
+159|HAN|Indian merchants arrive|天竺商人抵交趾|They bring gifts for the Han court, and come again in 161.|他們向漢廷進貢，161 年再度前來。|Second_Era_of_Northern_Domination
+160|THA|Jiuzhen rebels again|九真再亂|Chu Đạt's followers hold out until the Han win them over.|朱達餘眾持續抗漢，後來才被招降。|Second_Era_of_Northern_Domination
+161|HAN|Indian merchants again|天竺商人再至|The sea road from India to northern Vietnam is by now well known.|印度到越南北部的海路此時已相當通暢。|Second_Era_of_Northern_Domination
+166|HAN|Romans in Vietnam|大秦使者抵日南|Men who say they come from Emperor Marcus Aurelius land in the south and go on to China.|自稱羅馬皇帝安敦所派的使者由此登陸，再前往中國。|Second_Era_of_Northern_Domination
+167|PGN|Legendary beginning of Pagan|蒲甘的傳說起源|Later chronicles say the hero Pyusawhti founded the dynasty in this year.|後世編年史說，英雄驃苴低在此年開創王朝。|Pagan_Kingdom
+178|HAN|Liang Long's revolt|梁龍之亂|A rising of the Wuhu people spreads over northern Vietnam.|烏滸人起事，蔓延越南北部。|Second_Era_of_Northern_Domination Vietnam_under_Chinese_rule
+181|HAN|Liang Long beheaded|梁龍被斬|The Han general Zhu Jun ends the revolt.|漢將朱儁平定亂事。|Second_Era_of_Northern_Domination
+183|HAN|Soldiers kill their governor|交趾兵變|Troops seize and execute Governor Chou Yung.|軍隊擒殺刺史周喁。|Second_Era_of_Northern_Domination
+187..226|HAN|The age of Shi Xie|士燮治交趾|While China falls apart Shi Xie gives the Red River forty years of peace. Vietnam later honours him as King Sĩ.|中國大亂之際，士燮為交趾帶來四十年安定，後世越人尊為「士王」。|Second_Era_of_Northern_Domination
+192|DAD|Lâm Ấp founded|林邑建國|Khu Liên kills the Han magistrate and makes himself king of what will become Champa.|區連殺漢朝縣令自立為王，為日後占婆的前身。|History_of_Champa Champa
+203|HAN|Jiaozhou|交州設置|Shi Xie's land is given the rank of a province.|士燮轄地升格為州。|Vietnam_under_Chinese_rule
+210|HAN|Shi Xie submits to Wu|士燮歸附孫權|He sends Sun Quan rare goods every year and keeps his own rule.|他年年向孫權進貢珍品，換得自治。|Second_Era_of_Northern_Domination
+217|HAN|A son as hostage|士燮遣子為質|Shi Xie sends him to Sun Quan's court.|士燮把兒子送往孫權處作人質。|Vietnam_under_Chinese_rule
+220|HAN|The Han dynasty ends|漢朝滅亡|Jiaozhi falls to the kingdom of Wu.|交趾歸入東吳。|Second_Era_of_Northern_Domination
+227|HAN|Fall of the Shi family|士氏敗亡|Shi Xie's son resists Wu, is tricked into surrender and killed.|士燮之子抗拒東吳，遭誘降後被殺。|Second_Era_of_Northern_Domination
+228|FUN|Chinese envoys in Funan|東吳通使扶南|Kang Tai and Zhu Ying describe the first great kingdom of the Mekong delta about this time.|康泰與朱應約在此時出使，記下湄公河三角洲第一個大國。|Funan
+231|HAN|A report on the far south|薛綜論交州|The scholar Xue Zong tells the Wu court how hard Jiaozhi is to govern.|薛綜上疏東吳，說明交州難治的原因。|Vietnam_under_Chinese_rule Second_Era_of_Northern_Domination
+243|FUN|Musicians from Funan|扶南獻樂人|King Fan Chan's embassy brings Wu a gift of music and local goods.|扶南王范旃遣使，向東吳獻上樂人與方物。|Funan
+248|THA|Lady Triệu|趙嫗起義|A young woman of Jiuzhen leads a revolt against the Wu, and Lâm Ấp attacks from the south.|九真女子趙嫗率眾反吳，同時林邑自南方進攻。|Lady_Triệu Second_Era_of_Northern_Domination
+263|HAN|Jiaozhi changes sides|呂興叛吳|Lü Xing kills the Wu officials and turns to Wei.|呂興殺東吳官員，改投曹魏。|Second_Era_of_Northern_Domination
+266|HAN|Jin troops in Jiaozhou|西晉取交州|The new Jin dynasty takes over Wei's claim.|西晉取代曹魏，派軍接管。|Second_Era_of_Northern_Domination
+268|HAN|Wu attacks and fails|東吳反攻失利|Two generals sent to win back Jiaozhou are beaten.|東吳兩名將領收復交州未成。|Second_Era_of_Northern_Domination
+270|HAN|Wu and Jin fight at Hepu|吳晉戰於合浦|The road into northern Vietnam is at stake.|雙方爭奪進入越南北部的門戶。|Second_Era_of_Northern_Domination
+271|HAN|Wu takes Jiaozhi back|東吳收復交趾|General Tao Huang wins the war and governs for years.|陶璜得勝，此後長年治理當地。|Second_Era_of_Northern_Domination
+280|HAN|China reunited under Jin|西晉統一|Tao Huang keeps his post under the new rulers.|陶璜歸晉後仍留任。|Second_Era_of_Northern_Domination
+312|HAN|Mutiny in Jiaozhi|交趾兵亂|Rebels and imperial troops fight over the province.|叛軍與官軍爭奪交趾、九真。|Second_Era_of_Northern_Domination
+322|HAN|Wang Liang sent to Jiaozhou|王諒赴任交州|The new governor has orders to kill two local strongmen.|新任刺史奉命除去兩名地方強人。|Vietnam_under_Chinese_rule
+323|HAN|Lâm Ấp turns to raiding|林邑海上劫掠|Shut out of trade, its ships attack the ports of northern Vietnam.|貿易受阻，林邑船隊開始襲擊交州港口。|Second_Era_of_Northern_Domination
+328|HAN|Lương Thạc's successors|交州動盪|A Taoist leader rises in Jiaozhou and attacks Guangzhou before he is beaten.|道士張璉起事並進攻廣州，後遭平定。|Vietnam_under_Chinese_rule
+336|DAD|Fan Wen, king of Lâm Ấp|范文稱林邑王|A former slave who taught the old king how to build walls takes his throne.|曾教前王築城的奴僕出身者奪得王位。|History_of_Champa
+357|FUN|Tame elephants for the Jin|扶南獻馴象|King Chandana of Funan sends them to the Chinese emperor.|扶南王旃檀向東晉進獻馴象。|Funan
+380..413|DAD|Bhadravarman|拔陀羅跋摩在位|He is the first Cham king known from inscriptions, and founds the temple city of Mỹ Sơn.|他是碑文可考的首位占婆國王，創建美山聖地。|History_of_Champa Champa
+399|HAN|Lâm Ấp beaten back|林邑進犯失利|It keeps on raiding for another twenty years.|此後二十年仍不斷來犯。|Second_Era_of_Northern_Domination
+411|HAN|Lu Xun's last battle|盧循攻交州|A rebel fleet from China seizes the capital for a short time and is destroyed.|中國叛軍船隊短暫攻占州城，隨即覆滅。|Second_Era_of_Northern_Domination
+427|HAN|A local governor called away|杜弘文奉召入京|Though ill, he sets out at once and dies on the way.|他抱病上路，死於途中。|Vietnam_under_Chinese_rule
+432|HAN|Lâm Ấp asks for Jiaozhou|林邑求領交州|Its king asks the Song emperor to give him the province. The answer is no.|林邑王請求宋帝將交州交給他，遭到拒絕。|Second_Era_of_Northern_Domination
+446|DAD|China sacks Lâm Ấp|檀和之破林邑|The invaders melt down golden images and carry off a fortune.|宋軍熔毀金像，掠走大量黃金。|Champa
+468..485|HAN|Jiaozhou under local rule|李氏自立|Lý Trường Nhân and then his cousin Lý Thúc Hiến rule without waiting for China's leave.|李長仁與堂弟李叔獻先後自行治理交州。|Second_Era_of_Northern_Domination
+479|HAN|Lý Thúc Hiến recognised|李叔獻獲承認|The new Southern Qi dynasty gives him the title he already holds.|南齊新立，承認其刺史地位。|Second_Era_of_Northern_Domination
+484|HAN|Tribute withheld|李叔獻斷貢|He stops the goods going to China, which brings an army down on him. Funan sends the monk Nagasena to China.|他扣留貢品，引來南齊出兵。同年扶南派僧人那伽仙出使中國。|Second_Era_of_Northern_Domination Funan
+485|HAN|Governor from China again|南齊收回交州|Lý Thúc Hiến goes to the capital to submit.|李叔獻入朝歸順。|Second_Era_of_Northern_Domination
+490|HAN|A bookish governor|房法乘任交州刺史|Fang Facheng would rather read than rule, and an officer pushes him aside.|他耽於讀書不理政務，遭部屬架空。|Second_Era_of_Northern_Domination
+502|HAN|Liang dynasty|梁朝建立|Governor Li Yuankai will soon be killed for resisting it.|刺史李元凱留任，數年後抗命。|Second_Era_of_Northern_Domination
+506|HAN|Li Kai's revolt|交州再亂|Jiaozhou rises under the Liang, and again in 515.|梁朝治下交州起事，515 年再度發生。|Second_Era_of_Northern_Domination
+514|FUN|Last king of Funan|留陁跋摩奪位|Rudravarman kills the rightful heir. After him the kingdom fades.|他殺害合法繼承人即位，此後扶南走向衰亡。|Funan
+515|HAN|Another rising in Jiaozhou|交州叛亂|Liang troops put it down.|由梁軍平定。|Second_Era_of_Northern_Domination
+516|HAN|Li Ce governor|李畟任交州刺史|He had led the fight against the rebels.|他曾率軍平亂。|Second_Era_of_Northern_Domination
+523|HAN|Lý Bôn goes home|李賁辭官返鄉|He comes back from the Liang court with a friend whose talents were ignored.|他與懷才不遇的友人自梁朝返鄉。|Vietnam_under_Chinese_rule
+529|DAD|Rudravarman of Champa|律陀羅跋摩一世即位|He starts a new line of Cham kings.|他開創占婆新的王系。|Champa
+541|HAN|Lý Bí rebels|李賁起兵|He drives the harsh Liang governor out of Jiaozhou.|他逐走殘暴的梁朝刺史蕭諮。|Lý_Nam_Đế Second_Era_of_Northern_Domination
+543|DAD|Lý Bí beats Champa|李賁擊敗林邑|The Cham had raided his southern border.|占婆進犯南境，遭他的部將擊退。|History_of_Champa
+544|HAN|The kingdom of Vạn Xuân|萬春國|Lý Bí calls himself Southern Emperor and mints his own coins.|李賁稱南帝，國號萬春。|Vietnam_under_Chinese_rule Second_Era_of_Northern_Domination
+545|HAN|Chen Baxian attacks|陳霸先南征|The Liang general, later an emperor himself, beats Lý Bí.|日後稱帝的梁將陳霸先擊敗李賁。|Lý_Nam_Đế Second_Era_of_Northern_Domination
+546|HAN|Gia Ninh falls|嘉寧城陷|Lý Bí flees to the hills.|李賁退入山區。|Early_Lý_dynasty
+548|HAN|Lý Bí killed|李賁遇害|Highlanders kill him. Triệu Quang Phục fights on from a swamp.|他死於山地部族之手，趙光復據夜澤續戰。|Lý_Nam_Đế
+550|HAN|Independent again|趙光復擊退梁軍|Triệu Quang Phục takes back the country. About this time Chenla rises on the Mekong.|趙光復收復國土。約此時真臘在湄公河興起。|Lý_Nam_Đế Chenla
+571|HAN|Lý Phật Tử breaks the truce|李佛子背盟|He attacks his ally Triệu Quang Phục and rules alone.|他攻滅盟友趙光復，獨掌政權。|Early_Lý_dynasty
+589|HAN|A bow to the Sui|李佛子臣服隋朝|China is united again, and Lý Phật Tử accepts its overlordship.|中國重新統一，李佛子承認隋朝宗主地位。|Third_Era_of_Northern_Domination
+598-04-13|SAM2|Bhavavarman of Chenla|真臘拔婆跋摩|A dated inscription names the king who broke away from Funan.|署有日期的碑文提到這位脫離扶南的國王。|Chenla
+602|HAN|The Sui take Vietnam|隋滅前李朝|General Liu Fang ends six decades of independence.|隋將劉方結束六十年的獨立。|Vietnam_under_Chinese_rule Third_Era_of_Northern_Domination
+605|DAD|The Sui sack Lâm Ấp|劉方破林邑|He lures the war elephants into pits. Disease kills many of his men on the way home.|他設陷阱破象陣；回程疫病奪走許多士兵。|History_of_Champa
+616|SBK|Chenla's first embassy|真臘首度遣使|The new Khmer kingdom sends envoys to Sui China.|新興的高棉王國遣使隋朝。|Chenla
+618|HAN|Fall of the Sui|隋朝滅亡|Governor Qiu He holds northern Vietnam while China fights a civil war.|中國內戰之際，丘和坐鎮交趾。|Third_Era_of_Northern_Domination
+622|HAN|The Tang take over|交州歸唐|Qiu He submits to the new dynasty.|丘和歸順唐朝。|Third_Era_of_Northern_Domination Vietnam_under_Chinese_rule
+627-09-13|SBK|Isanapura|伊奢那補羅|An inscription of this date comes from the brick capital of King Isanavarman, now Sambor Prei Kuk.|出土於伊奢那跋摩王磚造都城的碑文署有此日期，遺址即今三波坡雷古。|Chenla
+629|DAD|King Sambhuvarman dies|商菩跋摩去世|He had rebuilt the temple at Mỹ Sơn. The name Champa is in use by now.|他曾重建美山寺廟；此時已出現「占婆」之名。|Champa History_of_Champa
+637-05-07|SBK|Chenla in eastern Thailand|真臘勢力達泰國東部|A dated stone at Khau Noi shows how far its kings reached.|考諾的石碑署有日期，顯示其王權範圍。|Chenla
+638-03-22|SRK|The Burmese calendar begins|緬曆元年|The Pyu start a new era that is still used in Burma.|驃人開始使用新曆，至今仍在緬甸通行。|Pyu_city-states
+645|DAD|A Cham king dies|占婆王去世|Prabhasadharma's death is followed by years of unrest.|波羅婆娑達摩去世，隨後數年動盪。|Champa
+648|SRK|Sri Ksetra in Chinese eyes|玄奘記室利差呾羅|The monk Xuanzang names the Pyu capital among the Buddhist countries.|玄奘在著述中提到驃人都城所在的佛教國家。|Pyu_city-states
+649|DALI|Nanzhao's founder|細奴邏建蒙舍詔|A chief near Erhai lake starts the state that will raid Burma and Vietnam.|洱海附近的首領建國，日後南詔由此侵擾緬越。|Nanzhao
+653|DAD|Prakashadharma|波羅迦舍達摩即位|He unites Champa and sends four missions to Tang China.|他統一占婆，並四度遣使唐朝。|History_of_Champa
+655|DALI|A prince in Chang'an|細奴邏遣子入唐|Nanzhao's founder asks the Tang for protection.|南詔開創者請求唐朝庇護。|Nanzhao
+657-06-14|SBK|Jayavarman I of Chenla|真臘闍耶跋摩一世|His first dated inscriptions belong to this year.|他最早署有日期的碑文出自此年。|Chenla
+658|DAD|Champa united|占婆統一|Prakashadharma rules from Quảng Bình down to Ninh Hòa.|波羅迦舍達摩的領土北起廣平，南達寧和。|History_of_Champa
+662|HAR|Queen Camadevi|占瑪黛薇女王|Legend says she comes from Lopburi with five hundred monks to rule Hariphunchai.|相傳她自華富里率五百僧侶北上，成為哈里奔猜首位君主。|Hariphunchai
+667|SBK|A Cham envoy at the Khmer court|占婆使者至真臘|A Khmer inscription mentions him by title.|高棉碑文提到這位使者。|History_of_Champa
+670|DAD|Champa's mission to the Tang|占婆遣使唐朝|It is the last of four in Prakashadharma's reign.|這是波羅迦舍達摩在位時四次遣使的最後一次。|History_of_Champa
+675|SRK|Yijing on Sri Ksetra|義淨記室利差呾羅|The Chinese pilgrim lists it among the Buddhist lands of the south.|中國僧人將其列入南方佛國。|Pyu_city-states
+679|HAN|The Protectorate of Annan|安南都護府|The Tang give northern Vietnam the name Pacified South.|唐朝在越南北部設府，始有「安南」之名。|Third_Era_of_Northern_Domination
+687|HAN|Tax revolt|李嗣先起事|Governor Liu Yanyou doubles the taxes of the Li people and is killed by them.|都護劉延祐加倍徵稅，遭俚人起事殺害。|Third_Era_of_Northern_Domination Vietnam_under_Chinese_rule
+707|SBK|Chenla splits in two|真臘分裂|Chinese records speak of a Land Chenla in the north and a Water Chenla in the south.|中國史書自此分稱北方的陸真臘與南方的水真臘。|Chenla
+713|SBK|A woman rules at Sambhupura|高棉女王碑|Queen Jayadevi complains of bad times in an inscription of 5 April.|闍耶提鞞女王在 4 月 5 日的碑文中感嘆時局艱難。|Chenla
+717|SBK|Land Chenla's embassy|陸真臘遣使唐朝|A few years later it helps a Vietnamese rebel.|數年後，它曾支援安南起義者。|Chenla
+722|HTN|The Black Emperor|梅叔鸞稱黑帝|Mai Thúc Loan rises in central Vietnam and takes the capital of Annan.|梅叔鸞在中部起兵，攻占安南府城。|Third_Era_of_Northern_Domination
+723|HAN|Mai Thúc Loan beaten|梅叔鸞敗亡|The Tang eunuch general Yang Zixu takes him by surprise.|唐朝宦官將領楊思勗出奇兵平定。|Vietnam_under_Chinese_rule
+738|DALI|Prince of Yunnan|皮邏閣封雲南王|Nanzhao unites its neighbours with Tang support.|南詔在唐朝支持下統一鄰近各詔。|Nanzhao
+739|DALI|Nanzhao's capital|南詔定都太和|King Piluoge moves to a city south of Dali.|皮邏閣遷都大理以南的太和城。|Nanzhao
+750|DALI|Nanzhao turns on the Tang|南詔反唐|King Geluofeng kills the governor of Yunnan.|閣羅鳳殺死雲南太守。|Nanzhao
+751|DALI|A Tang army destroyed|唐軍征南詔大敗|Nanzhao joins the Tibetans.|南詔轉而與吐蕃結盟。|Nanzhao
+753|VTE|A prince of Wendan in China|文單王子入唐|The heir of Land Chenla joins a Tang campaign against Nanzhao.|陸真臘王子到長安，並隨唐軍征南詔。|Chenla
+754|DALI|Second Tang defeat|唐軍再敗於南詔|General Li Mi's army is lost near Lake Erhai.|李宓大軍覆沒於洱海之濱。|Nanzhao
+757|PHR2|Panduranga rules Champa|賓童龍王朝|A new dynasty from the south takes over the country.|來自南方的新王朝統治占婆。|Champa Panduranga_(Champa)
+763|MDL|Nanzhao in Upper Burma|南詔入緬|King Geluofeng conquers the upper Irrawaddy valley.|閣羅鳳征服伊洛瓦底江上游。|Pyu_city-states
+767|HAN|Raiders from the sea|崑崙闍婆寇安南|Ships from Java and the islands attack northern Vietnam. The governor builds a new citadel.|爪哇與崑崙船隊來襲，都護張伯儀擊退後另築新城。|History_of_Champa Third_Era_of_Northern_Domination
+771|VTE|The heir of Wendan honoured|文單太子獲唐朝封號|Prince Pomi receives a title at the Tang court in December.|太子婆彌十二月在唐廷受封。|Chenla
+774|NTR|Po Nagar burned|婆那加寺遭焚|Raiders from the sea carry off the holy image from the temple at Nha Trang.|海上來的入侵者掠走芽莊寺中神像。|History_of_Champa
+780|KRT|Java's shadow over Cambodia|爪哇艦隊襲真臘|A Shailendra fleet is said to have attacked a Khmer city on the Mekong.|相傳夏連特拉艦隊進攻湄公河畔的高棉城市。|Jayavarman_II
+781|NTR|Po Nagar rebuilt|重建婆那加寺|King Satyavarman puts up a stone to mark his victory over the raiders.|占婆王釋利娑多跋摩立碑紀念擊退入侵者。|History_of_Champa
+785|HAN|Phùng Hưng|馮興起義|Angry over taxes, he later takes the capital. The people call him Father and Mother King.|因重稅起兵，日後攻占府城，人民尊為「布蓋大王」。|Third_Era_of_Northern_Domination
+787|PHR2|Second sea raid on Champa|爪哇再襲占婆|A temple near Phan Rang is burned.|藩朗附近的寺廟遭焚。|History_of_Champa
+790|SRE|Jayavarman II begins his rise|闍耶跋摩二世崛起|He gathers the Khmer lands step by step.|他逐步統合高棉各地。|Khmer_Empire Chenla
+791|HAN|The Tang win back Annan|唐朝收復安南|Phùng Hưng's son gives up.|馮興之子歸降。|Third_Era_of_Northern_Domination
+794|DALI|Nanzhao returns to the Tang|南詔歸唐|King Yimouxun breaks with Tibet in battle.|異牟尋擊敗吐蕃，重新歸附唐朝。|Nanzhao
+799|PHR2|Raiders driven from Champa|占婆逐退爪哇人|King Indravarman I clears the southern coast.|因陀羅跋摩一世收復南部海岸。|Champa
+801|SRK|Pyu musicians in Chang'an|驃國獻樂|Thirty-five players from Burma delight the Tang court, and the poet Bai Juyi writes about them.|驃國樂隊到長安演出，白居易寫詩記述。|Pyu_city-states
+802|ANG|The Khmer empire begins|吳哥王朝開始|Jayavarman II is made universal king on Mount Kulen.|闍耶跋摩二世在荔枝山受封為轉輪王。|Chenla Khmer_Empire
+803|HAN|Champa raids Annan|占婆攻安南|Cham troops take towns in the south of the province.|占婆軍攻取安南南部。|Third_Era_of_Northern_Domination Champa
+805|PGU|A small kingdom at the Chinese court|彌臣國入唐|Envoys arrive from Mi-ch'en in Lower Burma.|下緬甸小國遣使到長安。|Pyu_city-states
+807|HAN|Census of Jiaozhou|交州戶口|Officials count 27,135 households.|官府登記二萬七千一百三十五戶。|Vietnam_under_Chinese_rule
+808|SRK|Lord of the Pyu|「驃信」稱號|Nanzhao's king Xungequan uses the title as his armies raid Burma.|南詔王尋閣勸以此自稱，並出兵侵擾緬甸。|Nanzhao Pyu_city-states
+809|HAN|The Tang push Champa back|唐軍擊退占婆|They recover the southern districts.|收復南部失地。|Champa
+813|NTR|A tower at Po Nagar|婆那加塔群|The oldest of the standing Cham towers at Nha Trang dates from about this time.|芽莊現存占婆塔群中，最早的一座約建於此時。|Champa
+815|HAN|A poet from Annan|安南詩人廖有方|His verse in Chinese is the oldest known by a man from Vietnam.|他的漢詩是現存最早的安南人詩作。|Vietnam_under_Chinese_rule
+817|NTR|Senapati Par's inscription|占婆將軍碑|A Cham general boasts at Po Nagar of his war against the Chinese.|占婆將軍在婆那加寺立碑，誇耀對唐作戰。|Champa
+820|HAN|Dương Thanh's revolt|楊清之亂|A local officer kills the Tang protector-general.|地方將領殺死安南都護。|Third_Era_of_Northern_Domination
+832|HLN|Fall of the Pyu city of Halin|驃國城邦覆滅|Nanzhao carries off three thousand people.|南詔擄走三千人。|Pyu_city-states Nanzhao
+835|PGU|Nanzhao in Lower Burma|南詔攻彌臣|It raids as far as the coast.|其兵鋒直抵沿海。|Pyu_city-states
+846|HAN|Nanzhao raids Annan|南詔寇安南|It is the start of twenty years of war.|此後二十年戰禍不斷。|Nanzhao
+849|PGN|Pagan fortified|蒲甘築城|Chronicles say King Pyinbya built the walls. Tests on the ruins point to a later date.|編年史記載頻耶王築城；考古測年顯示較晚。|Pagan_Kingdom Pyu_city-states
+850|SRE|Jayavarman II dies|闍耶跋摩二世去世|He dies at Hariharalaya near the Great Lake. Many scholars now prefer an earlier date.|他在洞里薩湖畔的都城去世；不少學者認為年代更早。|Jayavarman_II
+854|HAN|A greedy governor|李琢激變|Li Zhuo cheats the hill tribes over cattle and salt, and they turn to Nanzhao.|李琢以鹽強換牛馬，迫使山民投靠南詔。|Third_Era_of_Northern_Domination Vietnam_under_Chinese_rule
+858|HAN|Nanzhao attacks Annan|南詔攻安南|Governor Wang Shi strengthens the walls and holds out.|經略使王式加固城防，力守府城。|Vietnam_under_Chinese_rule Third_Era_of_Northern_Domination
+860|HAN|Hanoi falls to Nanzhao|南詔陷安南府城|Local people help the invaders in December.|十二月，當地人引南詔軍入城。|Nanzhao
+861|HAN|The Tang come back|唐軍收復府城|They retake the city in the summer.|夏季重新奪回。|Third_Era_of_Northern_Domination
+863|HAN|Second fall of Hanoi|南詔再陷安南|Governor Cai Xi drowns while fighting to the end.|經略使蔡襲力戰後溺死。|Third_Era_of_Northern_Domination Vietnam_under_Chinese_rule
+864|HAN|Gao Pian takes command|高駢受命南征|The Tang send a general of long experience.|唐朝派出身經百戰的將領。|Vietnam_under_Chinese_rule Third_Era_of_Northern_Domination
+865-09|HAN|Gao Pian's surprise attack|高駢奇襲南詔軍|Five thousand Tang troops scatter Nanzhao soldiers out gathering rice.|五千唐軍突襲正在收割稻米的南詔軍。|Nanzhao
+866|HAN|The citadel of Đại La|高駢收復安南、築大羅城|Gao Pian drives out Nanzhao and builds the walls from which Hanoi will grow.|高駢逐退南詔，修築日後河內前身的大羅城。|Vietnam_under_Chinese_rule Third_Era_of_Northern_Domination
+875|DAD|Indrapura|因陀羅補羅|King Indravarman II of Champa founds a Buddhist capital at Đồng Dương.|占婆王因陀羅跋摩二世在同陽建立佛教都城。|History_of_Champa
+877|SRE|Indravarman I|因陀羅跋摩一世即位|The Khmer king builds the first great reservoir and the Bakong temple.|高棉國王興建第一座大型水庫與巴孔寺。|History_of_Champa
+880|HAN|Tang rule slips away|安南軍亂|Mutinous troops chase off the military commissioner.|兵變逐走節度使，唐朝實際失去控制。|Vietnam_under_Chinese_rule Third_Era_of_Northern_Domination
+889|ANG|Yasovarman I|耶輸跋摩一世即位|He will move the Khmer capital to Angkor.|他日後把高棉都城遷到吳哥。|Khmer_Empire
+897|DALI|A king of Nanzhao murdered|南詔王隆舜遇弒|One of his own ministers kills him.|遭大臣殺害。|Nanzhao
+898-04-17|HAN|Ngô Quyền born|吳權出生|He will end Chinese rule in Vietnam.|日後終結中國對越南統治的人物出生。|Ngô_Quyền
+902|DALI|Nanzhao ends in blood|南詔滅亡|The chief minister murders the royal family.|權臣鄭買嗣屠殺王族。|Nanzhao
+905|HAN|Khúc Thừa Dụ takes over|曲承裕掌安南|A local lord governs in his own right as the Tang fall apart.|唐朝將亡，地方豪族自行執政。|Third_Era_of_Northern_Domination Khúc_Thừa_Dụ
+906|HAN|The last Tang emperor agrees|唐廷承認曲承裕|He makes Khúc Thừa Dụ military governor.|正式任命他為節度使。|Khúc_Thừa_Dụ
+907|HAN|Khúc Hạo|曲顥繼任|He succeeds his father and reforms taxes and local government.|他繼承父業，改革賦稅與地方行政。|Khúc_Thừa_Dụ
+908|DAD|A Cham envoy to Java|占婆遣使爪哇|King Bhadravarman II sends an official across the sea, and again in 911.|占婆王派官員渡海通好，911 年再度前往。|History_of_Champa
+911|DAD|Champa and Java|占婆再遣使爪哇|The friendship between the two Hindu courts goes on.|兩個信奉印度教的王廷持續往來。|History_of_Champa
+916|ANG|An Arab story of the Khmer king|阿拉伯人記高棉王|Abu Zayd tells of a rash young ruler punished by the maharaja of the isles.|阿布‧賽義德記述年輕高棉王因口出狂言，遭海島大王懲罰。|Khmer_Empire
+917|HAN|Southern Han|南漢建國|The new state in Guangzhou will try to take back Vietnam.|廣州新立的政權日後企圖收回安南。|Vietnam_under_Chinese_rule
+919|HAN|Khúc Thừa Mỹ|曲承美受後梁冊封|He turns to a dynasty in north China and offends his neighbour in Guangzhou.|他向華北的後梁求封，得罪鄰近的南漢。|Dương_Đình_Nghệ
+928|ANG2|A new Khmer capital|高棉遷都貢開|Jayavarman IV rules from Koh Ker, north-east of Angkor.|闍耶跋摩四世以吳哥東北的貢開為都。|Khmer_Empire
+930|HAN|Southern Han invades|南漢攻占交州|The Khúc family is carried off to Guangzhou.|曲承美被俘往廣州。|Third_Era_of_Northern_Domination
+931|HAN|Dương Đình Nghệ|楊廷藝驅逐南漢|He marches from Thanh Hóa with three thousand adopted sons and takes the capital.|他率三千假子自愛州出兵，奪回府城。|Dương_Đình_Nghệ Third_Era_of_Northern_Domination
+934|THA|Ngô Quyền rises|吳權任愛州刺史|His father-in-law Dương Đình Nghệ puts him in charge of Thanh Hóa.|岳父楊廷藝派他治理愛州。|Ngô_Quyền
+937|HAN|Dương Đình Nghệ murdered|楊廷藝遇害|The killer calls in the Southern Han, and Ngô Quyền sets out for revenge. The Dali kingdom begins in Yunnan.|凶手矯公羨向南漢求援，吳權出兵報仇。同年大理國建立。|Third_Era_of_Northern_Domination Nanzhao
+-257|HAN|An Dương Vương|安陽王建甌雒|Vietnamese tradition says a chief from the northern hills conquers the Hùng kings and builds the spiral citadel of Cổ Loa.|越南傳統記載，北方山地的首領征服雄王，建造螺旋狀的古螺城。|Timeline_of_Vietnamese_history
+-214|HAN|The First Emperor's southern campaign|秦始皇南征百越|Qin armies push into the lands of the southern peoples.|秦軍進入嶺南百越之地。|Timeline_of_Hanoi
+~-207|HAN|Zhao Tuo takes Cổ Loa|趙佗攻取古螺城|The Qin general adds the Red River valley to his own domain. Other accounts date it later.|秦將趙佗將紅河流域納入勢力，另有較晚的說法。|Timeline_of_Vietnamese_history
+-203|GZH|Zhao Tuo, king of Nanyue|趙佗稱南越王|He rules northern Vietnam from today's Guangzhou.|他以今日廣州為都，統治越南北部。|Timeline_of_Vietnamese_history
+-198|HAN|Two men sent south|南越遣使治交趾|Zhao Tuo puts one in charge of Jiaozhi and one of Jiuzhen.|趙佗派兩人分管交趾、九真。|Timeline_of_Vietnamese_history
+-196|GZH|The Han recognise Zhao Tuo|漢朝冊封趙佗|The envoy Lu Jia brings him a king's seal.|陸賈奉命授予南越王印。|Timeline_of_Vietnamese_history
+-183|GZH|Blockade of Nanyue|呂后禁運南越|Empress Lü stops the trade in iron and other goods.|呂后禁止鐵器等物輸往南越。|Timeline_of_Vietnamese_history
+-181|GZH|A Han army falls sick|漢軍征南越受阻|Disease halts the invasion.|疫病使漢軍無法前進。|Timeline_of_Vietnamese_history
+-179|GZH|Peace with the Han|趙佗再度稱臣|Zhao Tuo gives up the title of emperor.|趙佗去除帝號，歸順漢朝。|Timeline_of_Vietnamese_history
+-135|GZH|War with Minyue|閩越攻南越|The two southern kingdoms fight over their border.|兩個南方王國發生邊界戰爭。|Timeline_of_Vietnamese_history
+-122|GZH|A new king of Nanyue|趙嬰齊繼位|Zhao Mo dies. His jade burial suit was found in Guangzhou in 1983.|趙眜去世，其絲縷玉衣 1983 年於廣州出土。|Timeline_of_Vietnamese_history
+-115|GZH|Zhao Xing becomes king|趙興繼位|His Chinese mother wants to join the Han empire.|其漢人母后主張歸附漢朝。|Timeline_of_Vietnamese_history
+-112|GZH|Lü Jia's coup|呂嘉之變|The old prime minister kills the king and his mother to keep Nanyue free.|老丞相殺死國王與太后，力保南越獨立。|Timeline_of_Vietnamese_history
+-111|HAN|The Han conquer Nanyue|漢武帝滅南越|A thousand years of Chinese rule in northern Vietnam begins.|越南北部自此展開約一千年的中國統治。|Timeline_of_Vietnamese_history
+-110|HAN|A local chief killed|西于王遇害|Tây Vu Vương had risen against the Han and is betrayed by an aide.|反漢的西于王遭部屬殺害。|Timeline_of_Vietnamese_history
+-86|HAN|End of the first governor's term|首任刺史任滿|Shi Dai had governed Jiaozhou since the conquest.|石戴自漢朝征服以來治理交州。|Timeline_of_Vietnamese_history
+2|HAN|The first census|最早的戶口統計|Han officials count nearly a million people in the far south. Governor Tích Quang teaches Chinese customs.|漢朝官員統計南方人口近百萬，太守錫光推行漢俗。|Timeline_of_Vietnamese_history
+31|HAN|Tích Quang leaves|錫光卸任|He had governed for almost thirty years.|他治理當地近三十年。|Timeline_of_Vietnamese_history
+34|HAN|Governor Su Ding|蘇定任太守|His greed will drive people to revolt.|他的貪暴日後激起民變。|Timeline_of_Vietnamese_history
+39|HAN|Thi Sách killed|詩索遇害|His widow Trưng Trắc will avenge him the next year.|妻子徵側次年起兵。|Timeline_of_Vietnamese_history
+802..835|ANG|Reign of Jayavarman II|闍耶跋摩二世在位|He moves his court between several towns near the Great Lake. Older books extend his reign to 850.|他在洞里薩湖一帶數度遷都；舊說認為在位至 850 年。|Khmer_Empire
+836..877|SRE|Jayavarman III|闍耶跋摩三世在位|He follows his father, and the Khmer kingdom goes on growing.|他繼承父業，高棉王國持續擴張。|Khmer_Empire
+877..889|SRE|Reign of Indravarman I|因陀羅跋摩一世統治時期|He widens the Khmer kingdom and builds on a grand scale.|他擴張高棉王國並大興土木。|Khmer_Empire
+889..910|ANG|Reign of Yasovarman I|耶輸跋摩一世統治時期|His new city Yasodharapura is the first at Angkor.|他的新都耶輸陀羅補羅是吳哥的第一座城。|Khmer_Empire
+910..923|ANG|Harshavarman I|曷利沙跋摩一世在位|He builds Baksei Chamkrong, a small stepped temple at Angkor.|他在吳哥興建階梯狀的巴色占空寺。|Khmer_Empire
+923..928|ANG|Ishanavarman II|伊奢那跋摩二世在位|A rival king already rules at Koh Ker.|對手已在貢開自立為王。|Khmer_Empire
+931..937|HAN|Dương Đình Nghệ's rule|楊廷藝掌政時期|He governs the Red River delta without a Chinese master.|他治理紅河三角洲，不受中國節制。|Dương_Đình_Nghệ
+~284..336|DAD|Fan Yi of Lâm Ấp|林邑王范逸|His servant Fan Wen builds him walls and warships, then takes the throne.|家奴范文為他築城造艦，最後取而代之。|List_of_monarchs_of_Vietnam History_of_Champa
+~431..455|DAD|Fan Yang Mai II|林邑王范陽邁二世|His raids on northern Vietnam bring the Chinese attack of 446.|他屢犯交州，招來 446 年的中國討伐。|List_of_monarchs_of_Vietnam History_of_Champa
+~455..484|DAD|Fan Shencheng|林邑王范神成|Chinese records give his name and little else.|中國史書僅留其名，事蹟極少。|List_of_monarchs_of_Vietnam
+~484..492|DAD|Fan Danggenchun|林邑王范當根純|He takes the throne of Lâm Ấp about 484.|約 484 年登上林邑王位。|List_of_monarchs_of_Vietnam
+~492..498|DAD|Fan Zhunong|林邑王范諸農|He is king of Lâm Ấp in Chinese records.|見於中國史書的林邑國王。|List_of_monarchs_of_Vietnam
+~502..510|DAD|Fan Wenzan|林邑王范文贊|He is king when the Liang dynasty begins in China.|梁朝初年在位的林邑國王。|List_of_monarchs_of_Vietnam
+~510..526|DAD|Devavarman|林邑王范天凱|He is known in Chinese as Fan Tiankai.|梵名提婆跋摩，見於中國史書。|List_of_monarchs_of_Vietnam
+548..571|HAN|Triệu Việt Vương|趙越王|Triệu Quang Phục rules the country he has freed.|趙光復統治他所光復的國土。|Early_Lý_dynasty
+571..602|HAN|Lý Phật Tử's reign|李佛子在位|He is the last ruler before China returns.|他是中國再度統治前的最後君主。|Early_Lý_dynasty
+653..686|DAD|Reign of Prakashadharma|波羅迦舍達摩在位|He also bears the royal name Vikrantavarman I.|他又稱毗建陀跋摩一世。|List_of_monarchs_of_Vietnam History_of_Champa
+~687..731|DAD|Vikrantavarman II|毗建陀跋摩二世|He reigns over Champa for some forty years.|他統治占婆約四十年。|List_of_monarchs_of_Vietnam
+~770..787|PHR2|Satyavarman of Champa|占婆王釋利娑多跋摩|He drives off the sea raiders of 774.|他擊退 774 年來犯的海上入侵者。|List_of_monarchs_of_Vietnam History_of_Champa
+~787..803|PHR2|Indravarman I of Champa|占婆王因陀羅跋摩一世|He drives the Javanese raiders out of the south.|他將爪哇入侵者逐出南部。|List_of_monarchs_of_Vietnam Champa
+~854..898|DAD|Indravarman II of Champa|占婆王因陀羅跋摩二世|He makes Mahayana Buddhism the faith of his court.|他以大乘佛教為宮廷信仰。|List_of_monarchs_of_Vietnam History_of_Champa
+~898..903|DAD|Jaya Sinhavarman I|闍耶僧伽跋摩一世|His inscription of 902 praises the bodhisattva Vajrapani.|他在 902 年的碑文中讚頌金剛手菩薩。|List_of_monarchs_of_Vietnam Champa
+905..917|DAD|Bhadravarman II|跋陀羅跋摩二世|He keeps up friendly ties with Java.|他與爪哇保持友好往來。|History_of_Champa
+918..937|DAD|Indravarman III|因陀羅跋摩三世|His long reign lasts until 959.|他在位甚久，直到 959 年。|List_of_monarchs_of_Vietnam

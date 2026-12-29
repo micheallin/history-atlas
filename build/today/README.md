@@ -1,0 +1,3 @@
+Real borders and capitals. Paths are written for a work folder: site/ = the site, b/ = these files (ids.js one level up), n/ = output, npm/ with world-atlas, topojson-client, topojson-simplify.
+1. node b/geo.js && python3 b/today.py  -> geo/countries.js, data/states.js (from today.txt: Natural Earth name|zh|exact-from year|capital en|zh|lat,lon|capital-from year). geo.js reads the ORIGINAL small data/states.js (54 outlines) in site/; in the current file those lines are already merged, so edit data/states.js by hand for small changes.
+2. node b/caps.js -> data/capitals.js (cities.txt, caps.txt). Run again after adding a story; it prints rules that match nothing.

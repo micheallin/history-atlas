@@ -1,0 +1,90 @@
+1492-10-12|24.05,-74.5|Bahamas|巴哈馬|Columbus reaches an island the Taíno call Guanahani, then sails on to Cuba and Hispaniola.|哥倫布登上泰諾人稱為瓜納哈尼的島嶼，隨後航抵古巴與伊斯帕尼奧拉島。|Voyages_of_Christopher_Columbus
+1494-06-07|41.5,-5|Tordesillas, Spain|西班牙托德西利亞斯|Spain and Portugal sign the Treaty of Tordesillas, dividing newly found lands along a line 370 leagues west of Cape Verde.|西班牙與葡萄牙簽訂《托德西利亞斯條約》，以維德角以西 370 里格的經線瓜分新發現的土地。|Treaty_of_Tordesillas
+1495-03|19.3,-70.6|Vega Real, Hispaniola|伊斯帕尼奧拉島維加雷亞爾|Columbus and his allies defeat a Taíno coalition at the Battle of Vega Real.|哥倫布聯合部分原住民，在維加雷亞爾之戰擊敗泰諾聯軍。|Battle_of_Vega_Real
+1496|18.47,-69.88|Santo Domingo|聖多明哥|Bartholomew Columbus founds Santo Domingo, the oldest European town in the Americas that is still inhabited.|巴托洛繆‧哥倫布建立聖多明哥，是美洲現存最古老的歐洲人城市。|Santo_Domingo
+1497-06-24|48.7,-53.1|East coast of North America|北美洲東岸|John Cabot, sailing from Bristol for England, makes landfall on the North American coast. The exact place is disputed.|約翰‧卡博特代表英格蘭由布里斯托出航，抵達北美洲海岸；確切地點仍有爭議。|John_Cabot
+1498|10.3,-61.3|Trinidad|千里達|On his third voyage Columbus reaches Trinidad and the coast of South America.|哥倫布第三次航行，抵達千里達與南美洲海岸。|Voyages_of_Christopher_Columbus
+1499|11,-71.6|Coast of Venezuela|委內瑞拉海岸|Alonso de Ojeda explores the coast of Venezuela with Amerigo Vespucci.|阿隆索‧德‧奧赫達與亞美利哥‧韋斯普奇勘查委內瑞拉海岸。|Alonso_de_Ojeda
+1500-04-22|-16.9,-39.2|Monte Pascoal, Brazil|巴西帕斯科亞爾山|Pedro Álvares Cabral’s fleet anchors off Brazil, and Portugal claims the land.|卡布拉爾率葡萄牙艦隊抵達巴西，隨後宣稱該地為葡萄牙所有。|Pedro_Álvares_Cabral
+1501|49,-53|Newfoundland area|紐芬蘭一帶|The Portuguese explorer Gaspar Corte-Real vanishes on a voyage to the North Atlantic coast.|葡萄牙探險家加斯帕爾‧科爾特—雷亞爾在北大西洋沿岸航行途中失蹤。|Gaspar_Corte-Real
+1503-06-25|18.44,-77.2|St Ann’s Bay, Jamaica|牙買加聖安斯貝|On his fourth voyage Columbus beaches his failing ships in Jamaica and is stranded there for about a year.|哥倫布第四次航行，因船隻朽壞擱淺牙買加，受困約一年。|Christopher_Columbus
+1504-02-29|18.44,-77.2|Jamaica|牙買加|Still stranded, Columbus uses his knowledge of a coming lunar eclipse to press the islanders to keep feeding his crew.|仍受困的哥倫布利用預知的月食，迫使島民繼續供應糧食。|March_1504_lunar_eclipse
+1505|18.2,-66.4|Puerto Rico|波多黎各|Vicente Yáñez Pinzón is named to govern Puerto Rico, a first legal step toward colonizing it.|比森特‧亞涅斯‧平松獲任命治理波多黎各，是殖民該島的首個行政步驟。|Vicente_Yáñez_Pinzón
+1506-05-20|41.65,-4.72|Valladolid, Spain|西班牙巴亞多利德|Christopher Columbus dies.|哥倫布去世。|Christopher_Columbus
+1507|48.28,6.95|Saint-Dié, Lorraine|洛林聖迪耶|Martin Waldseemüller’s world map uses the name “America” for the first time.|瓦爾德澤米勒的世界地圖首度使用「亞美利加」一名。|Waldseemüller_map
+1508|18.41,-66.11|Caparra, Puerto Rico|波多黎各卡帕拉|Juan Ponce de León founds Caparra, the first Spanish settlement on Puerto Rico.|龐塞‧德‧萊昂建立卡帕拉，是西班牙人在波多黎各的第一個聚落。|Caparra,_Puerto_Rico
+1509|18.44,-77.2|Sevilla la Nueva, Jamaica|牙買加新塞維亞|The first Spanish settlement on Jamaica is founded near St Ann’s Bay.|西班牙人在聖安斯貝附近建立牙買加的第一個聚落。|Colony_of_Santiago
+1510|8.2,-77|Darién|達連|Santa María la Antigua del Darién is founded on the mainland of South America.|西班牙人在南美洲大陸建立聖瑪麗亞‧拉‧安提瓜‧德爾‧達連。|Santa_María_la_Antigua_del_Darién
+1512-12-27|42.34,-3.7|Burgos, Spain|西班牙布爾戈斯|The Laws of Burgos are the first Spanish code on the treatment of Indigenous people in the Americas.|《布爾戈斯法》頒布，是西班牙首部規範如何對待美洲原住民的法典。|Laws_of_Burgos
+1512-02-02|20.3,-76.6|Cuba|古巴|The Taíno leader Hatuey, who had crossed from Hispaniola to resist the Spaniards, is burned at the stake.|從伊斯帕尼奧拉渡海抗西的泰諾領袖阿圖埃遭火刑處死。|Hatuey
+1513-09|8.6,-78|Isthmus of Panama|巴拿馬地峽|Balboa crosses the isthmus and becomes the first European to see the Pacific from the Americas.|巴爾沃亞橫越地峽，成為首位從美洲望見太平洋的歐洲人。|Vasco_Núñez_de_Balboa
+1514|8.2,-77|Darién|達連|Pedrarias Dávila sails with 19 ships and 1,500 men, the largest Spanish fleet yet sent to the Americas, to govern Darién.|佩德拉里亞斯率 19 艘船與 1,500 人赴達連就任總督，是當時西班牙派往美洲的最大船隊。|Pedro_Arias_Dávila
+1515-07-25|20.02,-75.83|Santiago de Cuba|古巴聖地亞哥|Diego Velázquez founds Santiago de Cuba.|迭戈‧委拉斯開茲建立古巴聖地亞哥。|Santiago_de_Cuba
+1516-01-20|-34.3,-57.9|Río de la Plata|拉普拉塔河|Juan Díaz de Solís, first European commander known to enter the river, is killed after landing.|胡安‧迪亞斯‧德‧索利斯進入拉普拉塔河，登岸後被殺。|Juan_Díaz_de_Solís
+1518|18.6,-92.6|Coast of Tabasco, Mexico|墨西哥塔巴斯科海岸|Juan de Grijalva explores the Mexican coast and meets the Maya leader Tabscoob at Potonchán.|格里哈爾瓦勘查墨西哥海岸，在波通昌會見馬雅首領塔布斯科布。|Juan_de_Grijalva
+1523|22.2,-97.9|Pánuco, Mexico|墨西哥帕努科|Francisco de Garay, governor of Jamaica, contests the Huastec coast with Cortés, fails, and dies the same year.|牙買加總督加拉伊與科爾特斯爭奪瓦斯特克沿岸失敗，同年去世。|Francisco_de_Garay
+1526|31.5,-81.2|San Miguel de Gualdape, Georgia area|今喬治亞一帶|Lucas Vázquez de Ayllón founds a colony that collapses within months from disease, hunger, a slave uprising and conflict with local people.|巴斯克斯‧德‧艾利翁建立殖民地，數月內因疾病、飢餓、奴隸起事與原住民衝突而瓦解。|San_Miguel_de_Gualdape
+1528-04|27.8,-82.7|Tampa Bay area, Florida|佛羅里達坦帕灣一帶|The Narváez expedition lands in Florida. Only four men, among them Cabeza de Vaca, will reach Mexico City, in 1536.|納瓦埃斯遠征隊登陸佛羅里達；最後只有卡韋薩‧德‧巴卡等四人在 1536 年抵達墨西哥城。|Narváez_expedition
+1529|10.65,-71.6|Maracaibo|馬拉開波|Ambrosius Ehinger founds Maracaibo for the Welser bankers of Augsburg, who had been granted Venezuela.|埃欣格為獲得委內瑞拉特許的奧格斯堡韋爾瑟銀行家族建立馬拉開波。|Klein-Venedig
+1530-12|-24,-46.3|Coast of Brazil|巴西海岸|Portugal sends Martim Afonso de Sousa with 400 people to drive off French ships and take control of the Brazilian coast.|葡萄牙派馬丁‧阿方索‧德‧索薩率四百人出航，驅逐法國船隻並控制巴西沿岸。|Martim_Afonso_de_Sousa
+1539-05|27.6,-82.5|Tampa Bay, Florida|佛羅里達坦帕灣|Hernando de Soto lands with over 620 men and 220 horses and marches into the interior.|德‧索托率六百二十多人與 220 匹馬登陸，向內陸進軍。|Hernando_de_Soto
+1540-10-18|32.3,-87.2|Mabila, Alabama|阿拉巴馬馬比拉|De Soto’s men and Tuskaloosa’s warriors fight at the walled town of Mabila, which is destroyed.|德‧索托軍與塔斯卡盧薩的戰士在圍柵城鎮馬比拉激戰，城鎮全毀。|Mabila
+1543-07-02|30,-90.5|Lower Mississippi|密西西比河下游|The 322 survivors of the de Soto expedition sail down the Mississippi and head for Mexico.|德‧索托遠征隊倖存的 322 人順密西西比河而下，前往墨西哥。|Luis_de_Moscoso_Alvarado
+1547-12-02|37.39,-6.05|Castilleja de la Cuesta, Spain|西班牙卡斯蒂列哈|Hernán Cortés dies in Spain.|科爾特斯在西班牙去世。|Hernán_Cortés
+1548-10-20|-16.5,-68.15|La Paz|拉巴斯|Alonso de Mendoza founds La Paz to link Potosí and Lima.|阿隆索‧德‧門多薩建立拉巴斯，連接波托西與利馬。|La_Paz
+1549|-12.97,-38.5|Salvador, Brazil|巴西薩爾瓦多|Tomé de Sousa, Brazil’s first governor-general, founds Salvador as the seat of government.|巴西首任總督托梅‧德‧索薩建立薩爾瓦多，作為政府所在地。|Salvador,_Bahia
+1550|41.65,-4.72|Valladolid, Spain|西班牙巴亞多利德|Las Casas and Sepúlveda begin their debate on whether the wars of conquest are just.|拉斯‧卡薩斯與塞普爾韋達展開辯論，爭辯征服戰爭是否正當。|Valladolid_debate
+1551-05-12|-12.05,-77.04|Lima|利馬|A royal decree founds the University of San Marcos.|王室敕令設立聖馬科斯大學。|National_University_of_San_Marcos
+1552|37.39,-5.99|Seville, Spain|西班牙塞維亞|Las Casas publishes A Short Account of the Destruction of the Indies, an indictment of Spanish cruelty.|拉斯‧卡薩斯出版《西印度毀滅述略》，控訴西班牙人的暴行。|A_Short_Account_of_the_Destruction_of_the_Indies
+1553-12-25|-37.6,-73.2|Tucapel, Chile|智利圖卡佩爾|The Mapuche under Lautaro defeat the Spaniards. Governor Pedro de Valdivia is killed.|勞塔羅率馬普切人擊敗西班牙軍，總督瓦爾迪維亞被殺。|Battle_of_Tucapel
+1554-01-25|-23.55,-46.63|São Paulo|聖保羅|Jesuits found a mission college that grows into São Paulo.|耶穌會士建立傳教學院，日後發展成聖保羅。|São_Paulo
+1555-11|-22.91,-43.16|Guanabara Bay, Brazil|巴西瓜納巴拉灣|Villegaignon founds a French colony, France Antarctique, at today’s Rio de Janeiro.|維勒蓋尼翁在今日里約熱內盧建立法國殖民地「南極法蘭西」。|France_Antarctique
+1556-07|-10.16,-36.17|Near Coruripe, Brazil|巴西科魯里皮附近|Brazil’s first bishop, Pero Fernandes Sardinha, is shipwrecked on his way home and killed after capture by the Caeté.|巴西首任主教薩爾迪尼亞返國途中船難，被卡埃特人俘虜後遇害。|Pero_Fernandes_Sardinha
+1557-04-30|-35.1,-71.7|Mataquito, Chile|智利馬塔基托|The Spaniards surprise the Mapuche camp, and Lautaro is killed.|西班牙軍突襲馬普切營地，勞塔羅陣亡。|Battle_of_Mataquito
+1558|-37.8,-73.4|Cañete, Chile|智利卡涅特|The Mapuche leader Caupolicán attacks the fort of Cañete, is captured, and is put to death.|馬普切領袖考波利坎進攻卡涅特要塞，後被俘處死。|Caupolicán
+1559-09-19|30.35,-87.25|Pensacola Bay, Florida|佛羅里達彭薩科拉灣|A hurricane wrecks most of Tristán de Luna’s fleet weeks after he starts a colony.|特里斯坦‧德‧盧納建立殖民地數週後，颶風摧毀大半船隊。|Tristán_de_Luna_y_Arellano
+1560|-22.91,-43.16|Guanabara Bay, Brazil|巴西瓜納巴拉灣|Governor Mem de Sá attacks and destroys the French island fort.|總督門‧德‧薩進攻並摧毀法國人的島上堡壘。|France_Antarctique
+1561-10-27|10.07,-69.32|Barquisimeto, Venezuela|委內瑞拉巴基西梅托|The rebel conquistador Lope de Aguirre is killed after his bloody voyage down the Amazon.|叛變的征服者洛佩‧德‧阿吉雷沿亞馬遜河血腥航行後被殺。|Lope_de_Aguirre
+1563-08-29|-0.22,-78.51|Quito|基多|Philip II creates the Royal Audience of Quito, the root of modern Ecuador.|腓力二世設立基多皇家審問院，其轄區是今日厄瓜多的前身。|Royal_Audience_of_Quito
+1564-06-22|30.39,-81.5|Fort Caroline, Florida|佛羅里達卡羅琳堡|French Huguenots under Laudonnière found Fort Caroline.|洛多尼埃率法國胡格諾教徒建立卡羅琳堡。|Fort_Caroline
+1565-09-08|29.89,-81.31|St. Augustine, Florida|佛羅里達聖奧古斯丁|Pedro Menéndez de Avilés founds St. Augustine and soon destroys the French colony.|梅嫩德斯‧德‧阿維萊斯建立聖奧古斯丁，隨即消滅法國殖民地。|St._Augustine,_Florida
+1566-07-18|40.42,-3.7|Madrid, Spain|西班牙馬德里|Bartolomé de las Casas, defender of Indigenous rights, dies.|為原住民權利發聲的拉斯‧卡薩斯去世。|Bartolomé_de_las_Casas
+1567-07-25|10.5,-66.92|Caracas|卡拉卡斯|Diego de Losada founds Caracas after defeating the local peoples one by one.|迭戈‧德‧洛薩達逐一擊敗當地族群後，建立卡拉卡斯。|Caracas
+1568-09|19.2,-96.13|San Juan de Ulúa, Mexico|墨西哥聖胡安‧德‧烏魯阿|A Spanish fleet attacks John Hawkins’s English slaving ships in harbour. Hawkins and Drake escape.|西班牙艦隊在港內襲擊霍金斯的英國販奴船隊，霍金斯與德瑞克脫逃。|Battle_of_San_Juan_de_Ulúa_(1568)
+1569-11-30|-12.05,-77.04|Lima|利馬|Francisco de Toledo takes office as viceroy of Peru and will reorganize the colony for two centuries.|托萊多就任秘魯總督，他建立的制度沿用超過兩百年。|Francisco_de_Toledo
+1571|19.43,-99.13|Mexico City|墨西哥城|The Inquisition is formally set up in New Spain.|宗教裁判所正式在新西班牙設立。|Mexican_Inquisition
+1573|19.43,-99.13|Mexico City|墨西哥城|Work starts on the Metropolitan Cathedral, which will take until 1813.|主教座堂動工，直到 1813 年才完成。|Mexico_City_Metropolitan_Cathedral
+1574|-21.53,-64.73|Tarija, Bolivia|玻利維亞塔里哈|Luis de Fuentes founds Tarija.|路易斯‧德‧富恩特斯建立塔里哈。|Tarija
+1575-10-22|21.88,-102.3|Aguascalientes, Mexico|墨西哥阿瓜斯卡連特斯|Aguascalientes is founded as a post to protect the silver road from the Chichimeca.|阿瓜斯卡連特斯建立，用以保護白銀之路免受奇奇梅克人攻擊。|Aguascalientes_City
+1576|19.43,-99.13|Central Mexico|墨西哥中部|A great cocoliztli epidemic strikes the Indigenous population after a long drought. Its cause is still debated.|長期乾旱後爆發大規模「科科利茲特利」瘟疫，重創原住民；病因仍有爭論。|Cocoliztli_epidemics
+1578-10|-53,-74|Strait of Magellan|麥哲倫海峽|Francis Drake enters the Pacific and turns north along the coast of South America.|德瑞克進入太平洋，沿南美洲西岸北上。|Francis_Drake's_circumnavigation
+1579-06-17|38.03,-122.95|Drakes Bay, California|加州德瑞克灣|Drake lands and claims “New Albion” for England.|德瑞克登陸，宣稱「新阿爾比恩」歸英格蘭所有。|New_Albion
+1580-06-11|-34.6,-58.38|Buenos Aires|布宜諾斯艾利斯|Juan de Garay founds Buenos Aires for the second time, now for good.|胡安‧德‧加拉伊第二度建立布宜諾斯艾利斯，從此長存。|Buenos_Aires
+1581-06-05|35,-106.6|New Mexico|新墨西哥|The Chamuscado and Rodríguez expedition sets out to visit the Pueblo towns.|查穆斯卡多與羅德里格斯遠征隊出發，前往普韋布洛各村。|Chamuscado_and_Rodríguez_Expedition
+1582-11-10|35,-106.6|New Mexico|新墨西哥|Antonio de Espejo leaves to look for the friars of the earlier party and explores New Mexico and Arizona.|安東尼奧‧德‧埃斯佩霍出發尋找前一批修士，並勘查新墨西哥與亞利桑那。|Antonio_de_Espejo
+1583-08-05|47.57,-52.7|St John’s, Newfoundland|紐芬蘭聖約翰斯|Humphrey Gilbert takes possession of Newfoundland for the English Crown.|漢弗萊‧吉爾伯特代表英格蘭王室占有紐芬蘭。|Humphrey_Gilbert
+1584|35.94,-75.71|Roanoke Island|羅阿諾克島|Raleigh’s captains Amadas and Barlowe scout the Carolina coast and praise Roanoke as a place to settle.|雷利的船長阿瑪達斯與巴洛勘查卡羅來納海岸，推薦在羅阿諾克殖民。|Roanoke_Colony
+1585|35.94,-75.71|Roanoke Island|羅阿諾克島|Ralph Lane leads the first English colony at Roanoke. It fails the next year.|雷夫‧萊恩率領英格蘭首個羅阿諾克殖民地，隔年即告失敗。|Roanoke_Colony
+1586-01-01|18.47,-69.88|Santo Domingo|聖多明哥|Drake’s fleet captures and plunders Santo Domingo. In May he raids St. Augustine.|德瑞克艦隊攻占並洗劫聖多明哥；5 月又襲擊聖奧古斯丁。|Battle_of_Santo_Domingo_(1586)
+1587-08-18|35.94,-75.71|Roanoke Island|羅阿諾克島|Virginia Dare is the first English child born in an American colony.|維吉尼亞‧戴爾出生，是英格蘭美洲殖民地的第一個英格蘭嬰兒。|Virginia_Dare
+1588-04-03|-27.48,-58.83|Corrientes, Argentina|阿根廷科連特斯|Juan Torres de Vera y Aragón founds Corrientes.|胡安‧托雷斯‧德‧維拉建立科連特斯。|Corrientes
+1589|23.15,-82.36|Havana|哈瓦那|El Morro castle is built at the harbour mouth after raids on the city.|因城市屢遭襲擊，當局在港口興建莫羅城堡。|Morro_Castle_(Havana)
+1590|35.94,-75.71|Roanoke Island|羅阿諾克島|John White returns to find the Roanoke colony deserted, the “Lost Colony”.|約翰‧懷特重返羅阿諾克，發現殖民地空無一人，即「失落的殖民地」。|Roanoke_Colony
+1591|22.8,-102.5|North-central Mexico|墨西哥中北部|400 Tlaxcalan families are sent to settle the frontier as part of the peace with the Chichimeca.|為安撫奇奇梅克人，四百戶特拉斯卡拉人遷往北方邊境定居。|Chichimeca_War
+1592-11-03|22.15,-100.98|San Luis Potosí, Mexico|墨西哥聖路易斯波托西|The mining town of San Luis Potosí is founded.|礦業城鎮聖路易斯波托西建立。|San_Luis_Potosí,_San_Luis_Potosí
+1593|24.8,-107.4|Culiacán, Mexico|墨西哥庫利亞坎|Antonio Gutiérrez de Humaña gathers men for an unauthorized expedition toward New Mexico and the plains.|古鐵雷斯‧德‧烏馬尼亞召集人手，展開前往新墨西哥與大平原的遠征。|Umana_and_Leyba_expedition
+1594-06|1.0,-79.65|Bay of San Mateo, Ecuador|厄瓜多聖馬特奧灣|The English raider Richard Hawkins reaches the bay, where Spanish ships defeat and capture him.|英格蘭私掠船長理查‧霍金斯抵達此灣，遭西班牙艦隊擊敗俘虜。|Richard_Hawkins
+1595|8.6,-62|Orinoco River|奧里諾科河|Walter Raleigh sails up the Orinoco in search of El Dorado.|華特‧雷利溯奧里諾科河而上，尋找黃金國。|Walter_Raleigh
+1596-01-28|9.55,-79.65|Off Portobelo, Panama|巴拿馬波托韋洛外海|Francis Drake dies of dysentery after a failed attack on Panama.|德瑞克進攻巴拿馬失敗後死於痢疾。|Francis_Drake
+1597-10-04|31.5,-81.3|Guale coast, Georgia|喬治亞瓜萊海岸|The Guale rise against the Spanish missions and kill five Franciscans.|瓜萊人起事反抗西班牙傳教區，五名方濟各會士被殺。|Guale
+1598-12|-38.4,-72.9|Curalaba, Chile|智利庫拉拉巴|Pelantaru’s Mapuche ambush and kill Governor Óñez de Loyola. Spain then loses its towns south of the Biobío.|佩蘭塔魯率馬普切人伏殺總督奧涅斯‧德‧洛約拉；西班牙隨後失去比奧比奧河以南的城鎮。|Disaster_of_Curalaba
+1599-01|34.9,-107.6|Acoma Pueblo, New Mexico|新墨西哥阿科馬|Oñate’s soldiers storm Acoma Pueblo and kill about 800 people.|奧尼亞特的士兵攻破阿科馬村，約八百人被殺。|Ácoma_Massacre
+1600-02-19|-16.61,-70.85|Huaynaputina, Peru|秘魯瓦伊納普蒂納火山|Huaynaputina erupts, the largest eruption recorded in South America.|瓦伊納普蒂納火山爆發，是南美洲有紀錄以來最大的噴發。|Huaynaputina
+1601|24.9,-106|Durango, Mexico|墨西哥杜蘭戈|The Acaxee rebel against forced labour in the mines and Jesuit missions.|阿卡塞人起事，反抗礦場強迫勞動與耶穌會傳教。|Acaxee_Rebellion
+1602-11-10|32.7,-117.2|San Diego Bay|聖地牙哥灣|Sebastián Vizcaíno names San Diego Bay and charts the coast of California.|塞巴斯蒂安‧比斯卡伊諾命名聖地牙哥灣，並測繪加州海岸。|Sebastián_Vizcaíno
+1603|48.15,-69.7|Tadoussac|塔杜薩克|Samuel de Champlain makes his first voyage to the St Lawrence with Gravé Du Pont.|尚普蘭隨格拉維‧杜蓬首度航行到聖羅倫斯河。|Samuel_de_Champlain
+1604-06|45.13,-67.13|Saint Croix Island|聖十字島|Pierre Dugua de Mons founds a French settlement on Saint Croix Island.|皮耶‧杜加‧德‧蒙在聖十字島建立法國聚落。|Saint_Croix_Island,_Maine
+1605|44.71,-65.61|Port-Royal, Nova Scotia|新斯科細亞皇家港|The French move to Port-Royal, the first capital of Acadia.|法國人遷往皇家港，成為阿卡迪亞的首府。|Port-Royal_(Acadia)
+1606-04|51.5,-0.13|London|倫敦|James I charters the Virginia Company to settle North America.|詹姆士一世頒發特許狀，准許維吉尼亞公司殖民北美。|First_Charter_of_Virginia
+1607-05-14|37.21,-76.78|Jamestown, Virginia|維吉尼亞詹姆斯敦|The Virginia Company founds Jamestown, England’s first lasting colony in America.|維吉尼亞公司建立詹姆斯敦，是英格蘭在美洲第一個長久的殖民地。|Jamestown,_Virginia
+1608-07-03|46.81,-71.21|Quebec|魁北克|Champlain founds Quebec.|尚普蘭建立魁北克。|Quebec_City

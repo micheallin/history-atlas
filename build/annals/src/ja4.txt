@@ -1,0 +1,208 @@
+1184|The Genji beat the Taira at Ichi-no-Tani. Go-Shirakawa demands the regalia back.|一之谷之戰源氏獲勝。後白河法皇要求平氏歸還神器。|x|en:Juei
+1185|The Taira are destroyed at Dan-no-ura. A great earthquake hits Kyoto.|壇之浦之戰，平氏滅亡。京都大地震。|戰于長之壇浦|Q:JX
+1186|Fujiwara no Kanezane becomes regent.|藤原（九條）兼實任攝政。|兼実為摂政|Q:JX
+1189|Yoritomo conquers the northern Fujiwara of Mutsu.|源賴朝征服奧州藤原氏。|征奥州大捷|Q:JX
+1190|The era becomes Kenkyu.|改元建久。|改元建久|Q:JX
+1192|Go-Shirakawa dies. Yoritomo is named shogun.|後白河法皇去世。源賴朝任征夷大將軍。|x|en:Kenkyū
+1195|Yoritomo visits the capital again.|源賴朝再度上京。|x|en:Kenkyū
+1196|Kanezane is dismissed as chancellor.|關白兼實去職，基通復任。|基通復為関白|Q:JX
+1198|Go-Toba abdicates to Tsuchimikado.|後鳥羽天皇讓位給土御門天皇。|禅位于土御|Q:JX
+1199|Minamoto no Yoritomo dies.|源賴朝去世。|頼朝死年五十三|Q:JX
+1200|Hojo Tokimasa is given Omi province.|北條時政受封近江守。|x|en:Shōji (era)
+1201|The Kennin Rebellion is defeated.|建仁之亂平定。|x|en:Kennin
+1202|Yoriie becomes the second shogun and founds Kenninji for the monk Eisai.|源賴家任第二代將軍，請榮西創建仁寺。|x|en:Kennin
+1203|Yoriie is set aside; Sanetomo becomes shogun with Hojo Tokimasa as regent.|源賴家退位，源實朝繼任將軍，北條時政任執權。|x|en:Kennin
+1204|The era becomes Genkyu. Sanetomo's bride comes from Kyoto.|改元元久。源實朝迎娶京都公卿之女。|改元元久&&x|Q:JX&&en:Genkyū
+1205|A storm devastates Kyoto and the home provinces.|暴風雨重創京都與畿內。|x|en:Genkyū
+1206|Regent Kujo Yoshitsune dies suddenly.|攝政九條良經猝死。|摂政良経死|Q:JX
+1207|The era becomes Jogen.|改元承元。|改元承元|Q:JX
+1208|The Suzaku Gate of the palace burns.|朱雀門失火。|朱雀門火|Q:JX
+1210|A comet appears. Tsuchimikado abdicates to Juntoku.|彗星出現。土御門天皇讓位給順德天皇。|彗星見十一月禅位|Q:JX
+1211|The monk Honen returns to Kyoto from exile.|法然自流放地返回京都。|x|en:Kenryaku
+1212|Jien becomes head of the Tendai school again.|慈圓再任天台座主。|x|en:Kenryaku
+1213|Teika sends Shogun Sanetomo a copy of the Man'yoshu.|藤原定家送《萬葉集》給將軍實朝。|x|en:Kempo (era)
+1214|Militant monks burn the central hall of Enryakuji.|僧兵焚燒延曆寺中堂。|x|en:Kempo (era)
+1215|Hojo Tokimasa and the Zen monk Eisai die.|北條時政、禪僧榮西去世。|x|en:Kempo (era)
+1216|A Japanese monk goes to Goryeo to seek the Buddhist law.|日本僧赴高麗求法。|日本國僧來求其法|Q:GS
+1217|The emperor visits the Hirano and Oharano shrines.|天皇參詣平野社、大原野社。|x|en:Kempo (era)
+1218|Monks bring sacred palanquins to Kyoto in protest.|神輿入京，京中震動。|震御輿|Q:JX
+1219|The era becomes Jokyu. The palace burns. Shogun Sanetomo is murdered.|改元承久。宮中失火。將軍源實朝遇刺。|改元承久禁中火&&x|Q:JX&&en:Minamoto no Sanetomo
+1220|The emperor visits the Iwashimizu and Kamo shrines.|天皇參詣石清水、賀茂等神社。|x|en:Jōkyū
+1221|The Jokyu War: Kamakura troops take Kyoto and exile three retired emperors.|承久之亂，幕府軍攻入京都，流放三位上皇。|大戰宇治橋|Q:JX
+1222|Rules are set for the pay of estate stewards.|制定地頭薪俸規則。|x|en:Jōō (Kamakura period)
+1223|Japanese pirates raid Geumju in Goryeo.|倭寇襲擊高麗金州。|倭寇金州|Q:GS
+1224|Shinran is believed to have written his main work, Kyogyoshinsho.|相傳親鸞於此年撰成《教行信證》。|x|en:Gennin
+1225|Hojo Yasutoki leads the government; young Kujo Yoritsune comes of age.|北條泰時主政，九條賴經元服。|x|en:Karoku
+1226|Kujo Yoritsune becomes the first shogun from the Fujiwara house.|九條賴經任將軍，為首位攝家將軍。|x|en:Karoku
+1227|The era becomes Antei. Pirates raid Goryeo's coast.|改元安貞。倭寇襲擊高麗沿海。|改元安貞&&倭寇金州|Q:JX&&Q:GS
+1228|Fujiwara no Michiie becomes chancellor.|藤原（九條）道家任關白。|道家復為関白|Q:JX
+1229|The era becomes Kangi.|改元寬喜。|改元寛喜|Q:JX
+1230|Shogun Yoritsune marries Yoriie's daughter.|將軍賴經娶源賴家之女。|x|en:Kangi
+1231|A great famine.|全國大饑荒。|是年大饑|Q:JX
+1232|Hojo Yasutoki issues the Goseibai Shikimoku law code. Go-Horikawa abdicates.|北條泰時頒布《御成敗式目》。後堀河天皇讓位。|禅位于四条&&x|Q:JX&&en:Goseibai Shikimoku
+1233|The era becomes Tenpuku.|改元天福。|改元天福|Q:JX
+1234|The era becomes Bunryaku.|改元文曆。|改元文暦|Q:JX
+1235|The regent Fujiwara no Norizane dies.|攝政藤原教實去世。|摂政教実死|Q:JX
+1237|A mansion is built for the shogun at Rokuhara in Kyoto.|幕府在京都六波羅為將軍興建宅邸。|x|en:Katei
+1238|Shogun Yoritsune visits Kyoto.|將軍賴經上京。|x|en:Ryakunin
+1239|Retired Emperor Go-Toba dies in exile on Oki.|後鳥羽上皇在流放地隱岐去世。|x|en:En'ō
+1240|The era becomes Ninji.|改元仁治。|改元仁治|Q:JX
+1241|A great famine.|大饑荒。|二年辛丑大饑|Q:JX
+1242|Young Emperor Shijo dies; Go-Saga succeeds with Kamakura's backing.|年幼的四條天皇去世，後嵯峨天皇即位。|正月歿|Q:JX
+1243|Japan sends gifts to Goryeo and returns castaways.|日本贈禮高麗，並送還漂流民。|日本國獻方物|Q:GS
+1244|Yoritsune yields the shogunate to his six-year-old son Yoritsugu.|賴經將將軍職讓給六歲的兒子賴嗣。|x|en:Kangen
+1246|Go-Saga abdicates to four-year-old Go-Fukakusa.|後嵯峨天皇讓位給四歲的後深草天皇。|禅位于深草|Q:JX
+1247|The Hojo destroy the Miura clan.|寶治合戰，北條氏消滅三浦氏。|x|en:Hōji (era)
+1249|The era becomes Kencho.|改元建長。|改元建長|Q:JX
+1252|An imperial prince, Munetaka, goes to Kamakura as shogun.|宗尊親王赴鎌倉任將軍。|四年壬子幸関東|Q:JX
+1253|Kenchoji temple is founded in Kamakura.|鎌倉建長寺創建。|x|en:Kenchō
+1256|The era becomes Kogen.|改元康元。|改元康元|Q:JX
+1257|The era becomes Shoka.|改元正嘉。|改元正嘉|Q:JX
+1259|Famine and plague leave bones along the roads. Kameyama takes the throne.|饑荒瘟疫，骸骨遍野。龜山天皇即位。|飢病死者不可勝計|Q:JX
+1260|Crops fail. Nichiren preaches in Kamakura.|歉收饑荒。日蓮在鎌倉街頭傳道。|x|en:Bun'ō
+1261|The era becomes Kocho.|改元弘長。|改元弘長|Q:JX
+1263|Goryeo sends an envoy asking Japan to stop pirates.|高麗遣使要求日本禁止倭寇。|如日本國，請禁賊|Q:GS
+1264|The era becomes Bun'ei.|改元文永。|改元文永|Q:JX
+1265|Pirates raid Goryeo's southern coast.|倭寇襲擊高麗南部沿海。|倭寇南道沿海|Q:GS
+1266|The shogun, Prince Munetaka, is sent back to Kyoto. A gale in the eighth month.|將軍宗尊親王被送回京都。八月大風。|関東将軍入洛|Q:JX
+1267|A first Mongol-Goryeo mission turns back before reaching Japan.|蒙古與高麗首次遣使日本，中途折返。|通好日本事|Q:GS
+1268|A letter from Kublai Khan reaches Japan.|忽必烈的國書送達日本。|蒙古使来京城火|Q:JX
+1269|Envoys take two islanders from Tsushima back to the Mongols.|蒙古、高麗使者自對馬帶走兩名島民。|執倭二人以還|Q:GS
+1271|The Mongols name Zhao Liangbi envoy to Japan.|蒙古派趙良弼出使日本。|其日本歲貢事|Q:GS
+1272|Zhao Liangbi sends twelve Japanese to the Yuan court.|趙良弼派人帶十二名日本人赴元。|率日本使十二人如元|Q:GS
+1273|Zhao Liangbi reaches Dazaifu but is not let into the capital. Drought.|趙良弼抵大宰府，不得入京而返。大旱。|不得入國都而還&&大旱禁中火|Q:GS&&Q:JX
+1274|The first Mongol invasion strikes Tsushima, Iki and Hakata.|文永之役，蒙古軍首次來襲。|蒙古兵伐西鄙|Q:JX
+1275|A Mongol envoy is beheaded at Kamakura.|幕府在鎌倉斬殺元使。|x|en:Kenji (era)
+1276|A prince is born to the emperor.|皇子誕生。|十一月皇子生|Q:JX
+1277|Kyoto suffers a fire.|京都大火。|七月京城火|Q:JX
+1278|Earthquakes, a comet and hail are recorded. The era becomes Koan.|地震、彗星、冰雹。改元弘安。|二月彗星見|Q:JX
+1279|News that Japan has killed the Yuan envoys reaches Goryeo.|日本殺元使的消息傳到高麗。|自日本逃還言|Q:GS
+1280|Kublai prepares a second invasion.|忽必烈籌備再征日本。|不擧日本|Q:GS
+1281|The second Mongol invasion is wrecked by a typhoon.|弘安之役，元軍遭颱風覆沒。|適値大風蒙古船敗歿|Q:JX
+1282|Captured Yuan soldiers escape home from Japan.|被俘元兵自日本逃回。|自日本逃來|Q:GS
+1283|The Yuan plan another attack on Japan.|元朝計畫再征日本。|東征日本|Q:GS
+1286|Nineteen Japanese arrive in Goryeo and are sent on to the Yuan.|日本人十九名到高麗，被轉送元朝。|日本人十九名來|Q:GS
+1287|Go-Uda abdicates to Fushimi.|後宇多天皇讓位給伏見天皇。|禅位于伏見|Q:JX
+1288|The era becomes Shoo.|改元正應。|改元正應|Q:JX
+1289|Fujiwara no Iemoto becomes chancellor.|藤原（近衛）家基任關白。|家基為関白|Q:JX
+1291|Fujiwara no Tadanori becomes chancellor.|藤原（九條）忠教任關白。|忠教為関白|Q:JX
+1292|A Yuan-Goryeo mission returns Japanese castaways and carries a letter.|元朝命高麗送還日本人，並致國書。|護送日本人，還其國|Q:GS
+1293|A great earthquake kills thousands in Kamakura.|鎌倉大地震，死者數以萬計。|自四月至六月鎌倉地震|Q:JX
+1296|Fujiwara no Kanetada becomes chancellor.|藤原（鷹司）兼忠任關白。|兼忠為関白|Q:JX
+1297|The palace burns.|宮中失火。|五年丁酉禁中火|Q:JX
+1298|Fushimi abdicates to Go-Fushimi.|伏見天皇讓位給後伏見天皇。|六年戊戍七月禅位|Q:JX
+1299|The era becomes Shoan.|改元正安。|改元正安|Q:JX
+1301|Go-Nijo takes the throne.|後二條天皇即位。|元年辛丑|Q:JX
+1302|The era becomes Kengen.|改元乾元。|改元乾元|Q:JX
+1303|The era becomes Kagen.|改元嘉元。|改元嘉元|Q:JX
+1306|The era becomes Tokuji.|改元德治。|改元徳治|Q:JX
+1307|Go-Nijo dies.|後二條天皇去世。|二年丁未八月歿|Q:JX
+1308|Emperor Hanazono takes the throne. The era becomes Enkyo.|花園天皇即位。改元延慶。|改元延慶|Q:JX
+1311|The era becomes Ocho.|改元應長。|改元應長|Q:JX
+1312|The era becomes Showa.|改元正和。|改元正和|Q:JX
+1317|The era becomes Bunpo.|改元文保。|改元文保|Q:JX
+1318|Hanazono abdicates; Go-Daigo takes the throne.|花園天皇讓位，後醍醐天皇即位。|禅位于後醍醐|Q:JX
+1319|The era becomes Gen'o.|改元元應。|改元元應|Q:JX
+1321|The era becomes Genko.|改元元亨。|改元元亨|Q:JX
+1323|Pirates seize grain ships off Goryeo.|倭寇在高麗群山島劫掠漕船。|倭掠會原漕船|Q:GS
+1324|A Japanese ship with over 220 people drifts to Goryeo. The era becomes Shochu.|日本船載二百二十餘人漂抵高麗。改元正中。|倭舶飄風&&改元正中|Q:GS&&Q:JX
+1326|The era becomes Karyaku.|改元嘉曆。|改元嘉暦|Q:JX
+1329|The era becomes Gentoku.|改元元德。|改元元徳|Q:JX
+1331|Go-Daigo flees Kyoto to raise war against the Hojo.|元弘之亂，後醍醐天皇逃出京都討幕。|天皇密出京城避之|Q:JX
+1333|Kamakura falls and the Hojo end.|鎌倉幕府滅亡。|x|en:Genkō War
+1334|The era becomes Kenmu; Go-Daigo rules in person.|改元建武，後醍醐天皇親政。|改元建武|Q:JX
+1336|Ashikaga Takauji takes Kyoto; Go-Daigo sets up a southern court at Yoshino.|足利尊氏攻入京都，後醍醐天皇在吉野另立南朝。|x|en:Ashikaga Takauji
+1338|The era becomes Ryakuo. Takauji becomes shogun.|改元曆應。足利尊氏任征夷大將軍。|改元暦應&&x|Q:JX&&en:Ashikaga Takauji
+1340|A comet is recorded.|記錄到彗星。|x|en:Ryakuō
+1342|The era becomes Koei.|改元康永。|改元康永|Q:JX
+1343|Nijo Yoshimoto is promoted to minister of the right.|二條良基升任右大臣。|x|en:Kōei
+1344|Takauji prays at Iwashimizu Hachiman.|足利尊氏參拜石清水八幡宮。|x|en:Kōei
+1345|The era becomes Jowa.|改元貞和。|改元貞和|Q:JX
+1346|Nijo Yoshimoto becomes chancellor.|二條良基任關白。|x|en:Jōwa (Muromachi period)
+1349|Ashikaga Tadayoshi and the shogun's steward Kō no Moronao fall out.|足利直義與將軍執事高師直決裂。|x|en:Jōwa (Muromachi period)
+1350|War breaks out between Takauji and his brother Tadayoshi.|觀應之擾亂，足利尊氏與弟直義兵戎相見。|x|en:Kannō
+1351|The southern army takes Kyoto, then a truce follows.|南朝軍攻占京都，隨後議和。|x|en:Kannō
+1352|The era becomes Bunna.|改元文和。|改元文和|Q:JX
+1353|Southern forces under Yamana Tokiuji take Kyoto and lose it.|山名時氏率南朝軍攻占京都，旋被奪回。|x|en:Bunna
+1354|Takauji flees with the northern emperor. Kitabatake Chikafusa dies.|足利尊氏奉北朝天皇出奔。北畠親房去世。|x|en:Bunna
+1355|Kyoto is taken by the south and retaken again.|京都再度被南朝軍攻占又奪回。|x|en:Bunna
+1356|The era becomes Enbun.|改元延文。|改元延文|Q:JX
+1357|The southern court frees three northern retired emperors.|南朝釋放三位北朝上皇。|x|en:Enbun
+1358|Takauji dies; his son Yoshiakira becomes shogun.|足利尊氏去世，子義詮任將軍。|x|en:Enbun
+1361|Heavy snow, a fire in Kyoto and a violent earthquake.|大雪、京都大火、強烈地震。|x|en:Kōan (Muromachi period)
+1362|Southern forces hold Kyoto for twenty days.|南朝軍攻占京都二十日。|x|en:Kōan (Muromachi period)
+1363|Goryeo gets back over thirty captives from Japan.|日本送還高麗被擄人口三十餘人。|倭國歸我被擄人|Q:GS
+1365|Prince Kaneyoshi of the southern court controls Kyushu.|南朝懷良親王控制九州。|x|en:Jōji
+1367|Yoshiakira falls ill and hands over to his son.|足利義詮病重，傳位給兒子。|x|en:Jōji
+1368|Ashikaga Yoshimitsu becomes the third shogun. Monks go to Goryeo as envoys.|足利義滿任第三代將軍。遣僧出使高麗。|日本國遣僧梵盪&&x|Q:GS&&en:Jōji
+1369|Kusunoki Masanori goes over to the Ashikaga.|楠木正儀投降足利氏。|x|en:Ōan
+1370|Imagawa Sadayo is sent to subdue Kyushu.|今川貞世（了俊）奉命平定九州。|x|en:Ōan
+1371|Go-Kogon abdicates to Go-En'yu.|後光嚴天皇讓位給後圓融天皇。|禅位于後円融|Q:JX
+1373|Embassies pass between Japan and Ming China.|日本與明朝互遣使者。|x|en:Ōan
+1375|The era becomes Eiwa. Yoshimitsu worships at Iwashimizu.|改元永和。足利義滿參拜石清水八幡宮。|改元永和&&x|Q:JX&&en:Eiwa
+1377|Goryeo's envoy Jeong Mong-ju meets Imagawa Ryoshun about piracy.|高麗使者鄭夢周與今川了俊商談倭寇問題。|x|en:Eiwa
+1378|Yoshimitsu moves into the Palace of Flowers in Muromachi.|足利義滿遷入室町「花之御所」。|x|en:Eiwa
+1379|Shiba Yoshimasa becomes deputy shogun. The era becomes Koryaku.|斯波義將任管領。改元康曆。|改元康暦&&x|Q:JX&&en:Kōryaku
+1380|Kusunoki Masanori returns to the southern side.|楠木正儀重返南朝。|x|en:Kōryaku
+1381|The emperor visits Yoshimitsu's palace.|天皇行幸足利義滿的室町第。|x|en:Eitoku
+1382|Yoshimitsu becomes minister of the left.|足利義滿任左大臣。|x|en:Eitoku
+1383|Go-Kameyama takes the southern throne.|後龜山天皇在南朝即位。|x|en:Eitoku
+1384|The era becomes Shitoku.|改元至德。|改元至徳|Q:JX
+1385|The southern army is beaten at Koga.|南朝軍在古河戰敗。|x|en:Shitoku
+1386|Yoshimitsu ranks the great Zen temples in the Five Mountains system.|足利義滿確立禪寺「五山」制度。|x|en:Shitoku
+1387|The era becomes Kakei.|改元嘉慶。|改元嘉慶|Q:JX
+1388|The poet-statesman Nijo Yoshimoto dies.|公卿、連歌名家二條良基去世。|x|en:Kakei
+1389|Yoshimitsu sails west and visits Itsukushima shrine.|足利義滿乘船西巡，參拜嚴島神社。|遊嚴島|ws:日本外史/卷之七
+1390|The shogun turns the Yamana clan against each other. The era becomes Meitoku.|足利義滿利用山名氏內鬥加以討伐。改元明德。|x&&擊走之。義滿因分賜二州|en:Meitoku&&ws:日本外史/卷之七
+1391|In the Meitoku revolt the Yamana clan attacks Kyoto and is crushed.|明德之亂，山名氏進攻京都，兵敗勢衰。|x|en:Meitoku
+1392|The southern court gives up the regalia and the two courts unite.|南朝交出神器，南北朝統一。|x|en:Meitoku
+1394|Yoshimitsu hands the title of shogun to his son.|足利義滿讓位給兒子義持。改元應永。|改元應永&&x|Q:JX&&en:Ōei
+1396|Imagawa Sadayo is dismissed from Kyushu.|今川貞世被免去九州探題。|x|en:Ōei
+1397|An uprising in Kyushu is put down.|九州亂事平定。|x|en:Ōei
+1398|A Joseon mission is received.|接待朝鮮使節朴惇之。|x|en:Ōei
+1399|Ouchi Yoshihiro rebels and is defeated.|應永之亂，大內義弘起兵失敗。|x|en:Ōei
+1401|Yoshimitsu sends envoys to Ming China. The palace burns.|足利義滿遣使明朝。皇宮失火。|x|en:Ōei
+1402|A Ming letter calls Yoshimitsu king of Japan.|明朝國書稱足利義滿為「日本國王」。|x|en:Ōei
+1404|The Ming emperor invests Yoshimitsu; licensed trade begins.|明朝冊封足利義滿，開始勘合貿易。|x|en:Ōei
+1408|Yoshimitsu dies.|足利義滿去世。|x|en:Ōei
+1409|An ambassador from Joseon is received in Kyoto.|京都接待朝鮮使者。|x|en:Ōei
+1411|Yoshimochi breaks off relations with Ming China.|足利義持斷絕對明關係。|x|en:Ōei
+1412|Go-Komatsu abdicates to Shoko.|後小松天皇讓位給稱光天皇。|禅位于称光|Q:JX
+1413|Shogun Yoshimochi falls ill and has prayers said at Ise.|將軍足利義持患病，遣使伊勢祈禱。|x|en:Ōei
+1415|Ashikaga Mochiuji and Uesugi Zenshu quarrel in Kamakura.|鎌倉公方足利持氏與上杉禪秀不和。|x|en:Ōei
+1416|Uesugi Zenshu rebels.|上杉禪秀之亂。|x|en:Ōei
+1417|Zenshu's revolt is crushed.|上杉禪秀敗亡。|x|en:Ōei
+1418|The Asama shrine at Mount Fuji is ordered rebuilt.|幕府下令重建富士山淺間神社。|x|en:Ōei
+1420|A severe famine.|嚴重饑荒。|x|en:Ōei
+1422|Supporters of the southern line stir again.|南朝勢力再度活動。|x|en:Ōei
+1423|Yoshimochi retires in favour of his son.|足利義持讓位給兒子義量。|x|en:Ōei
+1424|The former southern emperor Go-Kameyama dies.|南朝末代的後龜山天皇去世。|x|en:Ōei
+1425|The young shogun Yoshikazu dies.|年輕的將軍足利義量去世。|x|en:Ōei
+1428|Emperor Shoko and Yoshimochi die. Peasants rise to demand debt relief.|稱光天皇、足利義持去世。正長土一揆爆發。|改元正長七月歿&&x|Q:JX&&en:Shōchō
+1429|Ashikaga Yoshinori becomes shogun. The era becomes Eikyo.|足利義教任將軍。改元永享。|改元永享&&x|Q:JX&&en:Eikyō
+1430|The southern army surrenders.|南朝殘軍投降。|x|en:Eikyō
+1432|Relations with Ming China resume.|幕府恢復對明往來。|x|en:Eikyō
+1433|Mount Hiei monks and the Otomo clan rebel.|比叡山僧眾與大友氏反抗幕府。|x|en:Eikyō
+1434|An office for Chinese trade ships is set up.|設置唐船奉行管理對外貿易。|x|en:Eikyō
+1436|The Yasaka pagoda in Kyoto burns.|京都八坂塔焚毀。|x|en:Eikyō
+1438|Ashikaga Mochiuji of Kamakura rebels.|永享之亂，鎌倉公方足利持氏反抗幕府。|x|en:Eikyō
+1439|Mochiuji is defeated and kills himself.|足利持氏戰敗自盡。|x|en:Eikyō
+1440|The Yasaka pagoda is rebuilt.|八坂塔重建。|x|en:Eikyō
+1441|Shogun Yoshinori is murdered at a banquet by the Akamatsu.|嘉吉之亂，將軍足利義教赴宴遭赤松氏刺殺。|改元嘉吉&&x|Q:JX&&en:Kakitsu
+1443|A treaty with Joseon limits trade ships from Tsushima.|與朝鮮訂《癸亥約條》，限制對馬貿易船。|x|en:Kakitsu
+1444|The era becomes Bun'an.|改元文安。|改元文安|Q:JX
+1445|Hosokawa Katsumoto becomes deputy shogun as a boy.|少年細川勝元任管領。|x|en:Bun'an
+1448|The emperor visits his father under Hosokawa guard.|天皇行幸父親宅邸，細川勝元護衛。|x|en:Bun'an
+1449|The era becomes Hotoku.|改元寶德。|改元宝徳|Q:JX
+1451|The first Ryukyu mission reaches Kyoto.|琉球使者首次抵達京都。|x|en:Hōtoku
+1452|The era becomes Kyotoku.|改元享德。|改元亨徳|Q:JX
+1453|Shogun Yoshinari takes the name Yoshimasa.|將軍足利義成改名義政。|x|en:Kyōtoku
+1454|Ashikaga Shigeuji has Uesugi Noritada killed; war engulfs the Kanto.|足利成氏殺上杉憲忠，享德之亂開始。|x|en:Kyōtoku
+1455|The era becomes Kosho.|改元康正。|改元康正|Q:JX
+1456|Yoshimasa visits Iwashimizu shrine.|足利義政參拜石清水八幡宮。|x|en:Kōshō
+1457|The era becomes Choroku.|改元長祿。|改元長禄|Q:JX
+1458|The stolen Sacred Jewel is brought back to Kyoto.|被奪走的神璽送回京都。|x|en:Chōroku
+1459|Yoshimasa gives a new sacred palanquin to Atsuta shrine.|足利義政獻納熱田神宮新神輿。|x|en:Chōroku
+1460|The era becomes Kansho.|改元寬正。|改元寛正|Q:JX
+1461|The Kansho famine kills great numbers in Kyoto.|寬正大饑荒，京都死者眾多。|x|en:Kanshō
+1466|The era becomes Bunsho.|改元文正。|改元文正|Q:JX

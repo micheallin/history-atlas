@@ -1,0 +1,119 @@
+1454|4|9|Treaty of Lodi|Lodi|Milan, Venice and Florence make peace at Lodi. The balance among Italy’s states lasts about forty years.|米蘭、威尼斯與佛羅倫斯在洛迪議和，義大利各國的均勢維持約四十年。
+1457|9|2|Battle of Albulena|Skanderbeg|Skanderbeg, lord of Albania, destroys an Ottoman army in its camp at Albulena.|阿爾巴尼亞領主斯坎德培在阿爾布萊納突襲營地，擊潰鄂圖曼軍。
+1458|3|2|George of Poděbrady|1458|The Bohemian estates elect George of Poděbrady, a Hussite noble, as king.|波希米亞各等級選出胡斯派貴族波傑布拉德的伊日為國王。
+1459|9|23|Battle of Blore Heath|1459|The Yorkists beat a larger Lancastrian army at Blore Heath, early in the Wars of the Roses.|玫瑰戰爭初期，約克派在布洛爾希思擊敗人數較多的蘭開斯特軍。
+1460|12|30|Battle of Wakefield|1460|Richard, duke of York, who had claimed the English crown, is killed at Wakefield.|要求英格蘭王位的約克公爵理查在韋克菲爾德戰死。
+1461|3|29|Battle of Towton|Towton|Edward IV wins the crown of England at Towton, often called the bloodiest battle fought on English soil.|愛德華四世在陶頓獲勝，奪得英格蘭王位；此戰常被稱為英格蘭本土最血腥的一戰。
+1462|6|17|Night Attack at Târgoviște|1462|Vlad III of Wallachia, “the Impaler”, attacks Mehmed II’s camp by night but fails to kill him.|瓦拉幾亞的「穿刺公」弗拉德三世夜襲穆罕默德二世大營，未能將他殺死。
+1463|||Ottoman conquest of Bosnia and Herzegovina|1463|Mehmed II conquers the kingdom of Bosnia, which ends with the death of its last king, Stephen Tomašević.|穆罕默德二世征服波士尼亞，末代國王斯捷潘‧托馬舍維奇身亡，王國告終。
+1464|5|15|Battle of Hexham|1464|The Yorkists beat the Lancastrians at Hexham, which ends their resistance in northern England.|約克派在赫克瑟姆擊敗蘭開斯特派，結束後者在英格蘭北部的抵抗。
+1465|7|16|Battle of Montlhéry|1465|Louis XI of France fights the League of the Public Weal, his rebel nobles, at Montlhéry without a clear winner.|法王路易十一在蒙特萊里與叛亂貴族的「公益同盟」交戰，勝負未分。
+1467|6|15|Charles the Bold|1467|Charles the Bold becomes duke of Burgundy on the death of his father, Philip the Good.|「好人」腓力去世，其子大膽查理繼任勃艮第公爵。
+1468|1|17|Skanderbeg|1468|Skanderbeg dies. Albania holds out against the Ottomans for about another decade.|斯坎德培去世，阿爾巴尼亞又抵抗鄂圖曼約十年。
+1469|10|19|Catholic Monarchs of Spain|1469|Isabella of Castile marries Ferdinand of Aragon in Valladolid, which prepares the union of their crowns.|卡斯提爾的伊莎貝拉與亞拉岡的斐迪南在巴利亞多利德成婚，為兩國王室聯合鋪路。
+1470|7|12|Siege of Negroponte (1470)|1470|The Ottomans take Negroponte, a Venetian stronghold on the Greek island of Euboea.|鄂圖曼攻下希臘埃維亞島上的威尼斯據點內格羅蓬特。
+1471|5|4|Battle of Tewkesbury|1471|Edward IV crushes the Lancastrians at Tewkesbury. Henry VI dies in the Tower of London soon after.|愛德華四世在圖克斯伯里大敗蘭開斯特派，亨利六世不久死於倫敦塔。
+1472|11|12|Sophia Palaiologina|1472|Ivan III of Moscow marries Sophia Palaiologina, niece of the last Byzantine emperor.|莫斯科的伊凡三世迎娶拜占庭末代皇帝的姪女索菲婭‧帕列奧洛格。
+1473|2|19|Nicolaus Copernicus|1473|Nicolaus Copernicus is born in Thorn (Toruń).|尼古拉‧哥白尼生於托倫。
+1474|12|13|Isabella I of Castile|1474|Isabella is proclaimed queen of Castile in Segovia; a war over the succession follows.|伊莎貝拉在塞哥維亞被擁立為卡斯提爾女王，隨後爆發王位繼承戰爭。
+1476|6|22|Battle of Morat|1476|The Swiss destroy the army of Charles the Bold at Morat (Murten).|瑞士人在穆爾滕殲滅大膽查理的軍隊。
+1478|4|26|Pazzi conspiracy|1478|Conspirators of the Pazzi family stab Giuliano de’ Medici to death in Florence cathedral; his brother Lorenzo escapes.|帕齊家族等密謀者在佛羅倫斯主教座堂刺死朱利亞諾‧德‧梅迪奇，其兄羅倫佐逃過一劫。
+1479|9|4|Treaty of Alcáçovas|1479|Portugal and Castile make peace: Isabella keeps Castile, and Portugal keeps the African trade.|葡萄牙與卡斯提爾議和：伊莎貝拉保有卡斯提爾，葡萄牙保有非洲貿易。
+1480|8||Ottoman invasion of Otranto|1480|An Ottoman force seizes Otranto in southern Italy; by the traditional account about 800 inhabitants are killed for refusing to convert.|鄂圖曼軍攻占義大利南部的奧特朗托；傳統說法是約八百名居民因拒絕改宗遭殺害。
+1481|5|3|Mehmed II|1481|Mehmed II, conqueror of Constantinople, dies.|攻下君士坦丁堡的穆罕默德二世去世。
+1482|12|23|Treaty of Arras (1482)|1482|By the treaty of Arras, France and the Habsburgs settle the inheritance of Mary of Burgundy.|法國與哈布斯堡簽訂阿拉斯條約，處理勃艮第的瑪麗留下的繼承問題。
+1483|6|26|Richard III of England|1483|Richard III takes the English crown. His nephews, the “Princes in the Tower”, are not seen again after that summer.|理查三世取得英格蘭王位，他的姪子「塔中王子」在那年夏天後便不見蹤影。
+1484|12|5|Summis desiderantes affectibus|1484|Pope Innocent VIII issues a bull that supports the inquisitors in hunting witches in Germany.|教宗英諾森八世頒布詔書，支持宗教裁判官在德意志追查女巫。
+1486|1|18|Elizabeth of York|1486|Henry VII marries Elizabeth of York and so joins the two rival houses of England.|亨利七世迎娶約克的伊莉莎白，使英格蘭敵對兩家結合。
+1487|6|16|Battle of Stoke Field|1487|Henry VII beats the backers of the pretender Lambert Simnel at Stoke Field, often called the last battle of the Wars of the Roses.|亨利七世在斯托克菲爾德擊敗冒充者西姆內爾的支持者，此戰常被視為玫瑰戰爭的最後一役。
+1488|2||Bartolomeu Dias|1488|The Portuguese captain Bartolomeu Dias rounds the southern tip of Africa and lands at what is now Mossel Bay.|葡萄牙船長迪亞士繞過非洲南端，在今日的莫塞爾灣登岸。
+1489|3|14|Catherine Cornaro|1489|Catherine Cornaro, last queen of Cyprus, gives up the island to Venice.|賽普勒斯末代女王卡特琳娜‧科納羅把島嶼讓給威尼斯。
+1490|4|6|Matthias Corvinus|1490|Matthias Corvinus, king of Hungary, dies in Vienna, which he had conquered.|匈牙利國王馬加什一世在他征服的維也納去世。
+1491|12|6|Anne of Brittany|1491|Anne of Brittany marries Charles VIII of France, which ties her duchy to the crown.|布列塔尼的安妮嫁給法王查理八世，公國從此與法國王室相連。
+1493|5|4|Inter caetera|1493|Pope Alexander VI grants the lands west of a line in the Atlantic to Spain.|教宗亞歷山大六世把大西洋一條界線以西的土地授予西班牙。
+1495|7|6|Battle of Fornovo|1495|The Italian League meets Charles VIII at Fornovo, but the French army gets away home.|義大利諸國聯軍在福爾諾沃迎擊查理八世，法軍仍得以脫身回國。
+1496|10|20|Joanna of Castile|1496|Joanna of Castile marries Philip the Handsome. Their son Charles V will inherit both Spain and the Habsburg lands.|卡斯提爾的胡安娜嫁給美男子腓力，兩人之子查理五世日後將繼承西班牙與哈布斯堡領地。
+1498|5|23|Girolamo Savonarola|1498|The preacher Savonarola, who had ruled opinion in Florence, is hanged and burned there.|曾主導佛羅倫斯輿論的修士薩佛納羅拉在當地被絞死並焚屍。
+1499|9|22|Swabian War|1499|The peace of Basel ends the Swabian War and leaves the Swiss in practice independent of the Empire.|巴塞爾和約結束施瓦本戰爭，瑞士實際上脫離帝國獨立。
+1500|7|14|Battle of Vedrosha|1500|Moscow’s army beats the Lithuanians at Vedrosha and goes on to take much of their eastern lands.|莫斯科軍在韋德羅沙擊敗立陶宛人，繼而奪取其東部大片土地。
+1501|11|14|Catherine of Aragon|1501|Catherine of Aragon marries Arthur, heir to the English throne. After his death she will marry his brother, Henry VIII.|亞拉岡的凱瑟琳嫁給英格蘭王儲亞瑟；亞瑟死後，她將改嫁其弟亨利八世。
+1502|2|12|Forced conversions of Muslims in Spain|1502|Muslims in Castile are ordered to convert or leave.|卡斯提爾下令境內穆斯林改宗或離境。
+1504|9|8|David (Michelangelo)|1504|Michelangelo’s David is unveiled in Florence.|米開朗基羅的《大衛》在佛羅倫斯揭幕。
+1505|||Nihil novi|1505|Poland’s parliament wins the rule that the king makes no new law without its consent.|波蘭國會取得規定：未經國會同意，國王不得制定新法。
+1506|4|18|St. Peter's Basilica|1506|Pope Julius II lays the first stone of the new St Peter’s in Rome.|教宗儒略二世為羅馬新的聖彼得大教堂奠基。
+1507|4||Waldseemüller map|1507|A world map by Martin Waldseemüller, printed in Lorraine, uses the name “America” for the first time.|瓦爾德澤米勒在洛林出版的世界地圖，首次使用「亞美利加」之名。
+1509|5|14|Battle of Agnadello|1509|France, for the League of Cambrai, beats Venice at Agnadello and goes on to occupy the rest of Lombardy.|康布雷同盟的法國軍隊在阿尼亞德洛擊敗威尼斯，接著占領倫巴底其餘地區。
+1510|2|15|War of the League of Cambrai|1510|Pope Julius II makes peace with Venice and turns against his French ally.|教宗儒略二世與威尼斯和解，轉而對付原來的盟友法國。
+1511|10||Holy League (1511)|1511|The pope, Spain and Venice form a Holy League to drive the French out of Italy.|教宗、西班牙與威尼斯組成神聖同盟，要把法國逐出義大利。
+1512|4|11|Battle of Ravenna (1512)|1512|The French win at Ravenna but lose their commander, Gaston de Foix, and soon have to leave Italy.|法軍在拉文納獲勝，主將加斯東‧德‧富瓦卻陣亡，不久被迫退出義大利。
+1514|9|8|Battle of Orsha|1514|Lithuanians and Poles beat a Muscovite army at Orsha; the main contemporary account says it was much larger than theirs.|立陶宛與波蘭軍在奧爾沙擊敗莫斯科大軍；據當時的主要記載，對方人數遠多於己方。
+1515|9|14|Battle of Marignano|1515|Francis I of France beats the Swiss at Marignano and takes Milan.|法王法蘭索瓦一世在馬里尼亞諾擊敗瑞士軍，取得米蘭。
+1516|1|23|Charles V, Holy Roman Emperor|1516|Ferdinand of Aragon dies; his grandson Charles inherits Spain.|亞拉岡的斐迪南去世，外孫查理繼承西班牙。
+1518|10||Diet of Augsburg|1518|Cardinal Cajetan questions Luther at Augsburg. Luther refuses to recant.|樞機卡耶坦在奧格斯堡審問路德，路德拒絕撤回主張。
+1519|6|28|1519 Imperial election|1519|The electors choose Charles of Spain as emperor Charles V over Francis I of France.|選帝侯捨法王法蘭索瓦一世，選西班牙的查理為皇帝，即查理五世。
+1520|6||Field of the Cloth of Gold|1520|Henry VIII and Francis I meet with great show at the Field of the Cloth of Gold near Calais.|亨利八世與法蘭索瓦一世在加萊附近的「金帛盛會」隆重會面。
+1524|||German Peasants' War|1524|Peasants in the German lands rise against their lords; the revolt goes on into 1525.|德意志各地農民起而反抗領主，起事延續到 1525 年。
+1528|||Andrea Doria|1528|The admiral Andrea Doria leaves the French side for Charles V, and gives the republic of Genoa a new constitution.|海軍將領安德烈亞‧多里亞脫離法國、投向查理五世，並為熱那亞共和國制定新憲制。
+1530|6|25|Augsburg Confession|1530|The Lutheran princes present their statement of faith, the Augsburg Confession, to the emperor.|路德派諸侯向皇帝呈遞信仰聲明《奧格斯堡信條》。
+1531|10|11|Second War of Kappel|1531|The reformer Zwingli falls in battle against the Catholic cantons at Kappel.|宗教改革家慈運理在卡佩爾與天主教各州作戰時陣亡。
+1532|8||Siege of Güns|1532|The small Hungarian fortress of Kőszeg holds up Suleiman’s march on Vienna, and he turns back.|匈牙利小要塞克塞格擋住蘇萊曼進軍維也納，使他撤軍。
+1533|1|25|Anne Boleyn|1533|Henry VIII marries Anne Boleyn; the pope excommunicates him.|亨利八世迎娶安妮‧博林，教宗將他逐出教會。
+1535|||Conquest of Tunis (1535)|1535|Charles V takes Tunis from the corsair admiral Barbarossa.|查理五世從海盜出身的海軍將領巴巴羅薩手中奪取突尼斯。
+1536|||Dissolution of the monasteries|1536|Henry VIII starts closing the monasteries of England; by 1541 all are gone and their property is the crown’s.|亨利八世開始關閉英格蘭的修道院，到 1541 年全部解散，財產歸王室。
+1537|||Siege of Corfu (1537)|1537|Suleiman’s army besieges Venetian Corfu but has to give up.|蘇萊曼的軍隊圍攻威尼斯的科孚島，最後被迫放棄。
+1538|9|28|Battle of Preveza|1538|Barbarossa’s Ottoman fleet beats the Holy League’s fleet under Andrea Doria at Preveza.|巴巴羅薩率鄂圖曼艦隊，在普雷韋扎擊敗安德烈亞‧多里亞率領的神聖同盟艦隊。
+1539|8|10|Ordinance of Villers-Cotterêts|1539|Francis I orders that French, not Latin, be used in legal documents.|法蘭索瓦一世下令，法律文書改用法語，不再用拉丁文。
+1540|9|27|Society of Jesus|1540|Pope Paul III approves the Society of Jesus, founded by Ignatius of Loyola.|教宗保祿三世批准依納爵‧羅耀拉創立的耶穌會。
+1541|8|21|Siege of Buda (1541)|1541|Suleiman takes Buda. Central Hungary stays Ottoman for about 150 years.|蘇萊曼取得布達，匈牙利中部此後約一百五十年歸鄂圖曼。
+1542|||Roman Inquisition|1542|Pope Paul III sets up the Roman Inquisition.|教宗保祿三世設立羅馬宗教裁判所。
+1544|4|14|Battle of Ceresole|1544|The French beat the army of Charles V at Ceresole in Piedmont.|法軍在皮埃蒙特的切雷索萊擊敗查理五世的軍隊。
+1545|12|13|Council of Trent|1545|The Council of Trent opens to answer the Reformation.|特倫托大公會議開幕，回應宗教改革。
+1546|2|18|Martin Luther|1546|Martin Luther dies in Eisleben, the town where he was born.|馬丁‧路德在出生地艾斯萊本去世。
+1547|1|16|Ivan the Terrible|1547|Ivan IV, “the Terrible”, is crowned in Moscow as the first tsar of all Russia.|「雷帝」伊凡四世在莫斯科加冕，成為首位全俄羅斯沙皇。
+1548|5|15|Augsburg Interim|1548|After his victory over the Protestants, Charles V imposes a religious settlement, the Augsburg Interim.|查理五世擊敗新教徒後，頒布宗教安排《奧格斯堡臨時協定》。
+1549|||Prayer Book Rebellion|1549|The English Book of Common Prayer sets off a revolt in Devon and Cornwall.|英格蘭新頒的《公禱書》在得文與康瓦爾引發叛亂。
+1550|||Valladolid debate|1550|Las Casas and Sepúlveda debate in Valladolid whether Spain may conquer the peoples of the Americas.|拉斯‧卡薩斯與塞普爾韋達在巴利亞多利德辯論西班牙可否征服美洲各族。
+1551|8||Siege of Tripoli (1551)|1551|The Ottomans take Tripoli in Africa from the Knights of Malta.|鄂圖曼從馬爾他騎士團手中奪取北非的的黎波里。
+1553|7|19|Mary I of England|1553|Mary I takes the English throne from Lady Jane Grey and brings back Catholicism.|瑪麗一世從珍‧格雷手中取得英格蘭王位，恢復天主教。
+1554|7|25|Mary I of England|1554|Mary I marries Philip of Spain in Winchester.|瑪麗一世在溫徹斯特與西班牙的腓力成婚。
+1556|1|16|Philip II of Spain|1556|Charles V gives up the Spanish crowns to his son, Philip II.|查理五世把西班牙王位讓給兒子腓力二世。
+1557|8|10|Battle of St. Quentin (1557)|1557|Philip II’s army beats the French at Saint-Quentin.|腓力二世的軍隊在聖康坦擊敗法軍。
+1558|1|7|Siege of Calais (1558)|1558|France takes Calais, England’s last possession on the mainland.|法國奪回加萊，英格蘭失去在歐陸最後的領地。
+1559|4|3|Peace of Cateau-Cambrésis|1559|The peace of Cateau-Cambrésis ends the Italian Wars, which had begun in 1494.|《卡托—康布雷西和約》結束始於 1494 年的義大利戰爭。
+1560|8||Scottish Reformation|1560|Scotland’s parliament breaks with the pope.|蘇格蘭國會與教宗決裂。
+1561|||Livonian Order|1561|Gotthard Kettler, last master of the Livonian Order, turns Lutheran and dissolves its state under the protection of the king of Poland.|立窩尼亞騎士團末任團長凱特勒改信路德宗，在波蘭國王保護下結束騎士團國家。
+1562|3|1|Massacre of Vassy|1562|The duke of Guise’s men kill Protestants at Vassy, and the French Wars of Religion begin.|吉斯公爵的部下在瓦西殺害新教徒，法國宗教戰爭開始。
+1563|12|4|Council of Trent|1563|The Council of Trent closes, having set out Catholic doctrine on the points disputed with the Protestants.|特倫托大公會議閉幕，就與新教爭論之處闡明天主教教義。
+1564|4|23|William Shakespeare|1564|William Shakespeare is born in Stratford-upon-Avon; he is baptised on 26 April.|莎士比亞生於斯特拉福，4 月 26 日受洗。
+1567|7|24|Mary, Queen of Scots|1567|Mary, Queen of Scots, is forced to give up her throne to her infant son James.|蘇格蘭女王瑪麗被迫讓位給襁褓中的兒子詹姆斯。
+1568|5|23|Battle of Heiligerlee (1568)|1568|Dutch rebels win at Heiligerlee, their first victory in the Eighty Years’ War.|荷蘭起義軍在海利赫萊獲勝，是八十年戰爭中的首場勝利。
+1569|7|1|Union of Lublin|1569|Poland and Lithuania join in one commonwealth at Lublin.|波蘭與立陶宛在盧布林合併為聯邦。
+1570|2|25|Regnans in Excelsis|1570|Pope Pius V excommunicates Elizabeth I of England.|教宗庇護五世將英格蘭的伊莉莎白一世逐出教會。
+1573|7||Siege of Haarlem|1573|Haarlem falls to the Spaniards after seven months; many of the garrison are executed.|哈倫被圍七個月後落入西班牙軍之手，許多守軍遭處決。
+1574|10|3|Siege of Leiden|1574|The Dutch break the dikes and sail to the relief of Leiden.|荷蘭人掘開堤防，乘船解救萊頓。
+1575|2|8|Leiden University|1575|William of Orange founds a university in Leiden, the first in the northern Netherlands.|奧蘭治的威廉在萊頓創立大學，是尼德蘭北部第一所。
+1576|11|4|Sack of Antwerp|1576|Unpaid Spanish soldiers sack Antwerp, and the Dutch provinces unite against them.|領不到軍餉的西班牙士兵洗劫安特衛普，尼德蘭各省聯合對抗。
+1577|12|13|Francis Drake's circumnavigation|1577|Francis Drake sails from Plymouth on the voyage that will take him round the world.|法蘭西斯‧德瑞克從普利茅斯出航，展開環球航行。
+1578|8|4|Battle of Alcácer Quibir|1578|King Sebastian of Portugal is killed in Morocco without an heir.|葡萄牙國王塞巴斯蒂昂在摩洛哥戰死，沒有繼承人。
+1579|1|23|Union of Utrecht|1579|The northern provinces of the Netherlands form the Union of Utrecht.|尼德蘭北部各省組成烏特勒支同盟。
+1581|7|26|Act of Abjuration|1581|The Dutch provinces declare that Philip II is no longer their lord.|荷蘭各省宣布腓力二世不再是他們的君主。
+1582|10|15|Gregorian calendar|1582|Catholic countries adopt Pope Gregory XIII’s calendar: 4 October is followed by 15 October.|天主教國家採用教宗額我略十三世的曆法，10 月 4 日的隔天就是 15 日。
+1583|1|17|French Fury|1583|The duke of Anjou tries to seize Antwerp by force; the citizens destroy his troops.|安茹公爵企圖以武力奪取安特衛普，軍隊反遭市民殲滅。
+1584|7|10|William the Silent|1584|William of Orange, leader of the Dutch revolt, is shot dead in Delft.|荷蘭起義領袖奧蘭治的威廉在台夫特遭槍殺。
+1585|8|17|Fall of Antwerp|1585|Antwerp surrenders to Spain after a siege of over a year; many Protestants move north.|安特衛普被圍一年多後向西班牙投降，許多新教徒遷往北方。
+1586|9|22|Battle of Zutphen|1586|The English fight for the Dutch at Zutphen, where the poet Philip Sidney is fatally wounded.|英軍在聚特芬為荷蘭作戰，詩人菲利普‧西德尼受致命傷。
+1587|2|8|Mary, Queen of Scots|1587|Mary, Queen of Scots, is beheaded in England for plotting against Elizabeth.|蘇格蘭女王瑪麗因涉入謀害伊莉莎白的計畫，在英格蘭被斬首。
+1589|8|1|Henry III of France|1589|A friar stabs Henry III of France, who dies the next day. The Protestant Henry of Navarre claims the throne.|法王亨利三世遭修士刺傷，次日去世，新教徒納瓦拉的亨利要求繼位。
+1590|3|14|Battle of Ivry|1590|Henry IV beats the Catholic League at Ivry and goes on to besiege Paris.|亨利四世在伊夫里擊敗天主教同盟，接著圍攻巴黎。
+1591|5|15|Dmitry of Uglich|1591|Dmitry, Ivan the Terrible’s youngest son, dies in Uglich in unclear circumstances. Impostors will later use his name.|伊凡雷帝的幼子季米特里在烏格利奇離奇死亡，日後有人冒用其名。
+1592|11|17|Sigismund III Vasa|1592|Sigismund, king of Poland, inherits Sweden too; the union breaks within a few years.|波蘭國王齊格蒙特又繼承瑞典，兩國聯合數年內即告破裂。
+1593|7|25|Henry IV of France|1593|Henry IV becomes a Catholic to win over France.|亨利四世改信天主教，以爭取法國人支持。
+1594|2|27|Henry IV of France|1594|Henry IV is crowned at Chartres and enters Paris in March.|亨利四世在沙特爾加冕，3 月進入巴黎。
+1595|8|23|Battle of Călugăreni|1595|Michael the Brave of Wallachia beats an Ottoman army at Călugăreni.|瓦拉幾亞的勇敢的米哈伊在克盧格雷尼擊敗鄂圖曼軍。
+1596|10||Battle of Keresztes|1596|Sultan Mehmed III beats the Habsburgs and Transylvanians at Mezőkeresztes in Hungary.|蘇丹穆罕默德三世在匈牙利的邁澤凱賴斯泰什擊敗哈布斯堡與外西凡尼亞聯軍。
+1597|1|24|Battle of Turnhout (1597)|1597|Maurice of Nassau’s cavalry destroys a Spanish force at Turnhout.|拿騷的毛里茨率騎兵在蒂倫豪特殲滅一支西班牙軍。
+1598|4||Edict of Nantes|1598|Henry IV grants the Protestants of France limited rights of worship by the Edict of Nantes.|亨利四世頒布《南特敕令》，給予法國新教徒有限的信仰權利。
+1599|||Globe Theatre|1599|The Globe Theatre, home of Shakespeare’s company, is built in London.|莎士比亞劇團的環球劇場在倫敦落成。
+1600|7|2|Battle of Nieuwpoort|1600|Maurice of Nassau beats the Spaniards in the dunes at Nieuwpoort.|拿騷的毛里茨在尼烏波特沙丘擊敗西班牙軍。
+1601|7|5|Siege of Ostend|1601|The Spaniards begin the siege of Ostend, which lasts more than three years.|西班牙軍開始圍攻奧斯坦德，歷時三年多。
+1602|3|20|Dutch East India Company|1602|The Dutch East India Company is founded with a monopoly of trade in Asia.|荷蘭東印度公司成立，獨占亞洲貿易。

@@ -1,0 +1,160 @@
+2|8||Gaius Caesar|Gaius Caesar marches into Armenia|蓋烏斯·凱撒進兵亞美尼亞|Augustus' grandson and heir invades Armenia in late August.|奧古斯都的孫子兼繼承人蓋烏斯，在八月下旬率軍進入亞美尼亞。
+4|||Gaius Caesar|Gaius Caesar dies|蓋烏斯·凱撒去世|The heir of Augustus dies of a wound received on the Armenian campaign.|奧古斯都的繼承人在亞美尼亞作戰時受傷，之後傷重去世。
+6|||Herod Archelaus;Annas|Rome takes over Judaea|羅馬直接統治猶太地|Rome deposes the ethnarch Archelaus, son of Herod, and turns Judaea, Samaria and Idumea into a province. Annas becomes high priest.|羅馬廢黜希律之子亞基老，把猶太、撒馬利亞與以土買合併為行省；亞那出任大祭司。
+~7|||Quirinius;Census of Quirinius|Census of Quirinius|居里扭的人口普查|Quirinius, governor of Syria, counts people and property in the new province. The date is given as 6 or 7.|敘利亞總督居里扭在新行省清查人口與財產。年份有 6 年與 7 年兩說。
+8|||Vonones I|Vonones I becomes king of Parthia|沃諾奈斯一世成為安息國王|A Parthian prince raised in Rome is given the throne.|在羅馬長大的安息王子沃諾奈斯登上王位。
+12|||Vonones I;Artabanus II of Parthia|Artabanus II takes the Parthian throne|阿爾達班二世奪得安息王位|Vonones I loses Parthia to Artabanus II and becomes king in Armenia.|沃諾奈斯一世把安息輸給阿爾達班二世，轉往亞美尼亞稱王。
+~13|||Dura-Europos|A temple stands at Dura-Europos|杜拉歐羅普斯已有神廟|One of the temples in the Euphrates town was standing by at least this year.|幼發拉底河畔這座城裡的一座神廟，最晚在這一年已經存在。
+14|||Philip the Tetrarch|Philip honours the new emperor|腓力鑄幣向新皇帝致意|Augustus dies in August. Herod's son Philip, ruler north-east of Galilee, issues coins honouring Tiberius.|奧古斯都八月去世，統治加利利東北方的希律之子腓力，發行錢幣向提比略致意。
+~15|||Valerius Gratus;Annas|Valerius Gratus governs Judaea|瓦萊里烏斯·格拉圖斯治理猶太|The new prefect takes office about this year. Annas ceases to be high priest.|新任總督約在這一年上任，亞那不再擔任大祭司。
+17|||Germanicus|Germanicus is sent to the East|日耳曼尼庫斯奉派東方|After his triumph in Rome on 26 May, Tiberius' adopted son leaves to reorganise the eastern provinces.|提比略的養子在五月二十六日於羅馬舉行凱旋式後，啟程整頓東方各省。
+18|||Germanicus|Commagene and Cappadocia become provinces|科馬基尼與卡帕多奇亞改為行省|Germanicus brings both former kingdoms under direct Roman rule.|日耳曼尼庫斯把這兩個舊王國納入羅馬直接統治。
+19|10|10|Germanicus|Germanicus dies at Antioch|日耳曼尼庫斯死於安條克|He falls ill during a feud with Piso, governor of Syria, and dies at 33.|他與敘利亞總督皮索交惡期間病倒，三十三歲去世。
+~20|||Artabanus II of Parthia|Gondophares breaks away from Parthia|岡多法勒斯脫離安息|The governor of Sakastan, Drangiana and Arachosia declares himself independent in 19 or 20.|統治薩卡斯坦、德蘭吉亞納與阿拉霍西亞的總督，在 19 或 20 年宣布獨立。
+26|||Valerius Gratus;Pontius Pilate|Pontius Pilate becomes prefect of Judaea|彼拉多出任猶太總督|He replaces Valerius Gratus, who had governed since about 15. The exact start is approximate.|他接替約從 15 年起在任的格拉圖斯；確切上任時間是推定的。
+~28|||Herod Antipas|John the Baptist preaches|施洗約翰傳道|Luke's Gospel places the start of his preaching in 28 or 29. Antipas later has him put to death.|《路加福音》把他開始傳道的時間放在 28 或 29 年；安提帕斯後來將他處死。
+29|||Pontius Pilate|Pilate strikes coins in Judaea|彼拉多在猶太鑄幣|His bronze coins carry dates equal to 29/30, 30/31 and 31/32.|他發行的銅幣標有年份，相當於 29/30、30/31 與 31/32 年。
+~30|||Judaea (Roman province);Timeline of Jerusalem|Jesus is crucified|耶穌被釘十字架|He is executed in Jerusalem under Pontius Pilate. Scholars place the event between 30 and 33.|耶穌在彼拉多任內於耶路撒冷被處死；學者推定在 30 至 33 年之間。
+33|||Philip the Tetrarch|Philip the Tetrarch dies|分封王腓力去世|Coins and Josephus have been used to place his death in the autumn of 33; others say 34.|有學者依錢幣與約瑟夫斯的記載推定他死於 33 年秋天，也有 34 年的說法。
+35|||Artabanus II of Parthia;Mithridates of Armenia;Vardanes I|Rome and Parthia contest Armenia|羅馬與安息爭奪亞美尼亞|Artabanus II tries to make his son king of Armenia, but Tiberius installs Mithridates. The city of Seleucia rebels against Parthia.|阿爾達班二世想讓兒子當亞美尼亞國王，提比略則扶立米特里達梯；塞琉西亞城也起事反抗安息。
+36|||Tiridates III of Parthia;Pontius Pilate;Caiaphas|A Roman-backed king in Parthia|羅馬支持的安息國王|Tiridates III holds the Parthian throne briefly until Artabanus II returns. In Judaea, Pilate and the high priest Caiaphas leave office.|提里達特斯三世短暫坐上安息王位，之後阿爾達班二世復位；猶太地的彼拉多與大祭司該亞法都離職。
+~37|||Mithridates of Armenia;Greater Armenia (kingdom)|Armenia returns to Parthian control|亞美尼亞重回安息控制|The new emperor Caligula arrests King Mithridates of Armenia.|新皇帝卡利古拉逮捕了亞美尼亞國王米特里達梯。
+38|||Antiochus IV of Commagene|Commagene gets its king back|科馬基尼復國|Caligula restores Antiochus IV to the throne of Commagene.|卡利古拉讓安條克四世重登科馬基尼王位。
+39|||Herod Antipas|Herod Antipas is exiled|希律·安提帕斯遭流放|The long-time ruler of Galilee is removed by Caligula.|長年統治加利利的安提帕斯被卡利古拉撤換。
+~40|||Vardanes I;Nabataean Kingdom;Malichus II|New kings in Parthia and Petra|安息與佩特拉都換了國王|Artabanus II dies about this year and his son Vardanes I fights for the throne. In Nabataea Malichus II follows Aretas IV.|阿爾達班二世約在這一年去世，兒子瓦爾達內斯一世爭奪王位；納巴泰則由馬利庫斯二世繼承阿雷塔斯四世。
+41|||Herod Agrippa;Herodian dynasty|Agrippa I rules all Judaea|亞基帕一世統治整個猶太|Claudius gives him his grandfather Herod's kingdom, and the province is suspended.|克勞狄把祖父希律的王國交給他，行省暫時取消。
+42|6||Vardanes I;Mithridates of Armenia|Seleucia submits after seven years|塞琉西亞起事七年後投降|Vardanes I takes the rebel city on the Tigris. Claudius restores Mithridates in Armenia.|瓦爾達內斯一世收復底格里斯河畔的這座城；克勞狄讓米特里達梯重回亞美尼亞王位。
+44|||Herod Agrippa;Judaea (Roman province)|Agrippa I dies|亞基帕一世去世|Judaea returns to Roman governors, now called procurators.|猶太地恢復由羅馬官員治理，官銜改稱財務總督。
+45/46|||Helena of Adiabene;Timeline of Jerusalem|Famine in Jerusalem|耶路撒冷饑荒|Queen Helena of Adiabene buys grain in Alexandria and dried figs in Cyprus for the hungry.|阿迪亞貝納的海倫娜王后，從亞歷山卓買糧、從賽普勒斯買無花果乾救濟災民。
+~46|||Vardanes I|Vardanes I is killed|瓦爾達內斯一世遇害|Gotarzes II is left as king of Parthia.|戈塔爾澤斯二世成為安息國王。
+48|||Herod Agrippa II|Agrippa II receives Chalcis|亞基帕二世獲得哈爾基斯|He also gains the right to supervise the Temple in Jerusalem.|他同時取得監督耶路撒冷聖殿的權利。
+49|||Meherdates;Parthian Empire|Rome sends Meherdates to claim Parthia|羅馬送梅赫達特斯爭奪安息|Claudius releases the hostage prince to challenge Gotarzes II.|克勞狄放回這位當人質的王子，讓他挑戰戈塔爾澤斯二世。
+~50|||Parthian Empire|Vaulted halls rise at Hatra|哈特拉建起拱頂大廳|An iwan, a barrel-vaulted hall open on one side, is built in the desert city about this year.|這座沙漠城市約在此時建造伊旺，也就是一面敞開的筒形拱頂大廳。
+51|||Greater Armenia (kingdom);Battle of Rhandeia;Meherdates;Vonones II|Rhadamistus seizes Armenia|拉達米斯圖斯奪取亞美尼亞|The Iberian prince takes the kingdom from Mithridates, Rome's client. In Parthia Meherdates is captured, and Vologases I comes to the throne.|伊比利亞王子推翻羅馬扶立的米特里達梯；安息方面，梅赫達特斯被俘，沃洛吉斯一世即位。
+52|||Greater Armenia (kingdom);Antonius Felix|Tiridates I is named king of Armenia|提里達特斯一世稱亞美尼亞王|The Parthian king places his brother on the Armenian throne. Felix becomes procurator of Judaea.|安息國王讓弟弟當上亞美尼亞國王；腓力斯出任猶太總督。
+53|||Antiochus IV of Commagene|Revolt in Cilicia is put down|奇里乞亞的叛亂平定|Antiochus IV of Commagene subdues the Clitae tribes, as Tacitus records.|塔西佗記載，科馬基尼的安條克四世平定了克利塔部落。
+54|||Gnaeus Domitius Corbulo;Izates II|Corbulo is sent east|科爾布羅奉派東方|The new emperor Nero gives him the Armenian question. Izates II of Adiabene, a convert to Judaism, dies about this time.|新皇帝尼祿派他處理亞美尼亞問題；改信猶太教的阿迪亞貝納國王伊扎特斯二世約在此時去世。
+55|||Parthian Empire;Tiridates I of Armenia|Revolt pulls Parthia out of Armenia|內亂迫使安息撤出亞美尼亞|Vardanes rebels against his father Vologases I, who withdraws his troops.|瓦爾達內斯反叛父親沃洛吉斯一世，國王只好撤兵。
+57|||Paul the Apostle;Timeline of Jerusalem|Paul is arrested in Jerusalem|保羅在耶路撒冷被捕|He is attacked by a crowd in the Temple and taken into Roman custody. The year is the usual estimate.|他在聖殿遭群眾攻擊，由羅馬軍方拘押；年份為一般推定。
+58|||Roman–Parthian War of 58–63;Greater Armenia (kingdom)|Corbulo invades Armenia|科爾布羅進攻亞美尼亞|The war between Rome and Parthia over the Armenian throne begins.|羅馬與安息為亞美尼亞王位開戰。
+59|||Roman–Parthian War of 58–63|The Romans march on Tigranocerta|羅馬軍開向提格拉諾塞塔|After Artaxata falls, Corbulo turns south against Armenia's second capital.|攻下阿爾塔沙特後，科爾布羅南下進攻亞美尼亞的第二座都城。
+60|||Roman–Parthian War of 58–63;Tigranes VI of Armenia|Tigranes VI is set up in Armenia|提格蘭六世受扶立為亞美尼亞王|Corbulo leaves a guard for the new king and takes over the government of Syria.|科爾布羅留下守軍保護新國王，自己接任敘利亞總督。
+61|||Tiridates I of Armenia;Battle of Rhandeia|Tigranes VI raids Adiabene|提格蘭六世侵入阿迪亞貝納|The attack on a Parthian vassal brings the Parthians back into the war, and they besiege Tigranocerta.|他攻擊安息的屬國，引來安息再度參戰，圍攻提格拉諾塞塔。
+62|||Battle of Rhandeia|Battle of Rhandeia|蘭迪亞之戰|A Roman army under Paetus is surrounded and capitulates to the Parthians and Armenians.|帕埃圖斯率領的羅馬軍被安息與亞美尼亞聯軍包圍，只能投降。
+63|||Roman–Persian wars;Gnaeus Domitius Corbulo|Rome and Parthia settle the Armenian question|羅馬與安息就亞美尼亞談和|A Parthian prince will be king of Armenia, but he must receive the crown from the Roman emperor.|雙方約定由安息王子當亞美尼亞國王，但王冠須由羅馬皇帝授予。
+64|||Judaea (Roman province)|Gessius Florus governs Judaea|弗洛魯斯治理猶太|His harsh rule from 64 to 66 inflames tension in the province.|他在 64 至 66 年間的苛政，使行省局勢更緊張。
+66|||First Jewish–Roman War;Tiridates I of Armenia|The Jewish revolt begins|猶太人起義|Fighting breaks out in Jerusalem and drives the Romans out of the city. In Rome, Nero crowns Tiridates I of Armenia.|耶路撒冷爆發戰鬥，羅馬軍被逐出城；同年尼祿在羅馬為亞美尼亞的提里達特斯一世加冕。
+67|||First Jewish–Roman War;Judaea (Roman province)|Vespasian campaigns in Galilee|維斯帕先進攻加利利|He destroys rebel strongholds such as Yodfat, Tarichaea and Gamla. The commander Josephus is captured.|他摧毀約塔帕塔、塔里該亞與加姆拉等據點，守將約瑟夫斯被俘。
+68|||First Jewish–Roman War|Rebel factions fight in Jerusalem|耶路撒冷起義各派內鬥|Over the winter the Zealots take control of the city. Nero dies in June and the Roman offensive pauses.|狂熱派在冬天控制了全城；尼祿六月去世，羅馬的攻勢因此暫停。
+69|||First Jewish–Roman War;Siege of Jerusalem (70 CE)|Vespasian is hailed as emperor|維斯帕先被擁立為皇帝|Troops in the East back him in the Roman civil war. His son Titus takes over the campaign in Judaea.|東方的軍團在羅馬內戰中擁立他，猶太戰事交給兒子提圖斯。
+71|||First Jewish–Roman War|A legion stays in Judaea|第十軍團留守猶太|Legio X Fretensis remains to reduce the last fortresses. Titus celebrates a triumph in Rome.|第十「海峽」軍團留下來攻打最後幾座要塞；提圖斯在羅馬舉行凱旋式。
+72|||Antiochus IV of Commagene;Commagene|Commagene is annexed for good|科馬基尼王國終結|Rome removes Antiochus IV and joins his kingdom to Syria.|羅馬廢黜安條克四世，把王國併入敘利亞。
+73|||Siege of Masada|Masada falls|馬薩達陷落|The Romans take the last rebel fortress. The traditional date is spring 73; some scholars prefer 74.|羅馬軍攻下起義者最後的要塞。傳統定在 73 年春，也有學者主張 74 年。
+~75|||Josephus|Josephus writes The Jewish War|約瑟夫斯寫成《猶太戰記》|His account of the revolt, completed about this year, is the main source for it.|這部約在此時完成的著作，是了解這場起義的主要史料。
+~76|||Rabbel II Soter|Rabbel II rules Nabataea himself|拉貝爾二世親政|His mother Shaqilath's regency ends about this year. He is the last Nabataean king.|母親沙奇拉特的攝政約在此時結束；他是納巴泰最後一位國王。
+~77|||Characene|Pliny describes the head of the Gulf|普林尼記述波斯灣頭|His Natural History reports on the port of Charax in southern Mesopotamia.|他的《博物志》記載了美索不達米亞南部的港市查拉克斯。
+78|||Pacorus II;Vologases II of Parthia|Two brothers claim Parthia|兩兄弟爭奪安息王位|Vologases I dies. Pacorus II succeeds, but his brother Vologases II rebels.|沃洛吉斯一世去世，帕科魯斯二世繼位，兄弟沃洛吉斯二世起兵相爭。
+79|||Pacorus II|Artabanus III claims Parthia|阿爾達班三世爭位|A third claimant appears against Pacorus II in 79 or 80.|79 至 80 年間，又有第三人出來和帕科魯斯二世爭位。
+80|||Vologases II of Parthia;Pacorus II|Pacorus II defeats Vologases II|帕科魯斯二世擊敗沃洛吉斯二世|The two-year rebellion of his brother ends.|兄弟之間為期兩年的爭位戰爭結束。
+81|||Pacorus II|Pacorus II removes his last rival|帕科魯斯二世除去最後對手|By this year he has defeated Artabanus III.|最晚在這一年，他已擊敗阿爾達班三世。
+~92|||Herod Agrippa II;Herodian dynasty;Pacorus II|Agrippa II dies|亞基帕二世去世|The last Herodian ruler dies about 92, or about 100 according to others. At Seleucia, Pacorus II issues bearded portrait coins.|希律家族最後一位統治者約在 92 年去世，也有約 100 年的說法；帕科魯斯二世這年在塞琉西亞發行留鬍鬚的肖像錢幣。
+93|||Pacorus II|Coins of Pacorus II|帕科魯斯二世的錢幣|Coins struck this year show the Parthian king with a beard and tall tiara.|這一年鑄造的錢幣上，安息國王留著鬍鬚、頭戴高冠。
+~94|||Josephus|Josephus writes the Antiquities|約瑟夫斯寫成《猶太古史》|His history of the Jewish people is finished about this year.|這部猶太民族通史約在此時完成。
+107|||Nabataean Kingdom|Roman legions around Petra|羅馬軍團駐紮佩特拉一帶|A papyrus found in Egypt shows legions stationed near Petra and Bosra soon after the annexation of Nabataea.|埃及出土的一份紙草文書顯示，納巴泰被併吞後不久，佩特拉與布斯拉附近已有羅馬軍團。
+~109|||Parthian Empire|Osroes I claims the Parthian throne|奧斯羅伊斯一世爭安息王位|His rule is dated from about 109. He later replaces the king of Armenia without asking Rome.|他的統治約從 109 年算起；後來他未徵詢羅馬就撤換亞美尼亞國王。
+113|10||Trajan's Parthian campaign;Arsacid dynasty of Armenia|Trajan marches east|圖拉真出兵東方|He sets out to put Armenia under a king of Rome's choosing.|他要讓亞美尼亞改由羅馬選定的人當國王。
+114|8||Arsacid dynasty of Armenia;Roman Armenia|Trajan annexes Armenia|圖拉真併吞亞美尼亞|Parthamasiris comes to be crowned, but Trajan makes his kingdom a Roman province.|帕塔馬西里斯前來請求加冕，圖拉真卻把他的王國改為羅馬行省。
+115|||Jewish–Roman wars;Judaea (Roman province)|Diaspora Revolt|海外猶太人起義|Jewish uprisings break out in Egypt, Libya, Cyprus and Mesopotamia.|埃及、利比亞、賽普勒斯與美索不達米亞的猶太社群相繼起事。
+117|8||Hadrian;Roman Armenia;Kitos War|Trajan dies and Rome pulls back|圖拉真去世，羅馬後撤|He dies in Cilicia. Hadrian gives up the new eastern conquests, and the Jewish revolts are mostly over by the end of the year.|他死於奇里乞亞；哈德良放棄東方的新征服地，各地猶太人起義到年底大致平息。
+~123|||Osroene|Parthamaspates rules Osroene alone|帕塔馬斯帕特斯獨掌奧斯若恩|King lists date the former Roman candidate for Parthia here to 122 or 123.|他曾是羅馬扶立的安息國王，王表把他獨自統治奧斯若恩定在 122 至 123 年。
+129|||Osroes I;Bar Kokhba revolt|Peace between Rome and Parthia|羅馬與安息議和|A daughter of Osroes I, captured by Trajan, is released. Hadrian tours the East and visits Judaea.|被圖拉真俘虜的奧斯羅伊斯一世之女獲釋；哈德良巡視東方，並造訪猶太地。
+130|||List of earthquakes in the Levant;Hadrian|Earthquake in Judaea|猶太地震|Caesarea, Lydda and Emmaus are among the towns hit.|凱撒利亞、呂大與以馬忤斯等城受災。
+131|||Timeline of Jerusalem;Characene|Aelia Capitolina is founded|埃利亞·卡皮托利納奠基|The Roman governor holds the founding rite for a new city at Jerusalem. In Characene, Meredates begins to rule.|羅馬總督在耶路撒冷為新城舉行奠基儀式；查拉塞尼則由梅雷達特斯開始統治。
+132|||Bar Kokhba revolt|The Bar Kokhba revolt begins|巴爾·科赫巴起義|It probably starts in summer and sets up an independent Jewish administration.|起義可能在夏天爆發，並建立了獨立的猶太政權。
+133|||Bar Kokhba revolt|Rome sends Severus to Judaea|羅馬派塞維魯前往猶太|Julius Severus, brought from Britain, seems to arrive in the first half of the year. Some scholars place his arrival in 134.|從不列顛調來的尤利烏斯·塞維魯，似乎在上半年抵達；也有學者認為是 134 年。
+135|||Bar Kokhba revolt;Jewish–Roman wars|Betar falls|貝塔陷落|After a siege the last stronghold falls and Bar Kokhba dies.|最後的據點在圍城後失守，巴爾·科赫巴身亡。
+136|||Bar Kokhba revolt|End of the Bar Kokhba revolt|巴爾·科赫巴起義告終|Some remaining leaders may have been hunted down only in winter. Judaea loses a large part of its Jewish population.|殘餘領袖可能到冬天才被追捕殆盡，猶太地失去大部分猶太人口。
+138|||Kitos War;Bar Kokhba revolt|Bans on Jewish practice ease|對猶太習俗的禁令放寬|Hadrian dies. His successor Antoninus Pius lets Jews circumcise their sons.|哈德良去世，繼任的安敦寧·畢尤准許猶太人為兒子行割禮。
+~144|||Greater Armenia (kingdom)|Vagharshapat is renamed|瓦加爾沙帕特得名|During the reign of Vologases I of Armenia, dated 117–144, the old town of Vardgesavan is rebuilt and named after him.|亞美尼亞的沃洛吉斯一世在位期間（117 至 144 年），重修舊城瓦爾德格薩萬，並以自己的名字命名。
+147|||Vologases IV;Parthian Empire|Vologases IV becomes king|沃洛吉斯四世即位|His long reign in Parthia opens with a period of peace.|他在安息長期在位，初年局勢平靜。
+~150|||Vologases IV|Parthia retakes Characene|安息收回查拉塞尼|Vologases IV defeats its king Meredates in 150 or 151 and installs Orabazes II.|沃洛吉斯四世在 150 或 151 年擊敗當地國王梅雷達特斯，改立奧拉巴澤斯二世。
+154|||Osroene;Edessa|Bardaisan is born|巴爾代桑出生|The earliest known Syriac writer is born, and later works in Edessa.|他是目前所知最早的敘利亞語作家，後來在埃德薩活動。
+159|||Dura-Europos;Odaenathus|A relief is dedicated at Dura-Europos|杜拉歐羅普斯獻上浮雕|A Palmyrene named Hairan pays for an image of the god Gad of Dura, dated Nisan of Seleucid year 470.|帕米拉人海蘭出資雕刻杜拉的守護神像，銘文紀年是塞琉古曆 470 年尼散月。
+161|||Roman–Parthian War of 161–166|Parthia attacks Armenia and Syria|安息進攻亞美尼亞與敘利亞|Vologases IV starts war after Antoninus Pius dies. Rome sends the co-emperor Lucius Verus.|安敦寧·畢尤去世後沃洛吉斯四世開戰，羅馬派共治皇帝維魯斯東征。
+162|||Lucius Verus;Roman–Parthian War of 161–166|Lucius Verus travels to Antioch|維魯斯前往安條克|He directs the war from there. He may have arrived only after this year.|他在那裡主持戰事，實際抵達可能更晚。
+163|||Roman–Persian wars|Rome recovers Armenia|羅馬收復亞美尼亞|Statius Priscus defeats the Parthians there and Rome installs its own king.|普里斯庫斯擊敗安息軍，羅馬改立自己屬意的國王。
+164|||Parthian Empire;Ctesiphon|Avidius Cassius invades Mesopotamia|卡西烏斯攻入美索不達米亞|The Roman general advances down the Euphrates. Some accounts already place the fall of Ctesiphon in this year.|羅馬將領沿幼發拉底河南下；有的記述把泰西封陷落也放在這一年。
+166|||Roman–Parthian War of 161–166|The Roman–Parthian war ends|羅馬與安息戰爭結束|Returning troops carry an epidemic, the Antonine Plague, into the Roman Empire.|返國的部隊把瘟疫帶進羅馬帝國，史稱安東尼瘟疫。
+~168|||Dura-Europos|A Roman-era temple at Dura-Europos|杜拉歐羅普斯的羅馬時期神廟|The oldest finds in one temple date to 168–171, when Rome controlled the town.|一座神廟最早的遺存屬於 168 至 171 年，當時該城由羅馬控制。
+169|||Dura-Europos|Temple repairs at Dura-Europos|杜拉歐羅普斯整修神廟|An inscription of 169/170 lists building work, perhaps after an earthquake.|169 至 170 年的銘文列出多項工程，可能是地震後的修復。
+~172|||Edessa;Osroene|Tatian's Gospel harmony|塔提安編成福音合參|The Diatessaron, compiled about this year, is widely used by Syriac Christians.|《四福音合參》約在此時編成，敘利亞語基督徒長期使用。
+177|||Abgar VIII|Abgar VIII becomes king of Osroene|阿布加爾八世即位|Known as Abgar the Great, he rules Edessa until 212.|他又稱阿布加爾大王，統治埃德薩直到 212 年。
+179|||Osroene;Edessa|Coins of Abgar the Great|阿布加爾大王的錢幣|His dated coins begin this year. Some see a cross on the king's tiara.|有紀年的錢幣從這一年開始，有人認為國王的冠上有十字圖案。
+~180|||Ardashir I|Ardashir I is born|阿爾達希爾一世出生|The founder of the Sasanian Empire is born about this year.|薩珊帝國的開創者約在此時出生。
+186|||Arsacid dynasty of Armenia|Vologases II rules Armenia|沃洛吉斯二世統治亞美尼亞|An Arsacid prince takes the Armenian throne. He later becomes king of Parthia as Vologases V.|這位安息王族成員登上亞美尼亞王位，後來成為安息國王沃洛吉斯五世。
+189|||Vologases V|An Arsacid king in Iberia|伊比利亞迎來安息王族|Vologases puts his son Rev I on the throne of Iberia, in today's Georgia.|沃洛吉斯讓兒子列夫一世當上伊比利亞國王，地在今日的喬治亞。
+191|||Vologases IV;Vologases V|Vologases V becomes king of Parthia|沃洛吉斯五世即位|He follows his father. It is not certain that the change was peaceful.|他繼承父親的王位，交接是否和平並不確定。
+193|||Vologases V;Septimius Severus|Parthia backs Pescennius Niger|安息支持尼格爾|The governor of Syria claims the Roman throne against Septimius Severus and gets Parthian support.|敘利亞總督尼格爾與塞維魯爭奪羅馬帝位，得到安息支持。
+194|||Septimius Severus|Niger is defeated at Issus|尼格爾兵敗伊蘇斯|Septimius Severus wins control of the Roman East.|塞維魯取得羅馬東方的控制權。
+195|||Vologases V;Adiabene|Severus campaigns in Mesopotamia|塞維魯進兵美索不達米亞|War with Parthia and its vassals begins this summer.|羅馬與安息及其屬國的戰爭在這年夏天展開。
+196|||Adiabene|Roman troops attack Adiabene|羅馬軍進攻阿迪亞貝納|Three divisions fall on the kingdom east of the Tigris.|三支部隊攻入底格里斯河以東的這個王國。
+197|||Caracalla;Parthian Empire|Severus attacks Ctesiphon|塞維魯攻打泰西封|His army marches down the Euphrates. The Parthian capital is probably sacked in October, though some sources place it in 198 or 199.|他的軍隊沿幼發拉底河南下，安息首都可能在十月遭劫掠，也有 198 或 199 年的說法。
+198|||Hatra;Parthian Empire|Hatra holds out against Severus|哈特拉擋住塞維魯|The walled desert city resists a Roman siege as it had resisted Trajan.|這座有城牆的沙漠城市頂住圍攻，一如當年擋住圖拉真。
+199|||Ardashir I;Hatra|The second attempt on Hatra fails|再攻哈特拉失敗|The Romans return in spring and withdraw with heavy losses.|羅馬軍春天再度來攻，傷亡慘重後撤退。
+~200|||Himyar|Himyar conquers Qataban|希木葉爾征服卡塔班|The kingdom extends its power in South Arabia about this year.|希木葉爾王國約在此時擴大在阿拉伯半島南部的勢力。
+201|||Edessa|Flood at Edessa|埃德薩水災|A great flood devastates the city and destroys its Christian church.|大洪水重創全城，基督教堂也被沖毀。
+~205|||Shapur I|Pabag seizes Istakhr|帕巴克奪取伊什塔克爾|In 205 or 206 the father of Ardashir overthrows the local king of Persis.|阿爾達希爾的父親在 205 或 206 年推翻波西斯的地方國王。
+208|||Shapur I;Artabanus IV of Parthia|Vologases VI becomes king of Parthia|沃洛吉斯六世即位|He succeeds Vologases V about this year and soon faces his brother Artabanus IV.|他約在此時繼承沃洛吉斯五世，不久就要面對兄弟阿爾達班四世爭位。
+~209|||Dura-Europos|A Roman camp in Dura-Europos|羅馬軍營進駐杜拉歐羅普斯|From about this year the army walls off and occupies the northern part of the town.|大約從此時起，羅馬軍隊以磚牆隔出城北作為營區。
+210|||Dura-Europos|A dedication to Severus and his sons|獻給塞維魯父子的銘文|An inscription at Dura-Europos salutes Septimius Severus, Caracalla and Geta.|杜拉歐羅普斯的一塊銘文，向塞維魯、卡拉卡拉與蓋塔致敬。
+~211|||Ardashir I|Pabag dies|帕巴克去世|His sons Shapur and Ardashir both strike coins as king. The date is given as 211 or 212.|兩個兒子沙普爾與阿爾達希爾都以國王名義鑄幣。年份有 211 與 212 年兩說。
+212|||Abgar VIII|Abgar the Great dies|阿布加爾大王去世|His son Abgar IX becomes king of Osroene.|兒子阿布加爾九世繼任奧斯若恩國王。
+213|||Abgar VIII;Osroene|Caracalla ends the kingdom of Osroene|卡拉卡拉終結奧斯若恩王國|Abgar IX is called to Rome and killed. The land becomes Roman in 213 or 214.|阿布加爾九世被召到羅馬後遇害，土地在 213 或 214 年併入羅馬。
+~214|||Ardashir I|Caracalla looks for a war with Parthia|卡拉卡拉尋找開戰藉口|He demands that Vologases VI hand over two fugitives, in 214 or early 215.|他在 214 年或 215 年初，要求沃洛吉斯六世交出兩名逃亡者。
+215|||Caracalla|Caracalla reaches Antioch|卡拉卡拉抵達安條克|He prepares his eastern campaign there in the summer.|他在這年夏天來到這裡，準備東征。
+216|||Ardashir I;Caracalla;Mani (prophet)|Caracalla attacks Parthia|卡拉卡拉進攻安息|Artabanus IV refuses to give him his daughter in marriage, and Caracalla takes this as grounds for war. The prophet Mani is born this year.|阿爾達班四世拒絕把女兒嫁給他，卡拉卡拉就以此開戰；摩尼教創始人摩尼也在這年出生。
+218|||Ardashir I|Rome buys peace from Parthia|羅馬向安息付款議和|After the battle of Nisibis the Romans pay a large sum but keep northern Mesopotamia.|尼西比斯之戰後，羅馬支付鉅款，但保住美索不達米亞北部。
+~221|||Ardashir I|Two Parthian kings still strike coins|安息仍有兩王並立|Vologases VI issues coins in 221 and 222 while Artabanus IV rules elsewhere.|沃洛吉斯六世在 221 與 222 年仍在鑄幣，其他地區則由阿爾達班四世統治。
+~226|||Ardashir I|Ardashir fails before Hatra|阿爾達希爾攻哈特拉不成|The new Sasanian king attacks the city in 226 or 227 without success.|新興的薩珊國王在 226 至 227 年攻打此城，未能得手。
+228|||Vologases VI;Parthian Empire|Last trace of Parthian rule|安息統治的最後痕跡|Vologases VI, the last Arsacid claimant, disappears from Mesopotamia soon after this year.|安息最後的爭位者沃洛吉斯六世，在這一年之後不久就從美索不達米亞消失。
+~229|||Parthian Empire|Mani reports his first revelation|摩尼自稱首次得到啟示|The founder of Manichaeism dates it to 228 or 229.|摩尼教創始人把這件事定在 228 或 229 年。
+230|||Ardashir I|Ardashir attacks Roman Mesopotamia|阿爾達希爾進攻羅馬的美索不達米亞|The long contest between Rome and the Sasanians begins.|羅馬與薩珊的長期對抗由此開始。
+231|||Severus Alexander;Zenobia|Persian raids force Rome to respond|波斯入侵，羅馬應戰|Ardashir overruns Mesopotamia and perhaps reaches Syria and Cappadocia. The emperor Severus Alexander prepares to go east.|阿爾達希爾席捲美索不達米亞，可能深入敘利亞與卡帕多奇亞；皇帝亞歷山大·塞維魯準備東征。
+232|||Ardashir I;Edessa|Peace talks fail|和談破裂|Severus Alexander moves against Ardashir. In Edessa, relics said to be of the apostle Thomas arrive this year.|亞歷山大·塞維魯出兵對抗阿爾達希爾；同年，相傳為使徒多馬的遺骨送到埃德薩。
+233|||Severus Alexander|Three Roman armies invade Persia|羅馬三路進攻波斯|Severus Alexander directs the campaign from Antioch. Accounts disagree on how well it went.|亞歷山大·塞維魯以安條克為基地發兵，戰果各家說法不一。
+~237|||Ardashir I|Ardashir takes Nisibis and Carrhae|阿爾達希爾攻下尼西比斯與卡雷|He also attacks Dura-Europos. The campaign is dated to 237 or 238.|他也攻擊杜拉歐羅普斯；戰事約在 237 至 238 年。
+238|||Hatra|Hatra beats back the Persians|哈特拉擊退波斯軍|Hatra's forces win a battle at Shahrazoor.|哈特拉的軍隊在沙赫拉祖爾獲勝。
+~240|||Ardashir I;Hatra|Hatra falls|哈特拉陷落|After a long siege the Persians take and ruin the city. The date is given as 240 or 241.|波斯軍長期圍攻後破城，城市被毀。年份有 240 與 241 年兩說。
+242|||Ardashir I|Ardashir I dies|阿爾達希爾一世去世|His son Shapur I rules alone.|兒子沙普爾一世開始獨自統治。
+243|||Gordian III;Roman–Persian wars|Battle of Resaena|雷薩埃納之戰|The Romans defeat Shapur I and recover Carrhae and Nisibis.|羅馬軍擊敗沙普爾一世，收回卡雷與尼西比斯。
+244|||Roman–Persian wars;Shapur I;Dura-Europos|Battle of Misiche and peace|米西凱之戰與和約|The Romans are beaten near Ctesiphon and Gordian III dies. The new emperor Philip makes peace. The synagogue of Dura-Europos is completed.|羅馬軍在泰西封附近戰敗，戈爾迪安三世身亡，新皇帝腓力議和；杜拉歐羅普斯的猶太會堂也在這年完工。
+247|||Exilarch|Rav dies|拉夫去世|He was one of the leading Jewish teachers in Babylonia.|他是巴比倫地區最重要的猶太學者之一。
+251|||Timeline of Jerusalem;Odaenathus|Bishop Alexander of Jerusalem dies|耶路撒冷主教亞歷山大去世|He is a victim of the emperor Decius' persecution. An inscription of this year names Hairan, a lord of Palmyra.|他死於德基烏斯皇帝的迫害；這一年的銘文也提到帕米拉領主海蘭。
+~252|||Roman Syria;Roman–Persian wars|Battle of Barbalissos|巴爾巴利索斯之戰|Shapur I destroys a Roman army and enters Syria. The date is disputed between 252 and 253.|沙普爾一世殲滅羅馬軍並攻入敘利亞，年份有 252 與 253 年之爭。
+~253|||Odaenathus;Hormizd I|Shapur I in northern Syria|沙普爾一世在敘利亞北部|Antioch is attacked, and Uranius Antoninus of Emesa halts the advance south.|安條克遭到攻擊，埃米薩的烏拉尼烏斯·安東尼努斯擋住波斯軍南下。
+254|||Exilarch|Samuel of Nehardea dies|內哈德亞的撒母耳去世|He and Rav shaped the Babylonian Jewish academies.|他和拉夫奠定了巴比倫猶太學院的基礎。
+~255|||Zenobia|Zenobia marries Odaenathus|芝諾比婭嫁給奧登納圖斯|She becomes the second wife of the lord of Palmyra about this year.|她約在此時成為帕米拉領主的第二任妻子。
+256|||Dura-Europos;Roman–Persian wars|Dura-Europos falls|杜拉歐羅普斯陷落|The Persians dig mines and use poisonous smoke in the siege. The town is abandoned.|波斯軍挖掘地道並使用毒煙攻城，此城從此荒廢。
+258|||Shapur I;Odaenathus|Khosrov of Armenia is murdered|亞美尼亞國王霍斯羅夫遇害|Tradition says a nobleman named Anak acted for Shapur I. In Palmyra, Odaenathus now has consular rank.|相傳貴族阿納克奉沙普爾一世之命行刺；帕米拉的奧登納圖斯此時已有執政官級頭銜。
+261|||Odaenathus|Odaenathus puts down Quietus|奧登納圖斯平定奎圖斯|The Emesans kill the usurper Quietus as Odaenathus approaches.|奧登納圖斯兵臨城下，埃米薩人殺了僭位的奎圖斯。
+262|||Roman–Persian wars;Odaenathus|Palmyra drives back the Persians|帕米拉反攻波斯|Odaenathus recovers Nisibis, Edessa and Carrhae between 262 and 264.|奧登納圖斯在 262 至 264 年間收復尼西比斯、埃德薩與卡雷。
+263|||Zenobia;Odaenathus|Odaenathus is King of Kings|奧登納圖斯稱萬王之王|He stands before Ctesiphon in late 262 or early 263. Emperor Gallienus celebrates the victory in Rome.|他在 262 年底或 263 年初兵臨泰西封；皇帝加里恩努斯在羅馬慶祝勝利。
+266|||Odaenathus;Roman–Persian wars|Odaenathus' second Persian campaign|奧登納圖斯再征波斯|He then turns north to deal with raiders in Anatolia.|之後他轉往北方，應付劫掠安納托利亞的外族。
+267|||Odaenathus;Zenobia|Odaenathus is assassinated|奧登納圖斯遇刺|His widow Zenobia governs for their young son Vaballathus.|遺孀芝諾比婭替年幼的兒子瓦巴拉圖斯攝政。
+270|5||Shapur I;Hormizd I|Shapur I dies|沙普爾一世去世|His son Hormizd I succeeds him. Exact dates in his reign are disputed.|兒子霍爾米茲德一世繼位；他在位的確切年代仍有爭議。
+271|6||Hormizd I;Bahram I|Bahram I becomes king of Persia|巴赫拉姆一世即位|Hormizd I dies after little more than a year on the throne.|霍爾米茲德一世在位一年多就去世。
+273|||Aurelian|Palmyra revolts again|帕米拉再度起事|Aurelian returns and the city is sacked.|奧勒良折返鎮壓，全城遭到洗劫。
+275|||Aurelian;Roman–Persian wars|Aurelian is murdered before a Persian war|奧勒良征波斯前遇害|He is killed by his officers on the way east.|他在東進途中被部下軍官殺害。
+~277|||Mani (prophet)|Mani dies in prison|摩尼死於獄中|The founder of Manichaeism dies on 2 March 274 or 26 February 277, held by Bahram I.|摩尼教創始人被巴赫拉姆一世囚禁，死於 274 年 3 月 2 日或 277 年 2 月 26 日。
+~278|||Arsacid dynasty of Armenia|Khosrov II rules western Armenia|霍斯羅夫二世統治亞美尼亞西部|By one reconstruction, Rome and Persia agree on this in 278 or 279.|依一種推定，這是羅馬與波斯在 278 或 279 年協商的結果。
+~280|||Jacob of Nisibis|Jacob of Nisibis becomes a hermit|尼西比斯的雅各隱修|He lives in the mountains near the city before becoming its bishop.|他先在城外山中獨居修行，後來成為該城主教。
+282|||Roman–Persian wars;Carus|Probus is killed; Carus plans the Persian war|普羅布斯遇害，卡魯斯接手東征|The Roman army murders Probus before his campaign against Persia can start.|普羅布斯還沒出征波斯，就被自己的軍隊殺害。
+283|||Bahram II;Carus|Carus invades Mesopotamia|卡魯斯攻入美索不達米亞|He profits from unrest under Bahram II, but dies in the summer and the army withdraws.|他趁巴赫拉姆二世時期的動亂出兵，卻在夏天去世，軍隊隨後撤回。
+287|||Diocletian;Arsacid dynasty of Armenia|Rome and Persia agree on Armenia|羅馬與波斯就亞美尼亞議和|Tiridates receives the western part. Scholars disagree on whether he already holds the whole kingdom.|提里達特斯得到西部；學者對他此時是否已掌握全國看法不一。
+293|||Sasanian Empire|Narseh takes the Persian throne|納爾塞奪得波斯王位|He replaces Bahram III, who had ruled only briefly.|他取代在位很短的巴赫拉姆三世。
+~295|||Lakhmids|Imru' al-Qays leads the Lakhmids|伊姆魯·蓋斯領導萊赫米人|The traditional list dates his rule in al-Hira from 295 to 328.|傳統王表把他在希拉的統治定在 295 至 328 年。
+~296|||Narseh;Roman–Persian wars|Narseh defeats Galerius near Carrhae|納爾塞在卡雷附近擊敗伽列里烏斯|The Persians have invaded Armenia. The battle is dated to 296 or 297.|波斯此前已攻入亞美尼亞；這場戰役有 296 與 297 年兩說。
+297|||Narseh|Galerius prepares his revenge|伽列里烏斯準備反攻|He gathers troops over the winter and then enters Armenia with 25,000 men.|他利用冬天集結兵力，之後率兩萬五千人進入亞美尼亞。
+298|||Narseh;Diocletian|Rome wins the war against Narseh|羅馬戰勝納爾塞|The Persian camp is taken. The Peace of Nisibis is dated to 298 or 299.|波斯大營被攻破；尼西比斯和約的年份有 298 與 299 年兩說。
+299|||Diocletian;Roman–Persian wars|Diocletian is in Syria|戴克里先坐鎮敘利亞|He arrives by February. The peace gives Rome lands beyond the Tigris.|他在二月前抵達；和約使羅馬取得底格里斯河以東的土地。
+~300|||Himyar|Himyar takes Hadramawt|希木葉爾取得哈德拉毛|The kingdom brings South Arabia under one rule about this year.|希木葉爾王國約在此時統一阿拉伯半島南部。

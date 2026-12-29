@@ -1,0 +1,149 @@
+1946|1|10|United Nations General Assembly||The General Assembly of the new United Nations meets for the first time, in London, with 51 nations.|新成立的聯合國首次召開大會，地點在倫敦，五十一國與會。|The United Nations first meets|聯合國首次開會
+1946|7|4|Kielce pogrom||In Kielce a mob kills 42 Jews who had survived the war; thousands of Jews leave Poland.|波蘭凱爾采的暴民殺害四十二名大戰倖存的猶太人，成千上萬猶太人離開波蘭。|The Kielce pogrom|凱爾采屠殺
+1947|6|25|The Diary of a Young Girl||The diary of Anne Frank is published in Amsterdam by her father, the only survivor of the family.|安妮‧法蘭克的日記在阿姆斯特丹出版，由全家唯一的倖存者父親促成。|Anne Frank’s diary|安妮日記出版
+1948|5|7|Congress of Europe||Some 750 delegates meet in The Hague, with Churchill presiding, to talk about uniting Europe.|約七百五十名代表在海牙集會，由邱吉爾主持，討論歐洲統合。|The Congress of Europe|歐洲大會
+1948|7|29|1948 Summer Olympics||London opens the first summer Olympics since 1936; Germany and Japan are not invited.|倫敦舉行 1936 年以來首屆夏季奧運，德國與日本未獲邀請。|Olympics in a rationed London|配給時代的倫敦奧運
+1949|3|25|Operation Priboi||Soviet police begin to deport about 90,000 people from Estonia, Latvia and Lithuania to Siberia.|蘇聯警察開始把約九萬名愛沙尼亞、拉脫維亞與立陶宛居民流放西伯利亞。|Deportations from the Baltic|波羅的海大流放
+1949|5|5|Council of Europe||Ten states found the Council of Europe, which later sets up the European Court of Human Rights.|十個國家創立歐洲委員會，後來設立歐洲人權法院。|Council of Europe|歐洲委員會成立
+1950|11|4|European Convention on Human Rights||The members of the Council of Europe sign a convention on human rights in Rome.|歐洲委員會成員國在羅馬簽署人權公約。|Convention on Human Rights|歐洲人權公約
+1951|4|18|Treaty of Paris (1951)||France, West Germany, Italy and the Benelux states sign the treaty that founds the Coal and Steel Community.|法國、西德、義大利與荷比盧簽約成立煤鋼共同體。|The Coal and Steel treaty|煤鋼共同體條約
+1951|7|28|1951 Refugee Convention||A conference in Geneva adopts the convention that defines who is a refugee, at first only for Europe.|日內瓦會議通過難民公約，界定誰是難民，起初只適用於歐洲。|The Refugee Convention|難民公約
+1952|2|6|Elizabeth II||George VI dies, and his daughter Elizabeth, on a visit to Kenya, becomes queen at the age of 25.|喬治六世去世，正在肯亞訪問的女兒伊莉莎白以二十五歲之齡成為女王。|Elizabeth II becomes queen|伊莉莎白二世即位
+1952|12|5|Great Smog of London||Smoke from coal fires and still air cover London for five days; thousands die, and a clean air law follows in 1956.|燃煤煙霧與無風天氣籠罩倫敦五天，數千人死亡，1956 年因此制定空氣清淨法。|The Great Smog|倫敦大霧霾
+1953|2|1|North Sea flood of 1953||A storm tide breaks the dikes; more than 1,800 people drown in the Netherlands and over 300 in England.|暴潮沖毀堤防，荷蘭有一千八百多人溺斃，英格蘭三百多人。|The North Sea flood|北海大洪水
+1953|4|25|Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid||Watson and Crick, working in Cambridge, publish the double helix of DNA in the journal Nature.|在劍橋研究的華生與克里克，在《自然》期刊發表 DNA 雙螺旋結構。|The double helix|DNA 雙螺旋
+1954|7|4|1954 FIFA World Cup final||West Germany beats the favourites Hungary 3–2 in Bern; many Germans feel for the first time that they are somebody again.|西德在伯恩以三比二擊敗大熱門匈牙利，許多德國人首次覺得自己重新站起來。|The miracle of Bern|伯恩奇蹟
+1954|9|29|CERN||The convention founding CERN, the European laboratory for nuclear research near Geneva, comes into force.|歐洲核子研究組織的公約生效，實驗室設在日內瓦附近。|CERN is founded|歐洲核子研究組織成立
+1955|9|6|Istanbul pogrom||Crowds in Istanbul attack the Greek minority, their shops and churches; most Greeks leave the city in the following years.|伊斯坦堡群眾攻擊希臘裔居民及其商店與教堂，此後幾年多數希臘人離開。|The Istanbul pogrom|伊斯坦堡反希臘暴動
+1956|5|24|Eurovision Song Contest 1956||Seven countries take part in the first Eurovision Song Contest in Lugano, Switzerland.|瑞士盧加諾舉行首屆歐洲歌唱大賽，七國參加。|The first Eurovision|首屆歐洲歌唱大賽
+1957|9|29|Kyshtym disaster||A tank of nuclear waste explodes at a secret Soviet plant in the Urals; Moscow keeps it hidden for decades.|蘇聯烏拉山區一處祕密工廠的核廢料槽爆炸，莫斯科隱瞞數十年。|The Kyshtym disaster|克什特姆核災
+1958|4|17|Expo 58||The first world’s fair after the war opens in Brussels, with the Atomium as its sign.|戰後首屆世界博覽會在布魯塞爾開幕，以原子球塔為標誌。|The Brussels world’s fair|布魯塞爾世博會
+1958|10|23|Boris Pasternak||Boris Pasternak wins the Nobel Prize for Doctor Zhivago, banned at home; the Soviet authorities make him decline it.|巴斯特納克因在國內被禁的《齊瓦哥醫生》獲諾貝爾獎，蘇聯當局逼他拒領。|Pasternak and the Nobel Prize|巴斯特納克與諾貝爾獎
+1959|7|24|Kitchen Debate||At an American exhibition in Moscow Khrushchev and Nixon argue in a model kitchen about which system serves people better.|在莫斯科的美國展覽會上，赫魯雪夫與尼克森在樣品廚房裡爭論哪種制度更能照顧人民。|The Kitchen Debate|廚房辯論
+1959|11|15|Godesberg Program||The West German Social Democrats give up Marxism in their programme and accept the market economy.|西德社民黨在黨綱中放棄馬克思主義，接受市場經濟。|The Godesberg programme|哥德斯堡綱領
+1959|7|31|ETA (separatist group)||Basque students found ETA, which will kill more than 800 people before it dissolves in 2018.|巴斯克學生創立艾塔組織，至 2018 年解散前共殺害八百多人。|ETA is founded|巴斯克艾塔組織成立
+1960|5|1|1960 U-2 incident||The Soviets shoot down an American spy plane over the Urals, and the Paris summit breaks up.|蘇聯在烏拉山區擊落美國偵察機，巴黎高峰會因此破局。|The U-2 is shot down|U-2 偵察機事件
+1960|5|3|European Free Trade Association||Seven countries outside the Common Market, led by Britain, start a free trade area of their own.|由英國帶頭、未加入共同市場的七國，啟動自己的自由貿易區。|The outer Seven|歐洲自由貿易聯盟
+1961|4|11|Eichmann trial||The trial of Adolf Eichmann opens in Jerusalem; survivors’ testimony makes the murder of Europe’s Jews known everywhere.|艾希曼審判在耶路撒冷開庭，倖存者的證詞讓世人認識歐洲猶太人遭屠殺的真相。|The Eichmann trial|艾希曼審判
+1962|10|11|Second Vatican Council||Pope John XXIII opens a council that will let the Mass be said in local languages and seek peace with other faiths.|教宗若望二十三世召開大公會議，後來准許以各地語言舉行彌撒，並與其他宗教和解。|The Second Vatican Council|第二次梵蒂岡大公會議
+1962|10|26|Spiegel affair||The police occupy the magazine Der Spiegel over a report on the army; protests force the defence minister Strauss to go.|警方因一篇軍隊報導搜查《明鏡》週刊，抗議迫使國防部長史特勞斯下台。|The Spiegel affair|明鏡週刊事件
+1962|11||One Day in the Life of Ivan Denisovich||With Khrushchev’s permission a Moscow journal prints Solzhenitsyn’s story of one day in a labour camp.|在赫魯雪夫許可下，莫斯科一本雜誌刊出索忍尼辛描寫勞改營一日的小說。|A day in the camps|勞改營的一天
+1963|10|9|Vajont Dam||A mountainside slides into the reservoir of the Vajont Dam in Italy; the wave destroys Longarone and kills about 2,000 people.|義大利瓦伊昂水壩的山坡滑入水庫，巨浪摧毀隆加羅內鎮，約兩千人喪生。|The Vajont disaster|瓦伊昂水壩災難
+1963|12|20|Frankfurt Auschwitz trials||A trial of men who served at Auschwitz opens in Frankfurt; many young Germans hear for the first time what happened there.|曾在奧斯威辛服役者在法蘭克福受審，許多德國青年首次聽到那裡發生的事。|The Auschwitz trial|法蘭克福奧斯威辛審判
+1964|3|17|Gastarbeiter||West Germany signs a contract to bring workers from Portugal, as it has done with Italy, Spain, Greece and Turkey.|西德與葡萄牙簽約引進勞工，先前已與義大利、西班牙、希臘和土耳其簽約。|Workers from Portugal|葡萄牙勞工前往西德
+1965|1|30|Death and state funeral of Winston Churchill||Britain buries Winston Churchill with a state funeral attended by representatives of 112 countries.|英國為邱吉爾舉行國葬，一百一十二國派代表出席。|Churchill’s funeral|邱吉爾國葬
+1965|11|8|Murder (Abolition of Death Penalty) Act 1965||Britain suspends the death penalty for murder, and makes this permanent in 1969.|英國暫停對謀殺罪處死刑，1969 年改為永久廢除。|Britain stops hanging|英國停止絞刑
+1965|||Empty chair crisis||De Gaulle’s ministers stay away from the Community’s meetings for half a year to keep a national veto.|戴高樂的部長半年不出席共同體會議，以保住各國否決權。|The empty chair|空椅危機
+1966|7|30|1966 FIFA World Cup final||England wins the World Cup at Wembley, 4–2 against West Germany after extra time.|英格蘭在溫布利延長賽以四比二擊敗西德，贏得世界盃。|England wins the World Cup|英格蘭奪得世界盃
+1966|10|21|Aberfan disaster||A heap of mining waste slides onto a school in the Welsh village of Aberfan and kills 116 children and 28 adults.|威爾斯阿伯凡村的礦渣堆滑落壓垮學校，一百一十六名兒童與二十八名成人喪生。|The Aberfan disaster|阿伯凡礦災
+1966|11|4|1966 flood of the Arno||The Arno floods Florence; young volunteers from many countries come to rescue books and paintings.|亞諾河淹沒佛羅倫斯，各國青年志工前來搶救書籍與畫作。|Florence under water|佛羅倫斯大水
+1967|6|2|Killing of Benno Ohnesorg||A policeman shoots the student Benno Ohnesorg during a protest in West Berlin, and the student movement grows angry.|西柏林一場抗議中，警察射殺學生歐內索格，學生運動因而激化。|Benno Ohnesorg is shot|歐內索格遭射殺
+1968|4|20|Rivers of Blood speech||Enoch Powell warns in Birmingham against immigration; he loses his post, but many letters support him.|鮑威爾在伯明罕演說反對移民，因此丟了職位，卻也收到許多支持信。|Powell’s speech on immigration|鮑威爾的反移民演說
+1969|3|2|Concorde||The supersonic airliner Concorde, built by France and Britain together, makes its first flight at Toulouse.|法英合造的超音速客機協和號在土魯斯首飛。|Concorde flies|協和號首飛
+1969|12|12|Piazza Fontana bombing||A bomb in a bank in Milan kills 17 people; Italy’s violent “Years of Lead” begin.|米蘭一家銀行遭炸彈攻擊，十七人死亡，義大利暴力的「鉛年代」由此開始。|The bomb in Milan|米蘭銀行爆炸案
+1970|3|19|Ostpolitik;;Willi Stoph||Brandt meets the East German premier Stoph in Erfurt, the first meeting of the two German heads of government.|布蘭特在艾福特會見東德總理斯多夫，是東西德政府首長首次會面。|The first German–German summit|首次兩德高峰會
+1971|2|7|1971 Swiss referendums||Swiss men vote to give women the vote in national elections.|瑞士男性投票同意女性在全國選舉中投票。|Swiss women may vote|瑞士女性取得投票權
+1971|2|15|Decimal Day||Britain changes its money: a pound now has 100 pence instead of 240.|英國改幣制，一英鎊由兩百四十便士改為一百便士。|Decimal Day|英國改十進位幣制
+1971|9|3|Four Power Agreement on Berlin||The four victors of 1945 sign an agreement that secures the roads to West Berlin.|1945 年的四個戰勝國簽署協定，確保通往西柏林的道路。|The Berlin agreement|四強柏林協定
+1972|5|26|Strategic Arms Limitation Talks||Nixon and Brezhnev sign the first treaty that limits long-range nuclear missiles, in Moscow.|尼克森與布里茲涅夫在莫斯科簽署首個限制長程核飛彈的條約。|A limit on missiles|限制戰略武器條約
+1972|9|5|Munich massacre||Palestinian gunmen take Israeli athletes hostage at the Munich Olympics; eleven Israelis and a German policeman die.|巴勒斯坦槍手在慕尼黑奧運挾持以色列選手，十一名以色列人與一名德國警察死亡。|The attack at the Munich Olympics|慕尼黑奧運慘案
+1972|12|21|Basic Treaty (1972)||West and East Germany sign a treaty and will exchange permanent representatives.|東西德簽署基礎條約，將互派常駐代表。|The two Germanies sign|兩德基礎條約
+1973|12|20|Assassination of Luis Carrero Blanco||ETA kills Franco’s prime minister Carrero Blanco with a bomb under a street in Madrid.|艾塔在馬德里街道下埋炸彈，炸死佛朗哥的首相卡雷羅‧布蘭科。|Franco’s heir is killed|佛朗哥的接班人遇刺
+1974|5|6|Guillaume affair||Brandt resigns as chancellor after his aide Guillaume is exposed as an East German spy.|布蘭特的助理紀堯姆被揭露是東德間諜，布蘭特辭去總理。|A spy beside the chancellor|總理身邊的間諜
+1974|11|21|Birmingham pub bombings||Bombs in two pubs in Birmingham kill 21 people; six innocent men spend 16 years in prison for it.|伯明罕兩家酒館遭炸彈攻擊，二十一人死亡，六名無辜者因此坐牢十六年。|The Birmingham bombs|伯明罕酒館爆炸案
+1975|10|24|1975 Icelandic women's strike||Ninety per cent of Iceland’s women stop work for a day; five years later the country elects a woman president.|冰島九成女性罷工一天，五年後該國選出女總統。|Iceland’s women take a day off|冰島女性大罷工
+1976|6|1|Third Cod War||Britain accepts Iceland’s 200-mile fishing zone after months in which patrol boats and frigates rammed each other.|巡邏艇與巡防艦互撞數月後，英國接受冰島兩百浬漁區。|The Cod War ends|鱈魚戰爭結束
+1976|7|10|Seveso disaster||A chemical plant near Seveso in Italy releases a cloud of dioxin; Europe later writes safety rules named after the town.|義大利塞維索附近的化工廠釋出戴奧辛雲霧，歐洲後來以此鎮命名工業安全法規。|The poison of Seveso|塞維索毒氣外洩
+1977|3|4|1977 Vrancea earthquake||An earthquake kills about 1,500 people in Romania, most of them in Bucharest.|羅馬尼亞發生地震，約一千五百人死亡，多數在布加勒斯特。|The Bucharest earthquake|布加勒斯特大地震
+1978|7|25|Louise Brown||Louise Brown, the first child conceived in a laboratory, is born in Oldham in England.|首名試管嬰兒露薏絲‧布朗在英格蘭奧丹出生。|The first test-tube baby|首名試管嬰兒
+1979|6|7|1979 European Parliament election||The citizens of nine countries elect the European Parliament directly for the first time.|九國公民首次直接選舉歐洲議會。|Europeans elect a parliament|歐洲議會首次直選
+1979|12|12|NATO Double-Track Decision||NATO decides to place new American missiles in Europe while offering to negotiate about them; huge protests follow.|北約決定在歐洲部署新的美國飛彈，同時提議談判，引發大規模抗議。|New missiles for Europe|北約雙軌決議
+1980|8|2|Bologna massacre||A bomb planted by neo-fascists at Bologna station kills 85 people.|新法西斯分子在波隆那車站放置炸彈，八十五人死亡。|The Bologna bomb|波隆那車站爆炸案
+1981|5|13|Attempted assassination of Pope John Paul II||The Turk Mehmet Ali Ağca shoots Pope John Paul II in St Peter’s Square; the pope survives and later visits him in prison.|土耳其人阿賈在聖伯多祿廣場槍擊若望保祿二世，教宗倖存，後來到獄中探望他。|The pope is shot|教宗遇刺
+1982|4|2|Falklands War||Argentina lands on the Falkland Islands; Britain sends a fleet and takes them back by 14 June.|阿根廷登陸福克蘭群島，英國派出艦隊，6 月 14 日前奪回。|The Falklands War|福克蘭戰爭
+1982|10|1|Helmut Kohl||Kohl becomes West German chancellor after the parliament votes Helmut Schmidt out; he will stay for 16 years.|國會罷黜施密特後，柯爾成為西德總理，此後在位十六年。|Kohl becomes chancellor|柯爾就任總理
+1982|11|10|Leonid Brezhnev||Leonid Brezhnev dies, and the former KGB chief Yuri Andropov follows him.|布里茲涅夫去世，前國安會主席安德洛波夫繼任。|Brezhnev dies|布里茲涅夫去世
+1983|9|1|Korean Air Lines Flight 007||A Soviet fighter shoots down a Korean airliner that had strayed over its territory; all 269 people on board die.|蘇聯戰機擊落誤入領空的韓國客機，機上兩百六十九人全部喪生。|Flight 007 is shot down|韓航 007 班機遭擊落
+1984|3|6|1984–1985 United Kingdom miners' strike||British miners strike against pit closures for a year; Thatcher’s victory breaks the power of the unions.|英國礦工為反對關礦罷工一年，柴契爾獲勝，工會勢力大減。|The miners’ strike|英國礦工大罷工
+1984|9|22|Helmut Kohl||At the graves of Verdun Kohl and Mitterrand stand hand in hand.|柯爾與密特朗在凡爾登墓園前攜手而立。|Hand in hand at Verdun|凡爾登牽手
+1984|10|12|Brighton hotel bombing||An IRA bomb in the hotel of the Conservative conference in Brighton kills five; Thatcher escapes unhurt.|愛爾蘭共和軍在布萊頓保守黨年會飯店放炸彈，五人死亡，柴契爾逃過一劫。|The Brighton bomb|布萊頓飯店爆炸案
+1984|10|19|Jerzy Popiełuszko||Polish secret policemen kidnap and murder the priest Jerzy Popiełuszko, a supporter of Solidarity.|波蘭祕密警察綁架並殺害支持團結工聯的神父波比耶烏什科。|A priest is murdered|波比耶烏什科神父遇害
+1985|5|29|Heysel Stadium disaster||Before the European Cup final in Brussels a wall collapses as fans flee; 39 die, and English clubs are banned for five years.|布魯塞爾歐冠決賽前，球迷逃避時牆壁倒塌，三十九人死亡，英格蘭球隊遭禁賽五年。|The Heysel disaster|海賽爾球場慘案
+1986|10|11|Reykjavík Summit||Reagan and Gorbachev meet in Reykjavík and part without an agreement, but close to one.|雷根與戈巴契夫在雷克雅維克會談，未達協議，但已相當接近。|The Reykjavík summit|雷克雅維克高峰會
+1987|5|28|Mathias Rust||The 18-year-old West German Mathias Rust lands a small plane beside Red Square; Gorbachev dismisses his defence minister.|十八歲的西德青年魯斯特駕小飛機降落紅場旁，戈巴契夫撤換國防部長。|A small plane at Red Square|小飛機降落紅場
+1987|7|1|Single European Act||The Single European Act comes into force and sets 1992 as the date for one common market.|《單一歐洲法》生效，訂 1992 年為完成單一市場的期限。|The Single European Act|單一歐洲法
+1988|2|20|First Nagorno-Karabakh War||The regional parliament of Nagorno-Karabakh asks to be moved from Azerbaijan to Armenia; pogroms and war follow.|納戈爾諾—卡拉巴赫的地方議會要求由亞塞拜然改隸亞美尼亞，隨後爆發屠殺與戰爭。|Karabakh asks to leave|卡拉巴赫要求改隸
+1988|5|15|Soviet–Afghan War||Soviet troops begin to leave Afghanistan; the last go in February 1989.|蘇軍開始撤離阿富汗，1989 年 2 月全數離開。|The Soviets start to leave Afghanistan|蘇軍開始撤離阿富汗
+1988|12|7|1988 Armenian earthquake||An earthquake destroys Spitak and much of Leninakan in Armenia; at least 25,000 die, and Moscow accepts western aid.|地震摧毀亞美尼亞的斯皮塔克與大半個列寧納坎，至少兩萬五千人死亡，莫斯科接受西方援助。|The Armenian earthquake|亞美尼亞大地震
+1988|12|21|Pan Am Flight 103||A bomb destroys an American airliner over Lockerbie in Scotland and kills 270 people; a Libyan agent is convicted.|美國客機在蘇格蘭洛克比上空遭炸毀，兩百七十人死亡，一名利比亞特工後來被定罪。|Lockerbie|洛克比空難
+1989|4|15|Hillsborough disaster||Too many people are let into a stand at a football match in Sheffield, and 97 Liverpool supporters die.|雪菲爾一場足球賽看台湧入過多人，九十七名利物浦球迷喪生。|The Hillsborough disaster|希爾斯堡慘案
+1990|11|28|Premiership of Margaret Thatcher||Margaret Thatcher leaves office after eleven years, brought down by her own party.|執政十一年的柴契爾被自己的政黨拉下台，離開首相職位。|Thatcher goes|柴契爾下台
+1991|8|6|Tim Berners-Lee||Tim Berners-Lee, who invented the World Wide Web at CERN near Geneva, invites others to use it.|在日內瓦附近歐洲核子研究組織發明全球資訊網的柏內茲—李，公開邀請外界使用。|The World Wide Web|全球資訊網問世
+1992|7|25|1992 Summer Olympics||Barcelona holds the Olympics; Germany sends one team again, and most former Soviet republics compete together.|巴塞隆納舉辦奧運，德國重新合組一隊，多數前蘇聯共和國聯合出賽。|The Barcelona Olympics|巴塞隆納奧運
+1992|9|16|Black Wednesday||Speculators force the pound out of the European exchange rate system on “Black Wednesday”.|投機客迫使英鎊在「黑色星期三」退出歐洲匯率機制。|Black Wednesday|黑色星期三
+1993|5|29|1993 Solingen arson attack||Young neo-Nazis burn down the house of a Turkish family in Solingen; five women and girls die.|年輕的新納粹在索林根燒毀一戶土耳其家庭的住宅，五名婦女與女孩喪生。|The Solingen attack|索林根縱火案
+1994|9|28|Sinking of the MS Estonia||The ferry Estonia sinks in a storm on the way from Tallinn to Stockholm; 852 people die.|渡輪愛沙尼亞號由塔林駛往斯德哥爾摩途中遇風暴沉沒，八百五十二人喪生。|The Estonia sinks|愛沙尼亞號沉沒
+1995|11|24|1995 Irish divorce referendum||Irish voters allow divorce by a majority of half a per cent.|愛爾蘭選民以約半個百分點之差同意開放離婚。|Ireland allows divorce|愛爾蘭開放離婚
+1996|3||Bovine spongiform encephalopathy||The European Union bans British beef, after London admits that mad cow disease may infect people.|倫敦承認狂牛症可能傳染人類後，歐盟禁止英國牛肉。|The beef ban|歐盟禁止英國牛肉
+1996|7|3|1996 Russian presidential election||Yeltsin, ill and unpopular, is re-elected with the help of the oligarchs against the Communist Zyuganov.|病弱又不得人心的葉爾欽，靠寡頭相助擊敗共產黨的久加諾夫，連任總統。|Yeltsin is re-elected|葉爾欽連任
+1996|7|5|Dolly (sheep)||Dolly the sheep, the first mammal cloned from an adult cell, is born near Edinburgh.|首隻由成年細胞複製的哺乳動物桃莉羊，在愛丁堡附近出生。|Dolly the sheep|桃莉羊出生
+1997|8|31|Death of Diana, Princess of Wales||Diana, Princess of Wales, dies in a car crash in Paris.|威爾斯王妃黛安娜在巴黎車禍中喪生。|The death of Diana|黛安娜王妃去世
+1997|5|1|1997 United Kingdom general election||After 18 years of Conservative rule Tony Blair’s Labour Party wins by a landslide; Scots and Welsh soon get parliaments of their own.|保守黨執政十八年後，布萊爾率工黨大勝，蘇格蘭與威爾斯不久取得自己的議會。|Blair wins|布萊爾勝選
+1998|9|27|1998 German federal election||Gerhard Schröder defeats Kohl after 16 years and governs with the Greens.|施若德擊敗在位十六年的柯爾，與綠黨共同執政。|The end of the Kohl years|柯爾時代結束
+1999|1|1|Euro||Eleven countries fix their exchange rates and create the euro, at first only for bank accounts.|十一國固定匯率並創立歐元，起初只用於銀行帳目。|The euro is born|歐元誕生
+1999|8|17|1999 İzmit earthquake||An earthquake kills more than 17,000 people around İzmit in Turkey; Greek rescuers come, and relations improve.|土耳其伊茲密特一帶地震造成一萬七千多人死亡，希臘派員救援，兩國關係改善。|The İzmit earthquake|伊茲密特大地震
+2000|7|25|Air France Flight 4590||A Concorde crashes near Paris just after take-off; 113 people die, and the aircraft stops flying in 2003.|協和號在巴黎附近起飛後墜毀，一百一十三人死亡，2003 年全面停飛。|Concorde crashes|協和號空難
+2000|8|12|Kursk submarine disaster||The Russian submarine Kursk sinks after an explosion; all 118 men die, and Putin is blamed for reacting slowly.|俄國潛艦庫斯克號爆炸沉沒，一百一十八人全數罹難，普丁因反應遲緩受批評。|The Kursk sinks|庫斯克號沉沒
+2001|4|1|Same-sex marriage in the Netherlands||The Netherlands becomes the first country where couples of the same sex can marry.|荷蘭成為首個同性伴侶可以結婚的國家。|Same-sex marriage|荷蘭開放同性婚姻
+2001|7|20|27th G8 summit||At the G8 summit in Genoa police shoot a protester and beat sleeping people in a school.|熱那亞八大工業國高峰會期間，警方射殺一名示威者，並毆打在學校過夜的人。|Genoa|熱那亞高峰會衝突
+2002|4|21|2002 French presidential election||Jean-Marie Le Pen of the far right reaches the final round in France; Chirac then wins with 82 per cent.|極右派勒龐闖入法國總統決選，席哈克隨後以八成二選票獲勝。|The Le Pen shock|勒龐震撼
+2002|8||2002 European floods||The Elbe and Vltava flood Dresden and Prague after days of rain.|連日大雨後，易北河與伏爾塔瓦河淹沒德勒斯登與布拉格。|Floods in Prague and Dresden|布拉格與德勒斯登大水
+2002|10|23|Moscow theater hostage crisis||Chechen fighters seize a Moscow theatre; troops use gas, and more than 130 hostages die, most of them from it.|車臣武裝分子占領莫斯科劇院，部隊施放氣體攻堅，一百三十多名人質死亡，多數死於氣體。|The Moscow theatre siege|莫斯科劇院人質事件
+2003|8||2003 European heatwave||The hottest summer in centuries kills tens of thousands of people in Europe, most of them old people, above all in Italy and France.|數百年來最熱的夏天使歐洲數萬人死亡，多為老人，以義大利與法國最嚴重。|The great heatwave|歐洲熱浪
+2003|10|25|Mikhail Khodorkovsky||Russia’s richest man, Mikhail Khodorkovsky, is arrested, and the state takes over his oil company Yukos.|俄國首富霍多爾科夫斯基被捕，國家接管他的尤科斯石油公司。|Khodorkovsky is arrested|霍多爾科夫斯基被捕
+2004|11|2|Assassination of Theo van Gogh||An Islamist murders the film-maker Theo van Gogh in Amsterdam.|一名伊斯蘭極端分子在阿姆斯特丹殺害電影導演西奧‧梵谷。|The murder of Theo van Gogh|導演梵谷遇害
+2005|4|2|Pope John Paul II||John Paul II dies after more than 26 years as pope; the German Joseph Ratzinger becomes Benedict XVI.|在位二十六年多的若望保祿二世去世，德國人拉辛格繼任為本篤十六世。|John Paul II dies|若望保祿二世去世
+2005|7|28|Provisional Irish Republican Army||The IRA declares its armed campaign over and gives up its weapons in the autumn.|愛爾蘭共和軍宣布結束武裝鬥爭，秋天交出武器。|The IRA lays down its arms|愛爾蘭共和軍放下武器
+2006|1|1|Russia–Ukraine gas disputes||Russia cuts off gas to Ukraine for some days, and pressure falls in the pipes of the European Union.|俄國對烏克蘭斷氣數日，歐盟各國管線的氣壓也隨之下降。|Russia turns off the gas|俄國切斷天然氣
+2007|12|13|Treaty of Lisbon||The leaders of the European Union sign the Treaty of Lisbon in place of the failed constitution.|歐盟領袖簽署《里斯本條約》，取代失敗的憲法條約。|The Lisbon treaty|里斯本條約
+2008|9|10|Large Hadron Collider||At CERN near Geneva the largest particle accelerator in the world is started.|日內瓦附近的歐洲核子研究組織啟動全球最大的粒子加速器。|The Large Hadron Collider|大型強子對撞機啟動
+2009|4|2|2009 G20 London summit||The leaders of the twenty largest economies meet in London and agree on a trillion dollars against the financial crisis.|二十大經濟體領袖在倫敦開會，同意以一兆美元對抗金融危機。|The London summit|倫敦二十國高峰會
+2009|4|6|2009 L'Aquila earthquake||An earthquake destroys the old town of L’Aquila in Italy; more than 300 people die.|地震摧毀義大利拉奎拉老城，三百多人死亡。|L’Aquila|拉奎拉大地震
+2009|12|1|Treaty of Lisbon||The Treaty of Lisbon comes into force, after the Irish had first voted no and then yes.|《里斯本條約》生效，愛爾蘭先否決後同意。|Lisbon comes into force|里斯本條約生效
+2010|4||2010 eruptions of Eyjafjallajökull||Ash from the Icelandic volcano Eyjafjallajökull stops most flights over Europe for six days.|冰島艾雅法拉火山的火山灰使歐洲多數航班停飛六天。|The ash cloud|冰島火山灰
+2011|3|19|2011 military intervention in Libya||French, British and American aircraft attack Gaddafi’s army in Libya under a UN resolution.|法、英、美戰機依聯合國決議攻擊利比亞的格達費軍隊。|Europe’s bombers over Libya|空襲利比亞
+2011|5|30|Nuclear power in Germany||After the disaster of Fukushima the German government decides to give up nuclear power by 2022.|福島核災後，德國政府決定 2022 年前放棄核電。|Germany gives up nuclear power|德國決定廢核
+2012|7|27|2012 Summer Olympics||London holds the summer Olympics for the third time.|倫敦第三度舉辦夏季奧運。|The London Olympics|倫敦奧運
+2012|12|10|2012 Nobel Peace Prize||The European Union receives the Nobel Peace Prize in Oslo for six decades of work for peace.|歐盟因六十年來促進和平，在奧斯陸獲頒諾貝爾和平獎。|A Nobel Prize for the Union|歐盟獲諾貝爾和平獎
+2012|2|21|Pussy Riot||Members of the band Pussy Riot sing against Putin in a Moscow cathedral; three are arrested, and two go to a prison camp.|暴動小貓樂團成員在莫斯科大教堂唱歌反對普丁，三人被捕，兩人送入勞改營。|Pussy Riot|暴動小貓
+2013|2|28|Resignation of Pope Benedict XVI||Benedict XVI resigns, the first pope to do so since 1415; the Argentine Francis follows him in March.|本篤十六世退位，為 1415 年以來首位辭職的教宗，3 月由阿根廷籍的方濟各繼任。|The pope resigns|教宗辭職
+2013|10|3|2013 Lampedusa migrant shipwreck||A boat full of migrants sinks off the Italian island of Lampedusa, and more than 360 people drown.|一艘載滿移民的船在義大利蘭佩杜薩島外沉沒，三百六十多人溺斃。|The shipwreck of Lampedusa|蘭佩杜薩船難
+2014|5|25|2014 European Parliament election||Parties hostile to the European Union come first in France and Britain in the election of the European Parliament.|歐洲議會選舉中，反歐盟政黨在法國與英國拿下第一。|Gains for the Union’s opponents|反歐盟政黨大有斬獲
+2015|5|22|Thirty-fourth Amendment of the Constitution of Ireland||Ireland is the first country to allow same-sex marriage by a popular vote.|愛爾蘭成為首個以公民投票同意同性婚姻的國家。|Ireland votes for equal marriage|愛爾蘭公投通過同婚
+2016|3|22|2016 Brussels bombings||Suicide bombers of the “Islamic State” kill 32 people at the airport and in the metro of Brussels.|「伊斯蘭國」自殺炸彈客在布魯塞爾機場與地鐵殺害三十二人。|Bombs in Brussels|布魯塞爾爆炸案
+2016|7|15|2016 Turkish coup attempt||Part of the Turkish army tries to overthrow Erdoğan and fails; tens of thousands are arrested or dismissed.|部分土耳其軍人企圖推翻艾爾多安失敗，數萬人遭逮捕或免職。|The failed coup in Turkey|土耳其政變未遂
+2017|6|14|Grenfell Tower fire||A fire in Grenfell Tower, a block of flats in London, kills 72 people, as the cladding spreads the flames.|倫敦格蘭菲塔公寓大火，七十二人死亡，外牆飾板助長火勢。|The Grenfell Tower fire|格蘭菲塔大火
+2017|9|24|2017 German federal election||The far-right AfD enters the German parliament for the first time, with 12.6 per cent.|極右派另類選擇黨以百分之十二點六得票率首次進入德國國會。|The AfD enters the Bundestag|另類選擇黨進入國會
+2018|5|25|General Data Protection Regulation||The European Union’s strict rules for personal data begin to apply and become a model elsewhere.|歐盟嚴格的個人資料保護規則開始適用，並成為他國的範本。|Rules for personal data|個資保護規則生效
+2018|8|14|Ponte Morandi||The motorway bridge in Genoa collapses, and 43 people die.|熱那亞的高速公路大橋坍塌，四十三人死亡。|The bridge of Genoa|熱那亞斷橋
+2018|8|20|Greta Thunberg||The Swedish pupil Greta Thunberg, 15, sits down before parliament for the climate; a year later millions follow her.|十五歲的瑞典學生童貝里為氣候在國會前靜坐，一年後數百萬人跟進。|A school strike for the climate|為氣候罷課
+2019|4|15|Notre-Dame fire||Fire destroys the roof and spire of Notre-Dame in Paris; the cathedral opens again in December 2024.|大火燒毀巴黎聖母院的屋頂與尖塔，教堂 2024 年 12 月重新開放。|Notre-Dame burns|巴黎聖母院大火
+2020|10|22|2020–2021 women's strike protests in Poland||Poland’s constitutional court forbids almost all abortions, and hundreds of thousands protest.|波蘭憲法法院幾乎全面禁止墮胎，數十萬人上街抗議。|Protests in Poland|波蘭女性大抗議
+2021|7|14|2021 European floods||After heavy rain small rivers in western Germany and Belgium turn into torrents; more than 200 people die.|暴雨使德國西部與比利時的小河變成洪流，兩百多人死亡。|The Ahr flood|德比大水
+2021|11||Belarus–European Union border crisis||Belarus brings thousands of people from the Middle East to the Polish border and pushes them to cross.|白俄羅斯把數千名中東民眾帶到波蘭邊界，並逼他們越界。|Migrants at the Belarus border|白俄邊界移民危機
+2021|12|8|Olaf Scholz||Olaf Scholz follows Angela Merkel, who leaves after sixteen years as chancellor.|執政十六年的梅克爾卸任，蕭茲接任德國總理。|The end of the Merkel years|梅克爾時代結束
+2022|9|8|Death and state funeral of Elizabeth II||Elizabeth II dies after 70 years on the throne, and Charles III becomes king.|在位七十年的伊莉莎白二世去世，查爾斯三世繼位。|Elizabeth II dies|伊莉莎白二世去世
+2022|10|22|Giorgia Meloni||Giorgia Meloni, whose party has post-fascist roots, becomes Italy’s first woman prime minister.|梅洛尼成為義大利首位女總理，她的政黨源自後法西斯運動。|Meloni governs Italy|梅洛尼出任義大利總理
+2023|2|6|2023 Turkey–Syria earthquakes||Earthquakes kill more than 53,000 people in Turkey and thousands more in Syria.|地震在土耳其造成五萬三千多人死亡，敘利亞另有數千人喪生。|The earthquakes in Turkey|土耳其大地震
+2023|3|17|International Criminal Court arrest warrants for Russian figures||The court in The Hague issues a warrant for Putin because of children taken from Ukraine to Russia.|海牙的國際刑事法院因烏克蘭兒童被帶往俄國，對普丁發出逮捕令。|A warrant for Putin|對普丁發出逮捕令
+2023|10|15|2023 Polish parliamentary election||On a turnout of more than 74 per cent Poles vote out the national-conservative government, and Donald Tusk returns.|波蘭人以超過七成四的投票率換掉民族保守派政府，圖斯克重新執政。|Poland changes course|波蘭政黨輪替
+2024|7|4|2024 United Kingdom general election||After 14 years of Conservative rule Keir Starmer’s Labour Party wins a large majority.|保守黨執政十四年後，施凱爾率工黨贏得大幅多數。|Labour returns|工黨重返執政
+2024|7|26|2024 Summer Olympics||The Olympics open in Paris with a procession of boats on the Seine.|巴黎奧運以塞納河上的船隊遊行開幕。|The Paris Olympics|巴黎奧運
+2024|10|29|2024 Spanish floods||A year’s rain falls within hours near Valencia; more than 230 people die there in the floods.|瓦倫西亞附近數小時內降下一年雨量，洪水奪走當地兩百三十多條人命。|The Valencia floods|瓦倫西亞大水
+2024|11|1|Novi Sad railway station canopy collapse||The roof of a station in Novi Sad falls and kills 16 people; Serbian students protest against corruption for more than a year.|諾維薩德車站頂棚坍塌，十六人死亡，塞爾維亞學生為反貪腐抗議一年多。|The roof of Novi Sad|諾維薩德車站坍塌
+2024|12|6|2024 Romanian presidential election||Romania’s constitutional court annuls the first round of the presidential election because of Russian interference on the internet.|羅馬尼亞憲法法院以俄國網路干預為由，宣告總統選舉第一輪無效。|An election is annulled|羅馬尼亞選舉作廢
+2025|2|8|Baltic states synchronization with CESA||Estonia, Latvia and Lithuania cut their power lines to Russia and join the European grid next day.|愛沙尼亞、拉脫維亞與立陶宛切斷與俄國的電網，隔天併入歐洲電網。|The Baltic grid leaves Russia|波海三國脫離俄國電網
+2025|4|28|2025 Iberian Peninsula blackout||The electricity fails in almost all of Spain and Portugal for up to ten hours or more.|西班牙與葡萄牙幾乎全境停電，部分地區超過十小時。|The Iberian blackout|伊比利大停電
+2025|5|8|Pope Leo XIV||After the death of Francis the cardinals elect the first pope from the United States, Leo XIV.|方濟各去世後，樞機團選出首位美國籍教宗良十四世。|An American pope|首位美國籍教宗
+2025|10|19|2025 Louvre heist||Thieves use a furniture lift to break into the Louvre and take pieces of the French crown jewels.|竊賊用家具升降梯闖入羅浮宮，偷走法國王室珠寶。|The theft at the Louvre|羅浮宮竊案
+2026|2|6|2026 Winter Olympics||The Winter Olympics open in Milan and Cortina d’Ampezzo.|冬季奧運在米蘭與科爾蒂納丹佩佐開幕。|The Winter Olympics in Italy|義大利冬季奧運

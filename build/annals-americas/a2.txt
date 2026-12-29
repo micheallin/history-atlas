@@ -1,0 +1,91 @@
+1610|35.69,-105.94|Santa Fe, New Mexico|新墨西哥聖塔菲|Santa Fe becomes the capital of the Spanish province of New Mexico.|聖塔菲成為西班牙新墨西哥省的首府。|Santa_Fe,_New_Mexico
+1611-06-23|51.5,-80|James Bay|詹姆斯灣|Mutineers cast Henry Hudson adrift. He is never seen again.|哈德遜遭叛變船員棄於小船，從此下落不明。|Henry_Hudson
+1612|-2.53,-44.3|São Luís, Brazil|巴西聖路易斯|The French found São Luís as the centre of “Equinoctial France”.|法國人建立聖路易斯，作為「赤道法蘭西」的中心。|São_Luís,_Maranhão
+1613-04-13|38.4,-77.3|Potomac River, Virginia|維吉尼亞波多馬克河|Samuel Argall kidnaps Pocahontas to bargain with her father, Powhatan.|薩繆爾‧阿蓋爾擄走波卡洪塔斯，藉此要脅其父波瓦坦。|Samuel_Argall
+1614-04|37.21,-76.78|Jamestown, Virginia|維吉尼亞詹姆斯敦|Pocahontas marries the tobacco planter John Rolfe.|波卡洪塔斯嫁給菸草農場主約翰‧羅爾夫。|Pocahontas
+1615|43,-76|Central New York|紐約州中部|Champlain joins the Huron in an attack on a fortified Haudenosaunee town.|尚普蘭加入休倫人，攻打易洛魁人的設防城鎮。|Samuel_de_Champlain
+1616-11-16|25.1,-105.7|Durango, Mexico|墨西哥杜蘭戈|The Tepehuán rise against Spanish rule and the missions.|特佩瓦人起事，反抗西班牙統治與傳教區。|Tepehuán_Revolt
+1617-08-24|-12.05,-77.04|Lima|利馬|Rose of Lima dies. She becomes the first saint of the Americas.|利馬的聖羅撒去世，日後成為美洲第一位聖人。|Rose_of_Lima
+1619-08|37,-76.3|Point Comfort, Virginia|維吉尼亞康福特角|“Twenty and odd” captive Africans are landed in Virginia, the first in the colony.|「二十多名」被擄的非洲人在維吉尼亞上岸，是該殖民地最早的一批。|First_Africans_in_Virginia
+1620-11|42.05,-70.19|Cape Cod, Massachusetts|麻薩諸塞鱈魚角|The Mayflower passengers sign a compact to govern themselves and go on to found Plymouth.|五月花號乘客簽訂自治公約，隨後建立普利茅斯。|Mayflower_Compact
+1621-06-03|52.37,4.9|Amsterdam|阿姆斯特丹|The Dutch West India Company receives its charter for the Atlantic and the Americas.|荷蘭西印度公司獲得特許，經營大西洋與美洲貿易。|Dutch_West_India_Company
+1622-03-22|37.3,-76.9|Virginia|維吉尼亞|Powhatan warriors attack the English settlements and kill 347 people.|波瓦坦戰士突襲英格蘭各聚落，殺死 347 人。|Indian_massacre_of_1622
+1623-03|42.22,-70.94|Wessagusset, Massachusetts|麻薩諸塞韋薩古塞特|Myles Standish of Plymouth kills several Massachusett men, and the nearby colony is abandoned.|普利茅斯的邁爾斯‧斯坦迪什殺死數名麻薩諸塞族人，附近的殖民地也告解散。|Wessagusset_Colony
+1624-05|-12.97,-38.5|Salvador, Brazil|巴西薩爾瓦多|The Dutch West India Company captures Salvador.|荷蘭西印度公司攻占薩爾瓦多。|Capture_of_Bahia
+1625-04|-12.97,-38.5|Salvador, Brazil|巴西薩爾瓦多|A Spanish and Portuguese fleet besieges and retakes Salvador.|西葡聯合艦隊圍攻並收復薩爾瓦多。|Recapture_of_Bahia
+1626|40.71,-74.01|Manhattan|曼哈頓|A Dutch letter reports that Manhattan was bought from its people for goods worth 60 guilders.|荷蘭書信記載，以價值 60 荷盾的貨物向原住民買下曼哈頓。|Peter_Minuit
+1627-02-17|13.18,-59.64|Holetown, Barbados|巴貝多霍爾敦|English settlers land and start the colony of Barbados.|英格蘭移民登陸，開始殖民巴貝多。|Barbados
+1628-09|23.07,-81.55|Bay of Matanzas, Cuba|古巴馬坦薩斯灣|Piet Hein captures the Spanish silver fleet for the Dutch.|荷蘭人皮特‧海因擄獲西班牙白銀船隊。|Battle_in_the_Bay_of_Matanzas
+1629-07-19|46.81,-71.21|Quebec|魁北克|Champlain, out of food, surrenders Quebec to the English Kirke brothers.|尚普蘭糧食斷絕，把魁北克交給英格蘭的柯克兄弟。|Surrender_of_Quebec
+1630-02|-8.05,-34.9|Olinda and Recife, Brazil|巴西奧林達與勒西菲|The Dutch land in Pernambuco and begin their conquest of northeast Brazil.|荷蘭軍登陸伯南布哥，開始征服巴西東北部。|Dutch_Brazil
+1631-09-12|-18,-37|Off Brazil|巴西外海|Spanish and Dutch fleets fight the Battle of the Abrolhos.|西班牙與荷蘭艦隊爆發阿布羅柳斯海戰。|Battle_of_Albrolhos
+1632-03-29|48.9,2.09|Saint-Germain-en-Laye, France|法國聖日耳曼昂萊|England returns Quebec and Acadia to France by treaty.|英格蘭依條約把魁北克與阿卡迪亞歸還法國。|Treaty_of_Saint-Germain-en-Laye_(1632)
+1633-09-26|41.85,-72.64|Windsor, Connecticut|康乃狄克溫莎|Plymouth men open a trading post, the first English settlement in Connecticut.|普利茅斯人設立貿易站，是英格蘭人在康乃狄克的首個據點。|Windsor,_Connecticut
+1634-03|38.19,-76.43|St. Mary’s City, Maryland|馬里蘭聖瑪麗城|Settlers found the first town of Maryland.|移民建立馬里蘭的第一座城鎮。|St._Mary's_City,_Maryland
+1635-09-15|14.74,-61.18|Saint-Pierre, Martinique|馬丁尼克聖皮耶|Belain d’Esnambuc claims Martinique for France and founds Saint-Pierre.|貝蘭‧德斯南比克代表法國占領馬丁尼克，建立聖皮耶。|Martinique
+1636-10-28|42.37,-71.12|Cambridge, Massachusetts|麻薩諸塞劍橋|Harvard College is founded.|哈佛學院成立。|Harvard_University
+1637-05-26|41.36,-71.98|Mystic, Connecticut|康乃狄克米斯蒂克|English colonists and their allies burn a Pequot fort. Hundreds die, many of them women and children.|英格蘭殖民者與盟友火攻佩科特人堡壘，數百人喪生，許多是婦孺。|Mystic_massacre
+1638-03-29|39.74,-75.54|Wilmington, Delaware|德拉瓦威明頓|Swedes land and begin the colony of New Sweden.|瑞典人登陸，開始經營新瑞典殖民地。|New_Sweden
+1639-01|41.76,-72.68|Hartford, Connecticut|康乃狄克哈特福|The Connecticut towns adopt the Fundamental Orders, a written frame of government.|康乃狄克各鎮通過《基本法》，以成文方式規定政府架構。|Fundamental_Orders_of_Connecticut
+1640-06-24|19.2,-96.13|Veracruz, Mexico|墨西哥維拉克魯斯|Juan de Palafox, the reforming bishop of Puebla, lands in New Spain.|推動改革的普埃布拉主教帕拉福克斯抵達新西班牙。|Juan_de_Palafox_y_Mendoza
+1641|-38.4,-72.4|Quillín, Chile|智利基林|Spaniards and Mapuche leaders hold the Parliament of Quillín and agree on peace terms.|西班牙人與馬普切領袖舉行基林會談，議定和平條件。|Parliament_of_Quillín_(1641)
+1641-03-11|-27.7,-54.9|Mbororé, Argentina|阿根廷姆博羅雷|Guaraní of the Jesuit missions defeat slave raiders from São Paulo.|耶穌會傳教區的瓜拉尼人擊敗來自聖保羅的獵奴隊。|Battle_of_Mbororé
+1642-05-17|45.5,-73.55|Montreal|蒙特婁|Maisonneuve founds Ville-Marie, later Montreal.|梅松納夫建立瑪麗城，即後來的蒙特婁。|Montreal
+1643|-39.81,-73.25|Valdivia, Chile|智利瓦爾迪維亞|A Dutch expedition occupies the ruins of Valdivia, then leaves within months.|荷蘭遠征隊占領瓦爾迪維亞廢墟，數月後撤離。|Dutch_expedition_to_Valdivia
+1644-04-18|37.4,-76.9|Virginia|維吉尼亞|Opechancanough leads a last great Powhatan attack on the colonists.|奧佩坎卡諾率波瓦坦人對殖民者發動最後一次大規模攻擊。|Opechancanough
+1645-08-03|-8.12,-35.3|Monte das Tabocas, Brazil|巴西塔博卡斯山|Portuguese settlers in revolt against the Dutch win the Battle of Tabocas.|起兵反抗荷蘭的葡萄牙移民在塔博卡斯之戰獲勝。|Battle_of_Tabocas
+1646|37.21,-76.78|Jamestown, Virginia|維吉尼亞詹姆斯敦|The captured Opechancanough, in his nineties, is killed by a guard.|年逾九十的奧佩坎卡諾被俘後遭守衛殺害。|Opechancanough
+1647-05-13|-33.45,-70.66|Santiago, Chile|智利聖地亞哥|An earthquake destroys almost the whole city.|大地震幾乎摧毀全城。|1647_Santiago_earthquake
+1648-04-19|-8.11,-35.01|Guararapes, Brazil|巴西瓜拉拉佩斯|Forces loyal to Portugal defeat a Dutch army marching south from Recife.|效忠葡萄牙的部隊擊敗由勒西菲南下的荷蘭軍。|First_Battle_of_Guararapes
+1649|44.75,-79.8|Wendake, Ontario|安大略溫達克|Haudenosaunee attacks destroy the Huron-Wendat homeland. The survivors scatter.|易洛魁聯盟的攻擊摧毀休倫—溫達特家園，倖存者四散。|Wyandot_people
+1650-09-19|41.76,-72.68|Hartford, Connecticut|康乃狄克哈特福|New Netherland and Connecticut agree on a border.|新尼德蘭與康乃狄克議定邊界。|Treaty_of_Hartford_(1650)
+1651-10-09|51.5,-0.13|London|倫敦|The Navigation Act limits colonial trade to English ships and cuts out the Dutch.|《航海法》限制殖民地貿易須用英格蘭船隻，排擠荷蘭商人。|Navigation_Acts
+1652-01-17|13.07,-59.54|Oistins, Barbados|巴貝多奧伊斯廷斯|Royalist Barbados surrenders to Parliament on terms written into the Charter of Barbados.|支持王室的巴貝多向國會投降，條件寫入《巴貝多憲章》。|Barbados
+1653-02-02|40.71,-74.01|New Amsterdam|新阿姆斯特丹|New Amsterdam, today’s New York, receives city rights.|新阿姆斯特丹（今紐約）獲得城市權利。|New_Amsterdam
+1654-01-28|-8.05,-34.9|Recife, Brazil|巴西勒西菲|The Dutch give up Recife, ending Dutch Brazil.|荷蘭人交出勒西菲，荷屬巴西告終。|Recapture_of_Recife_(1652–1654)
+1655-05|17.99,-76.95|Jamaica|牙買加|An English fleet sent by Cromwell captures Jamaica from Spain.|克倫威爾派出的英格蘭艦隊從西班牙手中奪取牙買加。|Invasion_of_Jamaica
+1656-07-11|42.36,-71.06|Boston|波士頓|Mary Fisher and Ann Austin, the first Quakers in the English colonies, arrive and are jailed and expelled.|瑪麗‧費雪與安‧奧斯汀抵達，是英格蘭殖民地最早的貴格會教徒，隨即遭囚禁驅逐。|Mary_Fisher_(missionary)
+1657-12-27|40.76,-73.83|Flushing, New York|紐約法拉盛|Dutch colony residents sign the Flushing Remonstrance against the persecution of Quakers.|殖民地居民簽署《法拉盛陳情書》，抗議迫害貴格會。|Flushing_Remonstrance
+1658-06|18.4,-76.95|Rio Nuevo, Jamaica|牙買加新里奧|The English defeat a Spanish attempt to retake the island, in the largest battle ever fought in Jamaica.|英格蘭軍擊敗企圖收復島嶼的西班牙軍，是牙買加史上最大的戰役。|Battle_of_Rio_Nuevo
+1659|31.74,-106.49|Ciudad Juárez, Mexico|墨西哥華雷斯城|Fray García de San Francisco founds the mission town of El Paso del Norte.|加西亞修士建立傳教城鎮北帕索，即今華雷斯城。|Ciudad_Juárez
+1660-05|45.6,-74.4|Long Sault, Ottawa River|渥太華河長索|Dollard des Ormeaux’s small force is wiped out by the Haudenosaunee.|多拉爾‧德索爾莫的小隊遭易洛魁人全殲。|Battle_of_Long_Sault
+1661|13.1,-59.6|Barbados|巴貝多|Barbados passes a slave code that other English colonies later copy.|巴貝多通過奴隸法典，後為其他英格蘭殖民地仿效。|Barbados_Slave_Code
+1662-12|37.21,-76.78|Virginia|維吉尼亞|A new law makes the children of enslaved mothers slaves for life.|新法規定女奴所生子女終身為奴。|Partus_sequitur_ventrem
+1663-02|19.84,-90.53|Campeche, Mexico|墨西哥坎佩切|Buccaneers under Myngs and Mansvelt sack Campeche.|明斯與曼斯維爾特率海盜洗劫坎佩切。|Sack_of_Campeche_(1663)
+1664-09|40.71,-74.01|New Amsterdam|新阿姆斯特丹|Peter Stuyvesant surrenders to an English fleet. The town becomes New York.|斯泰弗森特向英格蘭艦隊投降，城市改名紐約。|New_Amsterdam
+1665-06-19|46.81,-71.21|Quebec|魁北克|The first French regular regiment lands to fight the Haudenosaunee.|法國首支正規軍團抵達，準備對抗易洛魁聯盟。|Carignan-Salières_Regiment
+1666|42.95,-74.4|Mohawk valley, New York|紐約莫霍克河谷|Tracy leads French troops into Mohawk country and burns its towns.|特拉西率法軍進入莫霍克地區，焚毀村鎮。|Alexandre_de_Prouville_de_Tracy
+1667-07-31|51.59,4.78|Breda, Netherlands|荷蘭布雷達|The Treaty of Breda leaves New York to England and Suriname to the Dutch.|《布雷達條約》讓英格蘭保有紐約、荷蘭保有蘇利南。|Treaty_of_Breda_(1667)
+1668-07|9.55,-79.65|Portobelo, Panama|巴拿馬波托韋洛|Henry Morgan captures and ransoms the treasure port of Portobelo.|亨利‧摩根攻占財寶港波托韋洛並勒索贖金。|Henry_Morgan's_raid_on_Porto_Bello
+1669|10.65,-71.6|Maracaibo, Venezuela|委內瑞拉馬拉開波|Morgan raids Lake Maracaibo and destroys a Spanish squadron on the way out.|摩根劫掠馬拉開波湖，撤離時擊毀西班牙分艦隊。|Henry_Morgan's_raid_on_Lake_Maracaibo
+1670-05-02|57,-90|Hudson Bay|哈德遜灣|Charles II charters the Hudson’s Bay Company.|查理二世特許成立哈德遜灣公司。|Hudson's_Bay_Company
+1671-01-28|9.01,-79.49|Panama City|巴拿馬城|Morgan defeats the defenders and Panama burns to the ground.|摩根擊敗守軍，巴拿馬城付之一炬。|Henry_Morgan's_Panama_expedition
+1672-10-02|29.9,-81.31|St. Augustine, Florida|佛羅里達聖奧古斯丁|Spain starts building the stone fort Castillo de San Marcos.|西班牙動工興建石造的聖馬科斯堡。|Castillo_de_San_Marcos
+1673|43,-91.1|Upper Mississippi|密西西比河上游|Marquette and Jolliet reach the Mississippi and map its northern valley.|馬凱特與若利耶抵達密西西比河，測繪上游河谷。|Jacques_Marquette
+1674-02-19|51.5,-0.13|Westminster, England|英格蘭西敏|The Dutch, who had briefly retaken New York, give it back to England for good.|曾短暫奪回紐約的荷蘭人，依約將其永久交還英格蘭。|Treaty_of_Westminster_(1674)
+1675-06|41.7,-71.2|New England|新英格蘭|King Philip’s War breaks out between the Wampanoag, their allies and the colonists.|萬帕諾亞格人及盟友與殖民者爆發「菲利普王戰爭」。|King_Philip's_War
+1676-09|37.21,-76.78|Jamestown, Virginia|維吉尼亞詹姆斯敦|Nathaniel Bacon’s rebels, settlers and servants, black and white, burn Jamestown.|培根率領由移民、僕役與奴隸組成的叛軍焚毀詹姆斯敦。|Bacon's_Rebellion
+1677-05|37.27,-76.7|Middle Plantation, Virginia|維吉尼亞中央種植園|Virginia’s tribes sign a treaty that makes them subjects of the English Crown and reserves them land.|維吉尼亞各部族簽約臣屬英格蘭王室，並獲保留土地。|Treaty_of_1677
+1678-04-12|43.66,-70.25|Casco, Maine|緬因卡斯科|The Treaty of Casco ends the northern part of King Philip’s War.|《卡斯科條約》結束菲利普王戰爭的北方戰事。|Treaty_of_Casco_(1678)
+1679-08-07|42.9,-78.9|Lake Erie|伊利湖|La Salle’s Le Griffon sets sail, the largest ship yet on the upper Great Lakes. It vanishes on its way back.|拉薩爾的格里芬號啟航，是當時上五大湖最大的船隻，回程失蹤。|Le_Griffon
+1680-08|35.69,-105.94|New Mexico|新墨西哥|The Pueblos under Popé drive the Spaniards out of New Mexico for twelve years.|波佩領導普韋布洛人把西班牙人逐出新墨西哥，長達十二年。|Pueblo_Revolt
+1681-03|39.95,-75.16|Pennsylvania|賓夕法尼亞|Charles II grants Pennsylvania to William Penn.|查理二世把賓夕法尼亞授予威廉‧佩恩。|Province_of_Pennsylvania
+1682-04-09|29.2,-89.3|Mouth of the Mississippi|密西西比河口|La Salle claims the whole river basin for France and names it Louisiana.|拉薩爾宣稱整個流域歸法國，命名為路易斯安那。|René-Robert_Cavelier,_Sieur_de_La_Salle
+1683-05-17|19.2,-96.13|Veracruz, Mexico|墨西哥維拉克魯斯|About 1,300 pirates arrive and sack Veracruz.|約一千三百名海盜抵達，洗劫維拉克魯斯。|Attack_on_Veracruz
+1684|42.36,-71.06|Massachusetts|麻薩諸塞|Charles II revokes the colonial charter of Massachusetts Bay.|查理二世撤銷麻薩諸塞灣殖民地的特許狀。|Massachusetts_Bay_Colony
+1685|28.6,-96.3|Matagorda Bay, Texas|德州馬塔戈達灣|La Salle misses the Mississippi and founds a doomed French colony in Texas.|拉薩爾錯過密西西比河口，在德州建立一個後來覆滅的法國殖民地。|French_colonization_of_Texas
+1686|51.3,-80.6|James Bay|詹姆斯灣|A French party marches overland from Montreal and takes three English fur posts.|法國隊伍自蒙特婁走陸路，奪取英格蘭毛皮貿易站。|Hudson_Bay_expedition_(1686)
+1687-10-20|-13,-76.5|Lima and Callao|利馬與卡亞俄|A huge earthquake badly damages Lima, Callao and Ica.|大地震重創利馬、卡亞俄與伊卡。|1687_Peru_earthquake
+1688|40.04,-75.17|Germantown, Pennsylvania|賓夕法尼亞日耳曼敦|Quakers write the first protest against slavery by a religious body in the English colonies.|貴格會信徒寫下英格蘭殖民地首份反對奴隸制的宗教團體請願書。|1688_Germantown_Quaker_Petition_Against_Slavery
+1689-08-05|45.43,-73.68|Lachine, near Montreal|蒙特婁附近拉欣|1,500 Mohawk warriors surprise and burn the settlement.|一千五百名莫霍克戰士突襲並焚毀聚落。|Lachine_massacre
+1690-10|46.81,-71.21|Quebec|魁北克|Phips’s Massachusetts expedition fails to take Quebec from Frontenac.|菲普斯率麻薩諸塞遠征軍進攻魁北克，未能擊敗弗隆特納克。|Battle_of_Quebec_(1690)
+1691-03-01|19.43,-99.13|Mexico City|墨西哥城|Sor Juana Inés de la Cruz writes her defence of women’s right to study.|修女胡安娜寫下答辯信，捍衛女性求學的權利。|Juana_Inés_de_la_Cruz
+1692-06-07|17.94,-76.84|Port Royal, Jamaica|牙買加皇家港|An earthquake drops much of the rich port into the sea.|地震使這座富庶港市大半沉入海中。|1692_Jamaica_earthquake
+1692-09|42.52,-70.9|Salem, Massachusetts|麻薩諸塞塞勒姆|The witch trials reach their height. Nineteen people are hanged over the summer and one is pressed to death.|女巫審判達到高峰，這一年共 19 人被絞死、一人被重石壓死。|Salem_witch_trials
+1693|-20.4,-43.5|Minas Gerais, Brazil|巴西米納斯吉拉斯|Bandeirantes find gold in Minas Gerais about this time, setting off a rush.|探險隊約在此時於米納斯吉拉斯發現黃金，引發淘金熱。|Minas_Gerais
+1694|-9.17,-36.08|Palmares, Brazil|巴西帕爾馬雷斯|Bandeirante troops destroy Palmares, the great community of people who had escaped slavery.|探險軍摧毀逃奴建立的大型聚落帕爾馬雷斯。|Palmares_(quilombo)
+1695-11-20|-9.17,-36.08|Alagoas, Brazil|巴西阿拉戈斯|Zumbi, last leader of Palmares, is caught and killed.|帕爾馬雷斯末代領袖尊比被捕殺。|Zumbi
+1696-11-10|47.02,-52.88|Ferryland, Newfoundland|紐芬蘭費里蘭|Iberville begins a winter campaign that destroys the English fishing settlements.|伊貝維爾發動冬季戰役，摧毀英格蘭人的漁村。|Avalon_Peninsula_campaign
+1698-11|8.83,-77.63|Darién, Panama|巴拿馬達連|Scottish settlers land to found Caledonia, a trading colony on the isthmus.|蘇格蘭移民登陸地峽，建立貿易殖民地「喀里多尼亞」。|Darien_scheme
+1699-05-01|30.41,-88.8|Ocean Springs, Mississippi|密西西比歐申斯普陵|Iberville completes Fort Maurepas, France’s first post on the Gulf Coast of Louisiana.|伊貝維爾建成莫勒帕堡，是法屬路易斯安那在墨西哥灣沿岸的首座據點。|Fort_Maurepas
+1700-03|8.83,-77.63|Darién, Panama|巴拿馬達連|Besieged by Spain, the Scots abandon the colony.|遭西班牙圍攻後，蘇格蘭人放棄殖民地。|Darien_scheme

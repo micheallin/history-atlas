@@ -1,0 +1,232 @@
+1500|PHG|Ligor attacks Pahang|洛坤進攻彭亨|An army from Nakhon Si Thammarat, a vassal of Siam, invades the Malay state of Pahang.|暹羅屬國洛坤的軍隊攻入馬來半島的彭亨。|Pahang_Sultanate
+1501|SPN|A name for forced tribute|委託監護制度的由來|Queen Isabella declares native Americans subjects of the crown. The encomienda system built on this will later be used in the Philippines.|伊莎貝拉女王宣布美洲原住民為王室子民；由此發展的委託監護制，日後也搬到菲律賓。|Encomienda
+1502-06-12|SPN|Legazpi born|黎牙實比出生|The Basque official who will conquer the Philippines is born in Zumarraga.|日後征服菲律賓的巴斯克官員黎牙實比出生。|Miguel_López_de_Legazpi
+1503-04-06|LIS|Albuquerque sails for Asia|阿布奎克首度東航|The future conqueror of Malacca leaves Portugal on his first expedition to India.|日後攻下麻六甲的阿布奎克首次出航印度。|Afonso_de_Albuquerque
+1504-07|LIS|Albuquerque returns home|阿布奎克返國|King Manuel welcomes him and uses his advice on how to break into the spice trade.|葡王曼紐一世接見他，並採納他打入香料貿易的意見。|Afonso_de_Albuquerque
+1505-03|LIS|Magellan joins the fleet for India|麥哲倫加入印度艦隊|At 25 he sails with the first Portuguese viceroy of India, and later fights at Malacca.|二十五歲的麥哲倫隨首任印度總督出航，後來也參加麻六甲之戰。|Ferdinand_Magellan
+1506-01-24|SPN|The pope confirms Tordesillas|教宗確認托德西利亞斯條約|Spain and Portugal have split the world, and both will soon claim the Spice Islands.|西葡兩國瓜分世界的條約獲教宗確認，兩國不久都將爭奪香料群島。|Spanish_Empire
+1507|ACE|New sultan at Pasai|須文達剌巴賽新王|Sultan Abdullah begins a two-year reign in the old Muslim port of northern Sumatra.|蘇丹阿布都拉在蘇門答臘北部的古老穆斯林港口即位，在位兩年。|Samudera_Pasai_Sultanate
+1508-12|LIS|Albuquerque named governor|阿布奎克出示任命|At Cannanore in India he opens the king's sealed letter that makes him governor.|他在印度坎納諾爾拆開國王密函，得知自己獲任總督。|Afonso_de_Albuquerque
+1509|MLK|First Portuguese ships at Malacca|葡萄牙船首抵麻六甲|The Malay Annals recall how the people marvelled at the white strangers and their bullets. The visit ends in a clash.|《馬來紀年》記載居民驚奇於白皮膚的外來者與槍彈，這次造訪以衝突收場。|Capture_of_Malacca_(1511)
+1510-08|LIS|A fleet for Malacca|葡軍準備進攻麻六甲|In India Vasconcelos arrives with ships meant for Malacca, and Albuquerque first uses them against Goa.|瓦斯康塞洛斯率領原定開往麻六甲的船隊抵達印度，阿布奎克先用來攻打果阿。|Capture_of_Malacca_(1511)
+1511-08|MLK|Portugal takes Malacca|葡萄牙攻占麻六甲|Albuquerque captures the richest port in the region, and the sultan flees south.|阿布奎克攻下東南亞最富庶的港口，蘇丹向南逃亡。|Capture_of_Malacca_(1511)
+1513|MLK|Java attacks Malacca|爪哇艦隊攻打麻六甲|A great fleet from Jepara tries to drive out the Portuguese and is destroyed.|來自哲帕拉的大艦隊企圖逐走葡萄牙人，結果慘敗。|Mataram_Sultanate Malay–Portuguese_conflicts
+1514|SIK|Sumatran kings greet the Portuguese|蘇門答臘諸王通使|Rulers of Kampar and Indragiri send envoys to Albuquerque, who takes them under Portuguese protection.|甘巴與因陀羅基里的國王遣使，接受葡萄牙保護。|Afonso_de_Albuquerque
+1515|MLK|The Suma Oriental|《東方志》完成|Tomé Pires finishes his description of the ports from the Red Sea to Java and Luzon, written largely in Malacca.|皮萊資完成《東方志》，詳述從紅海到爪哇、呂宋的港口，大半寫於麻六甲。|Suma_Oriental
+1516|CAN|Tomé Pires sent to China|皮萊資奉派出使中國|The author of the Suma Oriental leaves for Guangzhou as Portugal's first ambassador. He never comes back.|《東方志》作者以葡萄牙首位大使身分前往廣州，從此沒有回來。|Suma_Oriental
+1517-06-17|CAN|A fleet leaves Malacca for China|葡船自麻六甲駛往中國|Eight ships under Fernão Pires de Andrade sail for Guangzhou.|費爾南‧皮雷斯‧德‧安德拉德率八艘船前往廣州。|Portuguese_Malacca
+1518|DMK|Demak wins central Java|淡目稱雄爪哇|It defeats Daha, the last heir of Majapahit, and its founder Raden Patah dies the same year.|淡目擊敗滿者伯夷的餘緒達哈，開國君主拉登巴達同年去世。|Demak_Sultanate
+1519|ACE|Aceh and Portugal come to blows|亞齊與葡萄牙結怨|A Portuguese ship is lost near Aceh and its crew attacked. A century of war follows.|一艘葡萄牙船在亞齊附近遇難，船員遭襲，此後兩國衝突逾百年。|Acehnese–Portuguese_conflicts
+1520|ACE|Aceh begins to expand|亞齊開始擴張|Ali Mughayat Syah sets out to conquer the north coast of Sumatra.|阿里‧穆加亞特沙開始征服蘇門答臘北岸。|Aceh_Sultanate
+1522|JKT|Portugal's pact with Sunda|葡萄牙與巽他結盟|The Hindu king of Sunda offers a fort at his harbour in return for help against Demak.|信奉印度教的巽他國王允許葡人築堡，換取共同對抗淡目。|Portuguese_colonialism_in_Indonesia Banten_Sultanate
+1523|ACE|Aceh attacks Pasai|亞齊攻打巴賽|The sultan's brother Ibrahim dies in the fighting on 30 November.|蘇丹之弟易卜拉欣 11 月 30 日戰死。|Ali_Mughayat_Syah Acehnese–Portuguese_conflicts
+1524|ACE|The Portuguese lose Pasai|葡人撤出巴賽|Aceh takes the port and rules all of north Sumatra's coast.|亞齊奪下港口，統治蘇門答臘整個北岸。|Ali_Mughayat_Syah
+1525|LEY|Second Spanish fleet for the Moluccas|西班牙再派艦隊|García Jofre de Loaísa sails from Spain to follow Magellan's route.|洛艾薩率艦隊自西班牙出發，循麥哲倫航線前往香料群島。|History_of_the_Philippines_(900–1565)
+1526|RIA|Portugal burns Bintan|葡軍摧毀民丹|Mahmud Shah, the exiled sultan of Malacca, loses his last base and flees to Sumatra.|流亡的麻六甲蘇丹馬末沙失去最後據點，再逃往蘇門答臘。|Mahmud_Shah_of_Malacca
+1527|JKT|Sunda Kelapa falls to Demak|淡目攻取巽他格拉巴|Fatahillah takes the port that will become Jakarta, just as a Portuguese fleet arrives.|法塔希拉攻下日後的雅加達，葡萄牙船隊恰好此時抵達。|Demak_Sultanate Banten_Sultanate
+1528|JHR|Johor and Perak|柔佛與霹靂兩國興起|Mahmud Shah dies in exile. One son founds Johor, another becomes sultan of Perak.|馬末沙客死異鄉，一子建立柔佛，另一子成為霹靂蘇丹。|Selangor_Sultanate Pahang_Sultanate
+1529-04-22|SPN|Treaty of Zaragoza|《薩拉戈薩條約》|Spain sells its claim to the Spice Islands to Portugal for 350,000 ducats.|西班牙以三十五萬杜卡特把香料群島的權利讓給葡萄牙。|Spanish_East_Indies
+1530-08-07|ACE|Founder of Aceh dies|亞齊開國君主去世|Ali Mughayat Syah leaves a strong new kingdom at the mouth of the Strait of Malacca.|阿里‧穆加亞特沙去世，留下扼守麻六甲海峽口的新興強國。|Ali_Mughayat_Syah
+1531|BDG|Sunda makes peace with Cirebon|巽他與井里汶議和|King Surawisesa accepts the loss of his ports to the Muslim coast.|巽他王蘇拉維塞沙接受港口已失的事實。|Sunda_Kingdom
+1532|SPN|Legazpi marries|黎牙實比成家|The future founder of Manila has settled in Mexico, where he marries Isabel Garcés.|日後建立馬尼拉的他已定居墨西哥，娶伊莎貝爾‧加爾塞斯為妻。|Miguel_López_de_Legazpi
+1533|BDG|Batu Tulis inscription|巴都圖利斯碑文|The king of Sunda sets up a stone at today's Bogor in memory of his father.|巽他王在今日茂物立碑紀念父親。|Sunda_Kingdom
+1534-05|JHR|Fight at the Muar River|麻河口之戰|A small Johor fleet meets the Portuguese near the Muar.|柔佛小艦隊在麻河附近與葡萄牙人交戰。|Malay–Portuguese_conflicts
+1535|TER|Portugal deposes Ternate's sultan|葡人廢黜德那第蘇丹|Tabariji is sent a prisoner to Goa. Another Portuguese force attacks Johor.|塔巴里吉被押往果阿；同年葡軍進攻柔佛。|Ternate_Sultanate Malay–Portuguese_conflicts
+1536|JHR|Johor signs a peace|柔佛簽訂和約|After a second Portuguese attack the sultan agrees to peace and moves his capital to Johor Lama. The peace does not last.|葡軍再次進攻後，蘇丹議和並遷都舊柔佛，但和平並未長久。|Malay–Portuguese_conflicts Johor_Sultanate
+1537-09|MLK|Aceh's first attack on Malacca|亞齊首次進攻麻六甲|The Portuguese beat off the raid.|葡軍擊退來襲的亞齊軍。|Acehnese–Portuguese_conflicts
+1536..1540|TER|A governor who keeps faith|加爾旺治理德那第|António Galvão runs the Portuguese fort honestly, and local rulers send him envoys.|葡萄牙長官加爾旺以清廉聞名，各地統治者紛紛遣使往來。|Antonio_Galvão
+1539|DEL|Aceh against the Bataks|亞齊攻打巴塔克人|Sultan Alauddin al-Kahar wages war in the hills and kills the ruler of Aru.|蘇丹阿勞丁進攻南方的巴塔克人，並殺死亞魯國王。|Alauddin_al-Kahar
+1540|DEL|Johor drives Aceh out of Aru|柔佛奪回亞魯|The Malay sultan's army forces Alauddin to withdraw from the Sumatran port around this year.|約在此年，柔佛軍迫使亞齊撤出蘇門答臘的亞魯。|Alauddin_al-Kahar
+1541-04-07|LIS|Francis Xavier sails|沙勿略啟程東來|The Jesuit missionary leaves Lisbon. He will preach in Malacca and the Moluccas.|耶穌會士沙勿略離開里斯本，日後到麻六甲與摩鹿加傳教。|Francis_Xavier
+1542|MNL|Villalobos sets out|維拉羅伯斯出航|A Spanish fleet sails from Mexico to settle the islands west of the Pacific.|西班牙艦隊自墨西哥出發，要在太平洋西岸群島建立據點。|Ruy_López_de_Villalobos
+1543|LEY|The name Las Islas Filipinas|「菲律賓」得名|Villalobos names Leyte and Samar after the Spanish prince Philip. The name later spreads to all the islands.|維拉羅伯斯以王子菲利普之名稱呼雷伊泰與薩馬島，後來擴及全群島。|Ruy_López_de_Villalobos
+1545|TER|A Christian sultan dies on the way home|改信天主教的蘇丹病逝|Tabariji of Ternate, cleared of treason, dies in Malacca before he can take back his throne.|德那第蘇丹塔巴里吉洗清罪名後返國，途中死於麻六甲。|Ternate_Sultanate
+1546|SBY|Demak's sultan killed|淡目蘇丹戰死|Trenggana dies in a campaign against Pasuruan, and his heirs fight each other.|特倫加納在進攻巴蘇魯安時遇害，繼承者自相殘殺。|Demak_Sultanate
+1547|MLK|Night attack on Malacca|亞齊夜襲麻六甲|Sultan Alauddin of Aceh joins the raid himself. In Java Sultan Prawata of Demak is murdered by a cousin.|亞齊蘇丹阿勞丁親自參戰。同年爪哇淡目蘇丹遭堂兄弟殺害。|Alauddin_al-Kahar Kingdom_of_Pajang
+1548|MRP|First recorded eruptions of Merapi|默拉皮火山留下紀錄|Regular eruptions of Java's most active volcano are known from this year on.|印尼最活躍的火山，從這一年起有規律的噴發紀錄。|Mount_Merapi
+1549|SMG|Menara Kudus Mosque|古突士清真寺建成|The minaret of the mosque in Kudus looks like a Hindu temple tower, a sign of how the two faiths met in Java.|古突士清真寺的宣禮塔形似印度教廟塔，見證兩種信仰在爪哇的融合。|Islam_in_Indonesia
+1550|SMG|A queen of Jepara goes to war|哲帕拉女王出兵|Ratu Kalinyamat sends forty ships and four thousand men against Portuguese Malacca. They fail the next year.|卡琳雅末女王派四十艘船、四千士兵攻打麻六甲，隔年失利。|Portuguese_Malacca
+1551|MLK|Johor, Perak and Jepara besiege Malacca|多國聯軍圍攻麻六甲|The Portuguese hold out against the allied fleet.|葡軍擋住柔佛、霹靂、彭亨與哲帕拉的聯合艦隊。|Malay–Portuguese_conflicts
+1552-12|MLK|Francis Xavier dies|沙勿略去世|The missionary dies off the coast of China, and his body is brought to Malacca the next year.|沙勿略病逝中國外海，隔年遺體運抵麻六甲。|Francis_Xavier
+1553|MLK|Xavier's body in Malacca|沙勿略遺體停靈麻六甲|It is buried in a church there for some months before going on to Goa.|遺體在當地教堂暫葬數月，之後運往果阿。|Francis_Xavier
+1554-12-06|ACE|Queen Mother of Aceh dies|亞齊太后去世|Sitt Hur, widow of the founder, had been locked up when Alauddin seized power.|開國君主遺孀西特胡爾去世，阿勞丁奪權時曾將她囚禁。|Ali_Mughayat_Syah
+1555|SPN|A Spaniard charts Pacific islands|西班牙人記錄太平洋島嶼|Juan Gaetano's voyages between Mexico and the Moluccas may have touched Hawaii or the Marshalls.|加埃塔諾往來墨西哥與摩鹿加，途中可能到過夏威夷或馬紹爾群島。|Manila_galleon
+1556|TIM|Dominicans on Timor|道明會進駐帝汶|Portuguese friars found a mission among the sandalwood traders.|葡萄牙修士在檀香木貿易地設立傳教據點。|Portuguese_Timor
+1557|MLK|Goa becomes an archbishopric|麻六甲教會歸果阿管轄|The church of Malacca is placed under the archbishop of Goa, and the town becomes a bishop's seat soon after.|果阿設立總主教區，麻六甲教會隸屬其下，不久也成為主教座堂所在地。|Portuguese_Malacca
+1558|BLI|Revolt at the court of Gelgel|巴里島格爾格爾宮廷叛亂|Balinese tradition dates a rising of nobles against the king to this year.|巴里傳統把貴族反抗國王的叛亂定在這一年。|Gelgel,_Indonesia
+1559|SPN|Philip II orders a new expedition|菲利普二世下令再度遠航|The king tells Mexico to find a way to the western islands and, above all, a route back.|國王命令墨西哥當局前往西方群島，並找出返航路線。|History_of_the_Philippines_(900–1565)
+1560|PHG|Sultan of Pahang murdered|彭亨蘇丹遇害|Abdul Jamal is killed and his half-brother takes the throne.|阿都賈馬遭殺害，由同父異母兄弟繼位。|Pahang_Sultanate
+1561|ACE|Aceh's pepper ships fight through|亞齊商船與葡艦激戰|A large armed ship from Aceh with fifty guns battles the Portuguese on the way to the Red Sea.|亞齊一艘配備五十門砲的大船前往紅海，途中與葡軍激戰。|Acehnese–Portuguese_conflicts
+1562|FLO|A palm-trunk fort on Solor|索洛島的木堡|Portuguese Dominicans build a stockade, which Muslims from Java burn the next year.|葡萄牙道明會士用棕櫚樹幹築堡，隔年遭爪哇穆斯林燒毀。|Timeline_of_Indonesian_history
+1563|AMB|Ternate's fleet at Ambon|德那第艦隊到安汶|Prince Baab demands the surrender of Christian villages and extends his father's rule to north Sulawesi.|巴布王子要求天主教村落投降，並把勢力伸向蘇拉威西北部。|Babullah_of_Ternate
+1564|JHR|Aceh sacks Johor|亞齊洗劫柔佛|Sultan Alauddin al-Kahar takes Aru and destroys the capital, Johor Lama.|蘇丹阿勞丁奪取亞魯，並摧毀舊柔佛都城。|Johor_Sultanate Alauddin_Riayat_Shah_II_of_Johor
+1566|CEB|Hunger and mutiny on Cebu|宿霧的饑荒與兵變|Local people try to starve out Legazpi's small Spanish garrison.|當地人斷絕糧食，想逼走黎牙實比的西班牙駐軍。|Basi_Revolt
+1567|LEY|Dagami's revolt|達加米起事|A chief of Leyte leads one of the first risings against the Spanish.|雷伊泰的酋長領導最早的反西起義之一。|Basi_Revolt
+1568|CEB|The Portuguese blockade Cebu|葡萄牙封鎖宿霧|Portugal says the islands are on its side of the line. In the west Aceh fails to take Malacca.|葡萄牙主張群島屬於自己的勢力範圍。同年亞齊攻打麻六甲失敗。|History_of_the_Philippines_(1565–1898) Portuguese_Malacca
+1569|PAN|Legazpi moves to Panay|黎牙實比移駐班乃島|Short of food on Cebu, he starts a second settlement on the Panay River.|因宿霧缺糧，他在班乃河畔建立第二處據點。|History_of_the_Philippines_(1565–1898)
+1570-05-24|MNL|The Spanish burn Manila|西班牙人攻下馬尼拉|Goiti and Salcedo defeat Rajah Sulayman, whose town goes up in flames.|戈伊蒂與薩爾塞多擊敗蘇萊曼王公，城鎮陷入大火。|Pangasinan
+1573|MLK|Aceh besieges Malacca|亞齊圍攻麻六甲|Two sieges in two years leave the Portuguese garrison close to collapse.|兩年內兩度圍城，葡萄牙守軍幾近崩潰。|Acehnese–Portuguese_conflicts
+1576|AMB|Ternate's lord sails to Ambon|德那第蘇丹出兵安汶|Babullah, who threw the Portuguese off his island, looks for allies on Ambon.|已逐走葡萄牙人的巴布拉前往安汶尋求盟友。|Babullah_of_Ternate
+1577|MNL|Franciscans arrive|方濟會抵達菲律賓|They join the Augustinians in the work of converting the islands.|方濟會士加入奧斯定會，一同在群島傳教。|Timeline_of_Philippine_history
+1578|BRU|Castilian War|卡斯提爾戰爭|Spain captures Brunei's capital and withdraws after 72 days because of disease.|西班牙攻下汶萊都城，七十二天後因疫病撤離。|Brunei Castilian_War
+1579|BDG|End of the Sunda kingdom|巽他王國滅亡|Banten destroys the capital Pakuan Pajajaran, the last great Hindu court in west Java.|萬丹摧毀都城巴查查蘭，西爪哇最後的印度教王國滅亡。|Sunda_Kingdom
+1580|BTN|A boy sultan in Banten|萬丹幼主即位|Prince Muhammad takes the throne at the age of nine.|穆罕默德王子九歲即位。|Banten_Sultanate
+1581|MNL|First bishop of Manila|首位馬尼拉主教抵達|Domingo de Salazar arrives and soon speaks up against the abuse of Filipinos.|薩拉薩爾主教抵達，不久就為受虐的菲律賓人發聲。|Timeline_of_Philippine_history
+1582|TER|Spain helps the Portuguese at Tidore|西班牙出兵摩鹿加|The two crowns are now united, but the raid on Ternate achieves little.|西葡王室已合併，但對德那第的進攻收效甚微。|Babullah_of_Ternate
+1583-07|TER|Sultan Babullah dies|巴布拉蘇丹去世|Ternate had reached its greatest extent under the man who expelled the Portuguese.|這位逐走葡萄牙人的君主在位時，德那第國勢達到頂點。|Babullah_of_Ternate
+1584|MNL|Royal court of Manila|馬尼拉設立高等法院|The Real Audiencia is set up. In Pampanga forced labour in the gold mines brings famine.|皇家高等法院成立。同年邦板牙因強徵金礦勞役而爆發饑荒。|Timeline_of_Manila Basi_Revolt
+1585|PAM|Pampanga conspiracy|邦板牙密謀起事|Local leaders angry with the encomenderos plan a rising and are betrayed.|不滿監護主的地方領袖密謀起事，因消息走漏而失敗。|Basi_Revolt
+1586|YOG|Rise of Mataram|馬打蘭崛起|Panembahan Senopati ends the kingdom of Pajang and moves the centre of Java inland.|塞諾帕蒂取代巴章王國，爪哇的權力中心移往內陸。|Mataram_Sultanate Kingdom_of_Pajang
+1587|MNL|Dominicans arrive|道明會抵達馬尼拉|They work among the Chinese of the Parián. An English pirate takes a Manila galleon off California.|他們在華人聚居的澗內傳教。同年英國海盜在加州外海劫走一艘馬尼拉大帆船。|Timeline_of_Philippine_history Manila_galleon
+1589|CAG|Revolt against the tribute|卡加延抗稅起事|People of Cagayan and Ilocos rise against Spanish tax collectors.|卡加延與伊羅戈人反抗西班牙稅吏。|Philippine_revolts_against_Spain
+1590|SBY|Mataram takes Madiun|馬打蘭攻取茉莉芬|Senopati presses eastward across Java.|塞諾帕蒂向爪哇東部擴張。|Panembahan_Senopati Mataram_Sultanate
+1591|SBY|Coup in Kediri|諫義里政變|The town falls into Mataram's reach as its ruling family splits.|諫義里內鬨，馬打蘭趁機介入。|Panembahan_Senopati
+1592|AMS|A Dutch spy in Lisbon|荷蘭人赴里斯本探路|Merchants of Amsterdam send Cornelis de Houtman to find out how the Portuguese reach the Spice Islands.|阿姆斯特丹商人派郝德曼到里斯本，打聽前往香料群島的航路。|Cornelis_de_Houtman
+1594-06-11|MNL|Native nobles confirmed|西班牙承認地方貴族|Philip II grants rights to local chiefs who serve his rule in the Philippines.|菲利普二世下令授予協助統治的菲律賓地方貴族權利。|Encomienda
+1595|AMS|First Dutch fleet for the Indies|荷蘭首航東印度|Four ships under Cornelis de Houtman leave for Java. In Java Mataram subdues Cirebon.|郝德曼率四艘船前往爪哇。同年馬打蘭迫使井里汶臣服。|Cornelis_de_Houtman Mataram_Sultanate
+1597|BLI|The Dutch reach Bali|荷蘭人抵達巴里島|De Houtman's crew is well received by the king of Gelgel. Mataram fails to take Banten.|郝德曼一行受到巴里國王款待。同年馬打蘭攻打萬丹失敗。|Bali Mataram_Sultanate
+1598-05-01|AMS|Second Dutch expedition|荷蘭第二次遠征|A fleet sails for Banten, Ternate, Ambon and the Banda Islands.|船隊出航，目標是萬丹、德那第、安汶與班達群島。|Dutch_conquest_of_the_Banda_Islands
+1599|BAN|The Dutch at Banda|荷蘭人抵達班達|They make their first contracts for nutmeg.|荷蘭人簽下首批肉豆蔻採購契約。|Dutch_conquest_of_the_Banda_Islands
+1600-12-31|LON|English East India Company|英國東印度公司成立|London merchants receive a charter for trade in the East. Its first ships will go to Aceh and Banten.|倫敦商人獲得東方貿易特許狀，首批船隻將前往亞齊與萬丹。|East_India_Company
+1601-12-27|BTN|Battle of Bantam|萬丹海戰|Five Dutch ships drive off a much larger Portuguese fleet.|五艘荷蘭船擊退規模大得多的葡萄牙艦隊。|Battle_of_Bantam
+1602-03-20|AMS|Dutch East India Company founded|荷蘭東印度公司成立|The VOC may make war and treaties. The English open a post at Banten.|公司有權宣戰與締約。同年英國人在萬丹設立商館。|Dutch_conquest_of_the_Banda_Islands Banten_Sultanate
+1604|TER|The English visit the Spice Islands|英國船隊造訪香料群島|Henry Middleton calls at Ternate, Tidore, Ambon and Banda.|米德爾頓抵達德那第、蒂多雷、安汶與班達。|Dutch_East_India_Company
+1606|TER|Spain conquers Ternate|西班牙攻占德那第|A fleet from Manila takes the sultan captive. A Dutch siege of Malacca fails.|馬尼拉派出的艦隊俘虜蘇丹。同年荷蘭圍攻麻六甲失敗。|Ternate_Sultanate Portuguese_Malacca
+1607-04-04|ACE|Iskandar Muda takes the throne|伊斯坎達‧慕達即位|He seizes power the day the old sultan dies and leads Aceh to its height.|他在前任蘇丹去世當天奪得大位，帶領亞齊進入全盛期。|Iskandar_Muda
+1608|SBY|Rebellions against Mataram|馬打蘭平亂|The king fights his own relatives in Ponorogo and Kediri.|國王在波諾羅戈與諫義里平定親族叛亂。|Mataram_Sultanate
+1609-04|BAN|War on Banda|班達衝突|Admiral Verhoeff tries to build a fort. The islanders kill him and his men in an ambush in May.|荷蘭上將維霍夫強行築堡，五月遭島民伏擊身亡。|Dutch_conquest_of_the_Banda_Islands
+1610|AMB|The first governor-general|首任荷印總督|Pieter Both is put over all Dutch posts in Asia. Johor makes peace with the Portuguese.|博特出任總督，統管荷蘭在亞洲的據點。同年柔佛與葡萄牙議和。|Pieter_Both Malay–Portuguese_conflicts
+1611|MKS|Makassar's wars for Islam|戈瓦的伊斯蘭戰爭|The newly converted sultanate of Gowa forces its Bugis neighbours to accept Islam.|剛改信伊斯蘭教的戈瓦，以武力迫使布吉斯諸國改宗。|Gowa_Sultanate
+1612|DEL|Aceh conquers Deli|亞齊攻占日里|Iskandar Muda sweeps down the east coast of Sumatra.|伊斯坎達‧慕達沿蘇門答臘東岸南下征服。|Sultanate_of_Deli
+1613|JHR|Aceh destroys Johor's capital|亞齊攻破柔佛都城|The royal family is carried off. In Java Sultan Agung comes to the throne of Mataram.|王室被俘。同年爪哇的蘇丹阿貢繼位為馬打蘭君主。|Iskandar_Muda Siege_of_Batavia
+1614|RIA|Aceh beats a Portuguese fleet|亞齊擊敗葡萄牙艦隊|The battle is fought off Bintan.|海戰發生在民丹外海。|Iskandar_Muda
+1615|BAN|The Dutch fail on Ai|荷軍進攻艾島失利|Banda's islanders throw back Governor-General Reynst, who dies in December.|班達島民擊退總督雷因斯特的部隊，他在十二月病逝。|Dutch_conquest_of_the_Banda_Islands
+1616-08-28|PAT|The Green Queen of Patani dies|北大年綠女王去世|Raja Hijau had ruled the busy port for over thirty years. Her sister, the Blue Queen, follows.|她統治這座繁忙海港三十餘年，由妹妹「藍女王」繼位。|Pattani_Kingdom
+1617|PHG|Aceh conquers Pahang|亞齊征服彭亨|Its sultan and his family are taken to Aceh.|彭亨蘇丹與家人被帶往亞齊。|Selangor_Sultanate Pahang_Sultanate
+1618|SMG|Dutch post at Jepara burned|哲帕拉荷蘭商館被燒|Sultan Agung's governor attacks it after a quarrel. The VOC and the English start fighting at sea.|雙方爭執後，蘇丹阿貢的地方官攻擊商館。同年荷英兩公司開始海戰。|Siege_of_Batavia Dutch_conquest_of_the_Banda_Islands
+1620-10-26|JKT|Coen asks to subdue Banda|庫恩決意征服班達|He writes that the islands must be conquered once and for all. He carries it out the next year.|他致函公司主張徹底征服班達，隔年付諸行動。|Dutch_conquest_of_the_Banda_Islands
+1622|KTP|Mataram takes Sukadana|馬打蘭攻取蘇卡達納|The Borneo port was an ally of Surabaya, Sultan Agung's great rival.|這座婆羅洲港口是蘇丹阿貢勁敵泗水的盟友。|Sultan_Agung_of_Mataram
+1623|AMB|Amboyna massacre|安汶事件|The Dutch torture and execute ten Englishmen accused of plotting. The English give up the Spice Islands.|荷蘭人以密謀罪名刑求並處死十名英國人，英國此後退出香料群島。|Amboyna_massacre
+1624|MAD|Mataram conquers Madura|馬打蘭征服馬都拉|A fierce battle breaks Surabaya's last strong ally.|激戰之後，泗水失去最後的有力盟友。|Sultan_Agung_of_Mataram
+1626|CAG|War in the northern mountains|北呂宋山區用兵|Spanish troops march against the Itnegs, who have risen in Cagayan.|西班牙軍進攻在卡加延起事的伊特內格人。|Basi_Revolt
+1627|SMG|Pati rebels|帕蒂叛亂|Sultan Agung crushes the last great lord on Java's north coast.|蘇丹阿貢鎮壓爪哇北岸最後的強大領主。|Mataram_Sultanate
+1630|SOL|Mataram stamps out a revolt|馬打蘭平定騰巴亞特|After his defeats at Batavia Sultan Agung faces unrest at home.|進攻巴達維亞失敗後，蘇丹阿貢面臨國內動亂。|Mataram_Sultanate
+1631-01-12|MKS|Hasanuddin born|哈沙努丁出生|The prince of Gowa will be called the Rooster of the East for his fight against the Dutch.|這位戈瓦王子日後因抗荷被稱為「東方的雄雞」。|Sultan_Hasanuddin
+1632|YOG|Royal cemetery of Imogiri|興建伊莫吉里王陵|Sultan Agung begins the hilltop tombs where the kings of Mataram still lie.|蘇丹阿貢開始在山頂興建王陵，歷代馬打蘭君主都葬於此。|Sultan_Agung_of_Mataram
+1633|PAT|Siam attacks Patani|暹羅進攻北大年|The Malay queen refuses to submit to King Prasat Thong.|馬來女王拒絕向巴薩通王臣服。|Pattani_Kingdom
+1634|PAT|The Yellow Queen|北大年黃女王即位|Raja Kuning is the last of Patani's four famous queens.|拉惹古寧是北大年四位著名女王的最後一位。|Pattani_Kingdom
+1635|ZAM|Fort at Zamboanga|三寶顏築堡|Spain builds a stone fort on Mindanao to stop Moro raids.|西班牙在民答那峨興建石堡，防範摩洛人襲擊。|Spanish–Moro_conflict
+1636|ACE|Iskandar Muda dies|伊斯坎達‧慕達去世|Aceh's greatest king has no heir left, and his son-in-law from Pahang succeeds him.|亞齊最強盛的君主去世，由來自彭亨的女婿繼位。|Iskandar_Thani
+1638|ACE|Portuguese envoy to Aceh|葡萄牙遣使亞齊|Portugal tries to keep Aceh from joining the Dutch against Malacca and fails.|葡萄牙想阻止亞齊與荷蘭聯手，但沒有成功。|Acehnese–Portuguese_conflicts
+1639|BLB|Blambangan submits to Mataram|布蘭邦安歸順馬打蘭|The last Hindu state on Java gives way for a time. Banten makes peace with Batavia.|爪哇最後的印度教邦國一度臣服。同年萬丹與巴達維亞議和。|Mataram_Sultanate Banten_Sultanate
+1640|LAN|War on Lake Lanao|拉瑙湖衝突|Maranao fighters drive the Spanish garrison from the lake.|馬拉瑙人逼退進駐湖區的西班牙軍。|Spanish–Moro_conflict
+1641-01|MLK|The Dutch take Malacca|荷蘭攻占麻六甲|Portugal loses the city after 130 years. In February Aceh gets its first ruling queen, Taj ul-Alam.|葡萄牙失去統治一百三十年的城市。同年二月亞齊首位女王即位。|Siege_of_Malacca_(1641) Taj_ul-Alam
+1642|LAN|Peace with Sultan Kudarat|與庫達拉蘇丹議和|Spain and the sultan of Maguindanao stop fighting for a while.|西班牙與馬京達瑙蘇丹暫時停戰。|Spanish–Moro_conflict
+1643-06-15|JKT|Tasman returns to Batavia|塔斯曼返抵巴達維亞|Sent out from Java, he has sailed round Australia and seen Tasmania, New Zealand and Fiji.|他從爪哇出發繞過澳洲，途中到過塔斯馬尼亞、紐西蘭與斐濟。|Abel_Tasman
+1644|BTN|Banten puts down a revolt|萬丹平定楠榜|The sultanate keeps hold of the pepper lands of southern Sumatra.|萬丹保住蘇門答臘南部的胡椒產地。|Banten_Sultanate
+1645-11-30|MNL|Great earthquake in Manila|馬尼拉大地震|It destroys most of the walled city. In June Spain signs a treaty with Sultan Kudarat.|王城區大半毀壞。同年六月西班牙與庫達拉蘇丹簽約。|Battles_of_La_Naval_de_Manila Muhammad_Kudarat
+1646|MNL|Battles of La Naval de Manila|馬尼拉海戰|Two or three old galleons beat Dutch fleets five times between March and October.|西班牙以少數老舊大帆船，在三月到十月間五度擊退荷蘭艦隊。|Battles_of_La_Naval_de_Manila
+1647|CAV|The Dutch bombard Cavite|荷蘭砲擊甲美地|A new Dutch fleet damages the naval base but cannot take it.|荷蘭艦隊重創海軍基地，但沒能攻下。|Timeline_of_Philippine_history
+1648|YOG|Massacre of the clerics|屠殺宗教師|A prince's revolt fails, and King Amangkurat I has thousands of Muslim scholars killed.|王弟起事失敗，阿莽古拉一世屠殺數千名伊斯蘭宗教師。|Amangkurat_I
+1649|SAM|Sumuroy's revolt|蘇莫羅伊起義|Samar rises against forced labour in the Cavite shipyards.|薩馬島民反抗甲美地造船廠的強制勞役。|Philippine_revolts_against_Spain
+1650|BTN|Cirebon fails to take Banten|井里汶攻萬丹失敗|Mataram sends the smaller state to do its fighting.|馬打蘭驅使屬國井里汶出兵，結果敗退。|Amangkurat_I
+1651|BTN|Sultan Ageng of Banten|蘇丹阿庚即位|Banten's most enterprising ruler builds up trade that rivals Batavia. In Perak Dutchmen are murdered.|萬丹最有作為的君主發展貿易，與巴達維亞抗衡。同年霹靂有荷蘭人遇害。|Ageng_Tirtayasa Taj_ul-Alam
+1652-04-09|MNL|A miracle proclaimed|海戰勝利獲認定為神蹟|The church in Manila declares the victories of 1646 miraculous. They are still celebrated each October.|馬尼拉教會宣布 1646 年海戰獲勝為神蹟，至今每年十月仍有慶典。|Battles_of_La_Naval_de_Manila
+1653-12-15|PRK|Dutch tin treaty with Perak|荷蘭取得霹靂錫礦|Aceh and the VOC share the exclusive right to buy tin.|亞齊與荷蘭東印度公司共享錫的專買權。|Selangor_Sultanate
+1654|AMB|England claims damages for Amboyna|安汶事件求償|The treaty that ends the first Anglo-Dutch war sets up a commission on the killings of 1623.|第一次英荷戰爭的和約設立委員會，處理 1623 年的處決案。|Amboyna_massacre
+1655|ZAM|War with Kudarat again|庫達拉再度開戰|Moro fleets raid the Calamianes and a town near Zamboanga.|摩洛船隊襲擊卡拉棉群島與三寶顏附近城鎮。|Spanish–Moro_conflict
+1656-02-02|MKS|Makassar makes peace with the Dutch|戈瓦與荷蘭議和|The truce in the struggle over the spice trade does not last.|香料貿易之爭暫時停息，但和平並未持久。|Sultan_Hasanuddin
+1657|TID|Saifuddin of Tidore|蒂多雷蘇丹賽夫丁即位|He works with the Dutch and pushes the rival royal line aside.|他與荷蘭合作，排擠另一支王族。|Sultanate_of_Tidore
+1658|SBH|Brunei said to give up Sabah|汶萊割讓沙巴之說|Sulu claims the land was a reward for help in a civil war. The date and the gift are still disputed.|蘇祿稱這片土地是協助平定內戰的報酬，年代與真偽至今仍有爭議。|Jabidah_massacre
+1659|YOG|Amangkurat kills his father-in-law|阿莽古拉一世殺岳父|The old prince of Surabaya and most of his family die on suspicion of a plot.|泗水王族的老親王因涉嫌密謀，與多數家人遇害。|Trunajaya_rebellion
+1660|MKS|Bugis revolt against Makassar|布吉斯人反抗戈瓦|Arung Palakka of Bone is beaten, flees and will return with the Dutch.|波尼王子阿隆‧帕拉卡戰敗逃亡，日後帶著荷蘭軍回來。|Arung_Palakka
+1661|KTP|Banten rules Landak|萬丹勢力伸入婆羅洲|Sultan Ageng extends his reach to the diamond country of west Borneo.|蘇丹阿庚把勢力擴展到婆羅洲西部的蘭達。|Banten_Sultanate
+1663|PDG|Painan treaty|《巴東沿海條約》|Lords of Sumatra's west coast accept Dutch protection against Aceh.|蘇門答臘西岸領主接受荷蘭保護，以擺脫亞齊。|Dutch_East_India_Company
+1664|BTN|Canals of Banten|萬丹開鑿運河|A waterway at Tanara is finished to open new rice land.|塔納拉水道完工，用來開墾新稻田。|Banten_Sultanate
+1665|MKS|The Dutch leave Makassar|荷蘭撤離望加錫|They expect war and close their post.|荷蘭預期開戰，關閉當地商館。|Sultan_Hasanuddin
+1666|MKS|Makassar War begins|望加錫戰爭爆發|Admiral Speelman sails with a Dutch fleet and Arung Palakka's Bugis soldiers.|斯佩爾曼率荷蘭艦隊與阿隆‧帕拉卡的布吉斯兵出征。|Gowa_Sultanate
+1668|MKS|Second assault on Makassar|再攻望加錫|Sickness kills thousands on both sides, and the Dutch and Bugis win in October.|疫病奪走雙方數千人性命，荷蘭與布吉斯聯軍在十月獲勝。|Makassar_War
+1669|MKS|Makassar's fortress falls|望加錫要塞陷落|Gowa loses its hold on eastern trade for good. Deli breaks with Aceh.|戈瓦從此失去東部貿易霸權。同年日里脫離亞齊。|Bone_state Sultanate_of_Deli
+1670-06-12|MKS|Sultan Hasanuddin dies|哈沙努丁去世|He had given up his throne after the defeat. Indonesia honours him as a national hero.|他戰敗後退位，今日被印尼尊為民族英雄。|Sultan_Hasanuddin
+1671|LAN|Sultan Kudarat dies|庫達拉蘇丹去世|He had kept Mindanao free from Spain for half a century.|他抵抗西班牙半世紀，保住民答那峨的獨立。|Muhammad_Kudarat
+1672|MKS|Arung Palakka king of Bone|阿隆‧帕拉卡成為波尼王|The ally of the Dutch is now the strongest man in south Sulawesi.|荷蘭的盟友成為南蘇拉威西最有權勢的人。|Gowa_Sultanate
+1673|JHR|Jambi sacks Johor's capital|占碑攻陷柔佛都城|Batu Sawar is destroyed, and the court begins years of wandering.|都城巴株沙瓦被毀，王室此後多次遷移。|Johor_Sultanate
+1674|SBY|Makassar exiles turn pirates|望加錫流亡者淪為海盜|Driven from Banten, they raid the towns of Java's coast.|被萬丹逐出後，他們劫掠爪哇沿岸城鎮。|Trunajaya_rebellion
+1675|MAD|Trunajaya's rebellion grows|特魯納賈亞起事擴大|The prince of Madura joins hands with Makassar fighters against Mataram.|馬都拉王子與望加錫戰士聯手反抗馬打蘭。|Trunajaya_rebellion
+1676|SBY|Battle of Gegodog|格戈多格之戰|Trunajaya's men rout the much larger army of Mataram.|特魯納賈亞以寡擊眾，大敗馬打蘭軍。|Trunajaya_rebellion
+1682|BTN|The Dutch take Banten|荷蘭控制萬丹|They side with the crown prince in a war with his father. The English must leave.|荷蘭支持王儲對抗父親，英國人被迫撤離。|Banten_Sultanate
+1683|TER|Ternate gives up its freedom|德那第淪為藩屬|After a failed war the sultan signs a treaty that makes him a vassal of the VOC.|蘇丹起兵失敗，簽約成為公司附庸。|Ternate_Sultanate
+1684-01|JKT|Surapati turns on the Dutch|蘇拉巴蒂反抗荷蘭|The former slave from Bali attacks a Dutch camp and becomes a hero to the Javanese.|出身巴里的前奴隸襲擊荷軍營地，後來成為爪哇人心中的英雄。|Surapati
+1685|BCL|The English at Bencoolen|英國人落腳明古魯|Driven from Banten, the East India Company starts a pepper post in Sumatra.|被逐出萬丹後，英國東印度公司在蘇門答臘設立胡椒據點。|British_Bencoolen
+1686|SOL|Captain Tack killed|塔克上尉遇害|The Dutch envoy dies in a fight with Surapati's men at the court of Kartasura.|荷蘭使者在卡塔蘇拉王宮前與蘇拉巴蒂的人馬交戰身亡。|Trunajaya_rebellion
+1688|JHR|Johor's court at Kota Tinggi|柔佛遷都哥打丁宜|The capital moves back from Riau.|都城自廖內遷回。|Johor_Sultanate
+1689|JKT|Captain Jonker's revolt|容克上尉起事|The Ambonese commander who had fought for the VOC turns against it and is killed.|曾為公司效力的安汶籍將領反叛，兵敗被殺。|Amangkurat_II_of_Mataram
+1690|SBY|Surapati holds east Java|蘇拉巴蒂據守東爪哇|An army from Mataram fails to drive him from Pasuruan.|馬打蘭派兵征討，仍無法把他逐出巴蘇魯安。|Surapati
+1691-09-24|JKT|Van Outhoorn governor-general|范奧霍恩就任總督|Born in the Moluccas, he now heads the Dutch Indies.|出生於摩鹿加的范奧霍恩出掌荷屬東印度。|Willem_van_Outhoorn
+1692|JKT|Sultan Ageng dies in prison|蘇丹阿庚死於獄中|Banten's great ruler had been a Dutch captive for nine years.|萬丹名君遭荷蘭囚禁多年後去世。|Ageng_Tirtayasa
+1693|MIN|Maguindanao writes to the Dutch|馬京達瑙致函荷蘭|Sultan Barahaman tells the governor of Ternate that his land holds many different peoples.|巴拉哈曼蘇丹告訴德那第荷蘭長官，他的國土住著許多不同民族。|Sultanate_of_Maguindanao
+1695|JHR|A Scottish captain in Johor|蘇格蘭船長造訪柔佛|Alexander Hamilton leaves a dark picture of the cruel young Sultan Mahmud.|漢彌爾頓船長筆下，年輕的馬末蘇丹十分殘暴。|Mahmud_Shah_II_of_Johor
+1696-04-06|MKS|Arung Palakka dies|阿隆‧帕拉卡去世|He had ruled south Sulawesi with Dutch help for a generation.|他在荷蘭支持下主宰南蘇拉威西近三十年。|Arung_Palakka
+1697|BLB|Blambangan turns to Bali|布蘭邦安依附巴里|Java's eastern tip leaves Mataram's reach.|爪哇東端脫離馬打蘭的控制。|Mataram_Sultanate
+1697..1700|MLK|The Dutch in Malacca|荷蘭治下的麻六甲|Goevert van Hoorn governs a town that has lost its trade to Batavia.|霍恩總督在任期間，貿易重心已移往巴達維亞。|Dutch_Malacca
+1699|JHR|Sultan of Johor murdered|柔佛蘇丹遇刺|A nobleman kills Mahmud Shah II, last of the Malacca line, and the bendahara takes the throne.|貴族刺殺馬末沙二世，麻六甲王統斷絕，由宰相繼位。|Abdul_Jalil_Shah_IV_of_Johor
+1700|TID|Tidore gains east Seram|蒂多雷取得東塞蘭|The Dutch grant the land to their ally, and take it back in 1768.|荷蘭把土地授予盟友，1768 年又收回。|Sultanate_of_Tidore
+1701|LON|First Malay–English dictionary|首部馬英辭典|The merchant Thomas Bowrey publishes it in London.|商人鮑瑞在倫敦出版。|Timeline_of_Malaysian_history
+1702|TIM|Portuguese Timor|葡屬帝汶成立|Portugal sends a governor and calls the territory a colony.|葡萄牙派任總督，正式將當地列為殖民地。|Portuguese_Timor
+1703|SOL|Amangkurat II dies|阿莽古拉二世去世|His son succeeds, but the Dutch prefer an uncle, Prince Puger.|兒子繼位，荷蘭卻支持叔父普格親王。|First_Javanese_War_of_Succession
+1704-07-06|SMG|Two kings of Java|爪哇二王並立|Prince Puger is proclaimed Pakubuwono I at Semarang with Dutch backing.|普格親王在荷蘭支持下於三寶壟稱王，號帕庫布沃諾一世。|Pakubuwono_I
+1705-09-17|SOL|Pakubuwono I takes the capital|帕庫布沃諾一世入主都城|In return the Dutch gain Cirebon and part of Madura.|荷蘭則取得井里汶與部分馬都拉作為回報。|Pakubuwono_I Mataram_Sultanate
+1706|SBY|Surapati killed|蘇拉巴蒂戰死|The Dutch and their Javanese allies take his fort at Bangil.|荷蘭與爪哇盟軍攻下他在邦義爾的據點。|Surapati Mataram_Sultanate
+1707|SBY|Hunt for the deposed king|追捕廢王|Amangkurat III hides in east Java with Surapati's sons.|阿莽古拉三世與蘇拉巴蒂的兒子在東爪哇藏身。|Amangkurat_III_of_Mataram
+1708|SBY|Amangkurat III surrenders|阿莽古拉三世投降|Promised land in Java, he is shipped to Ceylon instead.|荷蘭承諾給他爪哇的土地，卻把他流放錫蘭。|Mataram_Sultanate
+1709|SOL|Mataram pays tribute to the VOC|馬打蘭納貢|The king promises yearly deliveries of wood, indigo and coffee.|國王答應每年繳交木材、靛藍與咖啡。|Mataram_Sultanate
+1710|JKT|Batavia's town hall|巴達維亞市政廳|The building still stands and houses the history museum of Jakarta.|建築至今猶存，現為雅加達歷史博物館。|Timeline_of_Jakarta
+1711|MLK|"A healthful place, but of no great trade"|「宜居而少貿易」|An English visitor describes how quiet Malacca has become.|一名英國訪客如此形容沒落的麻六甲。|Dutch_Malacca
+1712|ZAM|Orders to rebuild Zamboanga|下令重建三寶顏堡壘|The Spanish king wants the abandoned fort back, though work starts only in 1718.|西班牙國王要求重建棄守的堡壘，直到 1718 年才動工。|Spanish–Moro_conflict
+1713-11-17|JKT|Governor-General van Riebeeck dies|范里貝克總督去世|He had pushed coffee growing in Java.|他任內推動爪哇種植咖啡。|Abraham_van_Riebeeck
+1714|BCL|Fort Marlborough|馬爾堡要塞|The English build a strong new fort at Bencoolen that still stands.|英國人在明古魯興建新要塞，至今仍在。|British_Bencoolen
+1715-02-04|MNL|A judge rules the Philippines|高等法院法官代理總督|José Torralba is acting governor for two years.|托拉爾瓦代理總督兩年。|Timeline_of_Philippine_history
+1716|TIM|Sandalwood dispute|檀香木之爭|A ban on sales to outsiders angers the mixed-blood Topasses who control Timor's trade.|禁止賣給外人的命令，激怒掌控帝汶貿易的混血族群托帕斯人。|Portuguese_Timor
+1717|JHR|Raja Kecil|拉惹克吉爾崛起|A man who says he is the murdered sultan's son gathers followers in Siak and takes Johor.|自稱是遇刺蘇丹遺腹子的人在碩坡起兵，奪取柔佛。|Abdul_Jalil_Shah_IV_of_Johor Raja_Kecil
+1719|MNL|Governor Bustamante killed|布斯塔曼特總督遇害|A crowd led by churchmen storms the palace in Manila.|教士帶領群眾衝入馬尼拉總督府，殺死總督。|Fernando_Manuel_de_Bustillo_Bustamante_y_Rueda
+1720|ZAM|Siege of Zamboanga|三寶顏圍城|Five thousand Moros attack the rebuilt fort without success.|五千名摩洛戰士圍攻重建的堡壘，未能攻下。|Spanish–Moro_conflict
+1721|JKT|Erberveld plot|埃伯維爾德案|A Eurasian landowner is accused of planning to kill all the Dutch in Batavia.|一名歐亞混血地主被控密謀殺盡巴達維亞的荷蘭人。|Pieter_Erberveld
+1722|SIK|The Bugis put Johor in order|布吉斯人扶立柔佛新主|Raja Kecil is driven out and founds the sultanate of Siak. Erberveld is executed in Batavia in April.|拉惹克吉爾被逐，另建碩坡蘇丹國。同年四月埃伯維爾德被處決。|Raja_Kecil Pieter_Erberveld
+1723|DEL|Sultanate of Serdang|沙登蘇丹國成立|A quarrel in the family of Deli creates a second kingdom.|日里王室內鬨，另立沙登王國。|Sultanate_of_Deli
+1724|TRG|Sultanate of Terengganu|登嘉樓蘇丹國成立|It becomes a separate state on the east coast of the peninsula.|馬來半島東岸的登嘉樓自成一國。|Terengganu
+1725|TIM|Revolt on Timor|帝汶叛亂|Chiefs rebel against taxes and the missions.|酋長們反抗賦稅與教會。|Portuguese_Timor
+1726|TIM|Battle of Cailaco|凱拉科之戰|The Portuguese besiege a mountain stronghold for six weeks in October and November.|葡軍於十月起圍攻山寨六週。|Portuguese_Timor
+1727|ACE|Bugis dynasty in Aceh|亞齊的布吉斯王朝|Ala ad-din Ahmad Shah founds the line that rules until 1903.|阿勞丁‧艾哈邁德沙開創的王朝延續到 1903 年。|Aceh_Sultanate
+1728|TIM|Timor revolt ends|帝汶叛亂平息|It has taken the Portuguese three years.|葡萄牙人花了三年才平定。|Portuguese_Timor
+1729-08-14|MNL|Governor Valdés y Tamón|新總督到任|He will order the finest map of the Philippines, printed in 1734.|他日後下令繪製 1734 年出版的菲律賓全圖。|Timeline_of_Philippine_history Murillo_Velarde_map
+1730|PLW|Taytay sacked|台台遭劫|Raiders from Tawi-Tawi burn the town on Palawan.|塔威塔威的摩洛船隊焚毀巴拉望的城鎮。|Spanish–Moro_conflict
+1731|JOL|Spain attacks Jolo|西班牙攻打和樂|A punitive fleet destroys several towns.|懲罰性艦隊摧毀數個城鎮。|Spanish–Moro_conflict
+1732|DEL|Brothers fight over Deli|日里兄弟之爭|Panglima Pasutan drives his younger brother from the palace.|帕蘇坦逐走兄弟，奪得王位。|Sultanate_of_Deli
+1733|MIN|Killing at Maguindanao|馬京達瑙內戰|The heir avenges his father by killing his uncle, the rival sultan.|王儲為父報仇，殺死與其爭位的叔父。|Sultanate_of_Maguindanao
+1734|ZAM|Zamboanga nearly falls|三寶顏險遭攻陷|Moros from Tawi-Tawi almost capture the fort. The Murillo Velarde map appears in Manila.|塔威塔威的摩洛人差點攻下堡壘。同年馬尼拉出版穆里略地圖。|Spanish–Moro_conflict Murillo_Velarde_map
+1735|PLW|Taytay holds out|台台擊退來犯|The Moros attack again and lose heavily.|摩洛船隊再次來襲，損失慘重。|Spanish–Moro_conflict
+1736|MIN|Crown prince of Maguindanao|馬京達瑙王儲參政|The sultan begins to share power with his heir.|蘇丹開始讓王儲分擔政務。|Sultanate_of_Maguindanao
+1737-05-03|JKT|Valckenier governor-general|法爾克尼爾就任總督|He will be blamed for the massacre of Chinese in 1740. Spain makes peace with the new sultan of Jolo.|他日後須為 1740 年華人大屠殺負責。同年西班牙與和樂新蘇丹議和。|Adriaan_Valckenier Spanish–Moro_conflict
+1738|JKT|Van Imhoff comes back to Batavia|范因霍夫返回巴達維亞|His quarrel with Governor Valckenier splits the Dutch council.|他與總督法爾克尼爾的對立，造成荷印評議會分裂。|1740_Batavia_massacre
+1739|JKT|Sugar crisis around Batavia|巴達維亞糖業危機|Prices fall and Chinese mill workers lose their jobs, which prepares the ground for the violence of 1740.|糖價下跌，華人蔗工失業，為隔年的慘劇埋下伏筆。|1740_Batavia_massacre
+1741|SMG|Java War|爪哇戰爭|Chinese and Javanese together besiege Semarang from June. The Dutch relieve it late in the year.|華人與爪哇人聯手自六月圍攻三寶壟，年底荷軍解圍。|Java_War_(1741–1743)
+1742-06-30|SOL|Kartasura falls to the rebels|起義軍攻入卡塔蘇拉|King Pakubuwono II flees through a hole in the palace wall on a Dutch officer's back.|帕庫布沃諾二世由荷蘭軍官背著，從宮牆破洞逃出。|Mataram_Sultanate
+1743|SMG|Java's north coast goes to the VOC|荷蘭取得爪哇北岸|This is the price for putting Pakubuwono II back on his throne.|這是荷蘭協助帕庫布沃諾二世復位的代價。|Java_War_(1741–1743)
+1745|MAD|The Dutch attack Madura|荷蘭攻打馬都拉|Cakraningrat IV loses his island. On Bohol a revolt led by Francisco Dagohoy has begun.|恰克拉寧格拉四世失去領地。同時期保和島爆發達哥霍伊起義。|Java_War_(1741–1743) Dagohoy_rebellion
+1746|MAD|Cakraningrat IV exiled|恰克拉寧格拉四世流放|The Dutch send their former ally to the Cape. Prince Mangkubumi rebels in Java.|荷蘭把昔日盟友流放好望角。同年曼庫布米親王在爪哇起兵。|Java_War_(1741–1743) Treaty_of_Giyanti
+1747|PRK|Dutch treaty with Perak|荷蘭再約霹靂|The VOC again gets the tin of the kingdom.|荷蘭東印度公司再次取得當地錫礦。|Selangor_Sultanate
+1748|BTN|A queen regent in Banten|萬丹王后奪權|Ratu Sharifa has her husband exiled with Dutch help, which leads to revolt in 1750.|王后借荷蘭之力流放丈夫，埋下 1750 年叛亂的種子。|Banten_Sultanate
+1749|SOL|A king signs away his kingdom|國王交出王國|The dying Pakubuwono II cedes Mataram to the Dutch company.|垂死的帕庫布沃諾二世把馬打蘭讓給荷蘭公司。|Treaty_of_Giyanti
+1750|BTN|Revolt of Kyai Tapa|塔巴長老起義|Rebels in Banten defeat a force of 800 Dutch soldiers.|萬丹起義軍擊敗八百名荷軍。|Banten_Sultanate
+1751|JOL|Sultan of Sulu arrested|蘇祿蘇丹遭逮捕|Baptised in Manila the year before, Alimudin is suspected of treachery on his way home.|前一年在馬尼拉受洗的阿里穆丁，返國途中被疑叛變而遭囚。|Spanish–Moro_conflict
+1752|BTN|Banten a Dutch vassal|萬丹淪為荷蘭藩屬|The company also takes the sultan's lands in Sumatra and Borneo.|荷蘭公司也取得萬丹在蘇門答臘與婆羅洲的領地。|Banten_Sultanate
+1753|JOL|War on the Moro fleets|西班牙反擊摩洛艦隊|Spain claims 150 boats destroyed and 500 captives freed.|西班牙宣稱擊毀一百五十艘船，救出五百名俘虜。|Spanish–Moro_conflict
+1754-09-22|YOG|Talks at Giyanti|吉揚提談判|The Dutch governor Hartingh meets Prince Mangkubumi and offers to divide Java.|荷蘭官員哈廷與曼庫布米親王會面，提議分割爪哇。|Treaty_of_Giyanti
+1756-06|TIM|Dutch treaty in Timor|荷蘭與帝汶諸王簽約|Nobles from 77 small states put themselves under the VOC at Kupang.|七十七個小邦的貴族在古邦簽約，接受荷蘭保護。|Portuguese_Timor
+1757|SOL|Mataram split again|馬打蘭再度分割|Prince Mas Said receives his own state, the Mangkunegaran.|馬斯‧賽義德親王取得自己的領地芒庫尼加蘭。|Java_War Treaty_of_Giyanti
+1758|JOL|Chinese driven from Manila join Jolo|馬尼拉華人投奔和樂|Some four thousand expelled Chinese strengthen the sultanate.|約四千名遭驅逐的華人加入蘇祿。|Spanish–Moro_conflict
+1759|MNL|Governor Arandia dies|阿蘭迪亞總督去世|The archbishop is in charge when the British attack three years later.|總督職位後來由總主教代理，三年後英軍來犯。|British_occupation_of_Manila
+1544|TER|A book about the Moluccas|《摩鹿加志》|António Galvão writes down the customs of the Spice Islands about this time.|加爾旺約在此時寫下香料群島的風土。|Antonio_Galvão
+1588-10-26|MNL|The Tondo conspiracy betrayed|東都密謀敗露|Chiefs around Manila had planned a rising with help from Brunei and Japan. Their leaders are executed.|馬尼拉一帶首領計畫聯合汶萊與日本起事，消息走漏後主謀遭處決。|Tondo_Conspiracy
+1687|MNL|Dampier off Manila|丹皮爾在馬尼拉外海|English buccaneers of the Cygnet seize a Spanish ship and sail on towards Australia.|英國海盜船「天鵝號」擄獲西班牙船，隨後航向澳洲。|William_Dampier
+1692..1697|MLK|Governor Vosberg in Malacca|麻六甲長官福斯貝格|Gelmer Vosberg runs the Dutch town.|荷蘭人福斯貝格治理麻六甲。|Dutch_Malacca

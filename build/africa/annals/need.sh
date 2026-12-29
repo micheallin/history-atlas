@@ -1,0 +1,1 @@
+cd /home/user/an; for g in central west south nile north; do [ -f $g'1.txt' ] && grep -v '^none' $g'1.txt' | cut -d'|' -f4; done | sed 's/;;/\n/g' | sort -u > ts.txt; while read t; do g=$(echo "$t"|sed 's/ /_/g;s#/#%2F#g'); [ -f "/tmp/w/wiki/$g.txt" ] || echo "$t"; done < ts.txt > need.txt; wc -l < need.txt

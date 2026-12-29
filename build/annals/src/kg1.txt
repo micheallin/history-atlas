@@ -1,0 +1,202 @@
+936|Wang Geon defeats Sin Geom of Later Baekje at the Illi River. Gyeon Hwon dies soon after.|王建在一利川擊敗後百濟神劍；甄萱不久病死。|隔一利川而陣|Q:GS
+937|Kim Bu, once king of Silla, gives Wang Geon the jade belt of the Silla kings.|前新羅王金傅把鑲金玉腰帶獻給高麗太祖。|排方腰帶|Q:GS
+938|Goryeo adopts the era name of Later Jin and builds the outer wall of Pyongyang.|高麗行用後晉年號，修築西京羅城。|西京羅城|Q:GS
+939|Later Jin gives the king of Goryeo a title.|後晉遣使冊封高麗王。|晉遣國子博士|Q:GS
+940|Taejo builds a hall with portraits of Goryeo's founding heroes.|高麗太祖重修新興寺，設功臣堂，繪三韓功臣像。|置功臣堂|Q:GS
+941|Yu Geumpil, Goryeo's great general, dies.|高麗名將庾黔弼去世。|庾黔弼卒|Q:GS
+942|Goryeo breaks with the Khitan because they destroyed Balhae, and lets their gift of fifty camels starve.|契丹送駱駝五十匹，太祖因契丹滅渤海而斷交。|槖駝五十匹|Q:GS
+943|Taejo leaves his Ten Injunctions and dies.|高麗太祖親授訓要後去世。|親授訓要|Q:GS
+944|Goryeo's new king Hyejong tells Later Jin of his accession.|高麗惠宗遣使後晉，告知繼位。|告嗣位|Q:GS
+945|King Hyejong dies after Wang Gyu's plot, and Jeongjong succeeds.|王規謀害惠宗未成；惠宗去世，定宗繼位。|薨于重光殿|Q:GS
+946|King Jeongjong gives seventy thousand seok of grain to temples to support the study of Buddhism.|高麗定宗以穀七萬石納諸寺，獎勵佛學。|穀七萬石|Q:GS
+947|Goryeo builds the royal wall at Pyongyang.|高麗修築西京王城。|築西京王城|Q:GS
+948|Goryeo adopts the era name of Later Han.|高麗行用後漢年號。|始行後漢年號|Q:GS
+949|King Jeongjong dies and his plan to move the capital to Pyongyang ends. Gwangjong succeeds.|定宗去世，遷都西京計畫中止；光宗繼位。|決議移都西京|Q:GS
+950|Goryeo's King Gwangjong takes his own era name, Gwangdeok.|高麗光宗建元光德。|建元光德|Q:GS
+951|Goryeo founds Bongeunsa in memory of Taejo and adopts the Later Zhou era name.|高麗創建大奉恩寺，行用後周年號。|創大奉恩寺|Q:GS
+952|Goryeo sends envoys to Later Zhou.|高麗遣使到後周。|徐逢如周|Q:GS
+953|Later Zhou gives the king of Goryeo a title.|後周遣使冊封高麗王。|周遣衛尉卿王演|Q:GS
+954|Goryeo founds Sungseonsa temple in memory of the king's mother.|高麗創建崇善寺，為先妣追福。|創崇善寺|Q:GS
+955|Goryeo sends two missions to Later Zhou.|高麗兩度遣使到後周。|王融如周|Q:GS
+956|Later Zhou sends Xue Wenyu to raise the king's title.|後周派薛文遇到高麗，加封高麗王。|薛文遇|Q:GS
+957|The king of Goryeo watches archery on the polo field.|高麗光宗在毬庭觀射。|觀射于毬庭|Q:GS
+958|Goryeo holds its first civil service examination, on the advice of Ssanggi.|高麗依雙冀建議首次設置科舉。|始置科擧|Q:GS
+959|Goryeo sends Later Zhou copper and crystals.|高麗遣使送銅五萬斤與水晶給後周。|銅五萬斤|Q:GS
+960|Goryeo fixes the colours of official dress and names Gaegyeong the imperial capital.|高麗定百官公服，改稱開京為皇都。|改開京爲皇都|Q:GS
+961|The king of Goryeo repairs his palace and moves out for the time being.|高麗修繕宮闕，光宗暫時移居。|修宮闕|Q:GS
+962|Goryeo sends its first envoys to Song.|高麗遣使到宋朝。|如宋，獻方物|Q:GS
+963|Goryeo founds Gwibeopsa temple and adopts the Song era name.|高麗創建歸法寺，行用宋朝年號。|行宋年號|Q:GS
+964|Bak Sugyeong, a founder general of Goryeo, dies.|高麗大匡朴守卿去世。|朴守卿卒|Q:GS
+965|The king of Goryeo names his son Ju crown prince.|高麗光宗立王子伷為太子。|立爲王太子|Q:GS
+966|Choe Geoeop and others pass Goryeo's examination.|高麗賜崔居業等及第。|崔居業|Q:GS
+968|King Gwangjong holds Buddhist feasts to wash away his sins and bans killing animals.|高麗光宗廣設齋會懺罪，並禁止屠殺。|廣設齋會|Q:GS
+969|The king's brother Uk dies in Goryeo.|高麗光宗之弟旭去世。|王弟旭卒|Q:GS
+970|The king of Goryeo visits Gwibeopsa temple.|高麗光宗到歸法寺。|幸歸法寺|Q:GS
+971|An earthquake is recorded in Goryeo.|高麗記錄地震。|地震|Q:GS
+972|Goryeo records an earthquake and sends Seo Hui and others to Song.|高麗二月地震；徐熙等出使宋朝。|徐熙等如宋|Q:GS
+973|Baek Sayu and others pass Goryeo's examination.|高麗賜白思柔等及第。|白思柔|Q:GS
+974|The hermit Yeonga plots a revolt at Pyongyang and is executed.|西京居士緣可謀叛伏誅。|緣可謀叛|Q:GS
+975|King Gwangjong dies and Gyeongjong succeeds.|高麗光宗去世，景宗繼位。|薨于正寢|Q:GS
+976|Goryeo sets up the field and woodland system, which grants land by rank.|高麗首次制定各品田柴科。|始定各品田柴科|Q:GS
+977|The king of Goryeo tests scholars himself on the palace lake.|高麗景宗在東池龍船親試進士。|親試進士|Q:GS
+978|Kim Bu, the last king of Silla, dies. Song envoys visit Goryeo.|新羅末代國王金傅去世，諡敬順。宋遣使來。|謚敬順|Q:GS
+979|Many thousands of Balhae people take refuge in Goryeo.|渤海人數萬投奔高麗。|渤海人數萬來投|Q:GS
+980|Wang Seung plots a revolt in Goryeo and is executed.|高麗王承等謀逆伏誅。|王承等謀逆|Q:GS
+981|King Gyeongjong dies and Seongjong succeeds.|高麗景宗去世，成宗繼位。|召堂弟開寧君治|Q:GS
+982|Goryeo renames its offices.|高麗成宗改百官名號。|改百官號|Q:GS
+983|Goryeo sets up twelve provinces and fixes its chief ministries.|高麗首次設置十二牧，定三省六曹七寺。|始置十二牧|Q:GS
+984|Jurchens stop Goryeo's men from building a fort by the Yalu.|女真阻止高麗在鴨綠江岸築城，高麗軍潰。|女眞以兵遏之|Q:GS
+985|Song asks Goryeo to join a war on the Khitan. Goryeo bans turning homes into temples.|宋請高麗合攻契丹。高麗禁止捨家為寺。|禁捨家爲寺|Q:GS
+986|The Khitan ask Goryeo for peace.|契丹遣厥烈到高麗請和。|厥烈來請和|Q:GS
+987|Goryeo names village heads and stops the Palgwanhoe rites in both capitals.|高麗改設村長、村正，停兩京八關會。|停兩京八關會|Q:GS
+988|Goryeo sets up its five royal shrines.|高麗首次制定五廟。|始定五廟|Q:GS
+989|Goryeo starts to build its royal ancestral temple.|高麗開始營建太廟。|始營|Q:GS
+990|King Seongjong honours dutiful sons and faithful wives.|高麗成宗下令訪求孝子順孫、義夫節婦並表揚。|孝子順孫|Q:GS
+991|Goryeo sets up altars of soil and grain, and Han Eongong brings the Buddhist canon from Song.|高麗首立社稷；韓彥恭自宋帶回大藏經。|獻大藏經|Q:GS
+992|Goryeo renames its districts, posts and river ports.|高麗改州府郡縣、關驛、江浦名號。|江浦號|Q:GS
+994|Goryeo adopts the Khitan era name and breaks with Song.|高麗開始行用契丹統和年號。|始行契丹統和年號|Q:GS
+995|Goryeo sends ten boys to learn the Khitan language.|高麗派童子十人到契丹學習語言。|習其語|Q:GS
+996|Goryeo casts iron coins, and the Khitan give its king a title.|高麗鑄造鐵錢；契丹冊封高麗王。|鑄鐵錢|Q:GS
+997|King Seongjong dies and Mokjong succeeds.|高麗成宗去世，穆宗繼位。|王疾大漸|Q:GS
+998|Seo Hui, the statesman who talked the Khitan into peace, dies.|高麗名臣徐熙去世。|徐熙卒|Q:GS
+999|The Khitan give Goryeo's king a further title, and Goryeo tells Song of Khitan pressure.|契丹加封高麗王；高麗向宋說明受契丹劫制。|契丹劫制|Q:GS
+1000|Goryeo founds Sunggyosa temple.|高麗創建崇教寺。|創崇敎寺|Q:GS
+1001|The king of Goryeo tours Jungwon and rewards officials along the way.|高麗穆宗巡視中原府，賞賜扈從與州郡官。|中原府|Q:GS
+1002|The king of Goryeo sacrifices at the ancestral temple.|高麗穆宗親祭太廟。|親享|Q:GS
+1003|Queen Dowager Cheonchu forces the prince Sun to become a monk.|高麗大良君詢被逼出家為僧。|逼大良君|Q:GS
+1004|Goryeo revises its examination rules.|高麗改定科舉法。|改定科擧法|Q:GS
+1005|Jurchens raid Deungju and burn over thirty settlements. Goryeo cuts posts for outside officials.|東女真寇登州，燒三十餘所；高麗裁減外官。|寇登州|Q:GS
+1006|Goryeo raises many officials and monks in rank, and records a comet.|高麗加授文武官勳階，並記錄彗星。|彗星見|Q:GS
+1007|Goryeo builds a nine-storey pagoda at Jingwansa.|高麗創建真觀寺九層塔。|眞觀寺九層塔|Q:GS
+1008|The king of Goryeo goes to Pyongyang for rites.|高麗穆宗到鎬京齋祭。|幸鎬京齋祭|Q:GS
+1009|Gang Jo overthrows and kills King Mokjong and puts Hyeonjong on the throne.|高麗康兆廢穆宗，立顯宗，穆宗遇害。|遂謀廢立|Q:GS
+1010|The Khitan emperor invades Goryeo with 400,000 men and captures Gang Jo.|契丹主率四十萬大軍攻高麗，康兆兵敗被擒。|步騎四十萬|Q:GS
+1011|The Khitan burn Goryeo's capital, and Yang Gyu dies fighting them.|契丹焚燒高麗京城；楊規與契丹軍力戰而死。|契丹戰死|Q:GS
+1012|The Khitan demand that the king come to court, and then claim six border forts.|契丹要高麗王親朝，又索取興化等六城。|等六城|Q:GS
+1013|The Khitan tell Goryeo of their new era name.|契丹告知高麗改元開泰。|改統和爲開泰|Q:GS
+1014|The Khitan attack Tongju. The generals Kim Hun and Choe Jil seize power in Goryeo.|契丹侵通州。高麗上將軍金訓、崔質作亂。|金訓、崔質等|Q:GS
+1015|The Khitan bridge the Yalu and attack Goryeo again.|契丹在鴨綠江架橋築城，再攻高麗。|作橋於鴨綠江|Q:GS
+1016|The Khitan beat Goryeo at Gwakju with great loss of life.|契丹耶律世良攻郭州，高麗軍死數萬人。|侵郭州|Q:GS
+1017|Goryeo holds Heunghwajin for nine days and beats the Khitan general Xiao Hezhuo.|契丹蕭合卓圍興化鎮九日不克，被高麗擊敗。|攻之九日不克|Q:GS
+1019|Gang Gamchan destroys the Khitan army at Gwiju.|姜邯贊在龜州大敗契丹軍，生還者僅數千人。|龜州，邯贊等邀戰|Q:GS
+1020|Goryeo honours Choe Chiwon in the shrine of Confucius.|高麗追贈崔致遠，從祀先聖廟。|崔致遠內史令|Q:GS
+1021|Goryeo brings Buddha relics from Gyeongju.|高麗取來慶州高僊寺的袈裟與佛頂骨。|佛頂骨|Q:GS
+1022|Goryeo honours Seol Chong of Silla in the shrine of Confucius.|高麗追贈新羅薛聰為弘儒侯，從祀先聖廟。|弘儒侯|Q:GS
+1023|The Khitan give a title to Goryeo's heir. An earthquake strikes Geumju.|契丹冊封高麗太子；金州地震。|金州地震|Q:GS
+1024|Goryeo prays for rain in a bad drought.|高麗自春大旱，民眾聚集祈雨。|自春旱甚|Q:GS
+1025|Choe Chung becomes an academician in Goryeo.|高麗任命崔冲為翰林學士。|崔冲爲翰林學士|Q:GS
+1026|Goryeo refuses to let Khitan troops pass on the way to the Jurchens.|契丹借道往東北女真，高麗不允。|請假途|Q:GS
+1027|A landslide falls on Mount Songak above Goryeo's capital.|高麗松岳山崩。|松岳崩|Q:GS
+1028|Jurchen raiders fail to take Pyeonghae.|女真攻高麗平海郡，不克而退。|攻平海郡|Q:GS
+1029|Goryeo completes the outer wall of its capital after 21 years. Dae Yeollim rebels against the Khitan.|高麗開京羅城竣工，歷時二十一年。渤海後裔大延琳叛契丹建國。|開京羅城成|Q:GS
+1030|Epidemic kills many in Goryeo's capital.|高麗京城疫病，死者眾多。|京城疫|Q:GS
+1031|King Hyeonjong of Goryeo dies and Deokjong succeeds.|高麗顯宗去世，德宗繼位。|俄而薨于重光殿|Q:GS
+1032|An earthquake shakes over ten counties around Sangju.|高麗尚州一帶十餘縣地震。|尙州界十餘縣|Q:GS
+1033|Goryeo begins its long northern wall under Yu So.|高麗命柳韶創置北境關城。|創置北境關城|Q:GS
+1034|King Deokjong of Goryeo dies.|高麗德宗去世。|薨于延英殿|Q:GS
+1035|Earthquakes strike Goryeo's capital and nineteen southern districts.|高麗京城地震，慶州等十九州也震。|十九州，地震|Q:GS
+1036|Goryeo forbids cutting wood on its famous mountains.|高麗禁止在名山樵採。|名山樵採|Q:GS
+1037|Goryeo sends 55 Jurchens who dealt with the Khitan to the capital.|高麗捕獲與契丹往來的東女真五十五人。|東女眞交通契丹|Q:GS
+1038|Goryeo again uses the Khitan era name.|高麗恢復行用契丹重熙年號。|始行契丹重熙年號|Q:GS
+1039|Goryeo asks the Khitan to pull down forts by the Yalu.|高麗請契丹撤除鴨綠江東的城堡。|請罷鴨江東|Q:GS
+1040|Over twenty Khitan households take refuge in Goryeo.|契丹東京民二十餘戶投奔高麗。|東京民二十餘戶|Q:GS
+1041|A comet stays in Goryeo's eastern sky for over twenty days.|高麗記錄彗星見於東方二十餘日。|彗星見東方|Q:GS
+1042|Goryeo prints the histories of the Han and Tang.|高麗新刊兩漢書與唐書。|新刊兩漢書|Q:GS
+1043|The Khitan send Xiao Shenwei to give the king of Goryeo a title.|契丹遣蕭慎微冊封高麗王。|冊封使蕭愼微|Q:GS
+1044|Kim Wonhyeon and others pass Goryeo's examination.|高麗賜金元鉉等及第。|金元鉉等及第|Q:GS
+1045|Goryeo prints commentaries on the Book of Rites and the Book of Songs.|高麗新刊《禮記正義》《毛詩正義》。|新刊禮記正義|Q:GS
+1046|King Jeongjong of Goryeo dies and Munjong succeeds.|高麗靖宗去世，文宗繼位。|壽三十三|Q:GS
+1047|The Khitan give King Munjong a title.|契丹遣使冊封高麗文宗。|來冊王|Q:GS
+1048|Twenty-six eastern Jurchen chiefs visit Goryeo's court.|東女真首領吳史等二十六人到高麗。|首領吳史等|Q:GS
+1049|The Khitan return thirty captives to Goryeo.|契丹送還擄去的高麗鳳州人三十名。|還|Q:GS
+1050|Yi Jayeon becomes a chief minister of Goryeo.|高麗任命李子淵等為宰相。|李子淵爲|Q:GS
+1051|Khitan envoys bring the king of Goryeo birthday greetings.|契丹遣使到高麗賀文宗生辰。|劉從備來|Q:GS
+1052|Goryeo orders five new calendars.|高麗命太史編撰十精曆、七曜曆等。|十精曆|Q:GS
+1053|The king of Goryeo feasts his ministers on a visit to the south hills.|高麗文宗登都護府南山宴請群臣。|登都護府南山|Q:GS
+1054|The Khitan set up an archery gate on the land east of Poju, on Goryeo's border.|契丹在抱州城東設弓口門欄。|弓口門欄|Q:GS
+1055|The Khitan give King Munjong a further title.|契丹遣使冊封高麗文宗。|來冊王|Q:GS
+1056|Thirty Japanese envoys arrive in Goryeo. Goryeo attacks Jurchen raiders.|日本使者三十人到高麗；高麗出兵征討東女真。|日本國使|Q:GS
+1057|Goryeo thanks the Khitan for a title.|高麗遣使契丹謝冊命。|謝賜冊命|Q:GS
+1058|Goryeo's ministers talk the king out of building ships to trade with Song.|高麗文宗想造大船通宋，群臣勸止。|造大船|Q:GS
+1059|Goryeo stores newly made books in the palace library.|高麗各州新刻書板，詔置秘閣。|詔置秘閣|Q:GS
+1060|Fire destroys an office and part of a palace hall in Goryeo.|高麗內史門下省失火，延燒會慶殿廊。|門下省火|Q:GS
+1061|Goryeo renames its chief secretariat.|高麗改內史為中書。|皆改中書|Q:GS
+1062|Jurchen chiefs visit Goryeo's court.|東女真毛乃等到高麗。|毛乃等來朝|Q:GS
+1063|The Khitan send Goryeo a copy of the Buddhist canon.|契丹送大藏經給高麗，文宗到西郊迎接。|契丹送大藏經|Q:GS
+1064|Khitan and Heishui people take refuge in Goryeo.|契丹與黑水人投奔高麗。|高奴等三人|Q:GS
+1065|Goryeo gives exam degrees to scholars who failed ten times.|高麗賜十舉不第的李元長等恩賜出身。|取十上不第者|Q:GS
+1066|The Khitan call their state Great Liao again. An earthquake shakes Goryeo's capital.|契丹恢復國號大遼。高麗京城地震。|復國號曰大遼|Q:GS
+1067|Heungwangsa, a temple of 2,800 rooms, is finished after twelve years.|高麗興王寺落成，共二千八百間，歷時十二年。|十二年而功畢|Q:GS
+1068|Goryeo rewards soldiers for a victory on the east border.|高麗東界兵馬使報捷，文宗賞賜希悅等人。|賜希悅等|Q:GS
+1069|Drought strikes Goryeo.|高麗四月乾旱。|夏四月，旱|Q:GS
+1070|Goryeo opens charcoal and iron stores around the capital.|高麗在京城四面設炭鐵庫。|炭鐵庫|Q:GS
+1071|Goryeo renews ties with Song by way of Fujian.|高麗移文福建，請備禮向宋朝貢。|移牒福建|Q:GS
+1072|The officer Geosin plots a revolt in Goryeo and is executed.|高麗校尉巨身謀逆伏誅。|巨身謀逆|Q:GS
+1073|Thirty thousand lamps light Goryeo's capital each night of a festival. Japanese traders arrive.|高麗燃燈會每夜點燈三萬盞。日本人王則貞等來。|各三萬盞|Q:GS
+1074|In a drought Goryeo moves its market, a rite to bring rain.|高麗因旱徙市祈雨。|以旱，徙市|Q:GS
+1075|In a drought Goryeo sends building workers home. Japanese traders arrive.|高麗因旱放還土木役夫。日本商人大江等來。|放諸處土木役夫|Q:GS
+1076|Goryeo revises its offices.|高麗改定官制。|改官制|Q:GS
+1077|The king of Goryeo inspects repairs around his capital. Tamna sends tribute.|高麗文宗巡視京城修築；耽羅國獻方物。|察修築之狀|Q:GS
+1078|Song envoys reach Goryeo after a long break, to great joy.|宋使安燾等到高麗，兩國久絕後復通。|時與宋絶久|Q:GS
+1079|Song sends doctors and medicines to the sick king of Goryeo.|宋朝應高麗之請派醫官送藥。|當國醫寡術|Q:GS
+1080|The stone pagoda of Heungwangsa is finished.|高麗興王寺石塔落成。|石塔成|Q:GS
+1081|Lightning strikes a temple hall in Goryeo.|高麗寧州靈化寺佛殿遭雷擊。|雷震|Q:GS
+1082|The king of Goryeo travels south to the hot springs.|高麗文宗南行到溫水郡。|至溫水郡|Q:GS
+1083|King Munjong dies; Sunjong follows for three months, then Seonjong.|高麗文宗去世；順宗繼位數月也去世，宣宗繼位。|廟號文宗|Q:GS
+1084|Goryeo beats Jurchen raiders at Heunghae. Song sends envoys to mourn Munjong.|高麗擊敗入侵興海的東女真；宋遣使祭奠文宗。|東女眞寇興海郡|Q:GS
+1085|The king's brother, the monk Uicheon, slips away to Song to study.|高麗王弟僧煦（義天）私自入宋求法。|王弟釋煦|Q:GS
+1086|Officers from both capitals train in archery for months in Goryeo.|高麗召兩京武官閱射數月。|召兩京武官|Q:GS
+1087|Goryeo celebrates the completion of its Buddhist canon.|高麗到開國寺慶成大藏經。|慶成大藏經|Q:GS
+1088|Goryeo asks Liao not to open a border market.|高麗請遼罷設鴨江榷場。|乞罷榷場|Q:GS
+1089|The queen mother of Goryeo founds Gukcheongsa.|高麗王太后創建國清寺。|始創國淸寺|Q:GS
+1090|Goryeo stops work on two great temples.|高麗停止弘圓、國清二寺工程。|兩寺之役|Q:GS
+1091|Song asks Goryeo for a long list of rare books.|宋朝開列書目，向高麗訪求善本。|所求書目錄|Q:GS
+1092|The queen mother of Goryeo dies at Pyongyang.|高麗王太后在西京去世。|王太后薨于西京|Q:GS
+1093|Goryeo seizes a ship carrying Song and Japanese crew with arms and mercury.|高麗捕獲載有宋人、倭人與兵器的海船。|倭人十九|Q:GS
+1094|King Seonjong of Goryeo dies, and his young son Heonjong succeeds.|高麗宣宗去世，獻宗繼位。|薨于延英殿內寢|Q:GS
+1095|Yi Jaui's plot fails, and Prince Gyerim takes the throne as Sukjong.|高麗李資義謀亂伏誅；獻宗禪位，肅宗即位。|謀亂伏誅|Q:GS
+1096|Goryeo orders prompt trials for prisoners and beats sea raiders.|高麗下令儘速審決疑獄，並擊敗海賊。|與海賊戰|Q:GS
+1097|Gukcheongsa is finished. Goryeo beats Jurchen ships at Jinmyeong.|高麗國清寺落成；擊退寇鎮溟的東女真賊船。|國淸寺成|Q:GS
+1098|Goryeo's justice ministry reports empty prisons.|高麗刑部奏報獄空。|奏獄空|Q:GS
+1099|Goryeo plans a southern capital at Yangju, today's Seoul.|高麗議建南京於楊州（今首爾）。|議建南京于楊州|Q:GS
+1100|Song tells Goryeo of Emperor Zhezong's death.|宋告知高麗哲宗去世、徽宗即位。|哲宗皇帝崩|Q:GS
+1101|Goryeo sets up an office to build its southern capital, and coins come into use.|高麗設南京開創都監；鑄錢流通。|南京開創都監|Q:GS
+1102|Western Jurchens bring tribute to Goryeo.|西女真高舍等到高麗獻方物。|西女眞高舍|Q:GS
+1103|Two earthquakes shake Goryeo's capital.|高麗京城兩度地震。|京城地震|Q:GS
+1104|The Jurchens beat Goryeo's army outside Jeongju.|高麗林幹在定州城外敗於女真。|定州城外，敗績|Q:GS
+1105|King Sukjong of Goryeo dies and Yejong succeeds.|高麗肅宗去世，睿宗繼位。|薨于輦中|Q:GS
+1106|Goryeo sends new officials to bring runaway peasants home.|高麗首派監務官安撫流亡，流民漸還。|始差監務官|Q:GS
+1108|Yun Gwan's new forts come under Jurchen siege at Ungju.|女真圍攻高麗雄州城，被擊退。|女眞圍雄州|Q:GS
+1110|Jurchen envoys visit Goryeo's court.|東女真史顯等到高麗。|史顯等|Q:GS
+1111|Goryeo frees and pardons prisoners.|高麗頒德音，減免刑罰。|頒德音|Q:GS
+1112|The queen mother dies in Goryeo, and the chief monk Do is exiled.|高麗王太后柳氏去世；僧統竀流放巨濟。|王太后柳氏薨|Q:GS
+1113|Goryeo makes two gardens beside the palace.|高麗在宮南設花園二處。|置花園二|Q:GS
+1114|Goryeo hears that Aguda of the Jurchens has rebelled against Liao.|高麗記載生女真阿骨打舉兵叛遼。|阿骨打擧兵叛|Q:GS
+1115|Liao asks Goryeo for troops against the Jurchens.|遼將伐女真，遣使向高麗請兵。|遣使來請兵|Q:GS
+1116|Song gives Goryeo its new court music, Dasheng.|宋朝賜高麗大晟樂。|賜大晟樂|Q:GS
+1117|Goryeo takes Poju from the falling Liao and names it Uiju, with the Yalu as border.|遼棄抱州，高麗收取改名義州，以鴨綠江為界。|以鴨江爲界|Q:GS
+1118|Goryeo rebuilds Anhwasa temple.|高麗重修安和寺落成。|安和寺成|Q:GS
+1119|Goryeo raises its long wall by three feet.|高麗增築長城三尺。|增築長城三尺|Q:GS
+1120|The king of Goryeo writes a poem on the founders Kim Nak and Sin Sunggyeom.|高麗睿宗見功臣金樂、申崇謙偶像，感歎賦詩。|王感歎賦詩|Q:GS
+1121|The king of Goryeo has scholars lecture on the Book of Rites.|高麗睿宗命朴昇中講《禮記月令》。|講禮月令|Q:GS
+1122|King Yejong of Goryeo dies, and Yi Jagyeom's grandson Injong succeeds.|高麗睿宗去世，仁宗繼位。|取國璽以授之|Q:GS
+1123|The Song envoy Lu Yundi visits Goryeo.|宋使路允迪、傅墨卿到高麗。|路允迪|Q:GS
+1124|Yi Jagyeom's rival Choe Hongjae is exiled in Goryeo.|高麗崔弘宰流放褥地島。|流同知樞密院事崔弘宰|Q:GS
+1125|Goryeo sends envoys to Jin, which destroys Liao this year.|高麗遣使到金；同年金滅遼。|金滅遼|Q:GS
+1127|Goryeo recalls officials exiled by Yi Jagyeom.|高麗召還遭李資謙流放的官員。|資謙所流|Q:GS
+1128|The Song envoy Yang Yingcheng asks Goryeo for a road to Jin.|宋使楊應誠到高麗，想借道往金。|楊應誠|Q:GS
+1129|Goryeo brings a Buddha relic into its palace.|高麗迎佛骨置於仁德宮。|延佛骨|Q:GS
+1130|Kim Busik joins the chief ministers and edits the state history.|高麗金富軾任政堂文學、修國史。|政堂文學修國史|Q:GS
+1131|Goryeo bans the study of Laozi and Zhuangzi in schools.|高麗禁止諸生研習老莊之學。|老莊之學|Q:GS
+1132|Goryeo starts to rebuild its palace. Students protest over a faulty exam question.|高麗開始修復宮闕；貢院試題有誤，國學生請改試。|始修宮闕|Q:GS
+1133|Kim Busik lectures the king on the classics.|高麗命金富軾講《易》《尚書》。|金富軾講易|Q:GS
+1134|Goryeo first uses Song court music at its ploughing rite.|高麗祭籍田首用大晟樂。|始用大晟樂|Q:GS
+1136|Kim Busik takes Pyongyang and ends Myocheong's revolt.|金富軾攻陷西京，趙匡自焚死，妙清之亂平定。|趙匡自焚死|Q:GS
+1137|An earthquake strikes Pyongyang.|高麗西京地震。|西京地震|Q:GS
+1138|Goryeo renames its palace halls.|高麗改宮殿名，唯慶寧殿、秘書閣不改。|秘書閣不改|Q:GS
+1139|Kim Busik reads Sima Guang's testament to the king.|高麗命金富軾讀司馬光遺表。|讀司馬光遺表|Q:GS
+1140|The king of Goryeo returns to his new palace.|高麗仁宗回到新宮。|還新闕|Q:GS
+1141|Jin tells Goryeo of its new era name.|金告知高麗改元皇統。|改元皇統|Q:GS
+1142|Goryeo adopts the Jin era name, and Jin gives its king a title.|高麗開始行用金皇統年號，金遣使冊封。|始行金皇統年號|Q:GS
+1143|An official of Goryeo loses his post for marrying a singer.|高麗景誠因娶倡女為妻遭諫官彈劾。|取倡女爲妻|Q:GS
+1144|Hail falls in Goryeo.|高麗降雹。|雨雹|Q:GS

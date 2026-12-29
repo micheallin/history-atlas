@@ -1,0 +1,62 @@
+1091|Su Zhe is a vice chief minister. Xia raids Linzhou.|西夏侵擾麟州、府州。|麟
+1092|Zhezong marries Empress Meng. Xia attacks Huanzhou and is ambushed.|宋哲宗立孟皇后。西夏攻環州，中伏敗退。|環州
+1093|Dowager Gao dies, and Zhezong rules in his own right.|高太后去世，宋哲宗親政。|太皇太后高氏崩
+1094|Zhang Dun becomes chief minister and brings back the New Policies. Su Shi is sent to Huizhou.|章惇任宰相，恢復新法，蘇軾貶惠州。|章惇
+1095|Zhezong's ministers settle scores with the Yuanyou party.|新黨持續追貶元祐舊臣。|元祐
+1096|Xia raids the Song border and takes the Jinming fort. Empress Meng is deposed.|西夏大舉侵宋，攻陷金明寨。宋哲宗廢孟皇后。|金明
+1097|Song builds Pingxia fort inside Xia lands. Su Shi is sent to Hainan.|宋築平夏城。蘇軾再貶海南。|平夏
+1098|Song beats a great Xia attack on Pingxia.|西夏大舉攻平夏城，宋將章楶擊退。|平夏
+1099|Song takes Qingtang, and Xia sues for peace.|宋取青唐，西夏求和。|青唐
+1101|Emperor Daozong of Liao dies. Song's Huizong tries to balance the old and new parties.|遼道宗去世，天祚帝繼位。宋徽宗初年試圖調和新舊兩黨。|遼主殂於行宮
+1102|Cai Jing becomes chief minister and has the Yuanyou party's names cut in stone.|蔡京任宰相，立元祐黨人碑。|蔡京
+1103|Song's ban on the Yuanyou scholars spreads, and their books are burned.|宋下令銷毀蘇軾、黃庭堅等人文集。|文集
+1104|Wang Hou completes the conquest of the Qingtang region.|王厚收復青唐，宋設西寧州等。|王厚
+1105|Zhu Mian starts to collect rare stones for the emperor's garden.|朱勔在蘇州主持應奉局，運送花石綱。|花石
+1106|A comet leads Huizong to pull down the party stone. Cai Jing falls.|彗星出現，宋徽宗毀元祐黨人碑，蔡京罷相。|蔡京
+1107|Cai Jing returns to power. Cheng Yi dies.|蔡京復相。理學家程頤去世。|程頤
+1108|Tong Guan takes Taozhou from the Tibetans.|童貫收復洮州。|洮州
+1109|Cai Jing is dismissed again. Drought strikes the Yangzi region.|蔡京再度罷相。江淮大旱。|旱
+1110|Zhang Shangying becomes chief minister and undoes some of Cai Jing's measures.|張商英任宰相，改革蔡京弊政。|商英
+1111|Tong Guan visits Liao and brings back Zhao Liangsi, who urges an alliance with the Jurchen.|童貫出使遼國，帶回獻聯金滅遼之策的馬植。|馬植
+1112|Aguda refuses to dance for the Liao emperor at the fish feast.|女真阿骨打在頭魚宴上拒絕為遼帝起舞。|頭魚
+1113|Aguda becomes chief of the Jurchen.|完顏阿骨打成為女真首領。|烏雅
+1115|Aguda founds the Jin state and defeats the Liao army.|阿骨打稱帝，建立金朝，並攻下黃龍府。|黃龍
+1116|Gao Yongchang rebels in Liao's Eastern Capital, and Jin takes it.|高永昌據遼東京稱帝，被金軍消滅。|永昌
+1117|Huizong takes the title of Daoist emperor.|宋徽宗自稱「教主道君皇帝」。|道君
+1118|Song sends envoys by sea to Jin. The Liao lands starve.|宋派馬政渡海出使金國。|馬政
+1119|Song Jiang's band is active in Shandong. Jin issues a Jurchen script.|宋江等人在京東起事。金創制女真文字。|女直字
+1121|Fang La is captured by the Song army.|宋軍平定方臘，方臘被俘。|方臘
+1123|Song buys back Yanjing from Jin. Aguda dies.|金把燕京等六州交給宋朝。金太祖阿骨打去世。|燕京
+1124|Western Xia submits to Jin. Yelü Dashi goes west.|西夏向金稱藩。耶律大石率部西走。|達實
+1126|Jin besieges Kaifeng twice and captures it.|金軍兩度圍攻開封，年底攻破。|京城
+1128|Zong Ze dies calling for the crossing of the river.|宗澤去世，臨終仍呼「過河」。|過河
+1131|Wu Jie holds Heshangyuan against Jin. Qin Hui becomes chief minister.|吳玠在和尚原擊敗金軍。秦檜任宰相。|和尚原
+1132|Gaozong returns to Lin'an. Qin Hui is dismissed.|宋高宗遷回臨安。秦檜罷相。|秦檜罷
+1133|Jin takes Heshangyuan's region, and Yue Fei puts down rebels in Jiangxi.|岳飛平定江西盜賊，獲賜「精忠岳飛」旗。|岳飛
+1135|Yue Fei subdues Yang Yao on Lake Dongting. Emperor Taizong of Jin dies.|岳飛平定洞庭湖楊么。金太宗去世，熙宗繼位。|楊么
+1136|Liu Yu's puppet state attacks Song and loses at Outang.|偽齊劉豫攻宋，在藕塘大敗。|藕塘
+1137|A mutiny takes forty thousand Song troops to Liu Yu. Jin then abolishes his state.|酈瓊率四萬人叛降劉豫。金廢除劉豫的齊國。|酈瓊
+1138|Song makes Lin'an its capital. Qin Hui returns and seeks peace.|宋定都臨安。秦檜復相，主持議和。|秦檜
+1139|Song and Jin make their first peace. Yue Fei protests.|宋金第一次議和，金歸還河南、陝西。|和議
+1142|Yue Fei has been killed, and the peace takes effect. Gaozong's mother comes home.|宋金和議生效，高宗生母韋太后南歸。|皇太后
+1143|The house of the executed general Yue Fei is turned into the state university.|宋把岳飛舊宅改為國子監太學。|詔以錢塘縣西岳飛宅爲國子監
+1144|Qin Hui is put in charge of new court ritual vessels and astronomical instruments.|秦檜奉命主持製造朝廷禮器與天文儀器。|命太師秦檜提舉製造
+1145|Qin Hui's mansion is honoured by the emperor. Jin and the Mongols fight.|宋高宗賜秦檜宅第，親臨其家。|秦檜
+1146|Jin fights the Mongols without success.|金與蒙古交戰，無法取勝。|蒙古
+1147|Jin makes peace with the Mongols and gives up forts.|金與蒙古議和，割地並歲贈牛羊米豆。|蒙古
+1148|Wuzhu, Jin's great general, dies.|金名將兀朮（完顏宗弼）去世。|宗弼薨
+1149|Wanyan Liang murders Emperor Xizong of Jin and takes the throne.|完顏亮弒金熙宗自立，即海陵王。|亮
+1150|Shi Quan tries to kill Qin Hui in the street.|施全行刺秦檜未遂，被處死。|施全
+1151|Han Shizhong dies. Wanyan Liang orders the walls of Yanjing extended.|韓世忠去世。金主完顏亮下令擴建燕京。|世忠
+1152|A mutiny at Qianzhou is put down.|虔州兵變，被宋軍平定。|虔州
+1153|Jin moves its capital to Yanjing.|金遷都燕京，改稱中都。|中都
+1154|Jin starts to issue paper money.|金開始發行交鈔。|交鈔
+1155|Qin Hui dies, and his son is dismissed.|秦檜去世，其子秦熺一同致仕。|秦熺
+1156|Gaozong declares that the peace with Jin was his own policy and will stand.|秦檜死後，宋高宗下詔重申與金講和的政策不變。|決講和之策
+1157|Wanyan Liang destroys the old Jin palaces in the north. Song revises rules for its colleges.|金毀上京舊宮殿。|上京
+1158|Wanyan Liang plans war on Song and starts rebuilding Kaifeng.|金主完顏亮準備攻宋，營建汴京。|汴京
+1159|Jin builds warships and collects horses for the attack on Song.|金造戰船、徵調兵馬，準備南侵。|戰船
+1160|Emperor Gaozong names Zhao Yuan, a descendant of the dynasty's founder, as his son.|宋高宗立宋太祖後裔趙瑗為皇子，即日後的孝宗。|藝祖皇帝七世孫也
+1162|Gaozong hands the throne to Xiaozong. Yue Fei's name is cleared.|宋高宗傳位孝宗。岳飛恢復名譽。|岳飛
+1164|Song and Jin agree on the Longxing peace.|宋金達成隆興和議。|和議
+1165|The new peace takes effect, with Song now a nephew rather than a vassal.|隆興和議生效，宋對金改稱姪，歲幣減為二十萬。|歲幣二十萬

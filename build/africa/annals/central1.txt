@@ -1,0 +1,186 @@
+1491|5|3|João I of Kongo|The king of Kongo is baptised|剛果國王受洗|Nzinga a Nkuwu is baptised by Portuguese priests and takes the name João.|剛果國王恩濟加‧恩庫武由葡萄牙神父施洗，取名若昂。|kg
+1509|||Afonso I of Kongo|Afonso of Kongo|剛果的阿方索|Afonso I wins the throne of Kongo from his brother and makes Catholicism the religion of the court.|阿方索一世擊敗兄弟取得剛果王位，天主教成為宮廷信仰。|kg
+1512|||Kilwa Kisiwani|The Portuguese give up Kilwa|葡萄牙人撤出基爾瓦|The Portuguese abandon the fort they had built at Kilwa seven years earlier.|葡萄牙人放棄七年前在基爾瓦建的堡壘。|dr
+1518|||Kingdom of Kongo|A bishop from Kongo|剛果出身的主教|Henrique, son of Afonso I, is made a bishop by the pope, the first from sub-Saharan Africa.|阿方索一世之子恩里克獲教宗任命為主教，是撒哈拉以南非洲第一人。|kg
+1543|||Afonso I of Kongo|End of Afonso’s reign|阿方索時代結束|About this time Afonso I dies after more than thirty years on the throne of Kongo.|阿方索一世在位三十多年後，約於此時去世。|kg
+1545|||Diogo I of Kongo|Diogo takes Kongo|迪奧戈奪得王位|Diogo I overthrows Pedro I and becomes king of Kongo.|迪奧戈一世推翻佩德羅一世，成為剛果國王。|kg
+1568|||Álvaro I of Kongo|The Jaga overrun Kongo|雅加人攻入剛果|Raiders called the Jaga drive King Álvaro I from his capital; Portuguese troops later help him back.|稱為「雅加」的武裝把國王阿爾瓦羅一世逐出都城，後來葡軍助他復位。|kg
+1589|||Mombasa|Two attacks on Mombasa|蒙巴薩連遭兩擊|A Portuguese fleet and the Zimba people from the south both attack Mombasa.|葡萄牙艦隊與來自南方的津巴人先後攻擊蒙巴薩。|mo
+1593|||Fort Jesus|Fort Jesus|耶穌堡|The Portuguese begin Fort Jesus to guard the harbour of Mombasa.|葡萄牙人開始興建耶穌堡，守衛蒙巴薩港。|mo
+1596|||Kingdom of Kongo|A diocese for Kongo|剛果設主教區|The pope makes São Salvador, the capital of Kongo, the seat of a bishop.|教宗把剛果都城聖薩爾瓦多定為主教座堂所在。|kg
+1622|||Battle of Mbumbi|War with Portugal|與葡萄牙開戰|A Portuguese army from Angola defeats Kongo’s nobles at Mbumbi, and King Pedro II strikes back.|安哥拉的葡軍在姆班比擊敗剛果貴族，國王佩德羅二世隨即反擊。|kg
+1631|8||Fort Jesus|Mombasa throws out the Portuguese|蒙巴薩驅逐葡萄牙人|Sultan Yusuf bin al-Hasan, baptised as Dom Jerónimo, returns to Islam and seizes Fort Jesus.|曾受洗為熱羅尼莫的蘇丹尤蘇夫重返伊斯蘭，奪下耶穌堡。|mo
+1641|||Garcia II of Kongo|Garcia II of Kongo|剛果的加西亞二世|Garcia II takes the throne of Kongo and allies with the Dutch in Luanda.|加西亞二世登上剛果王位，與占領羅安達的荷蘭人結盟。|kg
+1645|||Garcia II of Kongo|Capuchins in Kongo|嘉布遣會抵達剛果|Italian Capuchin missionaries land in Kongo.|義大利嘉布遣會傳教士抵達剛果。|kg
+1678|||Kongo Civil War|São Salvador destroyed|聖薩爾瓦多毀棄|The capital of Kongo is sacked in the civil war and lies empty for years.|剛果都城在內戰中遭洗劫，荒廢多年。|kg
+1696|3||Fort Jesus|Siege of Fort Jesus|圍攻耶穌堡|An Omani force lays siege to Fort Jesus; it falls after nearly three years.|阿曼軍隊圍攻耶穌堡，將近三年後才攻下。|mo
+1709|2||Kongo Civil War|Kongo united again|剛果重歸統一|Pedro IV defeats his rival at São Salvador and ends the long civil war.|佩德羅四世在聖薩爾瓦多擊敗對手，結束漫長內戰。|kg
+1728|3||Fort Jesus;;Timeline of Mombasa|Portugal back in Mombasa|葡萄牙重返蒙巴薩|A mutiny in the garrison lets the Portuguese take Fort Jesus back, for about a year.|守軍譁變，葡萄牙人重新取得耶穌堡，但只守了一年左右。|mo
+1729|11||Fort Jesus|Portugal loses Mombasa for good|葡萄牙永失蒙巴薩|A rising forces the Portuguese garrison out of Fort Jesus.|當地人起事，把葡萄牙守軍逐出耶穌堡。|mo
+1778|||Spanish Guinea;;History of Equatorial Guinea|Fernando Po to Spain|費爾南多波島歸西班牙|Portugal hands the island of Fernando Po and claims on the nearby coast to Spain.|葡萄牙把費爾南多波島與鄰近海岸的權利讓給西班牙。|ma
+1801|9||History of Seychelles|A sea fight at Mahé|馬埃島海戰|A British sloop captures a French ship anchored off Mahé in the Seychelles.|英國軍艦在塞席爾馬埃島外俘獲停泊的法國艦。|se
+1805|||Kingdom of Kongo|Garcia V of Kongo|剛果的加西亞五世|Garcia V breaks the custom of taking turns and declares himself king of Kongo.|加西亞五世打破輪流繼位的慣例，自立為剛果國王。|kg
+1806|||Omani Empire|Sayyid Said takes Oman|賽義德掌權阿曼|Said bin Sultan seizes power in Muscat; his rule will turn the empire towards East Africa.|賽義德‧本‧蘇爾坦在馬斯喀特奪權，日後把帝國重心移向東非。|za
+1808|||History of Chad|Bornu’s capital falls|博爾努都城陷落|Fulani warriors take Ngazargamu, capital of the Kanem–Bornu empire by Lake Chad.|富拉尼戰士攻下查德湖畔加涅姆-博爾努帝國的都城恩加扎爾加穆。|nd2
+1810|12||History of Seychelles|The islands change hands|印度洋島嶼易手|Mauritius surrenders to the British, and the Seychelles go with it.|模里西斯向英軍投降，塞席爾隨之易手。|se
+1811|4|23|History of Seychelles|Britain takes the Seychelles|英國接收塞席爾|Captain Beaver of HMS Nisus lands at Mahé and takes possession for Britain.|英艦「尼蘇斯」號艦長比弗登陸馬埃島，宣布歸英國所有。|se
+1814|||Mombasa|A Mazrui governor dies|馬茲魯伊總督去世|Ahmad ibn Muhammad, long-time Mazrui governor of Mombasa, dies.|長年治理蒙巴薩的馬茲魯伊總督艾哈邁德‧本‧穆罕默德去世。|mo
+1822|||Said bin Sultan|A limit on slave ships|限制販奴船|Sayyid Said signs a treaty with Britain that restricts the export of slaves from East Africa.|賽義德與英國簽約，限制從東非輸出奴隸。|za
+1823|||Mombasa|A new governor in Mombasa|蒙巴薩換總督|Sulayman ibn Ali of the Mazrui family takes over in Mombasa as Oman presses its claim.|馬茲魯伊家族的蘇萊曼‧本‧阿里接掌蒙巴薩，阿曼步步進逼。|mo
+1824|2|9|Mombasa|A British flag over Mombasa|蒙巴薩升英國旗|The Mazrui, threatened by Oman, accept a British protectorate that London never approves of.|受阿曼威脅的馬茲魯伊家族接受英國保護，但倫敦始終不認可。|mo
+1826|7||Mombasa|The British leave Mombasa|英國人離開蒙巴薩|The short British protectorate over Mombasa ends.|短暫的英國蒙巴薩保護地結束。|mo
+1827|||History of Equatorial Guinea|A base against the slave trade|反販奴基地|Britain sets up a naval station on Bioko to hunt slave ships.|英國在比奧科島設海軍基地，攔截販奴船。|ma
+1828|||Said bin Sultan|Clove fields on Zanzibar|尚吉巴的丁香園|Sayyid Said takes over plantations on Zanzibar and expands clove growing with slave labour.|賽義德接收尚吉巴的莊園，以奴隸勞力擴大種植丁香。|za
+1830|||Kingdom of Kongo|Kongo gets a new king|剛果換王|Garcia V’s reign ends and André II takes the throne of Kongo.|加西亞五世時代結束，安德烈二世登上剛果王位。|kg
+1833|||History of Tanzania|Zanzibar trades with America|尚吉巴與美國通商|Sayyid Said signs a trade treaty with the United States.|賽義德與美國簽訂通商條約。|za
+1837|||Timeline of Mombasa|End of the Mazrui in Mombasa|馬茲魯伊失去蒙巴薩|Sayyid Said takes Mombasa from the Mazrui family.|賽義德從馬茲魯伊家族手中奪下蒙巴薩。|mo
+1838|||History of Gabon|France on the Gabon estuary|法國進入加彭河口|A coastal chief signs the first of the treaties that open Gabon to France.|一名沿岸酋長與法國簽約，加彭由此向法國開放。|li
+1839|||History of Kenya|Zanzibar grows|尚吉巴壯大|Plantations, the slave trade and the Omani court’s move to Zanzibar bind the East African coast together.|莊園、奴隸貿易與阿曼宮廷遷往尚吉巴，把東非海岸連成一體。|za
+1841|||History of the Comoros|Mayotte ceded to France|馬約特島讓給法國|Andriantsoly, ruler of Mayotte, hands his island to the French.|馬約特統治者安德里安楚利把島讓給法國。|cm
+1842|||History of Gabon|A mission in Gabon|加彭的傳教站|American missionaries from New England open a mission at the mouth of the Komo River.|來自新英格蘭的美國傳教士，在科莫河口設立傳教站。|li
+1843|||History of Equatorial Guinea|Britain leaves Bioko|英國撤離比奧科|The British move their anti-slavery base to Sierra Leone and Spain takes the island back in hand.|英國把反販奴基地遷往獅子山，西班牙重新掌管該島。|ma
+1844|||White people in Kenya|A missionary at Mombasa|蒙巴薩的傳教士|The German missionary Johann Ludwig Krapf settles near Mombasa; his wife and baby die there within months.|德國傳教士克拉普夫落腳蒙巴薩，數月內妻子與新生兒病逝。|mo
+1845|||Timeline of Zanzibar City|The Hamerton Treaty|哈默頓條約|Sayyid Said promises Britain to stop shipping slaves outside his African and Arabian lands.|賽義德向英國承諾，不再把奴隸運出他在非洲與阿拉伯的領地。|za
+1846|||History of Chad|The end of the Sayfawa|賽法瓦王朝告終|The dynasty that had ruled Kanem and Bornu for centuries comes to an end.|統治加涅姆與博爾努數百年的王朝結束。|nd2
+1848|5|11|History of Tanzania|Snow on the equator|赤道上的雪|The missionary Johannes Rebmann sees Kilimanjaro; many in Europe refuse to believe in its snow.|傳教士雷布曼望見吉力馬札羅山，歐洲許多人不信赤道會有雪。|ks
+1849|||Libreville|Libreville|自由市|Freed slaves from a captured ship are settled on the Gabon estuary in a town called Libreville.|從截獲的奴隸船上釋放的人，在加彭河口安家，取名「自由市」。|li
+1850|||Timeline of Zanzibar City|The Kidichi baths|基迪奇浴場|Baths in Persian style are built at Kidichi for Sayyid Said’s Persian wife.|賽義德為波斯妻子在基迪奇建造波斯式浴場。|za
+1852|||Heinrich Barth|Barth in Bagirmi|巴爾特走訪巴吉爾米|The German explorer Heinrich Barth travels south-east of Lake Chad to the kingdom of Bagirmi.|德國探險家巴爾特前往查德湖東南的巴吉爾米王國。|nd2
+1854|5|31|David Livingstone|Livingstone comes out at Luanda|李文斯頓走到羅安達|After months on foot from the upper Zambezi, Livingstone reaches the Atlantic at Luanda.|李文斯頓從上尚比西河步行數月，抵達大西洋岸的羅安達。|lu
+1855|||Paul Du Chaillu|Du Chaillu among the gorillas|杜沙尤見到大猩猩|Paul Du Chaillu sets out into inland Gabon and later brings gorilla specimens to a doubting public.|杜沙尤深入加彭內陸，後來把大猩猩標本帶給半信半疑的大眾。|li
+1856|10|19|Said bin Sultan|Death of Sayyid Said|賽義德去世|Sayyid Said dies at sea; his empire is split between a son in Oman and a son in Zanzibar.|賽義德死於海上，帝國由阿曼與尚吉巴的兩個兒子分治。|za
+1857|6||History of Tanzania|Burton and Speke set out|波頓與斯皮克出發|Richard Burton and John Speke leave the coast to look for the great lakes.|波頓與斯皮克從海岸出發，尋找內陸大湖。|da
+1858|8||John Hanning Speke|Lake Victoria|維多利亞湖|John Speke reaches the great lake he names Victoria and guesses that it feeds the Nile.|斯皮克抵達大湖，命名為維多利亞，猜想那是尼羅河的源頭。|mw
+1859|||Kingdom of Kongo|Portugal picks a king|葡萄牙扶立國王|Portuguese troops help Pedro V defeat his rival for the throne of Kongo.|葡軍協助佩德羅五世擊敗爭奪剛果王位的對手。|kg
+1861|||Swahili coast|Zanzibar and Oman part|尚吉巴與阿曼分家|Britain arbitrates and Zanzibar becomes a sultanate separate from Oman.|經英國仲裁，尚吉巴成為獨立於阿曼的蘇丹國。|za
+1862|7|28|John Hanning Speke|Source of the Nile|尼羅河源頭|Speke stands at the falls where the Nile leaves Lake Victoria.|斯皮克站在尼羅河流出維多利亞湖的瀑布旁。|kl
+1864|3|14|Samuel Baker|Lake Albert|艾伯特湖|Samuel and Florence Baker reach a lake they name after Prince Albert.|貝克夫婦抵達一座湖，以艾伯特親王命名。|kl
+1865|||Dar es Salaam|Dar es Salaam begins|三蘭港動工|Sultan Majid starts building a new town on the mainland, Dar es Salaam.|馬吉德蘇丹在大陸岸邊興建新城三蘭港。|da
+1866|||David Livingstone|Livingstone’s last journey|李文斯頓最後之行|Livingstone lands on the East African coast to search for the Nile’s source and never returns.|李文斯頓登陸東非海岸尋找尼羅河源，從此沒有回去。|za
+1867|||Kigeli IV Rwabugiri|Rwabugiri of Rwanda|盧安達的盧瓦布吉里|Kigeli IV Rwabugiri begins the reign that makes Rwanda larger and more centralised.|基格里四世盧瓦布吉里即位，日後擴張並集權盧安達。|kn
+1868|||Timeline of Douala|German traders in Douala|德商進駐杜阿拉|The Hamburg firm of Woermann opens a trading post at Douala.|漢堡的韋爾曼商行在杜阿拉設立貿易站。|do
+1869|||Samuel Baker|Baker goes up the Nile|貝克溯尼羅河而上|The khedive of Egypt hires Samuel Baker to conquer the upper Nile and suppress the slave trade.|埃及赫迪夫聘請貝克征服上尼羅河並取締奴隸買賣。|kl
+1870|10||Barghash bin Said|Sultan Barghash|巴爾加什蘇丹|Barghash bin Said becomes sultan of Zanzibar.|巴爾加什‧本‧賽義德繼任尚吉巴蘇丹。|za
+1872|||Timeline of Zanzibar City|A cyclone hits Zanzibar|氣旋侵襲尚吉巴|A cyclone strikes Zanzibar City, now a town of tens of thousands.|氣旋侵襲已有數萬人口的尚吉巴城。|za
+1873|6|5|Barghash bin Said|Zanzibar’s slave market shuts|尚吉巴奴隸市場關閉|Under threat of a British blockade Sultan Barghash bans the sea trade in slaves.|在英國威脅封鎖下，巴爾加什蘇丹禁止海上販奴。|za
+1874|||Verney Lovett Cameron|Cameron crosses Africa|卡麥隆橫越非洲|Verney Lovett Cameron maps Lake Tanganyika and walks on to the Atlantic, arriving the next year.|卡麥隆測繪坦干依喀湖，續往大西洋走，次年抵達。|kg2
+1876|||Henry Morton Stanley's first trans-Africa expedition|Stanley meets Tippu Tip|史坦利遇上蒂普‧蒂普|The ivory and slave trader Tippu Tip escorts Stanley to the Congo River.|象牙與奴隸商人蒂普‧蒂普護送史坦利前往剛果河。|kg2
+1877|6|30|Uganda|Missionaries reach Buganda|傳教士抵達布干達|The first Anglican missionaries arrive at Mutesa’s court; French Catholics follow in 1879.|英國聖公會傳教士抵達穆特薩宮廷，法國天主教士於 1879 年跟進。|kl
+1878|||Henry Morton Stanley|Leopold hires Stanley|利奧波德聘史坦利|Back in Europe, Henry Morton Stanley agrees to work on the Congo for King Leopold II.|史坦利回到歐洲，答應替利奧波德二世經營剛果。|ks2
+1879|||Henry Morton Stanley|Stanley returns to the Congo|史坦利重返剛果|Stanley comes back to build a road and trading posts along the river for Leopold.|史坦利回到剛果河，為利奧波德開路設站。|ks2
+1880|9|10|Pierre Savorgnan de Brazza;;French Congo|Brazza’s treaty|布拉柴的條約|King Makoko of the Teke signs a treaty with Brazza that gives France a foothold on the Congo.|泰凱人國王馬科科與布拉柴簽約，讓法國在剛果河畔立足。|br
+1881|||Kinshasa|Léopoldville founded|利奧波德城建立|Stanley sets up a post at Stanley Pool named after his employer; it becomes Kinshasa.|史坦利在湖畔設站，以雇主命名，後來成為金夏沙。|ks2
+1882|11||French Congo|Paris accepts Brazza’s treaty|巴黎批准布拉柴條約|The French parliament ratifies the treaty with King Makoko, and the race for Africa speeds up.|法國國會批准與馬科科王的條約，瓜分非洲的競賽加快。|br
+1883|12||Kisangani|Stanley Falls|史坦利瀑布站|Stanley sets up a station on an island by the falls; it grows into Stanleyville, today’s Kisangani.|史坦利在瀑布旁小島設站，日後成為史坦利維爾，今日的基桑加尼。|kis
+1884|7||Kamerun|Germany takes Cameroon|德國取得喀麥隆|Gustav Nachtigal signs treaties with the Duala kings and raises the German flag.|納赫蒂加爾與杜阿拉諸王簽約，升起德國國旗。|do
+1886|6|3|Uganda Martyrs|The Uganda Martyrs|烏干達殉道者|Kabaka Mwanga II has Christian pages of his court burned at Namugongo.|國王姆萬加二世在納穆貢戈燒死宮中的基督徒侍從。|kl
+1887|||Tippu Tip|Tippu Tip, governor|蒂普‧蒂普當總督|The Zanzibari trader and slaver Tippu Tip accepts the post of governor of Stanley Falls for Leopold.|尚吉巴商人兼奴隸販子蒂普‧蒂普，接受利奧波德委任為史坦利瀑布總督。|kis
+1888|8||Abushiri revolt|The coast rises|海岸起事|People of the Swahili coast rebel when the German company takes over their towns.|德國公司接管斯瓦希里海岸各城，居民起而反抗。|da
+1889|||Emin Pasha Relief Expedition|Emin Pasha “rescued”|「營救」艾敏帕夏|Stanley brings Emin Pasha to the coast after an expedition that cost hundreds of lives.|史坦利把艾敏帕夏帶到海岸，這趟遠征賠上數百條人命。|da
+1900|3|10|Buganda Agreement (1900)|The Buganda Agreement|布干達協定|Buganda’s chiefs sign away part of their land and power in return for a special place in the Uganda Protectorate.|布干達的酋長讓出部分土地與權力，換取在烏干達保護地中的特殊地位。|kl
+1902|||History of Kenya|The White Highlands|白人高地|The Crown Lands Ordinance lets the government sell Kenyan land to European settlers.|《王室土地條例》讓政府可把肯亞土地賣給歐洲移民。|na
+1903|||Uganda Scheme|The Uganda Scheme|烏干達方案|Britain offers Zionists land in East Africa, in what is now Kenya; the offer is dropped in 1905.|英國提議在東非（今肯亞境內）撥地給猶太復國主義者，1905 年作罷。|na
+1909|12|17|Leopold II of Belgium|Death of Leopold II|利奧波德二世去世|The king who had owned the Congo dies a year after giving it up to Belgium.|曾把剛果當私產的國王，在交出剛果一年後去世。|ks2
+1910|1|15|French Equatorial Africa|French Equatorial Africa|法屬赤道非洲|Gabon, Middle Congo and Ubangi-Shari-Chad are joined in a federation run from Brazzaville.|加彭、中剛果與烏班吉-沙里-查德組成聯邦，由布拉薩維爾統治。|br
+1911|11||Neukamerun;;French Congo|Land swapped for Morocco|用剛果換摩洛哥|France gives Germany part of its Congo lands, added to Cameroon, in return for a free hand in Morocco.|法國把部分剛果土地讓給德國，併入喀麥隆，換取在摩洛哥放手行事。|do
+1912|||German East Africa|A new German governor|新任德國總督|Heinrich Schnee becomes governor of German East Africa, home to some 7.7 million people; he will be its last.|施內出任德屬東非總督，當地約有七百七十萬人；他也是末任總督。|da
+1913|||Albert Schweitzer|Schweitzer at Lambaréné|史懷哲在蘭巴雷內|Albert Schweitzer opens his hospital at Lambaréné in Gabon.|史懷哲在加彭的蘭巴雷內開設醫院。|lm
+1914|11||Battle of Tanga|Battle of Tanga|坦加之戰|A small German force of African askari beats back a much larger British Indian landing.|德軍率少數非洲士兵，擊退人數多出許多的英印登陸部隊。|tg
+1915|7||SMS Königsberg (1905)|Guns in the delta|三角洲的艦砲|British monitors destroy the cruiser Königsberg in the Rufiji delta after months of blockade.|德艦「柯尼斯堡」號被困魯菲吉三角洲數月，遭英國淺水重砲艦擊毀。|da
+1916|2||Kamerun campaign|The end of German Cameroon|德屬喀麥隆的終結|The last German post in Cameroon, Mora, surrenders; Belgian troops take Rwanda this year too.|喀麥隆最後的德軍據點莫拉投降；同年比軍攻占盧安達。|do
+1917|11||East African campaign (World War I)|Lettow-Vorbeck leaves German East Africa|雷托-福貝克撤出德屬東非|The German commander crosses into Portuguese Mozambique with his last troops and fights on.|德軍指揮官率殘部進入葡屬莫三比克，繼續作戰。|tg
+1919|||Ruanda-Urundi;;Rwandan Revolution|Rwanda and Burundi to Belgium|盧安達、蒲隆地歸比利時|The Allies agree that Belgium will keep Rwanda and Burundi from the former German colony.|協約國同意，前德國殖民地中的盧安達與蒲隆地由比利時保有。|kn
+1920|||Kenya Colony|Kenya Colony|肯亞殖民地|The East Africa Protectorate becomes the Crown Colony of Kenya.|東非保護地改為英國直轄的肯亞殖民地。|na
+1921|||Simon Kimbangu|Simon Kimbangu|西蒙‧金邦古|A Congolese preacher draws huge crowds by his healings; the Belgians sentence him to death, then to life in prison.|剛果傳道人因治病吸引大批群眾，比利時當局判他死刑，後改無期徒刑。|kg2
+1922|3||Harry Thuku|The Thuku shootings|圖庫事件|Police and settlers fire on a crowd in Nairobi demanding the release of Harry Thuku.|群眾在奈洛比要求釋放哈里‧圖庫，警察與白人移民開槍。|na
+1923|7||Devonshire White Paper|“African interests must be paramount”|「非洲人利益為先」|A British white paper puts African interests above those of Indian and white settlers in Kenya.|英國白皮書表示，在肯亞非洲人的利益應優先於印度人與白人移民。|na
+1924|||History of the Democratic Republic of the Congo;;Atrocities in the Congo Free State|Counting the Congo|剛果首次人口普查|The first official census of the Belgian Congo finds about ten million people; nobody knows how many there had been before the rubber years.|比屬剛果首次正式普查約得一千萬人，橡膠掠奪之前有多少人，已無人知道。|ks2
+1925|4|21|Virunga National Park|Albert National Park|艾伯特國家公園|Belgium creates Africa’s first national park to protect the mountain gorillas; it is now Virunga.|比利時設立非洲第一座國家公園保護山地大猩猩，即今維龍加。|go
+1926|||Timeline of Dar es Salaam|A council for Tanganyika|坦干依喀立法會|A legislative council is set up under Governor Donald Cameron, with no African members.|總督卡麥隆任內設立立法會，但沒有非洲人議員。|da
+1927|||Congo–Ocean Railway;;Travels in the Congo (book)|A railway paid in lives|用人命鋪的鐵路|André Gide’s Travels in the Congo describes forced labour while the Congo–Ocean line is being built.|剛果-大洋鐵路修建期間，紀德出版《剛果之行》，揭露強迫勞動。|br
+1928|||Kongo-Wara rebellion|The war of the hoe handle|鋤柄之戰|The Gbaya, led by the healer Karnu, rise against forced labour in French Equatorial Africa.|巴亞人在巫醫卡努帶領下，起而反抗法屬赤道非洲的強迫勞動。|bg
+1929|||Jomo Kenyatta|Kenyatta goes to London|甘耶達赴倫敦|Jomo Kenyatta sails to London to put the land claims of the Kikuyu to the British government.|甘耶達前往倫敦，向英國政府陳述基庫尤人的土地訴求。|na
+1930|6|5|Tintin in the Congo|Tintin in the Congo|《丁丁在剛果》|Hergé’s comic, full of colonial clichés, starts running in a Brussels newspaper.|艾爾吉的漫畫開始在布魯塞爾報紙連載，充滿殖民地刻板印象。|ks2
+1931|11||Yuhi V Musinga|A king deposed|國王遭廢|The Belgians depose Rwanda’s King Musinga and put his son Rudahigwa in his place.|比利時廢黜盧安達國王穆辛加，改立其子盧達希格瓦。|kn
+1932|||Kakamega|The Kakamega gold rush|卡卡梅加淘金熱|Prospectors pour into western Kenya, onto land promised to Africans.|淘金客湧入肯亞西部，踏上原本承諾留給非洲人的土地。|kk
+1934|7||Congo–Ocean Railway|The Congo–Ocean line opens|剛果-大洋鐵路通車|The railway from Brazzaville to Pointe-Noire opens; some 17,000 or more labourers had died building it.|布拉薩維爾到黑角的鐵路通車，興建期間死了一萬七千名以上的工人。|br
+1935|||History of Rwanda|Identity cards|身分證分族|The Belgians issue cards that label every Rwandan as Hutu, Tutsi or Twa.|比利時發放身分證，把每個盧安達人標為胡圖、圖西或特瓦。|kn
+1936|||History of Equatorial Guinea|Spain’s civil war reaches Guinea|西班牙內戰波及幾內亞|Troops loyal to Franco’s side land and take the mainland of Spanish Guinea.|佛朗哥一方的部隊登陸，占領西屬幾內亞大陸部分。|ma
+1937|||Out of Africa|Out of Africa|《遠離非洲》|Karen Blixen publishes her memoir of a coffee farm outside Nairobi.|布里克森出版回憶錄，描寫她在奈洛比郊外的咖啡農場。|na
+1938|7||Kamba people|The Kamba march for their cattle|坎巴人為牛隻請願|Muindi Mbingu leads thousands of Kamba to Nairobi to protest against forced cattle sales.|穆因迪‧姆賓古率數千名坎巴人到奈洛比，抗議強迫賣牛。|na
+1939|11|22|Daudi Cwa II of Buganda|A young kabaka|少年國王|Daudi Cwa II of Buganda dies and his son Mutesa II, still a schoolboy, succeeds him.|布干達國王達烏迪‧奇瓦二世去世，仍在學的兒子穆特薩二世繼位。|kl
+1940|8||Free France|Equatorial Africa joins de Gaulle|赤道非洲投向戴高樂|Chad, led by Félix Éboué, rallies to Free France, followed by Cameroon and the Congo.|埃布埃領導的查德率先響應自由法國，喀麥隆與剛果跟進。|nd2
+1941|12||Elisabethville|Strikers shot in Katanga|加丹加礦工遭槍殺|Troops fire on striking miners of the Union Minière at Élisabethville, killing dozens.|伊莉莎白維爾的上加丹加礦工罷工，軍隊開槍打死數十人。|lb
+1942|||Shinkolobwe|Uranium for the bomb|原子彈用的鈾|The United States buys the uranium ore of the Shinkolobwe mine for the Manhattan Project.|美國買下欣科洛布韋礦的鈾礦石，供曼哈頓計畫使用。|lb
+1943|||Ruzagayura famine|The Ruzagayura famine|盧扎加尤拉饑荒|Famine begins in Rwanda and kills perhaps 300,000 people by the end of 1944.|盧安達發生饑荒，到 1944 年底可能死了三十萬人。|kn
+1944|1|30|Brazzaville Conference of 1944|The Brazzaville Conference|布拉薩維爾會議|De Gaulle promises reforms in the French colonies, but not independence.|戴高樂承諾改革法國殖民地，但不談獨立。|br
+1946|||Rassemblement Démocratique Africain|Colonial subjects become citizens|殖民地居民成為公民|French Equatorial Africa sends deputies to Paris, among them Félix Tchicaya and Barthélemy Boganda.|法屬赤道非洲選出代表赴巴黎國會，包括奇卡亞與博甘達。|br
+1947|1||Jomo Kenyatta|Kenyatta leads the KAU|甘耶達領導肯亞非洲聯盟|Back in Kenya, Jomo Kenyatta is elected president of the Kenya African Union in June.|甘耶達回國後，六月當選肯亞非洲聯盟主席。|na
+1948|4|10|Union of the Peoples of Cameroon|A party for Cameroon|喀麥隆人民聯盟|Trade unionists found the UPC, which demands independence and a united Cameroon.|工會人士成立喀麥隆人民聯盟，要求獨立與南北統一。|do
+1949|4||Uganda Protectorate|Riots in Buganda|布干達騷亂|Rioters in Buganda demand elected chiefs and the right to sell their own cotton.|布干達發生騷亂，民眾要求民選酋長，並有權自行賣棉花。|kl
+1950|||ABAKO|ABAKO|阿巴科協會|A Bakongo cultural society is founded in Léopoldville; it will become a political party.|剛果族文化團體在利奧波德城成立，日後成為政黨。|ks2
+1951|||Tanganyika groundnut scheme|The groundnut scheme fails|花生計畫失敗|Britain gives up a giant peanut farm in Tanganyika after wasting some £36 million.|英國放棄坦干依喀的巨型花生農場，白花了約三千六百萬英鎊。|da
+1953|11|30|Mutesa II of Buganda|The kabaka is deported|國王被驅逐|Governor Cohen exiles Mutesa II to Britain, which makes him a hero in Buganda.|總督科恩把穆特薩二世流放英國，反使他成為布干達人的英雄。|kl
+1954|7|7|Tanganyika African National Union|TANU is founded|坦盟成立|Julius Nyerere turns an older association into the Tanganyika African National Union.|尼雷爾把舊有協會改組為坦干依喀非洲民族聯盟。|da
+1955|5||Bamileke War|Riots in Cameroon|喀麥隆騷亂|French Cameroon bans the UPC after deadly riots, and the party goes underground.|法屬喀麥隆發生死傷騷亂後查禁人民聯盟，該黨轉入地下。|do
+1956|10|21|Dedan Kimathi|Kimathi captured|基馬提被捕|The Mau Mau leader Dedan Kimathi is shot and caught; he is hanged in February.|毛毛領袖基馬提中槍被捕，次年二月遭絞刑。|na
+1957|||Belgian Congo|First city elections in the Congo|剛果首次市選|Congolese men vote for the first time, for city councils in Léopoldville and two other towns.|剛果男性首次投票，選出利奧波德城等三市議會。|ks2
+1958|10||Patrice Lumumba|Lumumba founds a party|盧蒙巴組黨|Patrice Lumumba helps found the Congolese National Movement.|盧蒙巴參與創立剛果民族運動。|ks2
+1959|11||Rwandan Revolution|The wind of destruction|「毀滅之風」|Attacks on Tutsi spread across Rwanda; thousands flee and Hutu politicians gain power with Belgian help.|盧安達各地攻擊圖西人，數千人逃亡，胡圖政治人物在比利時協助下掌權。|kn
+1966|5|24|Battle of Mengo Hill|Obote attacks the palace|奧博特攻打王宮|Ugandan troops under Idi Amin storm the kabaka’s palace; Mutesa II escapes into exile.|阿敏率烏干達軍攻入布干達王宮，穆特薩二世流亡。|kl
+1967|2|5|Arusha Declaration|The Arusha Declaration|阿魯沙宣言|Nyerere commits Tanzania to socialism and self-reliance.|尼雷爾宣布坦尚尼亞走社會主義與自力更生路線。|ar
+1968|10|12|Equatorial Guinea|Equatorial Guinea independent|赤道幾內亞獨立|Spain’s only colony south of the Sahara becomes independent under Francisco Macías Nguema.|西班牙在撒哈拉以南唯一的殖民地獨立，由馬西亞斯‧恩圭馬領導。|ma
+1969|7|5|Tom Mboya|Tom Mboya is murdered|姆博亞遇刺|A leading Kenyan minister is shot in a Nairobi street, setting off ethnic tension.|肯亞重要部長在奈洛比街頭遭槍殺，族群關係緊張。|na
+1970|||TAZARA Railway|The Tazara railway|坦贊鐵路|Work begins on a Chinese-built railway from Dar es Salaam to Zambia.|中國援建的鐵路動工，從三蘭港通往尚比亞。|da
+1972|8||Expulsion of Asians from Uganda|Uganda expels its Asians|烏干達驅逐亞裔|Idi Amin gives tens of thousands of Asians 90 days to leave; in Burundi the army massacres Hutu this year.|阿敏限數萬名亞裔九十天內離境；同年蒲隆地軍隊屠殺胡圖人。|kl
+1973|7|5|Juvénal Habyarimana|Habyarimana’s coup|哈比亞利馬納政變|The defence minister seizes power in Rwanda.|盧安達國防部長奪權。|kn
+1974|10|30|The Rumble in the Jungle|The Rumble in the Jungle|叢林之戰|Muhammad Ali knocks out George Foreman in Kinshasa.|阿里在金夏沙擊倒福爾曼。|ks2
+1975|7|12|São Tomé and Príncipe|Independence for two island states|兩個島國獨立|São Tomé and Príncipe becomes independent from Portugal; the Comoros break from France six days earlier.|聖多美普林西比脫離葡萄牙獨立；六天前葛摩宣布脫離法國。|st
+1977|12|4|Jean-Bédel Bokassa|Emperor Bokassa|博卡薩稱帝|Bokassa crowns himself emperor of Central Africa in a ceremony that costs a third of the budget.|博卡薩自行加冕為中非皇帝，典禮花掉三分之一的國家預算。|bg
+1978|5||Battle of Kolwezi|Legionnaires over Kolwezi|空降科盧韋齊|French and Belgian paratroopers land at Kolwezi after rebels seize the mining town.|叛軍占領礦城科盧韋齊，法國與比利時傘兵空降救援。|lb
+1980|12||Milton Obote|Obote returns|奧博特重新掌權|Milton Obote wins a disputed election in Uganda, and Yoweri Museveni takes to the bush.|奧博特在爭議選舉中勝出，穆塞維尼轉入叢林打游擊。|kl
+1981|9|1|André Kolingba|Coup in Bangui|班基政變|General André Kolingba overthrows President David Dacko in the Central African Republic.|科林巴將軍在中非共和國推翻總統達科。|bg
+1982|8|1|1982 Kenyan coup attempt|A failed coup in Kenya|肯亞政變未遂|Air force men seize the radio station in Nairobi but are crushed within hours.|空軍人員占領奈洛比電台，數小時內被敉平。|na
+1983|||Operation Manta|France returns to Chad|法國重返查德|French troops draw a line across Chad to stop the Libyan-backed rebels.|法軍在查德劃線，阻擋利比亞支持的叛軍。|nd2
+1984|2||Wagalla massacre|Wagalla massacre|瓦加拉屠殺|Kenyan security forces hold and kill ethnic Somalis at an airstrip near Wajir.|肯亞安全部隊在瓦吉爾附近機場拘押並殺害索馬利族人。|na
+1985|7|27|Milton Obote|Obote falls again|奧博特再度下台|The Ugandan army overthrows Milton Obote for the second time.|烏干達軍隊第二次推翻奧博特。|kl
+2007|12|27|2007–2008 Kenyan crisis|A vote that ends in violence|選後暴力|A disputed presidential election sets off weeks of ethnic violence in Kenya.|肯亞總統選舉結果有爭議，引爆數週的族群暴力。|na
+2009|1||Laurent Nkunda|Nkunda arrested|恩孔達被捕|Rwanda arrests the Congolese rebel leader Laurent Nkunda.|盧安達逮捕剛果叛軍領袖恩孔達。|go
+2010|8|4|2010 Kenyan constitutional referendum|A new constitution for Kenya|肯亞新憲法|Kenyan voters approve a constitution that limits the president’s powers.|肯亞公投通過新憲法，限縮總統權力。|na
+2011|9|25|Wangari Maathai|Death of Wangari Maathai|旺加里‧馬塔伊去世|Kenya’s Nobel laureate and founder of the Green Belt Movement dies.|肯亞諾貝爾和平獎得主、綠帶運動創辦人去世。|na
+2013|3|24|Central African Republic Civil War|The Séléka take Bangui|塞雷卡攻入班基|Rebels overrun Bangui and President Bozizé flees; militias on both sides turn on civilians.|叛軍攻占班基，總統博齊澤出逃，雙方民兵隨後攻擊平民。|bg
+2014|1||Catherine Samba-Panza|A woman leads in Bangui|女總統上任|Catherine Samba-Panza becomes interim president of the Central African Republic.|桑巴-潘扎出任中非共和國臨時總統。|bg
+2015|4||Garissa University College attack|The Garissa attack|加里薩大學攻擊|Al-Shabaab gunmen kill 148 people at a university in Kenya; Burundi erupts over a third term.|青年黨槍手在肯亞一所大學殺害 148 人；蒲隆地則因總統尋求第三任而動亂。|na
+2016|||2016 Gabonese presidential election|Gabon’s disputed vote|加彭爭議選舉|Ali Bongo is declared winner by a few thousand votes and the parliament building is set on fire.|阿里‧邦戈以數千票之差被宣布當選，國會大樓遭縱火。|li
+2017|9|1|2017 Kenyan general election|Judges annul an election|法官判選舉無效|Kenya’s Supreme Court cancels President Kenyatta’s re-election; he wins the rerun boycotted by Odinga.|肯亞最高法院宣告甘耶達連任無效，他在奧丁加抵制的重選中獲勝。|na
+2018|8|1|Kivu Ebola epidemic|Ebola in Kivu|基伍伊波拉疫情|An outbreak is declared in North Kivu; it lasts almost two years and kills over 2,200 people.|北基伍省宣布爆發伊波拉，持續近兩年，死亡逾兩千兩百人。|go
+2019|1|24|Félix Tshisekedi|Tshisekedi takes over|齊塞克迪接任|Félix Tshisekedi is sworn in after a disputed vote, the Congo’s first peaceful transfer of power.|選舉結果雖有爭議，齊塞克迪仍宣誓就職，是剛果首次和平移交政權。|ks2
+2020|6|8|Pierre Nkurunziza|Burundi’s president dies|蒲隆地總統去世|Pierre Nkurunziza dies weeks before he was due to hand over power.|恩庫倫齊薩在交接前數週去世。|bj
+2021|4|20|Idriss Déby|Déby killed|代比陣亡|Chad’s president of thirty years dies of wounds from the front; his son takes over.|執政三十年的查德總統在前線傷重不治，由兒子接掌。|nd2
+2022|8||2022 Kenyan general election|Ruto wins narrowly|魯托險勝|William Ruto beats Raila Odinga, and the Supreme Court upholds the result.|魯托擊敗奧丁加，最高法院維持結果。|na
+2023|8|30|2023 Gabonese coup d'état|The Bongos fall|邦戈家族垮台|Officers depose Ali Bongo hours after he is declared re-elected in Gabon.|加彭軍官在阿里‧邦戈宣布連任數小時後將他罷黜。|li
+1802|||Kazembe|Across Africa on foot|徒步橫越非洲|Two African traders, Pedro João Baptista and Amaro José, set out from Angola for Kazembe’s court and in time reach the Indian Ocean side.|兩名非洲商人巴普蒂斯塔與阿馬羅‧若澤從安哥拉出發，前往卡曾貝宮廷，最終抵達印度洋一側。|lb
+1804|||Said bin Sultan|Oman’s sultan is killed|阿曼蘇丹遇害|Sultan bin Ahmad dies on an expedition, and the fight over his lands, Zanzibar among them, brings his son Said to power.|蘇丹‧本‧艾哈邁德出征喪命，爭位之後由兒子賽義德掌權，尚吉巴也在其領地之內。|za
+1809|||Lamu|The builder of Lamu Fort|拉姆堡的建造者|The sultan of Pate, who had begun the fort at Lamu, dies before its first storey is finished.|帕特蘇丹興建拉姆堡，第一層尚未完成便去世。|lm2
+1812|||Lamu|Battle of Shela|謝拉之戰|Lamu beats an invasion by Pate and the Mazrui of Mombasa, then calls in Oman for protection.|拉姆擊退帕特與蒙巴薩馬茲魯伊家族的進攻，隨後向阿曼求援。|lm2
+1816|||James Hingston Tuckey|Up the Congo River|溯剛果河而上|Captain Tuckey of the Royal Navy explores the lower Congo and dies with many of his men.|英國海軍上校塔基探索剛果河下游，與許多部下一同病死。|kg2
+1820|||Lamu|Lamu Fort finished|拉姆堡完工|About this time the fort on Lamu’s waterfront is completed with Omani help.|拉姆海濱的堡壘約在此時由阿曼協助完成。|lm2
+1831|||Kazembe|The Portuguese at Kazembe|葡萄牙人到卡曾貝|Monteiro and Gamito march from the Zambezi with 20 soldiers and 120 slave porters to open trade.|蒙泰羅與加米托率二十名士兵、一百二十名奴隸挑夫，從尚比西河前來求通商。|lb
+1835|||History of Seychelles|Seychelles frees its slaves|塞席爾解放奴隸|Slavery is abolished in Seychelles, and the plantations have to change.|塞席爾完全廢除奴隸制，種植園被迫轉型。|se
+1836|||Timeline of Zanzibar City|An American consulate|美國領事館|The United States sets up a consulate in Zanzibar.|美國在尚吉巴設立領事館。|za
+1860|9||John Hanning Speke|Speke sets out again|史畢克再度出發|Speke and Grant leave Zanzibar to prove that the Nile flows from Lake Victoria.|史畢克與格蘭特從尚吉巴出發，要證明尼羅河源自維多利亞湖。|za
+none|1800|1800|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1803|1803|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1807|1807|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1813|1813|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1815|1815|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1817|1819|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1821|1821|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1825|1825|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1829|1829|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1832|1832|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1834|1834|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1847|1847|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1851|1851|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1853|1853|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。
+none|1863|1863|Looked through the English Wikipedia articles on the Congo, the great lakes and the Swahili coast; no event dated to this year was found.|查過英文維基百科剛果、大湖區與斯瓦希里海岸的相關條目，沒有找到明確屬於這一年的事件。

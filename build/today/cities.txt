@@ -1,0 +1,659 @@
+memphis|Memphis|孟斐斯|29.85,31.25
+thebeseg|Thebes|底比斯|25.7,32.64
+amarna|Akhetaten (Amarna)|阿瑪納|27.65,30.9
+piram|Pi-Ramesses|培爾拉美西斯|30.8,31.83
+avaris|Avaris|阿瓦里斯|30.79,31.82
+alex|Alexandria|亞歷山卓|31.2,29.92
+fustat|Fustat|福斯塔特|30.01,31.23
+cairo|Cairo|開羅|30.04,31.24
+napata|Napata|納帕塔|18.53,31.83
+kerma|Kerma|凱爾瑪|19.6,30.41
+meroe|Meroë|麥羅埃|16.94,33.75
+dongola|Old Dongola|棟古拉|18.22,30.74
+sennar|Sennar|森納爾|13.55,33.6
+fasher|El Fasher|法希爾|13.63,25.35
+omdurman|Omdurman|恩圖曼|15.65,32.48
+khartoum|Khartoum|喀土穆|15.5,32.56
+juba|Juba|朱巴|4.85,31.58
+aksum|Aksum|阿克蘇姆|14.13,38.72
+lalibela|Lalibela (Roha)|拉利貝拉|12.03,39.04
+gondar|Gondar|貢德爾|12.6,37.47
+addis|Addis Ababa|阿迪斯阿貝巴|9.03,38.74
+asmara|Asmara|阿斯馬拉|15.32,38.93
+mogadishu|Mogadishu|摩加迪休|2.05,45.32
+hargeisa|Hargeisa|哈爾格薩|9.56,44.07
+djibouti|Djibouti|吉布地市|11.59,43.15
+harar|Harar|哈勒爾|9.31,42.13
+carthage|Carthage|迦太基|36.85,10.32
+cirta|Cirta|錫爾塔|36.37,6.61
+cyrene|Cyrene|昔蘭尼|32.82,21.86
+kairouan|Kairouan|凱魯萬|35.68,10.1
+fes|Fez|非斯|34.06,-4.98
+marrakesh|Marrakesh|馬拉喀什|31.63,-7.99
+meknes|Meknes|梅克內斯|33.89,-5.55
+rabat|Rabat|拉巴特|34.02,-6.84
+mahdia|Mahdia|馬赫迪耶|35.5,11.06
+tunis|Tunis|突尼斯|36.81,10.18
+tlemcen|Tlemcen|特萊姆森|34.88,-1.32
+algiers|Algiers|阿爾及爾|36.75,3.06
+tripoli|Tripoli|的黎波里|32.89,13.19
+ajdir|Ajdir|阿吉迪爾|35.2,-3.92
+nouakchott|Nouakchott|諾克少|18.08,-15.98
+gao|Gao|加奧|16.27,-0.04
+ngazar|Ngazargamu|恩加扎爾加穆|13.05,12.32
+niani|Niani|尼亞尼|11.38,-8.38
+kumbi|Koumbi Saleh|昆比薩利赫|15.77,-7.97
+benin|Benin City|貝寧城|6.34,5.62
+kumasi|Kumasi|庫馬西|6.69,-1.62
+oyo|Old Oyo|舊奧約|8.97,4.3
+abomey|Abomey|阿波美|7.19,1.99
+sokoto|Sokoto|索科托|13.06,5.24
+monrovia|Monrovia|蒙羅維亞|6.3,-10.8
+dakar|Dakar|達喀爾|14.72,-17.47
+bissau|Bissau|比索|11.86,-15.6
+conakry|Conakry|柯那克里|9.64,-13.58
+accra|Accra|阿克拉|5.6,-0.19
+abidjan|Abidjan|阿必尚|5.35,-4.02
+yamou|Yamoussoukro|雅穆索戈|6.82,-5.28
+ouaga|Ouagadougou|瓦加杜古|12.37,-1.52
+bamako|Bamako|巴馬科|12.64,-8
+niamey|Niamey|尼阿美|13.51,2.11
+lagos|Lagos|拉哥斯|6.45,3.4
+abuja|Abuja|阿布加|9.08,7.4
+freetown|Freetown|自由城|8.47,-13.23
+enugu|Enugu|埃努古|6.45,7.5
+kilwa|Kilwa|基爾瓦|-8.96,39.51
+zanzibar|Zanzibar|尚吉巴|-6.16,39.19
+mengo|Mengo (Kampala)|門戈（康培拉）|0.31,32.56
+kampala|Kampala|康培拉|0.35,32.58
+nairobi|Nairobi|奈洛比|-1.29,36.82
+dares|Dar es Salaam|三蘭港|-6.8,39.28
+dodoma|Dodoma|杜篤瑪|-6.16,35.75
+kongo|Mbanza Kongo|姆班扎剛果|-6.27,14.24
+boma|Boma|博馬|-5.85,13.05
+kinshasa|Kinshasa|金夏沙|-4.33,15.31
+elisabeth|Élisabethville (Lubumbashi)|伊莉莎白維爾（今盧本巴希）|-11.66,27.48
+kigali|Kigali|吉佳利|-1.94,30.06
+bujumbura|Bujumbura|布松布拉|-3.38,29.36
+gitega|Gitega|基特加|-3.43,29.93
+luanda|Luanda|羅安達|-8.84,13.23
+mapung|Mapungubwe|馬蓬古布韋|-22.21,29.39
+capetown|Cape Town|開普敦|-33.92,18.42
+ulundi|Ulundi|烏倫迪|-28.31,31.42
+maseru|Maseru|馬塞魯|-29.31,27.48
+thaba|Thaba Bosiu|塔巴博修|-29.35,27.67
+mbabane|Mbabane|姆巴巴內|-26.31,31.14
+pretoria|Pretoria|普利托利亞|-25.75,28.19
+gaborone|Gaborone|嘉柏隆里|-24.65,25.91
+gzimb|Great Zimbabwe|大辛巴威|-20.27,30.93
+bulawayo|Bulawayo|布拉瓦約|-20.15,28.58
+maputo|Maputo|馬布多|-25.97,32.57
+lusaka|Lusaka|路沙卡|-15.39,28.32
+zomba|Zomba|松巴|-15.39,35.32
+lilongwe|Lilongwe|里朗威|-13.96,33.79
+harare|Salisbury (Harare)|索爾茲伯里（今哈拉雷）|-17.83,31.05
+harare2|Harare|哈拉雷|-17.83,31.05
+windhoek|Windhoek|溫荷克|-22.56,17.08
+tikal|Tikal|蒂卡爾|17.22,-89.62
+copan|Copán|科潘|14.84,-89.14
+calakmul|Calakmul|卡拉克穆爾|18.11,-89.81
+caracol|Caracol|卡拉科爾|16.76,-89.12
+yaxchilan|Yaxchilán|亞斯奇蘭|16.9,-90.97
+piedras|Piedras Negras|彼德拉斯內格拉斯|17.17,-91.26
+palenque|Palenque|帕倫克|17.48,-92.05
+tonina|Toniná|托尼納|16.9,-92.01
+dospilas|Dos Pilas|多斯皮拉斯|16.45,-90.3
+naranjo|Naranjo|納蘭霍|17.13,-89.26
+quirigua|Quiriguá|基里瓜|15.27,-89.04
+chichen|Chichén Itzá|奇琴伊察|20.68,-88.57
+coba|Cobá|科巴|20.49,-87.73
+uxmal|Uxmal|烏斯馬爾|20.36,-89.77
+mayapan|Mayapán|瑪雅潘|20.63,-89.46
+nojpeten|Nojpetén|諾赫佩滕|16.93,-89.89
+mani|Maní|馬尼|20.39,-89.39
+qumarkaj|Qʼumarkaj|庫馬爾卡赫|15.02,-91.17
+iximche|Iximche|伊希姆切|14.74,-90.99
+teotihuacan|Teotihuacan|特奧蒂瓦坎|19.69,-98.84
+mirador|El Mirador|米拉多爾|17.76,-89.92
+azcap|Azcapotzalco|阿斯卡波察爾科|19.48,-99.18
+tenoch|Tenochtitlan|特諾奇蒂特蘭|19.43,-99.13
+texcoco|Texcoco|特斯科科|19.51,-98.88
+tzintz|Tzintzuntzan|金祖贊|19.63,-101.58
+tlaxcala|Tlaxcala|特拉斯卡拉|19.32,-98.24
+cempoala|Cempoala|森波阿拉|19.45,-96.4
+mexico|Mexico City|墨西哥城|19.43,-99.13
+cusco|Cusco|庫斯科|-13.52,-71.98
+chanchan|Chan Chan|昌昌|-8.11,-79.07
+vilcabamba|Vilcabamba|比爾卡班巴|-12.9,-73.2
+lima|Lima|利馬|-12.05,-77.04
+newams|New Amsterdam|新阿姆斯特丹|40.71,-74.01
+quebec|Quebec City|魁北克城|46.81,-71.21
+staug|St. Augustine|聖奧古斯丁|29.89,-81.31
+christina|Fort Christina|克里斯蒂娜堡|39.74,-75.54
+philadelphia|Philadelphia|費城|39.95,-75.17
+washington|Washington, D.C.|華盛頓|38.9,-77.04
+austin|Austin|奧斯汀|30.27,-97.74
+richmond|Richmond|里奇蒙|37.54,-77.44
+montgomery|Montgomery|蒙哥馬利（阿拉巴馬）|32.37,-86.3
+ottawa|Ottawa|渥太華|45.42,-75.7
+stjohnsnf|St. John’s|聖約翰斯|47.56,-52.71
+honolulu|Honolulu|檀香山|21.31,-157.86
+havana|Havana|哈瓦那|23.13,-82.36
+haiti|Port-au-Prince|太子港|18.54,-72.34
+stdom|Santo Domingo|聖多明哥|18.49,-69.93
+guate|Guatemala City|瓜地馬拉市|14.63,-90.51
+antigua|Santiago de los Caballeros (Antigua Guatemala)|安地瓜|14.56,-90.73
+sansal|San Salvador|聖薩爾瓦多|13.69,-89.22
+tegus|Tegucigalpa|德古西加巴|14.07,-87.19
+comaya|Comayagua|科馬亞瓜|14.45,-87.64
+managua|Managua|馬納瓜|12.11,-86.24
+sanjose|San José|聖荷西|9.93,-84.08
+panama|Panama City|巴拿馬市|8.98,-79.52
+belmopan|Belmopan|貝爾墨潘|17.25,-88.77
+caracas|Caracas|卡拉卡斯|10.48,-66.9
+bogota|Bogotá|波哥大|4.71,-74.07
+quito|Quito|基多|-0.18,-78.47
+sucre|Sucre|蘇克雷|-19.03,-65.26
+santiago|Santiago|聖地牙哥|-33.45,-70.67
+buenos|Buenos Aires|布宜諾斯艾利斯|-34.6,-58.38
+parana|Paraná|巴拉那|-31.73,-60.53
+asuncion|Asunción|亞松森|-25.26,-57.58
+montevideo|Montevideo|蒙特維多|-34.9,-56.16
+rio|Rio de Janeiro|里約熱內盧|-22.91,-43.17
+salvador|Salvador|薩爾瓦多（巴伊亞）|-12.97,-38.5
+ayutthaya|Ayutthaya|大城|14.35,100.57
+thonburi|Thonburi|吞武里|13.72,100.49
+bangkok|Bangkok|曼谷|13.76,100.5
+luoyang|Luoyang|洛陽|34.62,112.45
+changan|Chang'an|長安|34.27,108.95
+xuchang|Xu (Xuchang)|許都|34.03,113.85
+ye|Ye|鄴城|36.33,114.6
+chengdu|Chengdu|成都|30.66,104.06
+jianye|Jianye|建業|32.05,118.78
+jiankang|Jiankang|建康|32.05,118.78
+yinxu|Yin (Anyang)|殷|36.13,114.32
+erlitou|Erlitou|二里頭|34.69,112.69
+haojing|Haojing|鎬京|34.2,108.75
+linzi|Linzi|臨淄|36.87,118.35
+qufu|Qufu|曲阜|35.6,117
+shangqiu|Shangqiu|商丘|34.38,115.61
+yingchu|Ying|郢|30.42,112.18
+yanji|Ji|薊|39.9,116.35
+xianyang|Xianyang|咸陽|34.35,108.8
+yongqin|Yong|雍|34.52,107.38
+wuxian|Wu (Suzhou)|吳（蘇州）|31.3,120.62
+kuaiji|Kuaiji|會稽|30,120.58
+handan|Handan|邯鄲|36.6,114.49
+anyi|Anyi|安邑|35.1,111.1
+daliang|Daliang|大梁|34.8,114.3
+xinzheng|Xinzheng|新鄭|34.4,113.73
+lingshou|Lingshou|靈壽|38.33,114.3
+xinjiang|Xintian|新田|35.62,111.35
+pengcheng|Pengcheng|彭城|34.26,117.19
+panyu|Panyu|番禺|23.13,113.26
+pingcheng|Pingcheng|平城|40.09,113.3
+guzang|Guzang|姑臧|37.93,102.64
+longcheng|Longcheng|龍城|41.57,120.45
+zhongshan|Zhongshan|中山|38.52,114.99
+guanggu|Guanggu|廣固|36.7,118.45
+tongwan|Tongwan|統萬城|37.99,108.85
+xiangguo|Xiangguo|襄國|37.07,114.5
+jiuquan|Jiuquan|酒泉|39.74,98.5
+goguryeo1|Gungnae|國內城|41.13,126.18
+pyongyang|Pyongyang|平壤|39.04,125.76
+kaifeng|Kaifeng|開封|34.8,114.31
+taiyuan|Taiyuan|太原|37.8,112.5
+guangling|Guangling (Yangzhou)|廣陵（揚州）|32.39,119.43
+changsha|Changsha|長沙|28.2,112.97
+hangzhou|Hangzhou|杭州|30.25,120.17
+linan|Lin'an (Hangzhou)|臨安|30.25,120.17
+fuzhou|Fuzhou|福州|26.08,119.3
+shangjingl|Shangjing (Liao)|上京臨潢府|43.96,119.4
+shangjingb|Shangjing (Balhae)|上京龍泉府|44.12,129.22
+dalig|Dali|大理|25.69,100.16
+jinling|Jinling|金陵|32.05,118.78
+kaesong|Kaesong|開京|37.97,126.55
+gyeongju|Gyeongju|金城（慶州）|35.84,129.21
+ungjin|Ungjin|熊津|36.46,127.12
+sabi|Sabi|泗沘|36.28,126.91
+wirye|Wiryeseong|慰禮城|37.52,127.12
+jeonju|Jeonju|完山州（全州）|35.82,127.15
+cheorwon|Cheorwon|鐵原|38.2,127.2
+gimhae|Gimhae|金海|35.23,128.88
+seoul|Hanseong (Seoul)|漢城|37.57,126.98
+seoul2|Seoul|首爾|37.57,126.98
+beijing|Beijing|北京|39.9,116.4
+nanjing|Nanjing|南京|32.05,118.78
+nanking2|Tianjing (Nanjing)|天京|32.05,118.78
+nanking3|Yingtian (Nanjing)|應天|32.05,118.78
+dadu|Dadu (Beijing)|大都|39.93,116.4
+shangdu|Shangdu|上都|42.36,116.18
+karakorum|Karakorum|哈拉和林|47.2,102.83
+zhongdu|Zhongdu (Beijing)|中都|39.88,116.34
+huiningf|Shangjing Huining|上京會寧府|45.49,126.98
+xingqing|Xingqing (Yinchuan)|興慶府|38.47,106.27
+balasagun|Balasagun|八剌沙袞|42.75,75.25
+sarai|Sarai|薩萊|47.17,47.43
+newsarai|New Sarai|新薩萊|48.68,45.35
+almaliq|Almaliq|阿力麻里|44.2,80.6
+tabriz|Tabriz|大不里士|38.08,46.29
+soltaniyeh|Soltaniyeh|蘇丹尼耶|36.43,48.79
+maragheh|Maragheh|馬拉蓋|37.39,46.24
+mukden|Mukden (Shenyang)|盛京|41.8,123.45
+hetuala|Hetu Ala|赫圖阿拉|41.7,124.85
+liaoyang|Liaoyang|遼陽|41.27,123.24
+hsinking|Hsinking (Changchun)|新京（長春）|43.88,125.32
+chongqing|Chongqing|重慶|29.56,106.55
+ghulja|Ghulja|伊犁（固勒扎）|43.92,81.32
+kashgar|Kashgar|喀什噶爾|39.47,75.99
+lhasa|Lhasa|拉薩|29.65,91.1
+urga|Urga (Ulaanbaatar)|庫倫（今烏蘭巴托）|47.89,106.91
+ulan|Ulaanbaatar|烏蘭巴托|47.89,106.91
+taipei|Taipei|臺北|25.03,121.57
+tainan|Tainan (Dongning)|東寧承天府（臺南）|23,120.2
+zeelandia|Fort Zeelandia|熱蘭遮城|23,120.16
+jinyang|Jinyang|晉陽|37.72,112.48
+xicheng|Shangjing (Wuwei)|涼州|37.93,102.64
+fenghao|Fengxiang|鳳翔|34.52,107.39
+ordu|Ordu-Baliq|斡耳朵八里|47.43,102.66
+nara|Heijō-kyō (Nara)|平城京（奈良）|34.69,135.8
+fujiwara|Fujiwara-kyō|藤原京|34.5,135.81
+asuka|Asuka|飛鳥|34.47,135.82
+nagaoka|Nagaoka-kyō|長岡京|34.94,135.7
+kyoto|Heian-kyō (Kyoto)|平安京（京都）|35.01,135.75
+kyoto2|Kyoto|京都|35.01,135.75
+hiraizumi|Hiraizumi|平泉|39,141.1
+kamakura|Kamakura|鎌倉|35.32,139.55
+yoshino|Yoshino|吉野|34.37,135.86
+edo|Edo|江戶|35.69,139.75
+tokyo|Tokyo|東京|35.68,139.69
+shuri|Shuri|首里|26.22,127.72
+hagi|Hagi|萩|34.41,131.4
+kagoshima|Kagoshima|鹿兒島|31.59,130.56
+kochi|Kōchi|高知|33.56,133.53
+saga|Saga|佐賀|33.25,130.3
+aizu|Aizu-Wakamatsu|會津若松|37.49,139.93
+sendai|Sendai|仙台|38.25,140.86
+goryokaku|Hakodate|箱館|41.8,140.76
+odawara|Odawara|小田原|35.25,139.15
+gifu|Gifu|岐阜|35.43,136.78
+azuchi|Azuchi|安土|35.16,136.14
+osaka|Osaka|大坂|34.69,135.53
+sunpu|Sunpu|駿府|34.98,138.38
+kofu|Kōfu|甲府|35.69,138.58
+kasugayama|Kasugayama|春日山城|37.15,138.2
+yoshida|Yoshida-Kōriyama|吉田郡山城|34.67,132.71
+funai|Funai (Ōita)|府內（大分）|33.24,131.61
+ichijodani|Ichijōdani|一乘谷|36,136.29
+ava|Ava|阿瓦|21.86,95.98
+shwebo|Shwebo|瑞冒|22.57,95.7
+amarapura|Amarapura|阿馬拉布拉|21.9,96.05
+mandalay|Mandalay|曼德勒|21.97,96.08
+pegu|Pegu (Bago)|勃固|17.34,96.48
+mrauku|Mrauk U|妙烏|20.59,93.19
+rangoon|Rangoon|仰光|16.84,96.17
+naypyidaw|Naypyidaw|奈比多|19.76,96.08
+bagan|Bagan|蒲甘|21.17,94.86
+haripunchai|Hariphunchai (Lamphun)|哈里奔猜（南奔）|18.58,99
+angkor|Angkor|吳哥|13.41,103.87
+phnom|Phnom Penh|金邊|11.56,104.92
+oudong|Oudong|烏棟|11.82,104.74
+hanoi|Hanoi|河內|21.03,105.85
+thanglong|Thăng Long (Hanoi)|昇龍（河內）|21.03,105.85
+hoalu|Hoa Lư|華閭|20.28,105.91
+hue|Huế|順化|16.47,107.58
+saigon|Saigon|西貢|10.78,106.7
+vijaya|Vijaya|佛誓（闍槃）|13.93,109.07
+simhapura|Simhapura (Trà Kiệu)|獅子城（茶蕎）|15.82,108.23
+palembang|Palembang|巨港|-2.99,104.76
+trowulan|Trowulan (Majapahit)|特羅武蘭（滿者伯夷）|-7.56,112.38
+sukhothai|Sukhothai|素可泰|17.02,99.7
+chiangmai|Chiang Mai|清邁|18.79,98.99
+luang|Luang Prabang (Xieng Thong)|琅勃拉邦|19.89,102.13
+vientiane|Vientiane|永珍|17.97,102.6
+malacca|Malacca|麻六甲|2.19,102.25
+demak|Demak|淡目|-6.89,110.64
+pasai|Samudera Pasai|須文達那‧巴賽|5.12,97.21
+dalitali|Taihe (Dali)|太和城（大理）|25.65,100.18
+batavia|Batavia (Jakarta)|巴達維亞（雅加達）|-6.13,106.81
+jakarta|Jakarta|雅加達|-6.21,106.85
+yogya|Yogyakarta|日惹|-7.8,110.36
+kartasura|Mataram (Plered)|馬打蘭（普萊雷德）|-7.87,110.41
+mandor|Mandor|東萬律|0.32,109.33
+dili|Dili|狄力|-8.56,125.57
+kl|Kuala Lumpur|吉隆坡|3.14,101.69
+singapore|Singapore|新加坡|1.29,103.85
+brunei|Brunei|汶萊|4.89,114.94
+kuching|Kuching|古晉|1.56,110.34
+manila|Manila|馬尼拉|14.6,120.98
+quezon|Quezon City|奎松市|14.65,121.04
+malolos|Malolos|馬洛洛斯|14.84,120.81
+jolo|Jolo|霍洛|6.05,121
+mohenjo|Mohenjo-daro|摩亨佐達羅|27.33,68.14
+rajgir|Rajagriha|王舍城|25.03,85.42
+pataliputra|Pataliputra|華氏城|25.61,85.14
+anuradhapura|Anuradhapura|阿努拉德普勒|8.35,80.4
+polonnaruwa|Polonnaruwa|波隆納魯沃|7.94,81
+kandy|Kandy|康提|7.29,80.64
+sagala|Sagala (Sialkot)|舍竭（錫亞爾科特）|32.49,74.53
+paithan|Pratishthana (Paithan)|普拉蒂什塔納（派坦）|19.48,75.38
+ujjain|Ujjain|烏賈因|23.18,75.78
+purushapura|Purushapura (Peshawar)|布路沙布邏（白沙瓦）|34.01,71.57
+kanchi|Kanchipuram|建志補羅|12.83,79.7
+badami|Vatapi (Badami)|瓦塔皮（巴達米）|15.92,75.68
+kalyani|Kalyani|卡利亞尼|17.87,76.95
+kannauj|Kannauj|曲女城|27.05,79.92
+manyakheta|Manyakheta|曼耶凱塔|17.2,77.16
+thanjavur|Thanjavur|坦賈武爾|10.79,79.14
+gangaikonda|Gangaikonda Cholapuram|岡蓋孔達喬拉普拉姆|11.21,79.45
+ghazni|Ghazni|加茲尼|33.55,68.42
+delhi|Delhi|德里|28.66,77.23
+newdelhi|New Delhi|新德里|28.61,77.21
+agra|Agra|亞格拉|27.18,78.02
+fatehpur|Fatehpur Sikri|法泰普爾西克里|27.09,77.66
+lahore|Lahore|拉合爾|31.56,74.35
+daulatabad|Daulatabad|道拉塔巴德|19.94,75.22
+gauda|Gaur (Lakhnauti)|高爾|24.87,88.13
+dhaka|Dhaka|達卡|23.71,90.41
+murshidabad|Murshidabad|穆爾希達巴德|24.18,88.27
+vijayanagara|Vijayanagara|毗奢耶那伽羅|15.34,76.46
+goa|Goa|果阿|15.5,73.91
+raigad|Raigad|賴加德|18.23,73.44
+satara|Satara|薩塔拉|17.69,73.99
+pune|Pune|浦那|18.52,73.86
+garhgaon|Garhgaon|加爾岡|26.94,94.75
+hyderabad|Hyderabad|海得拉巴|17.36,78.47
+aurangabad|Aurangabad|奧蘭加巴德|19.88,75.34
+faizabad|Faizabad|法扎巴德|26.77,82.14
+lucknow|Lucknow|勒克瑙|26.85,80.95
+srirangapatna|Srirangapatna|塞林伽巴丹|12.42,76.69
+calcutta|Calcutta|加爾各答|22.57,88.36
+kathmandu|Kathmandu|加德滿都|27.72,85.32
+kabul|Kabul|喀布爾|34.53,69.17
+kandahar|Kandahar|坎達哈|31.61,65.71
+karachi|Karachi|喀拉蚩|24.86,67.01
+rawalpindi|Rawalpindi|拉瓦爾品第|33.6,73.05
+islamabad|Islamabad|伊斯蘭馬巴德|33.68,73.05
+colombo|Colombo|可倫坡|6.93,79.86
+kotte|Kotte|科特|6.89,79.9
+rome|Rome|羅馬|41.89,12.49
+milan|Milan|米蘭|45.46,9.19
+ravenna|Ravenna|拉韋納|44.42,12.2
+constantinople|Constantinople|君士坦丁堡|41.01,28.96
+istanbul|Constantinople (Istanbul)|伊斯坦堡|41.01,28.96
+nicaea|Nicaea|尼西亞|40.43,29.72
+pella|Pella|佩拉|40.76,22.52
+aigai|Aigai|埃蓋|40.48,22.32
+pergamon|Pergamon|帕加馬|39.13,27.18
+sinope|Sinope|錫諾普|42.03,35.15
+antioch|Antioch|安條克|36.2,36.16
+seleucia|Seleucia|塞琉西亞|33.09,44.52
+jerusalem|Jerusalem|耶路撒冷|31.78,35.23
+ctesiphon|Ctesiphon|泰西封|33.09,44.58
+nisa|Nisa|尼薩|37.95,58.2
+sarmizegetusa|Sarmizegetusa|薩爾米澤傑圖薩|45.62,23.31
+trier|Trier|特里爾|49.75,6.64
+toulouse|Toulouse|土魯斯|43.6,1.44
+toledo|Toledo|托雷多|39.86,-4.02
+winchester|Winchester|溫徹斯特|51.06,-1.31
+london|London|倫敦|51.51,-0.13
+york|York|約克|53.96,-1.08
+dublin|Dublin|都柏林|53.35,-6.26
+nidaros|Nidaros (Trondheim)|尼達洛斯（特隆赫姆）|63.43,10.4
+cordoba|Córdoba|哥多華|37.88,-4.78
+atil|Atil|阿的爾|46.1,48.1
+pliska|Pliska|普利斯卡|43.39,27.13
+preslav|Preslav|普雷斯拉夫|43.14,26.81
+ohrid|Ohrid|奧赫里德|41.12,20.8
+tarnovo|Tarnovo|塔爾諾沃|43.08,25.65
+kyiv|Kyiv|基輔|50.45,30.52
+rouen|Rouen|魯昂|49.44,1.1
+aachen|Aachen|亞琛|50.78,6.08
+paris|Paris|巴黎|48.86,2.35
+versailles|Versailles|凡爾賽|48.8,2.12
+bourges|Bourges|布爾日|47.08,2.4
+vichy|Vichy|維琪|46.13,3.43
+edinburgh|Edinburgh|愛丁堡|55.95,-3.19
+nantes|Nantes|南特|47.22,-1.55
+dijon|Dijon|第戎|47.32,5.04
+copenhagen|Copenhagen|哥本哈根|55.68,12.57
+pavia|Pavia|帕維亞|45.19,9.16
+isfahan|Isfahan|伊斯法罕|32.65,51.67
+buda|Buda|布達|47.5,19.04
+esztergom|Esztergom|埃斯泰爾戈姆|47.79,18.74
+budapest|Budapest|布達佩斯|47.5,19.04
+krakow|Kraków|克拉科夫|50.06,19.94
+warsaw|Warsaw|華沙|52.23,21.01
+novgorod|Novgorod|諾夫哥羅德|58.52,31.27
+moscow|Moscow|莫斯科|55.76,37.62
+petersburg|St. Petersburg|聖彼得堡|59.93,30.34
+petrograd|Petrograd|彼得格勒|59.93,30.34
+vienna|Vienna|維也納|48.21,16.37
+prague|Prague|布拉格|50.08,14.43
+venice|Venice|威尼斯|45.44,12.33
+madrid|Madrid|馬德里|40.42,-3.7
+granada|Granada|格拉納達|37.18,-3.6
+lisbon|Lisbon|里斯本|38.72,-9.14
+coimbra|Coimbra|科英布拉|40.21,-8.43
+stockholm|Stockholm|斯德哥爾摩|59.33,18.07
+hague|The Hague|海牙|52.08,4.31
+amsterdam|Amsterdam|阿姆斯特丹|52.37,4.9
+berlin|Berlin|柏林|52.52,13.4
+bonn|Bonn|波昂|50.73,7.1
+bakhchi|Bakhchysarai|巴赫奇薩賴|44.75,33.86
+kazan|Kazan|喀山|55.8,49.11
+palermo|Palermo|巴勒摩|38.12,13.36
+naples|Naples|那不勒斯|40.85,14.27
+konya|Konya|科尼亞|37.87,32.48
+sis|Sis|錫斯|37.45,35.81
+edessa|Edessa|埃德薩|37.16,38.79
+acre|Acre|阿卡|32.93,35.08
+tripolil|Tripoli (Lebanon)|的黎波里（黎巴嫩）|34.44,35.83
+nicosia|Nicosia|尼古西亞|35.17,33.36
+aleppo|Aleppo|阿勒坡|36.2,37.16
+damascus|Damascus|大馬士革|33.51,36.29
+turin|Turin|杜林|45.07,7.69
+florence|Florence|佛羅倫斯|43.77,11.26
+bern|Bern|伯恩|46.95,7.45
+cetinje|Cetinje|采蒂涅|42.39,18.92
+athens|Athens|雅典|37.98,23.73
+nafplio|Nafplio|納夫普利翁|37.57,22.8
+brussels|Brussels|布魯塞爾|50.85,4.35
+bucharest|Bucharest|布加勒斯特|44.43,26.1
+belgrade|Belgrade|貝爾格勒|44.79,20.45
+sofia|Sofia|索菲亞|42.7,23.32
+oslo|Kristiania (Oslo)|克里斯蒂安尼亞（奧斯陸）|59.91,10.75
+oslo2|Oslo|奧斯陸|59.91,10.75
+tirana|Tirana|地拉那|41.33,19.82
+ankara|Ankara|安卡拉|39.93,32.86
+helsinki|Helsinki|赫爾辛基|60.17,24.94
+reykjavik|Reykjavík|雷克雅維克|64.15,-21.94
+thingvellir|Þingvellir (assembly)|辛格韋德利（議會所在）|64.26,-21.13
+bratislava|Bratislava|布拉提斯拉瓦|48.15,17.11
+zagreb|Zagreb|札格瑞布|45.81,15.98
+luxembourg|Luxembourg|盧森堡市|49.61,6.13
+eastberlin|East Berlin|東柏林|52.52,13.42
+valletta|Valletta|法勒他|35.9,14.51
+tbilisi|Tbilisi|提比里斯|41.72,44.79
+ljubljana|Ljubljana|盧比安納|46.06,14.51
+tallinn|Tallinn|塔林|59.44,24.75
+riga|Riga|里加|56.95,24.11
+vilnius|Vilnius|維爾紐斯|54.69,25.28
+chisinau|Chișinău|基希涅夫|47.01,28.86
+yerevan|Yerevan|葉里溫|40.18,44.51
+baku|Baku|巴庫|40.41,49.87
+minsk|Minsk|明斯克|53.9,27.56
+skopje|Skopje|史高比耶|42,21.43
+grozny|Grozny|格羅茲尼|43.32,45.69
+sarajevo|Sarajevo|塞拉耶佛|43.86,18.41
+pristina|Pristina|普里斯提納|42.66,21.17
+podgorica|Podgorica|波德里查|42.44,19.26
+corinth|Corinth|科林斯|37.91,22.88
+argos|Argos|阿哥斯|37.63,22.73
+megalopolis|Megalopolis|麥加洛波利斯|37.4,22.14
+sparta|Sparta|斯巴達|37.07,22.43
+messene|Messene|美塞尼|37.18,21.92
+thebesgr|Thebes|底比斯|38.32,23.32
+sardis|Sardis|薩第斯|38.49,28.04
+syracuse|Syracuse|敘拉古|37.07,15.29
+taras|Taras (Taranto)|塔拉斯（塔蘭托）|40.47,17.24
+lysimachia|Lysimachia|利西馬基亞|40.58,26.85
+veii|Veii|維愛|42.02,12.4
+capua|Capua|卡普阿|41.09,14.25
+messana|Messana (Messina)|墨西拿|38.19,15.55
+pamplona|Pamplona|潘普洛納|42.82,-1.65
+bolghar|Bolghar|保加爾|54.98,49.06
+marienburg|Marienburg (Malbork)|馬林堡（馬爾堡）|54.04,19.03
+uruk|Uruk|烏魯克|31.32,45.64
+susa|Susa|蘇薩|32.19,48.26
+umma|Umma|烏瑪|31.67,45.89
+lagash|Girsu (Lagash)|吉爾蘇（拉格什）|31.56,46.18
+ur|Ur|烏爾|30.96,46.1
+isin|Isin|伊辛|31.88,45.27
+larsa|Larsa|拉爾薩|31.29,45.85
+eshnunna|Eshnunna|埃什努納|33.48,44.73
+assur|Assur|亞述城|35.46,43.26
+kalhu|Kalhu (Nimrud)|卡爾胡（尼姆魯德）|36.1,43.33
+dursharrukin|Dur-Sharrukin|杜爾舍魯金|36.51,43.23
+nineveh|Nineveh|尼尼微|36.36,43.15
+babylon|Babylon|巴比倫|32.54,44.42
+mari|Mari|馬里（幼發拉底河）|34.55,40.89
+hattusa|Hattusa|哈圖沙|40.02,34.62
+samaria|Samaria|撒馬利亞|32.28,35.19
+tushpa|Tushpa (Van)|圖什帕（凡城）|38.5,43.34
+ecbatana|Ecbatana|埃克巴坦那|34.8,48.52
+persepolis|Persepolis|波斯波利斯|29.93,52.89
+pasargadae|Pasargadae|帕薩爾加德|30.2,53.18
+medina|Medina|麥地那|24.47,39.61
+mecca|Mecca|麥加|21.42,39.83
+kufa|Kufa|庫法|32.03,44.4
+baghdad|Baghdad|巴格達|33.31,44.37
+samarra|Samarra|薩邁拉|34.2,43.88
+bukhara|Bukhara|布哈拉|39.77,64.42
+shiraz|Shiraz|設拉子|29.61,52.54
+alamut|Alamut|阿拉木特|36.44,50.59
+gurganj|Gurganj|玉龍傑赤|42.33,59.15
+hasa|Al-Hasa|哈薩|25.38,49.59
+herat|Herat|赫拉特|34.35,62.2
+yazd|Yazd|亞茲德|31.9,54.36
+samarkand|Samarkand|撒馬爾罕|39.65,66.96
+sabzevar|Sabzevar|薩卜澤瓦爾|36.21,57.68
+amid|Amid (Diyarbakır)|阿米德（迪亞巴克爾）|37.91,40.24
+sighnaq|Sighnaq|昔格納克|44.15,66.96
+saraichik|Saray-Jük|薩萊楚克|47.5,51.73
+sogut|Söğüt|瑟於特|40.02,30.18
+bursa|Bursa|布爾薩|40.18,29.06
+edirne|Edirne|埃迪爾內|41.68,26.56
+smederevo|Smederevo|斯梅代雷沃|44.66,20.93
+rhodes|Rhodes|羅得城|36.45,28.22
+tehran|Tehran|德黑蘭|35.69,51.39
+qazvin|Qazvin|加茲溫|36.27,50
+mashhad|Mashhad|馬什哈德|36.3,59.61
+riyadh|Riyadh|利雅德|24.71,46.68
+sanaa|Sanaa|沙那|15.37,44.19
+beirut|Beirut|貝魯特|33.89,35.5
+erbil|Erbil|艾比爾|36.19,44.01
+raqqa|Raqqa|拉卡|35.95,39.01
+gaza|Gaza City|加薩市|31.5,34.47
+bactra|Bactra (Balkh)|巴克特拉（巴爾赫）|36.76,66.9
+artaxata|Artaxata|阿爾塔沙特|39.89,44.58
+tigranocerta|Tigranocerta|提格拉諾塞塔|38.14,41
+hira|Al-Hira|希拉|31.98,44.38
+suyab|Suyab|碎葉|42.81,75.2
+pretoria2|Bloemfontein|布隆泉|-29.12,26.21
+xiangyang|Xiangyang|襄陽|32.01,112.14
+shouchun|Shouchun|壽春|32.58,116.78
+xiapi|Xiapi|下邳|34.3,117.95
+nanzheng|Nanzheng|南鄭|33.07,107.03
+xiangping|Xiangping|襄平|41.27,123.24
+dongye|Ye (Fuzhou)|東冶（福州）|26.08,119.3
+wanggeom|Wanggeom-seong|王險城|39.04,125.76
+shazhou|Shazhou (Dunhuang)|沙州（敦煌）|40.14,94.66
+gulbarga|Gulbarga|古爾伯加|17.33,76.83
+bidar|Bidar|比德爾|17.91,77.52
+barcelona|Barcelona|巴塞隆納|41.39,2.17
+mycenae|Mycenae|邁錫尼|37.73,22.76
+tirynsargos|Argos|阿爾戈斯|37.63,22.73
+pylos|Pylos|皮洛斯|37.03,21.69
+ithaca|Ithaca|伊薩卡|38.37,20.72
+phthia|Phthia|弗提亞|39.29,22.38
+troy|Troy|特洛伊|39.96,26.24
+knossos|Knossos|克諾索斯|35.3,25.16
+kish|Kish|基什|32.54,44.6
+ambracia|Ambracia|安布拉基亞|39.16,20.98
+thermos|Thermos|瑟爾蒙|38.56,21.67
+aigion|Aigion|埃吉翁|38.25,22.08
+vladimir|Vladimir|弗拉基米爾|56.13,40.41
+kaunas|Kaunas|考納斯（臨時首都）|54.9,23.9
+amman|Amman|安曼|31.95,35.93
+kuwait|Kuwait City|科威特市|29.38,47.98
+manama|Manama|麥納瑪|26.22,50.58
+doha|Doha|杜哈|25.29,51.53
+abudhabi|Abu Dhabi|阿布達比|24.45,54.38
+muscat|Muscat|馬斯喀特|23.59,58.41
+ramallah|Ramallah|拉姆安拉|31.9,35.2
+ashgabat|Ashgabat|阿什哈巴特|37.96,58.33
+tashkent|Tashkent|塔什干|41.3,69.24
+jerusalemd|Jerusalem (status disputed)|耶路撒冷（地位有爭議）|31.78,35.22
+lome|Lomé|洛美|6.13,1.22
+portonovo|Porto-Novo|波多諾伏|6.5,2.6
+kingston|Kingston|京斯敦|17.97,-76.79
+portspain|Port of Spain|西班牙港|10.65,-61.52
+nassau|Nassau|拿索|25.05,-77.35
+bridgetown|Bridgetown|橋鎮|13.1,-59.62
+keijo|Keijō (Seoul)|京城（首爾）|37.57,126.98
+beiping|Beiping|北平|39.9,116.4
+ruijin|Ruijin|瑞金|25.88,116.03
+yanan|Yan'an|延安|36.6,109.49
+qashliq|Qashliq|卡什利克|58.15,68.52
+astrakhan|Astrakhan|阿斯特拉罕|46.35,48.04
+khiva|Khiva|希瓦|41.38,60.36
+kokand|Kokand|浩罕|40.53,70.94
+sitka|Sitka|錫特卡|57.05,-135.33
+brasilia|Brasília|巴西利亞|-15.79,-47.88
+georgetown|Georgetown|喬治敦|6.8,-58.16
+paramaribo|Paramaribo|巴拉馬利波|5.85,-55.2
+canberra|Canberra|坎培拉|-35.3,149.13
+melbourne|Melbourne|墨爾本|-37.81,144.96
+sydney|Sydney|雪梨|-33.86,151.21
+hobart|Hobart|荷巴特|-42.88,147.33
+perth|Perth|伯斯|-31.95,115.86
+adelaide|Adelaide|阿得雷德|-34.93,138.6
+brisbane|Brisbane|布里斯本|-27.47,153.03
+wellington|Wellington|威靈頓|-41.29,174.78
+auckland|Auckland|奧克蘭|-36.85,174.76
+okiato|Okiato|奧基亞托|-35.31,174.12
+ngaruawahia|Ngāruawāhia|納魯阿瓦希亞|-37.67,175.15
+honolulu2|Honolulu|檀香山|21.31,202.14
+lahaina|Lahaina|拉海納|20.88,203.32
+papeete|Papeete|帕皮提|-17.54,210.43
+noumea|Nouméa|努美阿|-22.27,166.44
+levuka|Levuka|萊武卡|-17.68,178.83
+suva|Suva|蘇瓦|-18.14,178.44
+apia|Apia|阿皮亞|-13.83,188.23
+pagopago|Pago Pago|帕果帕果|-14.28,189.3
+portmoresby|Port Moresby|摩士比港|-9.48,147.15
+rabaul|Rabaul|拉包爾|-4.2,152.18
+tulagi|Tulagi|圖拉吉|-9.1,160.15
+honiara|Honiara|荷尼阿拉|-9.43,159.95
+portvila|Port Vila|維拉港|-17.73,168.32
+nukualofa|Nukuʻalofa|努瓜婁發|-21.14,184.8
+mua|Muʻa|穆阿|-21.18,184.88
+funafuti|Funafuti|富納富提|-8.52,179.2
+tarawa|South Tarawa|南塔拉瓦|1.33,173.0
+majuro|Majuro|馬久羅|7.09,171.38
+palikir|Palikir|帕利基爾|6.92,158.16
+koror|Koror|科羅|7.34,134.48
+ngerulmud|Ngerulmud|恩吉魯穆德|7.5,134.62
+yaren|Yaren|雅連|-0.55,166.92
+nanmadol|Nan Madol|南馬都爾|6.84,158.34
+hagatna|Hagåtña|阿加尼亞|13.47,144.75
+buka|Buka|布卡|-5.43,154.67
+dhar|Dhar|達爾|22.6,75.3
+patan|Anhilwara (Patan)|安希瓦拉（帕坦）|23.85,72.13
+kalyanib|Kalyani|卡利亞尼|17.87,76.95
+halebidu|Dwarasamudra (Halebidu)|多羅娑摩陀羅（哈勒比德）|13.21,75.99
+warangal|Warangal|瓦朗加爾|17.97,79.6
+devagiri|Devagiri|德瓦吉里|19.94,75.21
+ajmer|Ajmer|阿傑梅爾|26.45,74.64
+padmanabha|Padmanabhapuram|帕德馬納巴普拉姆|8.25,77.33
