@@ -1,4 +1,4 @@
-import sys,json; sys.path.insert(0,'/home/claude/build')
+import sys,json,os; sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) # build/: edit_events
 from edit_events import Doc
 J=lambda x: json.dumps(x,ensure_ascii=False,separators=(',',':'))
 def P(en,zh): return J([en,zh])

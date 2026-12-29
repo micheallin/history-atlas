@@ -1,6 +1,7 @@
 """Builds data/persia.js. Run: python3 persia.py <out.js>"""
 import sys,os,json,urllib.parse
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(1,os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) # build/: jslit
 from persia_base import *; from persia_events import EV,SRC
 AEG='hphrygia lydia ionia caria cyprus thrace macedonia thessaly attica boeotia pelop egypt cyrene judah'.split()
 places={}

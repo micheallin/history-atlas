@@ -1,8 +1,8 @@
-import sys,re; sys.path.insert(0,'/home/claude/build')
+import sys,re,os; HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.dirname(HERE)) # build/: edit_events, jslit
 from edit_events import Doc
 from jslit import lit,event
-exec(open('/home/claude/build/tk_people_places.py').read())
-exec(open('/home/claude/build/tk_events.py').read())
+exec(open(HERE+'/tk_people_places.py').read())
+exec(open(HERE+'/tk_events.py').read())
 PEOPLE['dingfeng']=('Ding Feng','丁奉','sun','?–271','Wu general who won the snow battle at Dongxing','在東興雪中奮戰的吳將')
 d=Doc('/home/claude/site/data/three-kingdoms.js')
 # factions
