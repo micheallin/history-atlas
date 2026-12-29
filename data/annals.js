@@ -59,5 +59,8 @@ window.ANNALS_FILES=[
   {src:'data/annals-africa-nile.js', group:'africa/nile', y:615, y2:2026},
   {src:'data/annals-africa-west.js', group:'africa/west', y:1441, y2:2026},
   {src:'data/annals-africa-central.js', group:'africa/central', y:1491, y2:2026},
-  {src:'data/annals-africa-south.js', group:'africa/south', y:1497, y2:2026}
+  {src:'data/annals-africa-south.js', group:'africa/south', y:1497, y2:2026},
+  {src:'data/annals-oceania-aus.js', group:'oceania/aus', y:-5400, y2:2026},
+  {src:'data/annals-oceania-nz.js', group:'oceania/nz', y:-5400, y2:2026},
+  {src:'data/annals-oceania-islands.js', group:'oceania/islands', y:-5400, y2:2026}
 ];
